@@ -6,7 +6,7 @@ var LANG=(function(){try{var s=localStorage.getItem("radar_lang");if(s==="fr"||s
 function L(o){if(o==null)return "";if(typeof o!=="object")return String(o);return o[LANG]!=null?o[LANG]:(o.fr!=null?o.fr:(o.en!=null?o.en:""))}
 var T={
 fr:{why_a:"À quoi ça sert",why_b:"Comment le lire",live:"En direct",updated:"Mis à jour",ago_now:"à l'instant",ago_min:"il y a {n} min",ago_h:"il y a {n} h",ago_d:"il y a {n} j",in_d:"dans {n} j",
- brief:"Le point du jour",brief_watch:"À surveiller",brief_ai:"Rédigé automatiquement par une IA (Claude) à partir des sources citées. Ce n'est pas un conseil financier.",brief_arch:"Points précédents",brief_none:"Le premier point du jour arrive avec le prochain passage du robot.",
+ brief:"Le point du jour",brief_watch:"À surveiller",brief_ai:"Rédigé automatiquement par une IA ({m}) à partir des sources citées. Ce n'est pas un conseil financier.",brief_arch:"Points précédents",brief_none:"Le premier point du jour arrive avec le prochain passage du robot.",
  risk_liq:"RISQUE DE LIQUIDITÉ",bithumb_banner:"Bithumb (Corée) a arrêté le trading du FET le 7 déc. Retraits possibles jusqu'au 7 janv. 2027, 15 h à Séoul (1 h à Toronto).",
  price_live:"Prix en direct (Binance FET/USDT et CoinGecko).",price_robot:"Prix relevé sur Binance par le robot {t}. Le direct à la seconde fonctionne quand la page est hébergée sur un site web.",price_snap:"Dernier prix connu (Binance).",live_links:"Prix à la seconde :",
  cur:"Devise",chart_var:"Variation sur la période: {v}",chart_none:"Graphique indisponible pour l'instant.",chart_live_only:"Le graphique sur 24 h demande le mode direct.",
@@ -56,7 +56,7 @@ fr:{why_a:"À quoi ça sert",why_b:"Comment le lire",live:"En direct",updated:"M
  k_fund:"Levier (financement)",k_fund_n:"{l} · par 8 h",k_vsbtc:"FET contre Bitcoin (7 j)",
  h_derivs:"Levier",h_peers:"Comparaison",h_tg:"Telegram officiel",h_x:"Comptes X",h_alerts:"Alertes"},
 en:{why_a:"What it's for",why_b:"How to read it",live:"Live",updated:"Updated",ago_now:"just now",ago_min:"{n} min ago",ago_h:"{n} h ago",ago_d:"{n} d ago",in_d:"in {n} d",
- brief:"Today's briefing",brief_watch:"To watch",brief_ai:"Written automatically by an AI (Claude) from the cited sources. Not financial advice.",brief_arch:"Previous briefings",brief_none:"The first briefing arrives with the robot's next run.",
+ brief:"Today's briefing",brief_watch:"To watch",brief_ai:"Written automatically by an AI ({m}) from the cited sources. Not financial advice.",brief_arch:"Previous briefings",brief_none:"The first briefing arrives with the robot's next run.",
  risk_liq:"LIQUIDITY RISK",bithumb_banner:"Bithumb (Korea) stopped FET trading on Dec 7. Withdrawals stay open until Jan 7, 2027, 3 pm Seoul (1 am New York).",
  price_live:"Live price (Binance FET/USDT and CoinGecko).",price_robot:"Price read on Binance by the robot {t}. Second-by-second live mode works when the page is hosted on a website.",price_snap:"Last known price (Binance).",live_links:"Second-by-second price:",
  cur:"Currency",chart_var:"Change over the period: {v}",chart_none:"Chart unavailable for now.",chart_live_only:"The 24h chart needs live mode.",
@@ -207,7 +207,7 @@ function renderBrief(){
   var x=b[LANG];
   el.innerHTML='<div class="bhead"><h2>'+t("brief")+'</h2><span class="faint mono">'+t("updated")+' '+esc(ago(D.brief.generated_at))+'</span></div><p class="headline">'+esc(x.headline)+'</p><ul class="bpts">'+(x.points||[]).map(function(p){return '<li>'+esc(p)+'</li>'}).join("")+'</ul>'+
    ((x.watch&&x.watch.length)?'<h3>'+t("brief_watch")+'</h3><ul class="bpts watch">'+x.watch.map(function(p){return '<li>'+esc(p)+'</li>'}).join("")+'</ul>':'')+
-   '<p class="faint small">'+t("brief_ai")+((b.sources&&b.sources.length)?' · '+b.sources.map(function(s){return '<a href="'+esc(safeUrl(s[1]))+'" target="_blank" rel="noopener">'+esc(s[0])+'</a>'}).join(" · "):'')+'</p>';
+   '<p class="faint small">'+t("brief_ai",{m:b.by||"Claude"})+((b.sources&&b.sources.length)?' · '+b.sources.map(function(s){return '<a href="'+esc(safeUrl(s[1]))+'" target="_blank" rel="noopener">'+esc(s[0])+'</a>'}).join(" · "):'')+'</p>';
   var a=$("arch");if(a){var ar=(D.brief.archive||[]).filter(function(z){return z&&z[LANG]});a.innerHTML=ar.length?ar.map(function(z){return '<div class="arch"><b class="mono">'+esc(fmtDate(z.date))+'</b> '+esc(z[LANG].headline)+'</div>'}).join(""):'<p class="faint">—</p>'}
 }
 function setChg(el,label,v){if(!el)return;if(v==null||isNaN(v)){el.style.display="none";return}el.style.display="";el.textContent=(label?label+" ":"")+pct(v);el.className="chg "+(v>=0?"pos":"neg")}
@@ -281,12 +281,15 @@ function allNews(){
     if(!title)return;
     out.push({ts:tt,when:fmtDate(a.date),type:OFFICIAL_HOSTS.test(hostOf(a.url))?"web":"media",tag:tagKey(a.tag),imp:R.IMP[a.impact]?a.impact:"unk",t:title,s:sum,src:[[a.source_name||"Source",a.url]],added:a.added});
   });
-  ((D.headlines&&D.headlines.items)||[]).forEach(function(h){var tt=ts(h.time);if(!h.t||isNaN(tt))return;if(LANG==="en"&&h.lang&&h.lang!=="en")return;out.push({ts:tt,when:fmtDate(h.time),type:"media",tag:"misc",imp:"unk",t:h.t,s:"",src:[[h.src||"Source",h.url]],added:h.added,lang:h.lang,head:true})});
+  ((D.headlines&&D.headlines.items)||[]).forEach(function(h){var tt=ts(h.time);if(!h.t||isNaN(tt))return;var ti=h.t,lg=h.lang;
+    if(LANG==="fr"&&h.lang==="en"&&h.t_fr){ti=h.t_fr;lg=null}
+    if(LANG==="en"&&h.lang==="fr"){if(!h.t_en)return;ti=h.t_en;lg=null}
+    out.push({ts:tt,when:fmtDate(h.time),type:"media",tag:"misc",imp:"unk",t:ti,s:"",src:[[h.src||"Source",h.url]],added:h.added,lang:lg,head:true})});
   var seen={};out=out.filter(function(n){var k=n.t.toLowerCase().replace(/[^a-z0-9à-ÿ]+/g," ").trim().slice(0,70);if(seen[k])return false;seen[k]=1;return true});
   var su={};voices().forEach(function(v){if(su[v.url]&&/\/status\/|t\.me\/|\/p\//.test(v.url))return;su[v.url]=1;
     out.push({ts:dayTs(v.date),when:fmtDate(v.date),type:v.platform==="x"?"x":(v.platform==="telegram"?"tg":"web"),voice:true,who:v.who,plat:v.platform,t:R.WHO[v.who]||R.WHO.other,s:L(v.text),url:v.url,added:v.added})});
-  ((D.official&&D.official.items)||[]).forEach(function(x){if(!x||!x.url||su[x.url]||!x.title)return;su[x.url]=1;out.push({ts:ts(x.time),when:fmtDate(x.time),type:"web",voice:true,who:x.who,plat:x.platform||"blog",t:R.WHO[x.who]||x.source||R.WHO.other,s:x.title,url:x.url,added:x.added,lang:"en"})});
-  ((D.tg&&D.tg.items)||[]).forEach(function(x){if(!x||!x.url||su[x.url]||!x.text)return;su[x.url]=1;out.push({ts:ts(x.time),when:fmtDate(x.time),type:"tg",voice:true,who:x.who,plat:"telegram",t:R.WHO[x.who]||R.WHO.other,s:x.text,url:x.url,added:x.added,lang:"en"})});
+  ((D.official&&D.official.items)||[]).forEach(function(x){if(!x||!x.url||su[x.url]||!x.title)return;su[x.url]=1;var fr=LANG==="fr"&&x.title_fr;out.push({ts:ts(x.time),when:fmtDate(x.time),type:"web",voice:true,who:x.who,plat:x.platform||"blog",t:R.WHO[x.who]||x.source||R.WHO.other,s:fr?x.title_fr:x.title,url:x.url,added:x.added,lang:fr?null:"en"})});
+  ((D.tg&&D.tg.items)||[]).forEach(function(x){if(!x||!x.url||su[x.url]||!x.text)return;su[x.url]=1;out.push({ts:ts(x.time),when:fmtDate(x.time),type:"tg",voice:true,who:x.who,plat:"telegram",t:R.WHO[x.who]||R.WHO.other,s:x.sum?L(x.sum):x.text,url:x.url,added:x.added,lang:x.sum?null:"en"})});
   out.sort(function(a,b){return (b.ts-a.ts)||((ts(b.added)||0)-(ts(a.added)||0))});return out;
 }
 function newsItem(n){

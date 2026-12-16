@@ -11,6 +11,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  models: read
 
 concurrency:
   group: radar-update
@@ -26,8 +27,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Lire les sources (prix, levier, baleines, Telegram, presse)
+      - name: Lire les sources (prix, levier, baleines, Telegram, presse) et résumer avec l'IA
         run: python3 gh/update.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ASI_API_KEY: ${{ secrets.ASI_API_KEY }}
 
       - name: Enregistrer les données
         run: |
