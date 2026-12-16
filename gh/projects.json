@@ -379,7 +379,7 @@
    "links": [
     [
      "GitHub",
-     "https://github.com/fetchai/fetchcoder"
+     "https://github.com/fetchai/fetchcoder-releases"
     ]
    ],
    "kw": [
@@ -822,6 +822,10 @@
     "en": "EVM-compatible layer-2 network to tokenize the AI economy, born from the merger of SingularityDAO, Cogito Finance and SelfKey (SFI token since February 2025)."
    },
    "links": [
+    [
+     "Site",
+     "https://singularityfinance.ai"
+    ],
     [
      "X",
      "https://x.com/Singularity_Fi"

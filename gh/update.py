@@ -382,7 +382,7 @@ DEV_REPOS = [("fetchai/fetchd", "Réseau Fetch.ai (logiciel des nœuds)", "Fetch
              ("singnet/snet-daemon", "Plateforme SingularityNET", "SingularityNET platform", "snet"),
              ("trueagi-io/FabricPC", "FabricPC (SingularityNET)", "FabricPC (SingularityNET)", "snet"),
              ("asi-alliance/OmegaClaw-Core", "Omega / OmegaClaw (SingularityNET)", "Omega / OmegaClaw (SingularityNET)", "snet"),
-             ("fetchai/fetchcoder", "FetchCoder (Fetch.ai)", "FetchCoder (Fetch.ai)", "fetch")]
+             ("fetchai/fetchcoder-releases", "FetchCoder (Fetch.ai)", "FetchCoder (Fetch.ai)", "fetch")]
 
 
 def iso_z(s):

@@ -9,6 +9,8 @@ post about the ASI Alliance (Fetch.ai, SingularityNET, CUDOS / ASI:Cloud, ASI:On
 
 ## What it can tell you
 
+- **Every alliance project:** what Omega Hive, FabricPC, Hyperon, MeTTa, ASI Chain, ASI:Create, Athena, Agentverse, Deep Funding
+  and 30+ other projects are, where they stand, their official links and their latest news (the Radar's Ecosystem guide).
 - **News:** the latest official posts from X, Telegram, blogs and YouTube, press headlines and the daily briefing.
 - **Price:** FET price and change over 24 hours, 7 days and 30 days, compared with Bitcoin and other AI tokens, plus the crypto market mood.
 - **Votes:** open and recent governance votes on the Fetch.ai network.
@@ -27,6 +29,7 @@ post about the ASI Alliance (Fetch.ai, SingularityNET, CUDOS / ASI:Cloud, ASI:On
 - "What's coming up for the ASI Alliance?"
 - "Latest SingularityNET videos"
 - "Why is FET down this week?" then "And compared with Bitcoin?"
+- "What is FabricPC?" / « C'est quoi Omega Hive ? »
 - « Quoi de neuf sur l'ASI Alliance ? » / « Combien vaut le FET ? » / « Explique-moi le staking simplement »
 
 ## Data and limits
