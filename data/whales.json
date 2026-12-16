@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-16T22:26:34Z",
+ "generated_at": "2026-12-16T22:39:53Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-16T22:32:59Z",
+   "fet": 681586,
+   "usd": 54868,
+   "from": "0xab782bc7d4a2b306825de5a7730034f8f63ee1bc",
+   "from_label": "Bitvavo: Hot 3",
+   "to": "0xf8191d98ae98d2f7abdfb63a9b0b812b93c873aa",
+   "to_label": "Wintermute 4",
+   "kind": "from_exchange",
+   "hash": "0x7672630a42d8c8acef6d890325f7225a1069572e4750397d8ac95edff1bacdfc"
+  },
   {
    "time": "2026-12-16T21:17:23Z",
    "fet": 204394,
@@ -766,9 +777,9 @@
  "flows": {
   "2026-12-16": {
    "dep": 8867631,
-   "wd": 5250837,
+   "wd": 5932423,
    "dep_usd": 700211,
-   "wd_usd": 417175
+   "wd_usd": 472043
   }
  },
  "flows_since": "2026-12-16T16:56:35Z"
