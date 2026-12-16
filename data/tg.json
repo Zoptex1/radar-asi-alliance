@@ -1,29 +1,43 @@
 {
- "generated_at": "2026-12-16T18:35:34Z",
+ "generated_at": "2026-12-16T18:59:29Z",
  "channels": [
   {
    "handle": "snetann",
    "name": "SingularityNET Announcements",
-   "last_id": 1709,
-   "last_post": "2026-12-15",
-   "checked_at": "2026-12-16T18:35:34Z"
+   "last_id": 1710,
+   "last_post": "2026-12-16",
+   "checked_at": "2026-12-16T18:59:29Z"
   },
   {
    "handle": "Fetch_AI_Announcements",
    "name": "Fetch.ai Announcements",
    "last_id": 1648,
    "last_post": "2026-09-20",
-   "checked_at": "2026-12-16T18:35:34Z"
+   "checked_at": "2026-12-16T18:59:29Z"
   },
   {
    "handle": "CUDOSAnnouncement",
    "name": "ASI:Cloud (CUDOS) Announcements",
    "last_id": 1161,
    "last_post": "2026-10-27",
-   "checked_at": "2026-12-16T18:35:34Z"
+   "checked_at": "2026-12-16T18:59:29Z"
   }
  ],
  "items": [
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1710,
+   "time": "2026-12-16T18:48:11Z",
+   "text": "🟣 Omega Builders: Special Year-End Edition This year, we brought together developers, researchers, and mentors to explore research questions, build applications, and…",
+   "body": "🟣 Omega Builders: Special Year-End Edition This year, we brought together developers, researchers, and mentors to explore research questions, build applications, and help others get started with the Omega ecosystem. On Friday, December 18, at 3 PM UTC, we will host \"What We Built Together in 2026,\" a special year-end Omega Builders session to celebrate a year of progress and recognize our community's contributions. Community members will demonstrate projects they developed independently and during this year's build events, sharing their experiences and lessons learned. We will also share what we learned from your feedback, discuss what you would like to build in 2027, and explore how we can…",
+   "url": "https://t.me/snetann/1710",
+   "added": "2026-12-16T18:59:29Z",
+   "sum": {
+    "fr": "Le 18 décembre à 15h UTC, Omega Builders célèbre sa fin d'année en présentant les projets de la communauté et en planifiant 2027.",
+    "en": "On Dec 18 at 3 PM UTC, Omega Builders celebrates year-end by showcasing community projects and planning for 2027."
+   }
+  },
   {
    "channel": "snetann",
    "who": "snet",
@@ -568,20 +582,6 @@
    "sum": {
     "fr": "Lancement d'un hackathon ASI Alliance et de la plateforme ASI:Cloud à l'Imperial College avec des crédits et prix.",
     "en": "Launch of an ASI Alliance hackathon and ASI:Cloud platform at Imperial College with credits and prizes."
-   }
-  },
-  {
-   "channel": "CUDOSAnnouncement",
-   "who": "cudos",
-   "id": 1144,
-   "time": "2025-12-02T21:12:06Z",
-   "text": "𝗛𝗲𝗿𝗺𝗲𝘀-𝟰-𝟳𝟬𝗕 𝗶𝘀 𝗻𝗼𝘄 𝗹𝗶𝘃𝗲 𝗼𝗻 🙌𝗔𝗦𝗜:𝗖𝗹𝗼𝘂𝗱 A new hybrid-reasoning model developed by Nous Research and fine-tuned on Llama 3.1–70B is now available on ASI:Cloud’s…",
-   "body": "𝗛𝗲𝗿𝗺𝗲𝘀-𝟰-𝟳𝟬𝗕 𝗶𝘀 𝗻𝗼𝘄 𝗹𝗶𝘃𝗲 𝗼𝗻 🙌𝗔𝗦𝗜:𝗖𝗹𝗼𝘂𝗱 A new hybrid-reasoning model developed by Nous Research and fine-tuned on Llama 3.1–70B is now available on ASI:Cloud’s permissionless inference platform. Built for advanced assistant and agent use cases, Hermes-4-70B introduces structured reasoning segments when needed, while still supporting fast, lightweight responses. Hermes-4-70B is optimized for: • High-quality assistant and agentic use cases • Long-context, structured outputs when needed • Fast responses with hybrid reasoning • Math, logic, coding, and creative writing • OpenAI-compatible, wallet-based API with no KYC 🚀 Deploy it now on 🙌ASI:Cloud: https://asicloud.cudos.org/",
-   "url": "https://t.me/CUDOSAnnouncement/1144",
-   "added": "2026-12-16T05:11:30Z",
-   "sum": {
-    "fr": "Le modèle hybride Hermes-4-70B de Nous Research est maintenant disponible sur la plateforme d'inférence permissionless d'ASI:Cloud.",
-    "en": "Nous Research's hybrid model Hermes-4-70B is now available on ASI:Cloud's permissionless inference platform."
    }
   }
  ]

@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-16T18:35:34Z",
+ "generated_at": "2026-12-16T18:59:29Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0786,
-  "chg24_pct": -3.202,
-  "chg7_pct": -6.762,
-  "chg30_pct": -40.6,
-  "btc_chg7_pct": -15.994,
+  "usd": 0.0796,
+  "chg24_pct": -1.97,
+  "chg7_pct": -6.021,
+  "chg30_pct": -39.8,
+  "btc_chg7_pct": -14.747,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin et que les autres jetons d'IA (FET −6,8 %, Bitcoin −16,0 %, jetons d'IA −12,7 % en moyenne) : il résiste mieux que le marché.",
-   "en": "Over 7 days, FET is doing better than Bitcoin and the other AI tokens (FET −6.8%, Bitcoin −16.0%, AI tokens −12.7% on average): it is holding up better than the market."
+   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin et que les autres jetons d'IA (FET −6,0 %, Bitcoin −14,7 %, jetons d'IA −10,7 % en moyenne) : il résiste mieux que le marché.",
+   "en": "Over 7 days, FET is doing better than Bitcoin and the other AI tokens (FET −6.0%, Bitcoin −14.7%, AI tokens −10.7% on average): it is holding up better than the market."
   },
   "market_mood": {
    "value": 6,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-16T18:35:36Z"
+  "asof": "2026-12-16T18:59:30Z"
  },
  "brief": {
   "date": "2026-12-16",
@@ -80,6 +80,21 @@
  },
  "alerts": [
   {
+   "id": "m-27284ad642b3df",
+   "time": "2026-12-16T18:59:54Z",
+   "level": "medium",
+   "kind": "news",
+   "title": {
+    "fr": "Nouvelle annonce officielle : SingularityNET Announcements",
+    "en": "New official announcement: SingularityNET Announcements"
+   },
+   "detail": {
+    "fr": "🟣 Omega Builders: Special Year-End Edition This year, we brought together developers, researchers, and mentors to explore research questions, build applications, and help others get started with the Omega ecosystem. On Friday, December 18, at 3 PM UTC, we will host \"What We Built Together in 2026,\"…",
+    "en": "🟣 Omega Builders: Special Year-End Edition This year, we brought together developers, researchers, and mentors to explore research questions, build applications, and help others get started with the Omega ecosystem. On Friday, December 18, at 3 PM UTC, we will host \"What We Built Together in 2026,\"…"
+   },
+   "url": "https://t.me/snetann/1710"
+  },
+  {
    "id": "whale-0xcbac13966ab4e80fd2",
    "time": "2026-12-16T12:30:03Z",
    "level": "medium",
@@ -126,6 +141,16 @@
   }
  ],
  "news": [
+  {
+   "time": "2026-12-16T18:48:11Z",
+   "kind": "telegram",
+   "source": "SingularityNET",
+   "title": {
+    "en": "On Dec 18 at 3 PM UTC, Omega Builders celebrates year-end by showcasing community projects and planning for 2027.",
+    "fr": "Le 18 décembre à 15h UTC, Omega Builders célèbre sa fin d'année en présentant les projets de la communauté et en planifiant 2027."
+   },
+   "url": "https://t.me/snetann/1710"
+  },
   {
    "time": "2026-12-16T08:02:16Z",
    "kind": "press",
@@ -265,16 +290,6 @@
     "fr": "Ouverture de l'Alpha d'Omega Hive : créez des IA, inspectez leurs connaissances et dirigez leur travail."
    },
    "url": "https://t.me/snetann/1706"
-  },
-  {
-   "time": "2026-12-08T22:50:44Z",
-   "kind": "blog",
-   "source": "SingularityNET (blogue)",
-   "title": {
-    "en": "SingularityNET Opens Omega Hive Alpha: Teams of AI Minds You Can Direct, Inspect and Correct",
-    "fr": "SingularityNET ouvre l'Alpha d'Omega Hive : des équipes d'esprits IA que vous pouvez diriger, inspecter et corriger."
-   },
-   "url": "https://singularitynet.io/singularitynet-opens-omega-hive-alpha-teams-of-ai-minds-you-can-direct-inspect-and-correct/"
   }
  ],
  "videos": [
@@ -347,7 +362,7 @@
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-16T18:35:34Z",
+  "asof": "2026-12-16T18:59:29Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [

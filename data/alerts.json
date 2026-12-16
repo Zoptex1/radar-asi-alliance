@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-16T18:35:59Z",
+ "generated_at": "2026-12-16T18:59:54Z",
  "items": [
+  {
+   "id": "m-27284ad642b3df",
+   "time": "2026-12-16T18:59:54Z",
+   "level": "medium",
+   "kind": "news",
+   "title": {
+    "fr": "Nouvelle annonce officielle : SingularityNET Announcements",
+    "en": "New official announcement: SingularityNET Announcements"
+   },
+   "detail": {
+    "fr": "🟣 Omega Builders: Special Year-End Edition This year, we brought together developers, researchers, and mentors to explore research questions, build applications, and help others get started with the Omega ecosystem. On Friday, December 18, at 3 PM UTC, we will host \"What We Built Together in 2026,\"…",
+    "en": "🟣 Omega Builders: Special Year-End Edition This year, we brought together developers, researchers, and mentors to explore research questions, build applications, and help others get started with the Omega ecosystem. On Friday, December 18, at 3 PM UTC, we will host \"What We Built Together in 2026,\"…"
+   },
+   "url": "https://t.me/snetann/1710",
+   "pushed": false
+  },
   {
    "id": "whale-0xcbac13966ab4e80fd2",
    "time": "2026-12-16T12:30:03Z",
@@ -51,7 +67,7 @@
   }
  ],
  "state": {
-  "last_price": 0.0786,
-  "last_check": "2026-12-16T18:35:59Z"
+  "last_price": 0.0796,
+  "last_check": "2026-12-16T18:59:54Z"
  }
 }
