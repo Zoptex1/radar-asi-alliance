@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-16T22:39:44Z",
+ "generated_at": "2026-12-16T22:56:40Z",
  "staking": {
   "bonded_fet": 560968297,
   "apr_est": 9.3,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-16T22:39:44Z",
+  "asof": "2026-12-16T22:56:40Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "proposals": [
@@ -147,6 +147,20 @@
    "added": "2026-12-16T16:56:26Z"
   },
   {
+   "repo": "asi-alliance/OmegaClaw-Core",
+   "label": {
+    "fr": "Omega / OmegaClaw (SingularityNET)",
+    "en": "Omega / OmegaClaw (SingularityNET)"
+   },
+   "who": "snet",
+   "tag": "v0.2.1",
+   "name": "v0.2.1",
+   "date": "2026-12-08T09:46:12Z",
+   "pre": true,
+   "url": "https://github.com/BGI-Foundry/Omega/releases/tag/v0.2.1",
+   "added": "2026-12-16T22:56:40Z"
+  },
+  {
    "repo": "fetchai/fetchd",
    "label": {
     "fr": "Réseau Fetch.ai (logiciel des nœuds)",
@@ -159,6 +173,20 @@
    "pre": false,
    "url": "https://github.com/fetchai/fetchd/releases/tag/v0.15.2-rc0",
    "added": "2026-12-16T16:56:26Z"
+  },
+  {
+   "repo": "asi-alliance/OmegaClaw-Core",
+   "label": {
+    "fr": "Omega / OmegaClaw (SingularityNET)",
+    "en": "Omega / OmegaClaw (SingularityNET)"
+   },
+   "who": "snet",
+   "tag": "v0.1.24",
+   "name": "v0.1.24",
+   "date": "2026-11-09T09:36:53Z",
+   "pre": true,
+   "url": "https://github.com/BGI-Foundry/Omega/releases/tag/v0.1.24",
+   "added": "2026-12-16T22:56:40Z"
   },
   {
    "repo": "fetchai/uAgents",
@@ -187,6 +215,34 @@
    "pre": false,
    "url": "https://github.com/fetchai/uAgents/releases/tag/v0.26.1",
    "added": "2026-12-16T16:56:26Z"
+  },
+  {
+   "repo": "trueagi-io/FabricPC",
+   "label": {
+    "fr": "FabricPC (SingularityNET)",
+    "en": "FabricPC (SingularityNET)"
+   },
+   "who": "snet",
+   "tag": "v0.6.0",
+   "name": "v0.6.0",
+   "date": "2026-09-14T20:08:14Z",
+   "pre": false,
+   "url": "https://github.com/trueagi-io/FabricPC/releases/tag/v0.6.0",
+   "added": "2026-12-16T22:56:40Z"
+  },
+  {
+   "repo": "trueagi-io/FabricPC",
+   "label": {
+    "fr": "FabricPC (SingularityNET)",
+    "en": "FabricPC (SingularityNET)"
+   },
+   "who": "snet",
+   "tag": "v0.5.2",
+   "name": "v0.5.2",
+   "date": "2026-09-09T04:12:27Z",
+   "pre": false,
+   "url": "https://github.com/trueagi-io/FabricPC/releases/tag/v0.5.2",
+   "added": "2026-12-16T22:56:40Z"
   },
   {
    "repo": "singnet/snet-daemon",
@@ -288,8 +344,8 @@
   }
  ],
  "checked": {
-  "staking": "2026-12-16T22:39:44Z",
-  "gov": "2026-12-16T22:39:44Z",
-  "dev": "2026-12-16T22:39:44Z"
+  "staking": "2026-12-16T22:56:40Z",
+  "gov": "2026-12-16T22:56:40Z",
+  "dev": "2026-12-16T22:56:40Z"
  }
 }

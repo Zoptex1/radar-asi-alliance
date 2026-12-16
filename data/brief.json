@@ -1,45 +1,12 @@
 {
- "generated_at": "2026-12-16T11:41:26Z",
+ "generated_at": "2026-12-16T22:57:09Z",
  "current": {
   "date": "2026-12-16",
-  "fr": {
-   "headline": "Le FET reste autour de 0,082 $ dans un marché en peur extrême; Athena (ASI:One) arrive sur Product Hunt demain.",
-   "points": [
-    "Prix : 0,0816 $, −1,9 % en 24 h, 0 % sur 7 jours glissants et −38 % sur 30 jours (Binance).",
-    "Marché : l'indice de peur et d'avidité est à 6 sur 100 (peur extrême) depuis le krach du 4 décembre. Le Bitcoin recule de 10 % sur 7 jours.",
-    "Comparaison : sur 7 jours, le FET tient mieux que le Bitcoin (−10,2 %) et que les autres jetons d'IA (−9,3 % en moyenne).",
-    "Levier : financement neutre (+0,010 % par 8 h), mais les positions ouvertes ont baissé d'environ 12 % en 24 h sur Gate (Gate, KuCoin, MEXC).",
-    "Flux : environ 1 M$ de FET sont entrés nets sur les bourses le 15 décembre, et 9,7 M$ sur 30 jours (Coinglass).",
-    "Bithumb : il reste environ trois semaines pour retirer ses FET avant la fermeture des retraits, le 7 janvier."
-   ],
-   "watch": [
-    "17 déc. : lancement d'Athena, le mode travail approfondi d'ASI:One, sur Product Hunt.",
-    "7 janv. : fin des retraits de FET sur Bithumb (Corée)."
-   ]
-  },
-  "en": {
-   "headline": "FET stays near $0.082 in an extreme-fear market; Athena (ASI:One) hits Product Hunt tomorrow.",
-   "points": [
-    "Price: $0.0816, −1.9% in 24h, 0% over a rolling 7 days and −38% over 30 days (Binance).",
-    "Market: the Fear & Greed Index sits at 6 out of 100 (extreme fear) since the December 4 crash. Bitcoin is down 10% over 7 days.",
-    "Comparison: over 7 days, FET is holding up better than Bitcoin (−10.2%) and the other AI tokens (−9.3% on average).",
-    "Leverage: neutral funding (+0.010% per 8h), but open interest fell about 12% in 24h on Gate (Gate, KuCoin, MEXC).",
-    "Flows: about $1M of FET flowed net into exchanges on December 15, and $9.7M over 30 days (Coinglass).",
-    "Bithumb: about three weeks left to withdraw FET before withdrawals close on January 7."
-   ],
-   "watch": [
-    "Dec 17: launch of Athena, ASI:One's deep-work mode, on Product Hunt.",
-    "Jan 7: FET withdrawals close on Bithumb (Korea)."
-   ]
-  },
+  "by": "ASI:One (asi1-mini)",
   "sources": [
    [
     "Binance",
     "https://www.binance.com/en/trade/FET_USDT"
-   ],
-   [
-    "Coinglass",
-    "https://www.coinglass.com/exchange-netflow/FET"
    ],
    [
     "alternative.me",
@@ -48,12 +15,40 @@
    [
     "Gate",
     "https://www.gate.com/futures/USDT/FET_USDT"
-   ],
-   [
-    "Fetch.ai (X)",
-    "https://x.com/Fetch_ai"
    ]
-  ]
+  ],
+  "fr": {
+   "headline": "Le FET résiste mieux que le marché malgré une peur extrême et des ventes au comptant sur Binance.",
+   "points": [
+    "Le prix du FET est de 0,08 $, en baisse de 0,4 % sur 24 heures et de 7,3 % sur la semaine.",
+    "L'indice de peur et de cupidité affiche un niveau de « Peur extrême » à 6/100 ce jour.",
+    "Sur sept jours, le FET (-7,3 %) surpasse le Bitcoin (-12,8 %) et la moyenne des jetons d'IA (-10,4 %).",
+    "Les flux nets sur les bourses sont positifs (+450 000 $), avec des transferts importants supérieurs à 100 000 FET sur Ethereum.",
+    "Le taux de financement est neutre (-0,009 %), indiquant l'absence d'excès de levier, tandis que 69 % des comptes sur Gate parient à la hausse.",
+    "La vente au comptant dépasse l'achat sur Binance, selon les dernières analyses de marché."
+   ],
+   "watch": [
+    "La persistance de la peur extrême dans le sentiment global du marché.",
+    "L'évolution des flux nets de dépôt/retrait sur les plateformes d'échange.",
+    "Le développement de la plateforme Omega Hive Alpha et les collaborations universitaires."
+   ]
+  },
+  "en": {
+   "headline": "FET outperforms the market despite extreme fear and spot selling on Binance.",
+   "points": [
+    "The FET price is at $0.08, down 0.4% in 24 hours and 7.3% over the week.",
+    "The Fear and Greed Index shows an 'Extreme Fear' level of 6/100 today.",
+    "Over seven days, FET (-7.3%) outperforms Bitcoin (-12.8%) and the average AI token (-10.4%).",
+    "Net exchange flows are positive (+$450,000), with large transfers exceeding 100,000 FET on Ethereum.",
+    "Funding rates are neutral (-0.009%), indicating no excessive leverage, while 69% of accounts on Gate are betting long.",
+    "Spot selling outweighs buying on Binance, according to recent market analysis."
+   ],
+   "watch": [
+    "Persistence of extreme fear in overall market sentiment.",
+    "Evolution of net deposit/withdrawal flows on exchanges.",
+    "Development of the Omega Hive Alpha platform and university collaborations."
+   ]
+  }
  },
  "archive": [
   {

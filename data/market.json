@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T22:39:46Z",
+ "generated_at": "2026-12-16T22:56:43Z",
  "source": "Binance FET/USDT",
- "price": 0.0805,
- "chg24": -0.494,
+ "price": 0.0806,
+ "chg24": -0.371,
  "hi24": 0.0834,
  "lo24": 0.0783,
- "vol_binance_usdt": 4510062,
+ "vol_binance_usdt": 4534806,
  "circ": 2311508384,
  "total": 2714000000,
  "fx": {

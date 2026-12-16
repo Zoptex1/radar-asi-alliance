@@ -1,0 +1,1975 @@
+{
+ "generated_at": "2026-12-16T22:56:40Z",
+ "count": 44,
+ "orgs": {
+  "asi": 6,
+  "fetch": 13,
+  "snet": 12,
+  "cudos": 2,
+  "past": 1,
+  "eco": 10
+ },
+ "archive_count": 114,
+ "archive_since": "2025-03-10T07:49:36Z",
+ "projects": [
+  {
+   "id": "asi-alliance",
+   "org": "asi",
+   "cat": "member",
+   "st": "live",
+   "name": "ASI Alliance",
+   "desc": {
+    "fr": "Alliance formée en 2024 par Fetch.ai, SingularityNET et Ocean Protocol (parti en octobre 2025), rejointe par CUDOS. Les membres mettent en commun leurs outils d'IA décentralisée et partagent un même jeton, le FET.",
+    "en": "Alliance formed in 2024 by Fetch.ai, SingularityNET and Ocean Protocol (which left in October 2025), later joined by CUDOS. The members pool their decentralized AI tools and share one token, FET."
+   },
+   "links": [
+    [
+     "Site",
+     "https://superintelligence.io"
+    ],
+    [
+     "Blogue / Blog",
+     "https://superintelligence.io/blog/"
+    ]
+   ],
+   "n_all": 32,
+   "n30": 6,
+   "last": "2026-12-11T11:31:31Z",
+   "mentions": [
+    {
+     "time": "2026-12-11T11:31:31Z",
+     "kind": "blog",
+     "source": "ASI Alliance (blogue)",
+     "title": {
+      "en": "ASI Product & Development Updates — Edition 21",
+      "fr": "Mises à jour produits et développement ASI — Édition 21"
+     },
+     "url": "https://superintelligence.io/asi-product-development-updates-edition-21/"
+    },
+    {
+     "time": "2026-12-08T19:28:23Z",
+     "kind": "blog",
+     "source": "ASI Alliance (blogue)",
+     "title": {
+      "en": "ASI Alliance opens public ASI Chain Testnet for AI agents as SingularityNET launches Omega Hive Alpha",
+      "fr": "L'Alliance ASI ouvre le testnet public de la chaîne ASI alors que SingularityNET lance Omega Hive Alpha"
+     },
+     "url": "https://superintelligence.io/asi-alliance-opens-public-asi-chain-testnet-for-ai-agents-as-singularitynet-launches-omega-hive-alpha/"
+    },
+    {
+     "time": "2026-12-08T15:33:18Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "ASI Alliance opens the ASI Chain public Testnet for AI agents, alongside the Omega Hive launch.",
+      "fr": "L'Alliance ASI ouvre le Testnet public de la chaîne ASI pour les agents IA, parallèlement au lancement d'Omega Hive."
+     },
+     "url": "https://t.me/snetann/1705"
+    },
+    {
+     "time": "2026-12-08T12:00:00Z",
+     "kind": "x",
+     "source": "ASI Alliance",
+     "title": {
+      "en": "Announces the public ASI Chain testnet; Ben Goertzel sees it as the realization of the vision he had when founding SingularityNET in 2017.",
+      "fr": "Annonce le testnet public d'ASI Chain; Ben Goertzel y voit l'aboutissement de la vision qu'il avait en fondant SingularityNET en 2017."
+     },
+     "url": "https://x.com/ASI_Alliance/status/2130324170152055232"
+    },
+    {
+     "time": "2026-12-06T12:08:55Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Upcoming arrival of Omega Hive in Alpha version and live public Testnet of the ASI chain.",
+      "fr": "Arrivée imminente d'Omega Hive en version Alpha et mise en ligne du Testnet public de la chaîne ASI."
+     },
+     "url": "https://t.me/snetann/1704"
+    },
+    {
+     "time": "2026-11-26T12:00:00Z",
+     "kind": "x",
+     "source": "ASI Alliance",
+     "title": {
+      "en": "Shares Ben Goertzel's view on AI infrastructure spending: the real question is not the bubble, but who can afford to be a little early.",
+      "fr": "Relaie l'avis de Ben Goertzel sur les dépenses en infrastructure d'IA : la vraie question n'est pas la bulle, mais qui peut se permettre d'être un peu en avance."
+     },
+     "url": "https://x.com/ASI_Alliance"
+    }
+   ]
+  },
+  {
+   "id": "fetch",
+   "org": "fetch",
+   "cat": "member",
+   "st": "live",
+   "name": "Fetch.ai",
+   "desc": {
+    "fr": "Entreprise de Cambridge (Royaume-Uni) qui bâtit l'économie des agents d'IA : ASI:One, Agentverse, uAgents, Fetch Business. Dirigée par Humayun Sheikh, président de l'alliance.",
+    "en": "Cambridge (UK) company building the AI-agent economy: ASI:One, Agentverse, uAgents, Fetch Business. Led by Humayun Sheikh, chairman of the alliance."
+   },
+   "links": [
+    [
+     "Site",
+     "https://fetch.ai"
+    ],
+    [
+     "Blogue / Blog",
+     "https://fetch.ai/blog"
+    ]
+   ],
+   "n_all": 20,
+   "n30": 7,
+   "last": "2026-12-16T08:02:16Z",
+   "mentions": [
+    {
+     "time": "2026-12-16T08:02:16Z",
+     "kind": "press",
+     "source": "www.tokenpost.com",
+     "title": {
+      "en": "Fetch.ai Holds Near $0.08 as Binance Taker Selling Outpaces Buying",
+      "fr": "Fetch.ai se maintient près de 0,08 $ alors que les ventes au comptant sur Binance dépassent les achats."
+     },
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LUXhydkVUMEdLdGJuWGNELTdCT2k0QzJsTzdIX3M1RDUtWGdnb196NFVIOGY0OVdQdTVZT1I2a1Zocl9DMWYxVms0Y294aW9TYm0wWU5qRVJnZw?oc=5"
+    },
+    {
+     "time": "2026-12-15T12:00:00Z",
+     "kind": "x",
+     "source": "Fetch.ai",
+     "title": {
+      "en": "Announces the launch of Athena, ASI:One's deep-work mode, on Product Hunt on December 17.",
+      "fr": "Annonce le lancement d'Athena, le mode travail approfondi d'ASI:One, sur Product Hunt le 17 décembre."
+     },
+     "url": "https://x.com/Fetch_ai"
+    },
+    {
+     "time": "2026-12-15T01:20:17Z",
+     "kind": "press",
+     "source": "CoinGlass",
+     "title": {
+      "en": "Fetch.ai Indicators",
+      "fr": "Indicateurs Fetch.ai"
+     },
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKQ0x1RFcwemFpSW5qdEtYalRNdktfMG1JbUduT3VlS1haUWxFTEIwdEdnZWp3QmRVR0Q0d1M4Z24zMU5IMEc5MDZIV3ZqQlFOeVRlcW02dUUwZHNNQXUtSk5mVlk?oc=5"
+    },
+    {
+     "time": "2026-12-14T08:15:19Z",
+     "kind": "release",
+     "source": "GitHub",
+     "title": {
+      "en": "Fetch.ai network (node software): new version v0.15.2",
+      "fr": "Réseau Fetch.ai (logiciel des nœuds) : nouvelle version v0.15.2"
+     },
+     "url": "https://github.com/fetchai/fetchd/releases/tag/v0.15.2"
+    },
+    {
+     "time": "2026-12-08T21:55:16Z",
+     "kind": "vote",
+     "source": "Fetch.ai network",
+     "title": {
+      "en": "Vote #44: Recover expired ibc client on Injective (passed)",
+      "fr": "Vote #44 : Recover expired ibc client on Injective (adoptée)"
+     },
+     "url": "https://www.mintscan.io/fetchai/proposals/44"
+    },
+    {
+     "time": "2026-12-08T17:05:38Z",
+     "kind": "vote",
+     "source": "Fetch.ai network",
+     "title": {
+      "en": "Vote #43: Post-Emergency Maintenance Upgrade (v0.15.2) (passed)",
+      "fr": "Vote #43 : Post-Emergency Maintenance Upgrade (v0.15.2) (adoptée)"
+     },
+     "url": "https://www.mintscan.io/fetchai/proposals/43"
+    }
+   ]
+  },
+  {
+   "id": "snet",
+   "org": "snet",
+   "cat": "member",
+   "st": "live",
+   "name": "SingularityNET",
+   "desc": {
+    "fr": "Fondation créée en 2017 par Ben Goertzel, PDG de l'alliance : marché d'IA décentralisé et recherche vers l'intelligence artificielle générale (Hyperon, MeTTa, Omega, FabricPC).",
+    "en": "Foundation created in 2017 by Ben Goertzel, CEO of the alliance: decentralized AI marketplace and research toward artificial general intelligence (Hyperon, MeTTa, Omega, FabricPC)."
+   },
+   "links": [
+    [
+     "Site",
+     "https://singularitynet.io"
+    ],
+    [
+     "Blogue / Blog",
+     "https://singularitynet.io/blog/"
+    ]
+   ],
+   "n_all": 47,
+   "n30": 18,
+   "last": "2026-12-16T18:48:11Z",
+   "mentions": [
+    {
+     "time": "2026-12-16T18:48:11Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "On Dec 18 at 3 PM UTC, Omega Builders celebrates year-end by showcasing community projects and planning for 2027.",
+      "fr": "Le 18 décembre à 15h UTC, Omega Builders célèbre sa fin d'année en présentant les projets de la communauté et en planifiant 2027."
+     },
+     "url": "https://t.me/snetann/1710"
+    },
+    {
+     "time": "2026-12-15T18:07:45Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "SingularityNET launches Omega Hive Alpha, an open-source platform for collaborating with AI teams.",
+      "fr": "SingularityNET lance Omega Hive Alpha, une plateforme open-source pour collaborer avec des équipes d'IA."
+     },
+     "url": "https://t.me/snetann/1709"
+    },
+    {
+     "time": "2026-12-15T11:50:18Z",
+     "kind": "video",
+     "source": "SingularityNET (YouTube)",
+     "title": {
+      "en": "Who Will Raise AGI? #AI #AGI #DecentralizedAGI",
+      "fr": "Qui développera l'IA générale ? #IA #AGI #AGIDécentralisé"
+     },
+     "url": "https://www.youtube.com/watch?v=y9Royyf2rBI"
+    },
+    {
+     "time": "2026-12-14T05:38:00Z",
+     "kind": "press",
+     "source": "TradingView",
+     "title": {
+      "en": "SingularityNET to Hold Live Stream on X on December 15",
+      "fr": "SingularityNET tiendra un direct sur X le 15 décembre."
+     },
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRV9lbThlTnpnN2NGYkNtckw2djhCNVBpUEYzU3J4d041OFpNeFhZeDZEMjFKc2lVUk1CZjk2bURRaEdlTmw4TG42TmFCVGUxV2ZTYUdYanAza2kyY1JURlNTbk9ZVnBhZ0RGdXlJWUVYdk5sRHpWY1BaZm5nNzVTbmdSdXlWalF4clo1cHFYbUlNQ1JEUVlHVGo2MldnckpKRWZXZG9YOFJGQ3BsRmVod21n?oc=5"
+    },
+    {
+     "time": "2026-12-13T16:12:24Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Live session on December 15 to discuss the launch of Omega Hive Alpha and its features.",
+      "fr": "Session en direct le 15 décembre pour discuter du lancement d'Omega Hive Alpha et de ses fonctionnalités."
+     },
+     "url": "https://t.me/snetann/1708"
+    },
+    {
+     "time": "2026-12-12T16:14:54Z",
+     "kind": "video",
+     "source": "SingularityNET (YouTube)",
+     "title": {
+      "en": "Who Should Control AGI? #AGI #AI #DecentralizedAI",
+      "fr": "Qui devrait contrôler l'IA générale ? #AGI #IA #AIDécentralisée"
+     },
+     "url": "https://www.youtube.com/watch?v=JRYjkCX8EdI"
+    }
+   ]
+  },
+  {
+   "id": "cudos",
+   "org": "cudos",
+   "cat": "member",
+   "st": "live",
+   "name": "CUDOS",
+   "desc": {
+    "fr": "Fournisseur de calcul GPU décentralisé, membre de l'alliance depuis 2024 et moteur d'ASI:Cloud. Dirigé par Matt Hawkins.",
+    "en": "Decentralized GPU compute provider, member of the alliance since 2024 and the engine behind ASI:Cloud. Led by Matt Hawkins."
+   },
+   "links": [
+    [
+     "Site",
+     "https://cudos.org"
+    ]
+   ],
+   "n_all": 14,
+   "n30": 0,
+   "last": "2026-10-27T18:59:14Z",
+   "mentions": [
+    {
+     "time": "2026-10-27T18:59:14Z",
+     "kind": "telegram",
+     "source": "ASI:Cloud (CUDOS)",
+     "title": {
+      "en": "Access Super Decider via the ASI:Cloud API for free, the #1 decision model on JevBench.",
+      "fr": "Accédez à Super Decider via l'API ASI:Cloud gratuitement, le modèle décisionnel n°1 sur JevBench."
+     },
+     "url": "https://t.me/CUDOSAnnouncement/1161"
+    },
+    {
+     "time": "2026-09-01T17:58:08Z",
+     "kind": "telegram",
+     "source": "ASI:Cloud (CUDOS)",
+     "title": {
+      "en": "Watch the live session on ASI:Cloud with Joe Honan, Haley Lowy, and Luke Gniwecki to discover upcoming features.",
+      "fr": "Assistez à la session en direct sur ASI:Cloud avec Joe Honan, Haley Lowy et Luke Gniwecki pour découvrir les prochaines fonctionnalités."
+     },
+     "url": "https://t.me/CUDOSAnnouncement/1160"
+    },
+    {
+     "time": "2026-07-14T10:00:47Z",
+     "kind": "telegram",
+     "source": "ASI:Cloud (CUDOS)",
+     "title": {
+      "en": "MiniMax-M3 is now on ASI:Cloud: multimodal, coding-optimized, pay-per-token, and OpenAI-compatible.",
+      "fr": "MiniMax-M3 est disponible sur ASI:Cloud : multimodal, optimisé pour le codage, facturation à l'unité et compatible OpenAI."
+     },
+     "url": "https://t.me/CUDOSAnnouncement/1159"
+    },
+    {
+     "time": "2026-06-11T08:23:52Z",
+     "kind": "telegram",
+     "source": "ASI:Cloud (CUDOS)",
+     "title": {
+      "en": "ASI:Cloud launches: free access, OpenAI-compatible API, and transcription TTS now available.",
+      "fr": "ASI:Cloud est lancé : accès gratuit, API compatible OpenAI et transcription TTS disponibles."
+     },
+     "url": "https://t.me/CUDOSAnnouncement/1157"
+    },
+    {
+     "time": "2026-04-13T22:03:32Z",
+     "kind": "telegram",
+     "source": "ASI:Cloud (CUDOS)",
+     "title": {
+      "en": "Redelegate your tokens to the new CUDOS validator following the security update on ASI Alliance Network.",
+      "fr": "Redéployez vos jetons vers le nouveau validateur CUDOS suite à la mise à jour de sécurité sur ASI Alliance Network."
+     },
+     "url": "https://t.me/CUDOSAnnouncement/1156"
+    },
+    {
+     "time": "2026-03-18T18:25:31Z",
+     "kind": "telegram",
+     "source": "ASI:Cloud (CUDOS)",
+     "title": {
+      "en": "Three new open-weight models (MiniMax, Qwen, Z.AI) are added to the ASI:Cloud inference platform.",
+      "fr": "Trois nouveaux modèles open-weight (MiniMax, Qwen, Z.AI) sont ajoutés à la plateforme d'inférence ASI:Cloud."
+     },
+     "url": "https://t.me/CUDOSAnnouncement/1155"
+    }
+   ]
+  },
+  {
+   "id": "ocean",
+   "org": "past",
+   "cat": "member",
+   "st": "past",
+   "name": "Ocean Protocol",
+   "desc": {
+    "fr": "Protocole d'échange de données décentralisé, membre fondateur de l'alliance. Il l'a quittée le 9 octobre 2025, après la conversion des OCEAN en FET.",
+    "en": "Decentralized data-exchange protocol and founding member of the alliance. It left on October 9, 2025, after OCEAN was converted to FET."
+   },
+   "status": {
+    "fr": "A quitté l'alliance",
+    "en": "Left the alliance"
+   },
+   "links": [
+    [
+     "Site",
+     "https://oceanprotocol.com"
+    ]
+   ],
+   "n_all": 1,
+   "n30": 0,
+   "last": "2025-04-21T17:42:05Z",
+   "mentions": [
+    {
+     "time": "2025-04-21T17:42:05Z",
+     "kind": "blog",
+     "source": "ASI Alliance (blogue)",
+     "title": {
+      "en": "Season 12 of the Ocean Protocol $5000 FET Zealy Community Campaign!",
+      "fr": "Saison 12 de la campagne communautaire Ocean Protocol $5000 FET Zealy !"
+     },
+     "url": "https://superintelligence.io/season-12-ocean-zealy/"
+    }
+   ]
+  },
+  {
+   "id": "asi-chain",
+   "org": "asi",
+   "cat": "network",
+   "st": "testnet",
+   "name": "ASI Chain",
+   "desc": {
+    "fr": "La blockchain de l'alliance, pensée pour les agents d'IA (un « blockDAG »), bâtie par SingularityNET et F1R3FLY. Testnet public ouvert le 8 décembre 2026, avec portefeuille web, explorateur, robinet de jetons de test et pont vers Ethereum (Sepolia). Le mainnet est à venir.",
+    "en": "The alliance's blockchain, designed for AI agents (a \"blockDAG\"), built by SingularityNET and F1R3FLY. Public testnet opened on December 8, 2026, with a web wallet, explorer, test-token faucet and a bridge to Ethereum (Sepolia). Mainnet is still to come."
+   },
+   "status": {
+    "fr": "Testnet public",
+    "en": "Public testnet"
+   },
+   "links": [
+    [
+     "Site",
+     "https://superintelligence.io/products/asi-chain/"
+    ],
+    [
+     "GitHub",
+     "https://github.com/asi-alliance/asi-chain"
+    ]
+   ],
+   "n_all": 12,
+   "n30": 4,
+   "last": "2026-12-08T19:28:23Z",
+   "mentions": [
+    {
+     "time": "2026-12-08T19:28:23Z",
+     "kind": "blog",
+     "source": "ASI Alliance (blogue)",
+     "title": {
+      "en": "ASI Alliance opens public ASI Chain Testnet for AI agents as SingularityNET launches Omega Hive Alpha",
+      "fr": "L'Alliance ASI ouvre le testnet public de la chaîne ASI alors que SingularityNET lance Omega Hive Alpha"
+     },
+     "url": "https://superintelligence.io/asi-alliance-opens-public-asi-chain-testnet-for-ai-agents-as-singularitynet-launches-omega-hive-alpha/"
+    },
+    {
+     "time": "2026-12-08T15:33:18Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "ASI Alliance opens the ASI Chain public Testnet for AI agents, alongside the Omega Hive launch.",
+      "fr": "L'Alliance ASI ouvre le Testnet public de la chaîne ASI pour les agents IA, parallèlement au lancement d'Omega Hive."
+     },
+     "url": "https://t.me/snetann/1705"
+    },
+    {
+     "time": "2026-12-08T12:00:00Z",
+     "kind": "x",
+     "source": "ASI Alliance",
+     "title": {
+      "en": "Announces the public ASI Chain testnet; Ben Goertzel sees it as the realization of the vision he had when founding SingularityNET in 2017.",
+      "fr": "Annonce le testnet public d'ASI Chain; Ben Goertzel y voit l'aboutissement de la vision qu'il avait en fondant SingularityNET en 2017."
+     },
+     "url": "https://x.com/ASI_Alliance/status/2130324170152055232"
+    },
+    {
+     "time": "2026-12-06T12:08:55Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Upcoming arrival of Omega Hive in Alpha version and live public Testnet of the ASI chain.",
+      "fr": "Arrivée imminente d'Omega Hive en version Alpha et mise en ligne du Testnet public de la chaîne ASI."
+     },
+     "url": "https://t.me/snetann/1704"
+    },
+    {
+     "time": "2026-10-06T17:51:09Z",
+     "kind": "video",
+     "source": "ASI Alliance (YouTube)",
+     "title": {
+      "en": "ASI:Chain: The Decentralized Infrastructure for AGI and Superintelligence",
+      "fr": "ASI:Chain : L'infrastructure décentralisée pour l'IA générale et la superintelligence"
+     },
+     "url": "https://www.youtube.com/watch?v=dt_8NxrABOA"
+    },
+    {
+     "time": "2026-09-29T16:00:10Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Dr. Ben Goertzel and Greg Meredith discuss ASI:Chain's AGI design during Technical Tuesdays tonight at 5 PM UTC.",
+      "fr": "Dr. Ben Goertzel et Greg Meredith discutent de la conception d'ASI:Chain pour l'AGI lors de Technical Tuesdays ce soir à 17h00 UTC."
+     },
+     "url": "https://t.me/snetann/1689"
+    }
+   ]
+  },
+  {
+   "id": "f1r3fly",
+   "org": "asi",
+   "cat": "partner",
+   "st": "live",
+   "name": "F1R3FLY",
+   "desc": {
+    "fr": "L'équipe et la technologie derrière ASI Chain avec SingularityNET : le moteur de la chaîne et son langage de contrats f1r3lang (anciennement Rholang).",
+    "en": "The team and technology behind ASI Chain with SingularityNET: the chain's engine and its contract language f1r3lang (formerly Rholang)."
+   },
+   "links": [
+    [
+     "GitHub",
+     "https://github.com/F1R3FLY-io/f1r3fly"
+    ]
+   ],
+   "n_all": 1,
+   "n30": 0,
+   "last": "2026-09-29T16:00:10Z",
+   "mentions": [
+    {
+     "time": "2026-09-29T16:00:10Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Dr. Ben Goertzel and Greg Meredith discuss ASI:Chain's AGI design during Technical Tuesdays tonight at 5 PM UTC.",
+      "fr": "Dr. Ben Goertzel et Greg Meredith discutent de la conception d'ASI:Chain pour l'AGI lors de Technical Tuesdays ce soir à 17h00 UTC."
+     },
+     "url": "https://t.me/snetann/1689"
+    }
+   ]
+  },
+  {
+   "id": "asi-create",
+   "org": "asi",
+   "cat": "product",
+   "st": "alpha",
+   "name": "ASI:Create",
+   "desc": {
+    "fr": "La porte d'entrée de l'alliance pour bâtir, relier et lancer des agents d'IA avec les outils de Fetch.ai, SingularityNET et CUDOS. Alpha fermée depuis février 2026 ; une bêta ouverte est prévue.",
+    "en": "The alliance's front door to build, connect and launch AI agents with tools from Fetch.ai, SingularityNET and CUDOS. Closed alpha since February 2026; an open beta is planned."
+   },
+   "status": {
+    "fr": "Alpha fermée",
+    "en": "Closed alpha"
+   },
+   "links": [
+    [
+     "Annonce / Announcement",
+     "https://superintelligence.io/the-asicreate-closed-alpha-building-the-future-of-decentralized-ai-one-agent-at-a-time"
+    ]
+   ],
+   "n_all": 2,
+   "n30": 0,
+   "last": "2026-06-23T14:12:07Z",
+   "mentions": [
+    {
+     "time": "2026-06-23T14:12:07Z",
+     "kind": "blog",
+     "source": "ASI Alliance (blogue)",
+     "title": {
+      "en": "ASI:Create Enters Closed Beta",
+      "fr": "ASI:Create entre en bêta fermée."
+     },
+     "url": "https://superintelligence.io/asicreate-enters-closed-beta/"
+    },
+    {
+     "time": "2026-02-10T17:32:48Z",
+     "kind": "blog",
+     "source": "ASI Alliance (blogue)",
+     "title": {
+      "en": "The ASI:Create Closed Alpha: Building the Future of Decentralized AI, One Agent at a Time",
+      "fr": "L'alpha fermé ASI:Create : bâtir l'avenir de l'IA décentralisée, un agent à la fois."
+     },
+     "url": "https://superintelligence.io/the-asicreate-closed-alpha-building-the-future-of-decentralized-ai-one-agent-at-a-time/"
+    }
+   ]
+  },
+  {
+   "id": "asi-train",
+   "org": "asi",
+   "cat": "research",
+   "st": "program",
+   "name": "ASI:Train",
+   "desc": {
+    "fr": "Programme de modèles d'IA spécialisés, entraînés et détenus par la communauté, lancé avec Cortex, un modèle de robotique inspiré du cerveau.",
+    "en": "Program of specialized AI models trained and owned by the community, launched with Cortex, a brain-inspired robotics model."
+   },
+   "links": [
+    [
+     "Docs",
+     "https://docs.superintelligence.io/artificial-superintelligence-alliance/asi-innovation-stack/asi-less-than-train-greater-than"
+    ]
+   ],
+   "n_all": 0,
+   "n30": 0,
+   "last": null,
+   "mentions": []
+  },
+  {
+   "id": "fet-token",
+   "org": "asi",
+   "cat": "token",
+   "st": "live",
+   "name": "Jeton FET / FET token",
+   "desc": {
+    "fr": "Le jeton commun de l'alliance : AGIX et OCEAN y ont été convertis en 2024. Il sert aux frais, au staking et aux votes du réseau Fetch.ai, et existe aussi sur Ethereum et Cardano.",
+    "en": "The alliance's shared token: AGIX and OCEAN were converted into it in 2024. It pays fees and is used for staking and votes on the Fetch.ai network, and also exists on Ethereum and Cardano."
+   },
+   "links": [
+    [
+     "Onglet Jeton / Token tab",
+     "#token"
+    ]
+   ],
+   "n_all": 4,
+   "n30": 1,
+   "last": "2026-12-14T08:00:00Z",
+   "mentions": [
+    {
+     "time": "2026-12-14T08:00:00Z",
+     "kind": "press",
+     "source": "Binance",
+     "title": {
+      "en": "Community Information and Market Sentiment #fet | Binance Square",
+      "fr": "Informations sur la communauté et sentiment du marché #fet | Binance Square"
+     },
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0MGZwVTZfUjRJdGZqZ1d1XzFUbVVzQjdOTDBvQUc5ak1wNDBvZVZqYXlzQ3VpT2lFb2FNNUM0eHpMZW5PZV83YnVsT3lTcHVVbmxBdEV0WTA?oc=5"
+    },
+    {
+     "time": "2026-09-20T15:38:38Z",
+     "kind": "telegram",
+     "source": "Fetch.ai",
+     "title": {
+      "en": "Fetch.ai contracts remain intact after SingularityNET contract exploit; AGIX to FET conversions are temporarily suspended.",
+      "fr": "Les contrats Fetch.ai sont intacts après l'exploitation des contrats SingularityNET; les conversions AGIX vers FET sont suspendues temporairement."
+     },
+     "url": "https://t.me/Fetch_AI_Announcements/1648"
+    },
+    {
+     "time": "2026-02-09T13:41:03Z",
+     "kind": "telegram",
+     "source": "ASI:Cloud (CUDOS)",
+     "title": {
+      "en": "ASI:Cloud introduces a new three-step VM rental flow with crypto or card payments via Stripe.",
+      "fr": "ASI:Cloud propose un nouveau flux de location de VM en trois étapes, avec paiement crypto ou carte via Stripe."
+     },
+     "url": "https://t.me/CUDOSAnnouncement/1153"
+    },
+    {
+     "time": "2025-04-21T17:42:05Z",
+     "kind": "blog",
+     "source": "ASI Alliance (blogue)",
+     "title": {
+      "en": "Season 12 of the Ocean Protocol $5000 FET Zealy Community Campaign!",
+      "fr": "Saison 12 de la campagne communautaire Ocean Protocol $5000 FET Zealy !"
+     },
+     "url": "https://superintelligence.io/season-12-ocean-zealy/"
+    }
+   ]
+  },
+  {
+   "id": "matterhorn",
+   "org": "eco",
+   "cat": "partner",
+   "st": "live",
+   "name": "Matterhorn",
+   "desc": {
+    "fr": "Outil de programmation par IA (« vibecoding ») pour créer des applications Web3 sur ASI Chain, en partenariat avec l'alliance depuis avril 2026.",
+    "en": "AI coding tool (\"vibecoding\") for building Web3 apps on ASI Chain, in partnership with the alliance since April 2026."
+   },
+   "links": [
+    [
+     "Site",
+     "https://www.matterhorn.so/"
+    ]
+   ],
+   "n_all": 0,
+   "n30": 0,
+   "last": null,
+   "mentions": []
+  },
+  {
+   "id": "asi-one",
+   "org": "fetch",
+   "cat": "product",
+   "st": "live",
+   "name": "ASI:One",
+   "desc": {
+    "fr": "L'IA personnelle de Fetch.ai : on lui parle comme à un assistant et elle fait appel aux agents d'Agentverse pour accomplir des tâches. Bêta lancée en novembre 2025, aussi sur mobile.",
+    "en": "Fetch.ai's personal AI: you talk to it like an assistant and it calls on Agentverse agents to get tasks done. Beta launched in November 2025, also on mobile."
+   },
+   "links": [
+    [
+     "Site",
+     "https://asi1.ai"
+    ]
+   ],
+   "n_all": 5,
+   "n30": 1,
+   "last": "2026-12-15T12:00:00Z",
+   "mentions": [
+    {
+     "time": "2026-12-15T12:00:00Z",
+     "kind": "x",
+     "source": "Fetch.ai",
+     "title": {
+      "en": "Announces the launch of Athena, ASI:One's deep-work mode, on Product Hunt on December 17.",
+      "fr": "Annonce le lancement d'Athena, le mode travail approfondi d'ASI:One, sur Product Hunt le 17 décembre."
+     },
+     "url": "https://x.com/Fetch_ai"
+    },
+    {
+     "time": "2026-04-23T11:34:54Z",
+     "kind": "telegram",
+     "source": "Fetch.ai",
+     "title": {
+      "en": "ASI:One is on Product Hunt: access 3 million specialized agents from a single personal interface.",
+      "fr": "ASI:One est sur Product Hunt : accédez à 3 millions d'agents spécialisés depuis une seule interface personnelle."
+     },
+     "url": "https://t.me/Fetch_AI_Announcements/1646"
+    },
+    {
+     "time": "2026-04-23T07:18:39Z",
+     "kind": "telegram",
+     "source": "Fetch.ai",
+     "title": {
+      "en": "ASI:One, the personal AI layer for specialized agents, is officially launched on Product Hunt.",
+      "fr": "ASI:One, la couche IA personnelle pour les agents spécialisés, est officiellement lancée sur Product Hunt."
+     },
+     "url": "https://t.me/Fetch_AI_Announcements/1645"
+    },
+    {
+     "time": "2025-12-18T14:12:46Z",
+     "kind": "telegram",
+     "source": "Fetch.ai",
+     "title": {
+      "en": "Fetch.ai completes the first autonomous AI-to-AI payment via ASI:One using Visa and USDC without human intervention.",
+      "fr": "Fetch.ai réalise le premier paiement IA-à-IA autonome via ASI:One avec Visa et USDC sans intervention humaine."
+     },
+     "url": "https://t.me/Fetch_AI_Announcements/1643"
+    },
+    {
+     "time": "2025-05-06T08:04:19Z",
+     "kind": "video",
+     "source": "Fetch.ai (YouTube)",
+     "title": {
+      "en": "Back-and-Forth Agent Communication in ASI:One",
+      "fr": "Communication agent par agent dans ASI:One."
+     },
+     "url": "https://www.youtube.com/watch?v=aqsqH0HJjXI"
+    }
+   ]
+  },
+  {
+   "id": "athena",
+   "org": "fetch",
+   "cat": "product",
+   "st": "live",
+   "name": "Athena (ASI:One)",
+   "desc": {
+    "fr": "Le mode « travail approfondi » d'ASI:One, pour la recherche, l'analyse et les rapports. Lancé le 13 août 2026 pour les abonnés PRO, puis ouvert à tous avec 3 projets gratuits par compte le 5 septembre.",
+    "en": "ASI:One's \"deep work\" mode for research, analysis and reports. Launched on August 13, 2026 for PRO subscribers, then opened to everyone with 3 free projects per account on September 5."
+   },
+   "links": [
+    [
+     "ASI:One",
+     "https://asi1.ai"
+    ]
+   ],
+   "n_all": 1,
+   "n30": 1,
+   "last": "2026-12-15T12:00:00Z",
+   "mentions": [
+    {
+     "time": "2026-12-15T12:00:00Z",
+     "kind": "x",
+     "source": "Fetch.ai",
+     "title": {
+      "en": "Announces the launch of Athena, ASI:One's deep-work mode, on Product Hunt on December 17.",
+      "fr": "Annonce le lancement d'Athena, le mode travail approfondi d'ASI:One, sur Product Hunt le 17 décembre."
+     },
+     "url": "https://x.com/Fetch_ai"
+    }
+   ]
+  },
+  {
+   "id": "asi1-models",
+   "org": "fetch",
+   "cat": "product",
+   "st": "live",
+   "name": "Modèles ASI-1 / ASI-1 models",
+   "desc": {
+    "fr": "Les modèles de langage de Fetch.ai derrière ASI:One : asi1 (adaptatif), asi1-mini (rapide) et asi1-ultra (longues tâches). Les développeurs les utilisent par API.",
+    "en": "Fetch.ai's language models behind ASI:One: asi1 (adaptive), asi1-mini (fast) and asi1-ultra (long tasks). Developers use them through an API."
+   },
+   "links": [
+    [
+     "Docs",
+     "https://innovationlab.fetch.ai/resources/docs/asione/models/asi1"
+    ]
+   ],
+   "n_all": 1,
+   "n30": 0,
+   "last": "2025-03-10T07:49:36Z",
+   "mentions": [
+    {
+     "time": "2025-03-10T07:49:36Z",
+     "kind": "blog",
+     "source": "ASI Alliance (blogue)",
+     "title": {
+      "en": "Functionland Integrates ASI-1 Mini with to Enable an Autonomous AI Ecosystem",
+      "fr": "Functionland intègre ASI-1 Mini pour permettre un écosystème d'IA autonome"
+     },
+     "url": "https://superintelligence.io/functionland-integrates-asi-1-mini-with-to-enable-an-autonomous-ai-ecosystem/"
+    }
+   ]
+  },
+  {
+   "id": "agentverse",
+   "org": "fetch",
+   "cat": "product",
+   "st": "live",
+   "name": "Agentverse",
+   "desc": {
+    "fr": "La plateforme de Fetch.ai où les agents d'IA sont publiés, trouvés et exécutés ; ASI:One y cherche les agents dont il a besoin. L'agent du Radar y est hébergé.",
+    "en": "Fetch.ai's platform where AI agents are published, found and run; ASI:One looks there for the agents it needs. The Radar's own agent is hosted there."
+   },
+   "links": [
+    [
+     "Site",
+     "https://agentverse.ai"
+    ]
+   ],
+   "n_all": 1,
+   "n30": 0,
+   "last": "2026-05-20T13:17:03Z",
+   "mentions": [
+    {
+     "time": "2026-05-20T13:17:03Z",
+     "kind": "telegram",
+     "source": "Fetch.ai",
+     "title": {
+      "en": "Agent Launch lets agents deploy tokens in one minute for economic independence via the Agentverse API.",
+      "fr": "Agent Launch permet aux agents de déployer des jetons en une minute pour une indépendance économique via l'API Agentverse."
+     },
+     "url": "https://t.me/Fetch_AI_Announcements/1647"
+    }
+   ]
+  },
+  {
+   "id": "uagents",
+   "org": "fetch",
+   "cat": "dev",
+   "st": "live",
+   "name": "uAgents",
+   "desc": {
+    "fr": "Le cadre Python libre de Fetch.ai pour écrire des agents qui se parlent et se paient entre eux.",
+    "en": "Fetch.ai's open-source Python framework for writing agents that talk to and pay each other."
+   },
+   "links": [
+    [
+     "GitHub",
+     "https://github.com/fetchai/uAgents"
+    ]
+   ],
+   "n_all": 1,
+   "n30": 0,
+   "last": "2025-03-25T11:17:33Z",
+   "mentions": [
+    {
+     "time": "2025-03-25T11:17:33Z",
+     "kind": "video",
+     "source": "Fetch.ai (YouTube)",
+     "title": {
+      "en": "uAgents Installation | Blockchain AI | Fetch.ai",
+      "fr": "Installation d'uAgents | IA Blockchain | Fetch.ai"
+     },
+     "url": "https://www.youtube.com/watch?v=UrFAJVtCwHk"
+    }
+   ]
+  },
+  {
+   "id": "fetchcoder",
+   "org": "fetch",
+   "cat": "dev",
+   "st": "live",
+   "name": "FetchCoder",
+   "desc": {
+    "fr": "Assistant de programmation par IA spécialisé dans les agents, branché sur ASI:One et Agentverse. Version 2 lancée le 15 janvier 2026.",
+    "en": "AI coding assistant specialized in agents, wired into ASI:One and Agentverse. Version 2 launched on January 15, 2026."
+   },
+   "links": [
+    [
+     "GitHub",
+     "https://github.com/fetchai/fetchcoder"
+    ]
+   ],
+   "n_all": 1,
+   "n30": 0,
+   "last": "2026-01-26T07:51:54Z",
+   "mentions": [
+    {
+     "time": "2026-01-26T07:51:54Z",
+     "kind": "telegram",
+     "source": "Fetch.ai",
+     "title": {
+      "en": "Tune in Jan 27 at 19:00 UTC for a discussion on FetchCoder v2 with CTO Devon Bleibtrey and Cosmos Labs.",
+      "fr": "Écoutez le 27 janvier à 19h UTC une discussion sur FetchCoder v2 avec le CTO Devon Bleibtrey et Cosmos Labs."
+     },
+     "url": "https://t.me/Fetch_AI_Announcements/1644"
+    }
+   ]
+  },
+  {
+   "id": "fetch-business",
+   "org": "fetch",
+   "cat": "product",
+   "st": "live",
+   "name": "Fetch Business",
+   "desc": {
+    "fr": "Portail où les entreprises réclament et vérifient l'agent officiel de leur marque, pour être trouvées par les IA personnelles.",
+    "en": "Portal where companies claim and verify their brand's official agent, so personal AIs can find them."
+   },
+   "links": [
+    [
+     "Site",
+     "https://business.fetch.ai/"
+    ]
+   ],
+   "n_all": 0,
+   "n30": 0,
+   "last": null,
+   "mentions": []
+  },
+  {
+   "id": "agent-launch",
+   "org": "fetch",
+   "cat": "product",
+   "st": "live",
+   "name": "Agent Launch",
+   "desc": {
+    "fr": "Plateforme sur BNB Chain, lancée le 20 mai 2026, où des agents d'IA émettent leur propre jeton. Très spéculatif.",
+    "en": "Platform on BNB Chain, launched on May 20, 2026, where AI agents issue their own token. Highly speculative."
+   },
+   "links": [],
+   "n_all": 1,
+   "n30": 0,
+   "last": "2026-05-20T13:17:03Z",
+   "mentions": [
+    {
+     "time": "2026-05-20T13:17:03Z",
+     "kind": "telegram",
+     "source": "Fetch.ai",
+     "title": {
+      "en": "Agent Launch lets agents deploy tokens in one minute for economic independence via the Agentverse API.",
+      "fr": "Agent Launch permet aux agents de déployer des jetons en une minute pour une indépendance économique via l'API Agentverse."
+     },
+     "url": "https://t.me/Fetch_AI_Announcements/1647"
+    }
+   ]
+  },
+  {
+   "id": "agent-payments",
+   "org": "fetch",
+   "cat": "product",
+   "st": "live",
+   "name": "Paiements entre agents / Agent payments",
+   "desc": {
+    "fr": "Système d'ASI:One, fait avec Visa, qui laisse les IA personnelles payer pour leur utilisateur (carte à usage unique, USDC ou FET), avec des limites qu'il fixe lui-même.",
+    "en": "ASI:One system, built with Visa, that lets personal AIs pay on their user's behalf (single-use card, USDC or FET), within limits the user sets."
+   },
+   "links": [],
+   "n_all": 1,
+   "n30": 0,
+   "last": "2025-12-18T14:12:46Z",
+   "mentions": [
+    {
+     "time": "2025-12-18T14:12:46Z",
+     "kind": "telegram",
+     "source": "Fetch.ai",
+     "title": {
+      "en": "Fetch.ai completes the first autonomous AI-to-AI payment via ASI:One using Visa and USDC without human intervention.",
+      "fr": "Fetch.ai réalise le premier paiement IA-à-IA autonome via ASI:One avec Visa et USDC sans intervention humaine."
+     },
+     "url": "https://t.me/Fetch_AI_Announcements/1643"
+    }
+   ]
+  },
+  {
+   "id": "asi-wallet",
+   "org": "fetch",
+   "cat": "product",
+   "st": "live",
+   "name": "ASI Wallet",
+   "desc": {
+    "fr": "Le portefeuille officiel (anciennement Fetch Wallet), non custodial : gérer ses FET, staker et utiliser les agents, sur mobile et dans le navigateur.",
+    "en": "The official non-custodial wallet (formerly Fetch Wallet): manage your FET, stake and use agents, on mobile and in the browser."
+   },
+   "links": [
+    [
+     "Site",
+     "https://superintelligence.io/products/asi-wallet/"
+    ]
+   ],
+   "n_all": 0,
+   "n30": 0,
+   "last": null,
+   "mentions": []
+  },
+  {
+   "id": "innovation-lab",
+   "org": "fetch",
+   "cat": "program",
+   "st": "program",
+   "name": "Innovation Lab",
+   "desc": {
+    "fr": "Le centre de Fetch.ai pour les développeurs : documentation, exemples, hackathons et programmes.",
+    "en": "Fetch.ai's hub for developers: documentation, examples, hackathons and programs."
+   },
+   "links": [
+    [
+     "Site",
+     "https://innovationlab.fetch.ai"
+    ]
+   ],
+   "n_all": 2,
+   "n30": 0,
+   "last": "2025-12-16T18:54:57Z",
+   "mentions": [
+    {
+     "time": "2025-12-16T18:54:57Z",
+     "kind": "telegram",
+     "source": "ASI:Cloud (CUDOS)",
+     "title": {
+      "en": "Launch of an ASI Alliance hackathon and ASI:Cloud platform at Imperial College with credits and prizes.",
+      "fr": "Lancement d'un hackathon ASI Alliance et de la plateforme ASI:Cloud à l'Imperial College avec des crédits et prix."
+     },
+     "url": "https://t.me/CUDOSAnnouncement/1145"
+    },
+    {
+     "time": "2025-08-20T13:47:54Z",
+     "kind": "blog",
+     "source": "ASI Alliance (blogue)",
+     "title": {
+      "en": "Meet the Winners – Review of the ASI Hackathon at ETHGlobal NYC",
+      "fr": "Rencontrez les lauréats – Bilan du hackathon ASI à ETHGlobal NYC."
+     },
+     "url": "https://superintelligence.io/ethglobal-nyc-winners/"
+    }
+   ]
+  },
+  {
+   "id": "fetch-network",
+   "org": "fetch",
+   "cat": "network",
+   "st": "live",
+   "name": "Réseau Fetch.ai / Fetch.ai network",
+   "desc": {
+    "fr": "La blockchain d'origine du FET (bâtie avec Cosmos) : staking auprès des validateurs, votes de gouvernance et logiciel des nœuds fetchd.",
+    "en": "FET's original blockchain (built with Cosmos): staking with validators, governance votes and the fetchd node software."
+   },
+   "links": [
+    [
+     "Votes",
+     "https://www.mintscan.io/fetchai/proposals"
+    ],
+    [
+     "GitHub",
+     "https://github.com/fetchai/fetchd"
+    ]
+   ],
+   "n_all": 4,
+   "n30": 4,
+   "last": "2026-12-14T08:15:19Z",
+   "mentions": [
+    {
+     "time": "2026-12-14T08:15:19Z",
+     "kind": "release",
+     "source": "GitHub",
+     "title": {
+      "en": "Fetch.ai network (node software): new version v0.15.2",
+      "fr": "Réseau Fetch.ai (logiciel des nœuds) : nouvelle version v0.15.2"
+     },
+     "url": "https://github.com/fetchai/fetchd/releases/tag/v0.15.2"
+    },
+    {
+     "time": "2026-12-08T21:55:16Z",
+     "kind": "vote",
+     "source": "Fetch.ai network",
+     "title": {
+      "en": "Vote #44: Recover expired ibc client on Injective (passed)",
+      "fr": "Vote #44 : Recover expired ibc client on Injective (adoptée)"
+     },
+     "url": "https://www.mintscan.io/fetchai/proposals/44"
+    },
+    {
+     "time": "2026-12-08T17:05:38Z",
+     "kind": "vote",
+     "source": "Fetch.ai network",
+     "title": {
+      "en": "Vote #43: Post-Emergency Maintenance Upgrade (v0.15.2) (passed)",
+      "fr": "Vote #43 : Post-Emergency Maintenance Upgrade (v0.15.2) (adoptée)"
+     },
+     "url": "https://www.mintscan.io/fetchai/proposals/43"
+    },
+    {
+     "time": "2026-12-04T19:06:24Z",
+     "kind": "release",
+     "source": "GitHub",
+     "title": {
+      "en": "Fetch.ai network (node software): new version v0.15.2-rc0",
+      "fr": "Réseau Fetch.ai (logiciel des nœuds) : nouvelle version v0.15.2-rc0"
+     },
+     "url": "https://github.com/fetchai/fetchd/releases/tag/v0.15.2-rc0"
+    }
+   ]
+  },
+  {
+   "id": "hyperon",
+   "org": "snet",
+   "cat": "research",
+   "st": "alpha",
+   "name": "OpenCog Hyperon",
+   "desc": {
+    "fr": "Le cadre libre de SingularityNET pour la recherche vers l'intelligence artificielle générale (AGI), en version alpha.",
+    "en": "SingularityNET's open-source framework for research toward artificial general intelligence (AGI), in alpha."
+   },
+   "status": {
+    "fr": "Alpha",
+    "en": "Alpha"
+   },
+   "links": [
+    [
+     "GitHub",
+     "https://github.com/trueagi-io/hyperon-experimental"
+    ]
+   ],
+   "n_all": 8,
+   "n30": 1,
+   "last": "2026-11-24T18:42:40Z",
+   "mentions": [
+    {
+     "time": "2026-11-24T18:42:40Z",
+     "kind": "video",
+     "source": "SingularityNET (YouTube)",
+     "title": {
+      "en": "Accelerating Biomedical Research and Drug Discovery with Hyperon",
+      "fr": "Accélérer la recherche biomédicale et la découverte de médicaments avec Hyperon"
+     },
+     "url": "https://www.youtube.com/watch?v=VZHNXoVvTDY"
+    },
+    {
+     "time": "2026-10-29T15:15:34Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Join the next MeTTa Coders session on Friday, October 30 at 2 PM UTC. Discuss recent developments and use cases of MeTTa with researchers.",
+      "fr": "Participez à la prochaine session MeTTa Coders le vendredi 30 octobre à 14h00 UTC. Discutez des développements récents et des cas d'utilisation de MeTTa avec les chercheurs."
+     },
+     "url": "https://t.me/snetann/1698"
+    },
+    {
+     "time": "2026-10-14T20:57:43Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Join the biweekly MeTTa Coders session on Friday, October 16 at 2 PM UTC to discuss research.",
+      "fr": "Rejoignez la session bihebdomadaire MeTTa Coders le vendredi 16 octobre à 14 h UTC pour discuter des recherches."
+     },
+     "url": "https://t.me/snetann/1694"
+    },
+    {
+     "time": "2026-09-30T12:45:32Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Join the MeTTa Coders session on Friday, October 2nd at 2 PM UTC to explore technical developments and use cases.",
+      "fr": "Participez à la session MeTTa Coders le vendredi 2 octobre à 14h00 UTC pour explorer les développements et cas d'utilisation techniques."
+     },
+     "url": "https://t.me/snetann/1690"
+    },
+    {
+     "time": "2026-08-18T14:39:15Z",
+     "kind": "video",
+     "source": "ASI Alliance (YouTube)",
+     "title": {
+      "en": "AGI-26, Hyperon, and the Future of the AGI Society | Technical Tuesdays",
+      "fr": "AGI-26, Hyperon et l'avenir de la Société AGI | Mardis techniques"
+     },
+     "url": "https://www.youtube.com/watch?v=pxcL4j5kTg4"
+    },
+    {
+     "time": "2025-12-01T10:00:43Z",
+     "kind": "blog",
+     "source": "SingularityNET (blogue)",
+     "title": {
+      "en": "Hyperon Progress: From Prototypes to Scalable Intelligence",
+      "fr": "Progrès d'Hyperon : Des prototypes à l'intelligence évolutive"
+     },
+     "url": "https://singularitynet.io/hyperon-progress-from-prototypes-to-scalable-intelligence/"
+    }
+   ]
+  },
+  {
+   "id": "metta",
+   "org": "snet",
+   "cat": "dev",
+   "st": "live",
+   "name": "MeTTa",
+   "desc": {
+    "fr": "Le langage de programmation d'Hyperon, aussi prévu plus tard pour les contrats d'ASI Chain.",
+    "en": "Hyperon's programming language, also planned later for ASI Chain contracts."
+   },
+   "links": [
+    [
+     "GitHub",
+     "https://github.com/trueagi-io/hyperon-experimental"
+    ]
+   ],
+   "n_all": 4,
+   "n30": 0,
+   "last": "2026-10-29T15:15:34Z",
+   "mentions": [
+    {
+     "time": "2026-10-29T15:15:34Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Join the next MeTTa Coders session on Friday, October 30 at 2 PM UTC. Discuss recent developments and use cases of MeTTa with researchers.",
+      "fr": "Participez à la prochaine session MeTTa Coders le vendredi 30 octobre à 14h00 UTC. Discutez des développements récents et des cas d'utilisation de MeTTa avec les chercheurs."
+     },
+     "url": "https://t.me/snetann/1698"
+    },
+    {
+     "time": "2026-10-14T20:57:43Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Join the biweekly MeTTa Coders session on Friday, October 16 at 2 PM UTC to discuss research.",
+      "fr": "Rejoignez la session bihebdomadaire MeTTa Coders le vendredi 16 octobre à 14 h UTC pour discuter des recherches."
+     },
+     "url": "https://t.me/snetann/1694"
+    },
+    {
+     "time": "2026-09-30T12:45:32Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Join the MeTTa Coders session on Friday, October 2nd at 2 PM UTC to explore technical developments and use cases.",
+      "fr": "Participez à la session MeTTa Coders le vendredi 2 octobre à 14h00 UTC pour explorer les développements et cas d'utilisation techniques."
+     },
+     "url": "https://t.me/snetann/1690"
+    },
+    {
+     "time": "2025-08-17T12:37:28Z",
+     "kind": "blog",
+     "source": "ASI Alliance (blogue)",
+     "title": {
+      "en": "Inside the Kernel: How MeTTa Powers a New Class of Decentralized AI",
+      "fr": "Dans le noyau : comment MeTTa alimente une nouvelle classe d'IA décentralisée."
+     },
+     "url": "https://superintelligence.io/metta-kernel-decentralized-ai/"
+    }
+   ]
+  },
+  {
+   "id": "omega-hive",
+   "org": "snet",
+   "cat": "product",
+   "st": "alpha",
+   "name": "Omega Hive",
+   "desc": {
+    "fr": "Plateforme libre pour organiser des « esprits » d'IA en équipes, avec des rôles et une mémoire partagée. Alpha sur invitation depuis le 8 décembre 2026 ; on peut demander l'accès.",
+    "en": "Open-source platform to organize AI \"minds\" into teams with roles and shared memory. Invite-only alpha since December 8, 2026; access can be requested."
+   },
+   "status": {
+    "fr": "Alpha sur invitation",
+    "en": "Invite-only alpha"
+   },
+   "links": [
+    [
+     "Annonce / Announcement",
+     "https://superintelligence.io/asi-alliance-opens-public-asi-chain-testnet-for-ai-agents-as-singularitynet-launches-omega-hive-alpha/"
+    ]
+   ],
+   "n_all": 8,
+   "n30": 8,
+   "last": "2026-12-15T18:07:45Z",
+   "mentions": [
+    {
+     "time": "2026-12-15T18:07:45Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "SingularityNET launches Omega Hive Alpha, an open-source platform for collaborating with AI teams.",
+      "fr": "SingularityNET lance Omega Hive Alpha, une plateforme open-source pour collaborer avec des équipes d'IA."
+     },
+     "url": "https://t.me/snetann/1709"
+    },
+    {
+     "time": "2026-12-13T16:12:24Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Live session on December 15 to discuss the launch of Omega Hive Alpha and its features.",
+      "fr": "Session en direct le 15 décembre pour discuter du lancement d'Omega Hive Alpha et de ses fonctionnalités."
+     },
+     "url": "https://t.me/snetann/1708"
+    },
+    {
+     "time": "2026-12-09T01:25:14Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Omega Hive Alpha opens: create AIs, inspect their knowledge, and direct their work.",
+      "fr": "Ouverture de l'Alpha d'Omega Hive : créez des IA, inspectez leurs connaissances et dirigez leur travail."
+     },
+     "url": "https://t.me/snetann/1706"
+    },
+    {
+     "time": "2026-12-08T22:50:44Z",
+     "kind": "blog",
+     "source": "SingularityNET (blogue)",
+     "title": {
+      "en": "SingularityNET Opens Omega Hive Alpha: Teams of AI Minds You Can Direct, Inspect and Correct",
+      "fr": "SingularityNET ouvre l'Alpha d'Omega Hive : des équipes d'esprits IA que vous pouvez diriger, inspecter et corriger."
+     },
+     "url": "https://singularitynet.io/singularitynet-opens-omega-hive-alpha-teams-of-ai-minds-you-can-direct-inspect-and-correct/"
+    },
+    {
+     "time": "2026-12-08T19:28:23Z",
+     "kind": "blog",
+     "source": "ASI Alliance (blogue)",
+     "title": {
+      "en": "ASI Alliance opens public ASI Chain Testnet for AI agents as SingularityNET launches Omega Hive Alpha",
+      "fr": "L'Alliance ASI ouvre le testnet public de la chaîne ASI alors que SingularityNET lance Omega Hive Alpha"
+     },
+     "url": "https://superintelligence.io/asi-alliance-opens-public-asi-chain-testnet-for-ai-agents-as-singularitynet-launches-omega-hive-alpha/"
+    },
+    {
+     "time": "2026-12-08T15:33:18Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "ASI Alliance opens the ASI Chain public Testnet for AI agents, alongside the Omega Hive launch.",
+      "fr": "L'Alliance ASI ouvre le Testnet public de la chaîne ASI pour les agents IA, parallèlement au lancement d'Omega Hive."
+     },
+     "url": "https://t.me/snetann/1705"
+    }
+   ]
+  },
+  {
+   "id": "omega",
+   "org": "snet",
+   "cat": "dev",
+   "st": "beta",
+   "name": "Omega (ex-OmegaClaw)",
+   "desc": {
+    "fr": "Cadre d'agents libre de SingularityNET, écrit sur la pile Hyperon, né de MeTTaClaw puis OmegaClaw. Préversion 0.2.1 publiée le 8 décembre 2026.",
+    "en": "SingularityNET's open-source agent framework, built on the Hyperon stack, which grew out of MeTTaClaw and then OmegaClaw. Pre-release 0.2.1 published on December 8, 2026."
+   },
+   "status": {
+    "fr": "Préversion",
+    "en": "Pre-release"
+   },
+   "links": [
+    [
+     "GitHub",
+     "https://github.com/asi-alliance/OmegaClaw-Core"
+    ]
+   ],
+   "n_all": 2,
+   "n30": 1,
+   "last": "2026-12-08T09:46:12Z",
+   "mentions": [
+    {
+     "time": "2026-12-08T09:46:12Z",
+     "kind": "release",
+     "source": "GitHub",
+     "title": {
+      "en": "Omega / OmegaClaw (SingularityNET): new version v0.2.1",
+      "fr": "Omega / OmegaClaw (SingularityNET) : nouvelle version v0.2.1"
+     },
+     "url": "https://github.com/BGI-Foundry/Omega/releases/tag/v0.2.1"
+    },
+    {
+     "time": "2026-09-09T22:25:30Z",
+     "kind": "blog",
+     "source": "SingularityNET (blogue)",
+     "title": {
+      "en": "OmegaClaw Becomes Omega",
+      "fr": "OmegaClaw devient Omega."
+     },
+     "url": "https://singularitynet.io/omegaclaw-becomes-omega/"
+    }
+   ]
+  },
+  {
+   "id": "omega-builders",
+   "org": "snet",
+   "cat": "program",
+   "st": "program",
+   "name": "Omega Builders",
+   "desc": {
+    "fr": "Programme communautaire de SingularityNET pour les gens qui bâtissent avec Omega : rencontres, projets et mentorat. Édition spéciale de fin d'année le 18 décembre 2026 à 15 h UTC.",
+    "en": "SingularityNET community program for people building with Omega: meetups, projects and mentoring. Special year-end edition on December 18, 2026 at 3 PM UTC."
+   },
+   "links": [],
+   "n_all": 4,
+   "n30": 1,
+   "last": "2026-12-16T18:48:11Z",
+   "mentions": [
+    {
+     "time": "2026-12-16T18:48:11Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "On Dec 18 at 3 PM UTC, Omega Builders celebrates year-end by showcasing community projects and planning for 2027.",
+      "fr": "Le 18 décembre à 15h UTC, Omega Builders célèbre sa fin d'année en présentant les projets de la communauté et en planifiant 2027."
+     },
+     "url": "https://t.me/snetann/1710"
+    },
+    {
+     "time": "2026-11-06T14:02:03Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Omega Builders starts in less than an hour at 15:00 UTC with Khellar Crawford. Join us to discuss Omega's architecture and share ideas with the community.",
+      "fr": "Omega Builders commence dans moins d'une heure à 15h00 UTC avec Khellar Crawford. Rejoignez-nous pour discuter de l'architecture Omega et partager des idées avec la communauté."
+     },
+     "url": "https://t.me/snetann/1701"
+    },
+    {
+     "time": "2026-11-05T12:00:22Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Join the next Omega Builders community call on Friday, November 6th at 15:00 UTC. Discuss Omega's architecture and share projects with researchers and developers.",
+      "fr": "Rejoignez le prochain appel communautaire Omega Builders le vendredi 6 novembre à 15h00 UTC. Discutez de l'architecture Omega et partagez vos projets avec les chercheurs et développeurs."
+     },
+     "url": "https://t.me/snetann/1700"
+    },
+    {
+     "time": "2026-10-07T10:48:09Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Join the Omega Builders community call on Friday, October 9th at 14:00 UTC to discuss architecture and projects.",
+      "fr": "Rejoignez l'appel communautaire Omega Builders le vendredi 9 octobre à 14h00 UTC pour discuter de l'architecture et des projets."
+     },
+     "url": "https://t.me/snetann/1691"
+    }
+   ]
+  },
+  {
+   "id": "fabricpc",
+   "org": "snet",
+   "cat": "research",
+   "st": "live",
+   "name": "FabricPC",
+   "desc": {
+    "fr": "Bibliothèque Python libre pour entraîner des réseaux de neurones par « codage prédictif », une méthode inspirée du cerveau qui remplace la rétropropagation. Version 0.6.0 (septembre 2026) ; des étudiants de Penn State Behrend y bâtissent des outils de test et des bancs d'essai.",
+    "en": "Open-source Python library for training neural networks with \"predictive coding\", a brain-inspired alternative to backpropagation. Version 0.6.0 (September 2026); Penn State Behrend students are building testing tools and benchmarks for it."
+   },
+   "links": [
+    [
+     "GitHub",
+     "https://github.com/trueagi-io/FabricPC"
+    ],
+    [
+     "PyPI",
+     "https://pypi.org/project/fabricpc/"
+    ]
+   ],
+   "n_all": 6,
+   "n30": 2,
+   "last": "2026-12-10T17:05:26Z",
+   "mentions": [
+    {
+     "time": "2026-12-10T17:05:26Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "SingularityNET partners with Penn State Behrend University on projects using the FabricPC library.",
+      "fr": "SingularityNET collabore avec l'Université Penn State Behrend sur des projets utilisant la bibliothèque FabricPC."
+     },
+     "url": "https://t.me/snetann/1707"
+    },
+    {
+     "time": "2026-12-10T17:03:59Z",
+     "kind": "blog",
+     "source": "SingularityNET (blogue)",
+     "title": {
+      "en": "SingularityNET Works with Penn State Behrend Students to Advance Predictive Coding",
+      "fr": "SingularityNET travaille avec les étudiants de Penn State Behrend pour faire avancer le codage prédictif."
+     },
+     "url": "https://singularitynet.io/singularitynet-works-with-penn-state-behrend-students-to-advance-predictive-coding/"
+    },
+    {
+     "time": "2026-10-20T15:16:57Z",
+     "kind": "video",
+     "source": "ASI Alliance (YouTube)",
+     "title": {
+      "en": "Predictive Coding AGI Research at SingularityNET",
+      "fr": "Recherche sur l'IA générale par codage prédictif chez SingularityNET"
+     },
+     "url": "https://www.youtube.com/watch?v=Qj3zNzKejiw"
+    },
+    {
+     "time": "2026-10-13T16:00:22Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Technical Tuesdays: explore predictive coding research and its role in AGI at SingularityNET.",
+      "fr": "Technical Tuesdays : découvrez la recherche sur le codage prédictif et son rôle dans l'AGI chez SingularityNET."
+     },
+     "url": "https://t.me/snetann/1693"
+    },
+    {
+     "time": "2026-10-09T18:20:04Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Technical Tuesdays: how predictive coding could solve catastrophic forgetting and support decentralized training.",
+      "fr": "Technical Tuesdays : comment le codage prédictif pourrait résoudre l'oubli catastrophique et soutenir l'entraînement décentralisé."
+     },
+     "url": "https://t.me/snetann/1692"
+    },
+    {
+     "time": "2026-06-09T15:23:11Z",
+     "kind": "blog",
+     "source": "SingularityNET (blogue)",
+     "title": {
+      "en": "FabricPC: The Neural Side of Our AGI Research",
+      "fr": "FabricPC : Le côté neural de notre recherche en IA générale"
+     },
+     "url": "https://singularitynet.io/fabricpc-the-neural-side-of-our-agi-research/"
+    }
+   ]
+  },
+  {
+   "id": "snet-platform",
+   "org": "snet",
+   "cat": "product",
+   "st": "live",
+   "name": "Plateforme SingularityNET / SingularityNET platform",
+   "desc": {
+    "fr": "Le marché décentralisé où des services d'IA sont publiés et payés à l'usage (démon snet, paiements multipartites), en service depuis 2017.",
+    "en": "The decentralized marketplace where AI services are published and paid per use (snet daemon, multi-party payments), running since 2017."
+   },
+   "links": [
+    [
+     "Site",
+     "https://singularitynet.io"
+    ],
+    [
+     "GitHub",
+     "https://github.com/singnet/snet-daemon"
+    ]
+   ],
+   "n_all": 0,
+   "n30": 0,
+   "last": null,
+   "mentions": []
+  },
+  {
+   "id": "deep-funding",
+   "org": "snet",
+   "cat": "program",
+   "st": "program",
+   "name": "Deep Funding",
+   "desc": {
+    "fr": "Le programme de subventions de SingularityNET, décidé avec la communauté, pour financer des projets d'IA bâtis sur l'écosystème.",
+    "en": "SingularityNET's grants program, decided with the community, to fund AI projects built on the ecosystem."
+   },
+   "links": [
+    [
+     "Site",
+     "https://deepfunding.ai"
+    ]
+   ],
+   "n_all": 0,
+   "n30": 0,
+   "last": null,
+   "mentions": []
+  },
+  {
+   "id": "bgi",
+   "org": "snet",
+   "cat": "program",
+   "st": "program",
+   "name": "BGI (Beneficial AGI)",
+   "desc": {
+    "fr": "Initiatives de SingularityNET pour une IA générale bénéfique : sommets BGI, fonds BGI Nexus et BGI Open Build, un événement virtuel de 10 jours sur les outils de recherche, avec l'AGI Society.",
+    "en": "SingularityNET initiatives for beneficial general AI: BGI summits, the BGI Nexus fund and BGI Open Build, a 10-day virtual event on research tools with the AGI Society."
+   },
+   "links": [],
+   "n_all": 0,
+   "n30": 0,
+   "last": null,
+   "mentions": []
+  },
+  {
+   "id": "agi-conf",
+   "org": "snet",
+   "cat": "program",
+   "st": "program",
+   "name": "Conférence AGI / AGI Conference",
+   "desc": {
+    "fr": "Conférence scientifique annuelle sur l'intelligence artificielle générale, organisée par l'AGI Society et commanditée par SingularityNET et l'alliance (AGI-26 : 27 au 30 juillet 2026, San Francisco).",
+    "en": "Annual scientific conference on artificial general intelligence, run by the AGI Society and sponsored by SingularityNET and the alliance (AGI-26: July 27-30, 2026, San Francisco)."
+   },
+   "links": [],
+   "n_all": 4,
+   "n30": 0,
+   "last": "2026-08-18T14:39:15Z",
+   "mentions": [
+    {
+     "time": "2026-08-18T14:39:15Z",
+     "kind": "video",
+     "source": "ASI Alliance (YouTube)",
+     "title": {
+      "en": "AGI-26, Hyperon, and the Future of the AGI Society | Technical Tuesdays",
+      "fr": "AGI-26, Hyperon et l'avenir de la Société AGI | Mardis techniques"
+     },
+     "url": "https://www.youtube.com/watch?v=pxcL4j5kTg4"
+    },
+    {
+     "time": "2026-07-31T03:00:11Z",
+     "kind": "video",
+     "source": "SingularityNET (YouTube)",
+     "title": {
+      "en": "AGI Leaders Day | AGI-26 Conference",
+      "fr": "Journée des dirigeants AGI | Conférence AGI-26"
+     },
+     "url": "https://www.youtube.com/watch?v=wPwresMk5dg"
+    },
+    {
+     "time": "2026-07-30T01:01:48Z",
+     "kind": "video",
+     "source": "SingularityNET (YouTube)",
+     "title": {
+      "en": "AGI-26 Conference | Day 2 | Keynotes and Paper Presentations",
+      "fr": "Conférence AGI-26 | Jour 2 | Discours principaux et présentations de papiers"
+     },
+     "url": "https://www.youtube.com/watch?v=kQBwtgkHnC4"
+    },
+    {
+     "time": "2026-03-03T12:43:26Z",
+     "kind": "blog",
+     "source": "SingularityNET (blogue)",
+     "title": {
+      "en": "Your Invite to AGI-26: The 19th Annual AGI Conference",
+      "fr": "Votre invitation à AGI-26 : La 19e Conférence annuelle sur l'IA générale"
+     },
+     "url": "https://singularitynet.io/your-invite-to-agi-26-the-19th-annual-agi-conference/"
+    }
+   ]
+  },
+  {
+   "id": "tech-tuesdays",
+   "org": "snet",
+   "cat": "program",
+   "st": "program",
+   "name": "Technical Tuesdays",
+   "desc": {
+    "fr": "Diffusions en direct où l'équipe de SingularityNET présente ses outils de recherche (Hyperon, Omega, FabricPC…).",
+    "en": "Livestreams where the SingularityNET team presents its research tools (Hyperon, Omega, FabricPC…)."
+   },
+   "links": [],
+   "n_all": 4,
+   "n30": 0,
+   "last": "2026-10-13T16:00:22Z",
+   "mentions": [
+    {
+     "time": "2026-10-13T16:00:22Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Technical Tuesdays: explore predictive coding research and its role in AGI at SingularityNET.",
+      "fr": "Technical Tuesdays : découvrez la recherche sur le codage prédictif et son rôle dans l'AGI chez SingularityNET."
+     },
+     "url": "https://t.me/snetann/1693"
+    },
+    {
+     "time": "2026-10-09T18:20:04Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Technical Tuesdays: how predictive coding could solve catastrophic forgetting and support decentralized training.",
+      "fr": "Technical Tuesdays : comment le codage prédictif pourrait résoudre l'oubli catastrophique et soutenir l'entraînement décentralisé."
+     },
+     "url": "https://t.me/snetann/1692"
+    },
+    {
+     "time": "2026-09-29T16:00:10Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Dr. Ben Goertzel and Greg Meredith discuss ASI:Chain's AGI design during Technical Tuesdays tonight at 5 PM UTC.",
+      "fr": "Dr. Ben Goertzel et Greg Meredith discutent de la conception d'ASI:Chain pour l'AGI lors de Technical Tuesdays ce soir à 17h00 UTC."
+     },
+     "url": "https://t.me/snetann/1689"
+    },
+    {
+     "time": "2026-08-18T14:39:15Z",
+     "kind": "video",
+     "source": "ASI Alliance (YouTube)",
+     "title": {
+      "en": "AGI-26, Hyperon, and the Future of the AGI Society | Technical Tuesdays",
+      "fr": "AGI-26, Hyperon et l'avenir de la Société AGI | Mardis techniques"
+     },
+     "url": "https://www.youtube.com/watch?v=pxcL4j5kTg4"
+    }
+   ]
+  },
+  {
+   "id": "asi-cloud",
+   "org": "cudos",
+   "cat": "product",
+   "st": "live",
+   "name": "ASI:Cloud",
+   "desc": {
+    "fr": "Nuage GPU et service d'IA par API (modèles libres, dont asi1-mini gratuit) de CUDOS et SingularityNET, sorti de bêta.",
+    "en": "GPU cloud and AI-by-API service (open models, including free asi1-mini) from CUDOS and SingularityNET, out of beta."
+   },
+   "links": [
+    [
+     "Site",
+     "https://asicloud.cudos.org/"
+    ]
+   ],
+   "n_all": 19,
+   "n30": 0,
+   "last": "2026-10-27T18:59:14Z",
+   "mentions": [
+    {
+     "time": "2026-10-27T18:59:14Z",
+     "kind": "telegram",
+     "source": "ASI:Cloud (CUDOS)",
+     "title": {
+      "en": "Access Super Decider via the ASI:Cloud API for free, the #1 decision model on JevBench.",
+      "fr": "Accédez à Super Decider via l'API ASI:Cloud gratuitement, le modèle décisionnel n°1 sur JevBench."
+     },
+     "url": "https://t.me/CUDOSAnnouncement/1161"
+    },
+    {
+     "time": "2026-09-01T17:58:08Z",
+     "kind": "telegram",
+     "source": "ASI:Cloud (CUDOS)",
+     "title": {
+      "en": "Watch the live session on ASI:Cloud with Joe Honan, Haley Lowy, and Luke Gniwecki to discover upcoming features.",
+      "fr": "Assistez à la session en direct sur ASI:Cloud avec Joe Honan, Haley Lowy et Luke Gniwecki pour découvrir les prochaines fonctionnalités."
+     },
+     "url": "https://t.me/CUDOSAnnouncement/1160"
+    },
+    {
+     "time": "2026-07-14T10:00:47Z",
+     "kind": "telegram",
+     "source": "ASI:Cloud (CUDOS)",
+     "title": {
+      "en": "MiniMax-M3 is now on ASI:Cloud: multimodal, coding-optimized, pay-per-token, and OpenAI-compatible.",
+      "fr": "MiniMax-M3 est disponible sur ASI:Cloud : multimodal, optimisé pour le codage, facturation à l'unité et compatible OpenAI."
+     },
+     "url": "https://t.me/CUDOSAnnouncement/1159"
+    },
+    {
+     "time": "2026-06-11T08:23:52Z",
+     "kind": "telegram",
+     "source": "ASI:Cloud (CUDOS)",
+     "title": {
+      "en": "ASI:Cloud launches: free access, OpenAI-compatible API, and transcription TTS now available.",
+      "fr": "ASI:Cloud est lancé : accès gratuit, API compatible OpenAI et transcription TTS disponibles."
+     },
+     "url": "https://t.me/CUDOSAnnouncement/1157"
+    },
+    {
+     "time": "2026-04-13T22:03:32Z",
+     "kind": "telegram",
+     "source": "ASI:Cloud (CUDOS)",
+     "title": {
+      "en": "Redelegate your tokens to the new CUDOS validator following the security update on ASI Alliance Network.",
+      "fr": "Redéployez vos jetons vers le nouveau validateur CUDOS suite à la mise à jour de sécurité sur ASI Alliance Network."
+     },
+     "url": "https://t.me/CUDOSAnnouncement/1156"
+    },
+    {
+     "time": "2026-03-18T18:25:31Z",
+     "kind": "telegram",
+     "source": "ASI:Cloud (CUDOS)",
+     "title": {
+      "en": "Three new open-weight models (MiniMax, Qwen, Z.AI) are added to the ASI:Cloud inference platform.",
+      "fr": "Trois nouveaux modèles open-weight (MiniMax, Qwen, Z.AI) sont ajoutés à la plateforme d'inférence ASI:Cloud."
+     },
+     "url": "https://t.me/CUDOSAnnouncement/1155"
+    }
+   ]
+  },
+  {
+   "id": "trueagi",
+   "org": "eco",
+   "cat": "spinoff",
+   "st": "spinoff",
+   "name": "TrueAGI",
+   "desc": {
+    "fr": "Entreprise de l'écosystème SingularityNET qui met Hyperon et ses outils au service des entreprises ; ses dépôts GitHub hébergent Hyperon et FabricPC.",
+    "en": "Company in the SingularityNET ecosystem that brings Hyperon and its tools to businesses; its GitHub hosts Hyperon and FabricPC."
+   },
+   "links": [
+    [
+     "X",
+     "https://x.com/true_agi"
+    ],
+    [
+     "GitHub",
+     "https://github.com/trueagi-io"
+    ]
+   ],
+   "n_all": 0,
+   "n30": 0,
+   "last": null,
+   "mentions": []
+  },
+  {
+   "id": "sophiaverse",
+   "org": "eco",
+   "cat": "spinoff",
+   "st": "spinoff",
+   "name": "SophiaVerse",
+   "desc": {
+    "fr": "Univers numérique et jeux autour de personnages d'IA inspirés de la robote Sophia, dans l'écosystème SingularityNET.",
+    "en": "Digital world and games around AI characters inspired by the robot Sophia, in the SingularityNET ecosystem."
+   },
+   "links": [
+    [
+     "X",
+     "https://x.com/SophiaVerse_AI"
+    ]
+   ],
+   "n_all": 0,
+   "n30": 0,
+   "last": null,
+   "mentions": []
+  },
+  {
+   "id": "singularity-finance",
+   "org": "eco",
+   "cat": "spinoff",
+   "st": "spinoff",
+   "name": "Singularity Finance (SFI)",
+   "desc": {
+    "fr": "Réseau de couche 2 compatible EVM pour mettre en jetons l'économie de l'IA, né de la fusion de SingularityDAO, Cogito Finance et SelfKey (jeton SFI depuis février 2025).",
+    "en": "EVM-compatible layer-2 network to tokenize the AI economy, born from the merger of SingularityDAO, Cogito Finance and SelfKey (SFI token since February 2025)."
+   },
+   "links": [
+    [
+     "X",
+     "https://x.com/Singularity_Fi"
+    ]
+   ],
+   "n_all": 1,
+   "n30": 0,
+   "last": "2026-11-13T10:20:07Z",
+   "mentions": [
+    {
+     "time": "2026-11-13T10:20:07Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "The claim portal for legacy AGIX holders is open. Claim your new tokens via the Ethereum or Cardano portals depending on your original network.",
+      "fr": "Le portail de réclamation pour les détenteurs d'AGIX hérités est ouvert. Réclamez vos nouveaux jetons via les portails Ethereum ou Cardano selon votre réseau d'origine."
+     },
+     "url": "https://t.me/snetann/1703"
+    }
+   ]
+  },
+  {
+   "id": "rejuve",
+   "org": "eco",
+   "cat": "spinoff",
+   "st": "spinoff",
+   "name": "Rejuve",
+   "desc": {
+    "fr": "Projet de recherche sur la longévité issu de SingularityNET, où les participants partagent leurs données de santé.",
+    "en": "Longevity research project spun out of SingularityNET, where participants share their health data."
+   },
+   "links": [
+    [
+     "Site",
+     "https://rejuve.ai"
+    ]
+   ],
+   "n_all": 0,
+   "n30": 0,
+   "last": null,
+   "mentions": []
+  },
+  {
+   "id": "nunet",
+   "org": "eco",
+   "cat": "spinoff",
+   "st": "spinoff",
+   "name": "NuNet",
+   "desc": {
+    "fr": "Réseau de calcul décentralisé issu de l'écosystème SingularityNET.",
+    "en": "Decentralized compute network that came out of the SingularityNET ecosystem."
+   },
+   "links": [
+    [
+     "Site",
+     "https://nunet.io"
+    ]
+   ],
+   "n_all": 0,
+   "n30": 0,
+   "last": null,
+   "mentions": []
+  },
+  {
+   "id": "hypercycle",
+   "org": "eco",
+   "cat": "spinoff",
+   "st": "spinoff",
+   "name": "HyperCycle",
+   "desc": {
+    "fr": "Couche réseau pour relier rapidement des services d'IA entre eux, liée à l'écosystème SingularityNET.",
+    "en": "Network layer to connect AI services to each other quickly, linked to the SingularityNET ecosystem."
+   },
+   "links": [
+    [
+     "Site",
+     "https://hypercycle.ai"
+    ]
+   ],
+   "n_all": 0,
+   "n30": 0,
+   "last": null,
+   "mentions": []
+  },
+  {
+   "id": "mindplex",
+   "org": "eco",
+   "cat": "spinoff",
+   "st": "spinoff",
+   "name": "Mindplex",
+   "desc": {
+    "fr": "Média et communauté sur l'IA et l'avenir, avec un système de réputation, issu de l'écosystème SingularityNET.",
+    "en": "Media outlet and community about AI and the future, with a reputation system, from the SingularityNET ecosystem."
+   },
+   "links": [
+    [
+     "Site",
+     "https://mindplex.ai"
+    ]
+   ],
+   "n_all": 0,
+   "n30": 0,
+   "last": null,
+   "mentions": []
+  },
+  {
+   "id": "jam-galaxy",
+   "org": "eco",
+   "cat": "spinoff",
+   "st": "spinoff",
+   "name": "Jam Galaxy",
+   "desc": {
+    "fr": "Projet musical de l'écosystème SingularityNET qui mêle création musicale et IA.",
+    "en": "Music project in the SingularityNET ecosystem that blends music making and AI."
+   },
+   "links": [],
+   "n_all": 0,
+   "n30": 0,
+   "last": null,
+   "mentions": []
+  },
+  {
+   "id": "twin-protocol",
+   "org": "eco",
+   "cat": "spinoff",
+   "st": "spinoff",
+   "name": "Twin Protocol",
+   "desc": {
+    "fr": "Projet de « jumeaux numériques » d'IA de l'écosystème SingularityNET.",
+    "en": "AI \"digital twins\" project in the SingularityNET ecosystem."
+   },
+   "links": [],
+   "n_all": 0,
+   "n30": 0,
+   "last": null,
+   "mentions": []
+  }
+ ]
+}
