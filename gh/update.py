@@ -21,7 +21,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
-from email.utils import parsedate_to_datetime
+from email.utils import format_datetime, parsedate_to_datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
@@ -742,9 +742,108 @@ def push():
     print("téléphones : %d alerte(s) envoyée(s)" % n)
 
 
+# ---------- données ouvertes : résumé pour agents (data/agent.json) et flux RSS ----------
+WHO_NAMES = {"asi": "ASI Alliance", "fetch": "Fetch.ai", "snet": "SingularityNET", "cudos": "ASI:Cloud (CUDOS)", "ben": "Ben Goertzel",
+             "humayun": "Humayun Sheikh", "trueagi": "TrueAGI", "janet": "Janet Adams", "matt": "Matt Hawkins"}
+
+
+def merged_items():
+    """Toutes les nouvelles du Radar dans un seul format, de la plus récente à la plus ancienne."""
+    out, seen = [], set()
+
+    def add(when, kind, source, en, fr, url):
+        en, fr = clean(en or ""), clean(fr or "")
+        if not url or not str(url).startswith("https://") or not (en or fr) or not when or url in seen:
+            return
+        seen.add(url)
+        out.append({"time": when, "kind": kind, "source": source or "", "title": {"en": (en or fr)[:240], "fr": (fr or en)[:240]}, "url": url})
+
+    for i in (load("data/official.json", {}) or {}).get("items", []):
+        add(i.get("time"), "video" if i.get("platform") == "youtube" else "blog", i.get("source"), i.get("title"), i.get("title_fr") or i.get("title"), i.get("url"))
+    for i in (load("data/tg.json", {}) or {}).get("items", []):
+        sm = i.get("sum") or {}
+        add(i.get("time"), "telegram", WHO_NAMES.get(i.get("who"), "Telegram"), sm.get("en") or i.get("text"), sm.get("fr") or i.get("text"), i.get("url"))
+    for v in (load("data/voices.json", {}) or {}).get("items", []):
+        tx = v.get("text") or {}
+        if v.get("platform") in ("x", "substack", "youtube", "blog") and v.get("date"):
+            add(str(v["date"])[:10] + "T12:00:00Z", v["platform"], WHO_NAMES.get(v.get("who"), ""), tx.get("en"), tx.get("fr"), v.get("url"))
+    for h in (load("data/headlines.json", {}) or {}).get("items", []):
+        en = h.get("t") if h.get("lang") == "en" else h.get("t_en")
+        fr = h.get("t") if h.get("lang") == "fr" else h.get("t_fr")
+        add(h.get("time"), "press", h.get("src"), en, fr, h.get("url"))
+    for n in (load("data/news.json", {}) or {}).get("items", []):
+        tt = n.get("title") or {}
+        add(str(n.get("date", ""))[:10] + "T12:00:00Z", "news", n.get("source_name"), tt.get("en"), tt.get("fr"), n.get("url"))
+    net = load("data/network.json", {}) or {}
+    cut = (datetime.now(timezone.utc) - timedelta(days=30)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    for p in net.get("proposals", []):
+        if (p.get("submit") or "") >= cut or p.get("status") == "voting":
+            st = {"voting": ("voting open", "vote en cours"), "passed": ("passed", "adoptée"), "rejected": ("rejected", "rejetée")}.get(p.get("status"), (p.get("status"), p.get("status")))
+            add(p.get("submit"), "vote", "Fetch.ai network", "Vote #%s: %s (%s)" % (p["id"], p["title"], st[0]), "Vote #%s : %s (%s)" % (p["id"], p["title"], st[1]), p.get("url"))
+    for r in net.get("releases", []):
+        if (r.get("date") or "") >= cut:
+            lb = r.get("label") or {}
+            add(r.get("date"), "release", "GitHub", "%s: new version %s" % (lb.get("en"), r.get("tag")), "%s : nouvelle version %s" % (lb.get("fr"), r.get("tag")), r.get("url"))
+    return sorted(out, key=lambda x: x["time"], reverse=True)
+
+
+def agent_feed():
+    m = load("data/market.json", {}) or {}
+    pe = load("data/peers.json", {}) or {}
+    br = load("data/brief.json", {}) or {}
+    net = load("data/network.json", {}) or {}
+    items = pe.get("items", [])
+    fet = next((i for i in items if i.get("sym") == "FET"), {})
+    btc = next((i for i in items if i.get("sym") == "BTC"), {})
+    d = (load("data/history.json", {}) or {}).get("daily") or []
+    chg30 = round((m["price"] / d[-31][4] - 1) * 100, 1) if m.get("price") and len(d) >= 31 and d[-31][4] else None
+    try:
+        facts = json.loads(subprocess.run([sys.executable, "robot/tools.py", "facts", "-"], capture_output=True, text=True).stdout)
+    except Exception:
+        facts = {}
+    cut48 = (datetime.now(timezone.utc) - timedelta(hours=48)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    news = merged_items()
+    fng = m.get("fng") if isinstance(m.get("fng"), dict) else {}
+    out = {"name": "ASI Alliance Radar", "site": SITE, "generated_at": ISO_NOW,
+           "about": {"en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
+                     "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."},
+           "price": {"usd": m.get("price"), "chg24_pct": m.get("chg24"), "chg7_pct": fet.get("chg7"), "chg30_pct": chg30, "btc_chg7_pct": btc.get("chg7"),
+                     "vs_market": pe.get("verdict"), "market_mood": {"value": fng.get("value"), "label": fng.get("label")}, "asof": m.get("generated_at")},
+           "brief": dict((br.get("current") or {}), generated_at=br.get("generated_at")),
+           "alerts": [a for a in (load("data/alerts.json", {}) or {}).get("items", []) if (a.get("time") or "") >= cut48][:6],
+           "news": news[:15],
+           "videos": [n for n in news if n["kind"] == "video"][:3],
+           "votes": [p for p in net.get("proposals", []) if p.get("status") == "voting"] or net.get("proposals", [])[:2],
+           "staking": net.get("staking"),
+           "releases": net.get("releases", [])[:3],
+           "next_dates": facts.get("dates_a_venir", [])[:5]}
+    for a in out["alerts"]:
+        a.pop("pushed", None)
+    save("data/agent.json", out)
+    for lg, fname, title, desc in (("en", "data/feed.xml", "ASI Alliance Radar — all the news", "Every official post (X, Telegram, blogs, YouTube), network votes, software releases and press about the ASI Alliance and FET, in one feed."),
+                                   ("fr", "data/feed-fr.xml", "Radar ASI Alliance — toutes les nouvelles", "Chaque publication officielle (X, Telegram, blogues, YouTube), votes du réseau, nouvelles versions et presse sur l'ASI Alliance et le FET, dans un seul flux.")):
+        esc_ = lambda x: html.escape(str(x or ""), quote=True)
+        rows = []
+        for n in news[:40]:
+            try:
+                pub = format_datetime(datetime.fromisoformat(n["time"].replace("Z", "+00:00")))
+            except Exception:
+                continue
+            src = (" · " + n["source"]) if n.get("source") else ""
+            rows.append("<item><title>%s</title><link>%s</link><guid isPermaLink=\"true\">%s</guid><pubDate>%s</pubDate><category>%s</category>"
+                        "<description>%s</description></item>" % (esc_(n["title"][lg]), esc_(n["url"]), esc_(n["url"]), pub, esc_(n["kind"]), esc_(n["kind"].capitalize() + src)))
+        feed = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
+                "<title>%s</title><link>%s</link><description>%s</description><language>%s</language>"
+                '<atom:link href="%s%s" rel="self" type="application/rss+xml"/><lastBuildDate>%s</lastBuildDate>%s</channel></rss>\n'
+                % (esc_(title), SITE, esc_(desc), lg, SITE, fname, format_datetime(datetime.now(timezone.utc)), "".join(rows)))
+        with open(fname, "w", encoding="utf-8") as f:
+            f.write(feed)
+    print("données ouvertes : agent.json (%d nouvelles), feed.xml, feed-fr.xml" % len(news))
+
+
 if __name__ == "__main__":
     for name, fn in (("prix", price), ("historique", history), ("carnet", book), ("marché", market), ("levier", derivs),
                      ("comparaison", peers), ("baleines", whales), ("telegram", telegram), ("blogues", official), ("réseau", network),
-                     ("titres", headlines), ("ia_traduction", ai_translate), ("ia_point", ai_brief), ("alertes", alerts), ("téléphones", push)):
+                     ("titres", headlines), ("ia_traduction", ai_translate), ("ia_point", ai_brief), ("alertes", alerts), ("téléphones", push), ("données ouvertes", agent_feed)):
         step(name, fn)
     subprocess.run([sys.executable, "robot/tools.py", "validate"])

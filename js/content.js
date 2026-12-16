@@ -15,6 +15,9 @@ R.BITHUMB_END = Date.UTC(2027,0,7,6,0,0);
 R.SUPPORT = {eth:"", native:"fetch1g88eaggrdf75phw0gew7424kptvv4a822phr3j"};
 R.ASI_ONE = "https://asi1.ai";
 R.SITE = "https://zoptex1.github.io/radar-asi-alliance/";
+R.REPO = "https://github.com/Zoptex1/radar-asi-alliance";
+/* Pseudo de l'agent du Radar sur Agentverse / ASI:One (ex. "@RadarASI"). Laisser null tant qu'il n'est pas en ligne. */
+R.AGENT_HANDLE = null;
 
 R.TABS = [
  ["today",{fr:"Aujourd'hui",en:"Today"}],["learn",{fr:"Débuter",en:"Start here"}],["news",{fr:"Nouvelles",en:"News"}],

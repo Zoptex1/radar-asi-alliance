@@ -18,8 +18,19 @@ The page opens in English, or in French if your phone or browser is set to Frenc
   software (GitHub), press headlines (Google News), automatic alerts, and English/French summaries by ASI:One.
   Script: `gh/update.py`, checks: `robot/tools.py`.
 - **About every 2 hours:** an AI robot (Claude) also reads the official X accounts (X has no free feed), and
-  twice a day writes the daily briefing and the phone alerts. Its steps: `robot/INSTRUCTIONS.md`. If it ever
-  stops, everything else keeps running, and ASI:One writes the daily briefing instead.
+  twice a day writes the daily briefing. Its steps: `robot/INSTRUCTIONS.md`. If it ever stops, everything else
+  keeps running, and ASI:One writes the daily briefing instead.
+- **Phone alerts, free:** install the ntfy app and subscribe to `radar-asi-alliance-alerts` (English) or
+  `radar-asi-alliance-alertes` (French). GitHub sends them.
+
+## Build on it (free, no key)
+- `data/agent.json`: a compact summary for agents and apps (price, daily briefing, alerts from the last 48 hours,
+  the 15 latest news items, votes, staking, upcoming dates), rebuilt about every hour.
+- RSS: `data/feed.xml` (English) and `data/feed-fr.xml` (French), with every official post, network vote, software
+  release and headline.
+- Every other file in `data/` (price history, whales, leverage, Telegram, blogs, network…).
+- `agent/`: a ready-to-host Agentverse agent that answers in ASI:One with this data (`agent/agent.py`, `agent/README.md`).
+- Please link back to the Radar: https://zoptex1.github.io/radar-asi-alliance/
 
 ## Disclaimer
 This dashboard informs; it does not advise buying or selling. Crypto is volatile and you can lose all your capital.
@@ -42,7 +53,12 @@ de langue en tout temps.
   annonces Telegram officielles, blogues officiels, chaînes YouTube officielles, votes et staking du réseau Fetch.ai,
   nouvelles versions des logiciels de l'alliance, titres de presse, alertes, et résumés en français et en anglais par ASI:One.
 - **Environ toutes les 2 heures :** un robot IA (Claude) lit aussi les comptes X officiels (X n'a pas de flux gratuit) et,
-  deux fois par jour, écrit le point du jour et envoie les alertes sur téléphone. Ses étapes : `robot/INSTRUCTIONS.md`.
+  deux fois par jour, écrit le point du jour. Ses étapes : `robot/INSTRUCTIONS.md`.
+- **Alertes sur téléphone, gratuites :** installe l'app ntfy et abonne-toi à `radar-asi-alliance-alertes` (français) ou
+  `radar-asi-alliance-alerts` (anglais). C'est GitHub qui les envoie.
+- **Pour bâtir dessus (gratuit, sans clé) :** `data/agent.json` (résumé pour agents et applis), flux RSS `data/feed-fr.xml`
+  et `data/feed.xml`, tous les fichiers du dossier `data/`, et un agent Agentverse prêt à héberger dans `agent/`, qui répond
+  dans ASI:One avec ces données. Merci de mettre un lien vers le Radar.
   S'il s'arrête un jour, tout le reste continue, et ASI:One écrit le point du jour à sa place.
 
 **Avertissement.** Ce tableau de bord informe, il ne conseille pas d'acheter ou de vendre. Les cryptomonnaies sont

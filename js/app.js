@@ -106,6 +106,42 @@ en:{why_a:"What it's for",why_b:"How to read it",live:"Live",updated:"Updated",a
  k_fund:"Leverage (funding)",k_fund_n:"{l} · per 8h",k_vsbtc:"FET vs Bitcoin (7d)",
  h_derivs:"Leverage",h_peers:"Comparison",h_tg:"Official Telegram",h_x:"X accounts",h_alerts:"Alerts"}
 };
+/* Textes ajoutés : Mon staking, développeurs, soutien */
+(function(fr,en){var k;for(k in fr)T.fr[k]=fr[k];for(k in en)T.en[k]=en[k]})({
+ my_title:"Mon staking",my_sub:"Colle ton adresse fetch1… pour voir tes FET stakés, tes récompenses en attente, tes retraits en cours et l'état de tes validateurs. Lecture seule : rien ne bouge dans ton portefeuille.",my_lab:"Ton adresse publique fetch1…",my_btn:"Vérifier",
+ my_priv:"Ton adresse n'est ni enregistrée ni envoyée au Radar : ton navigateur interroge directement le réseau Fetch.ai. Ne colle jamais ta phrase secrète (seed) ni ta clé privée, ici ou ailleurs.",
+ my_bad:"Ce n'est pas une adresse fetch1… valide. Vérifie qu'elle est complète (44 caractères).",my_eth:"C'est une adresse Ethereum (0x…). Le staking natif se fait sur le réseau Fetch.ai, avec une adresse fetch1…. Les FET de cette adresse sur Ethereum :",my_eth_link:"voir sur Etherscan ↗",
+ my_load:"Lecture du réseau Fetch.ai…",my_err:"Le réseau Fetch.ai ne répond pas pour l'instant. Réessaie dans une minute.",my_web:"Fonctionne sur le site web du Radar :",
+ my_liquid:"Disponible",my_liquid_n:"FET non stakés sur cette adresse",my_staked:"Staké",my_staked_n:"Chez {n} validateur(s)",my_rew:"Récompenses en attente",my_rew_n:"À réclamer dans ton portefeuille (Keplr, ASI Wallet…)",
+ my_unb:"En retrait",my_unb_n:"FET en cours de déstaking, bloqués jusqu'à la date indiquée",my_year:"Gains estimés par an",my_year_n:"≈ {a} %/an après la commission de tes validateurs. Estimation, non garantie.",
+ my_vals:"Tes validateurs",my_unbs:"Retraits en cours",my_comm:"commission {c} %",my_rew_v:"récompenses {r}",my_free:"libres le {d}",
+ my_ok:"Actif",my_inactive:"Inactif",my_jailed:"Exclu (jailed)",my_warn:"⚠️ Au moins un de tes validateurs ne rapporte rien en ce moment. Tu peux redéléguer tes FET vers un validateur actif depuis ton portefeuille.",
+ my_none:"Aucun FET staké sur cette adresse.",my_mint:"Voir cette adresse sur Mintscan ↗",
+ dev_title:"Pour les développeurs et les agents",dev_sub:"Les données du Radar sont publiques, gratuites et sans clé, mises à jour environ chaque heure. Construis dessus : bot Telegram ou Discord, agent, widget, site.",
+ dev_json:"Résumé pour agents et applis (JSON)",dev_json_n:"Prix, point du jour, alertes des 48 dernières heures, 15 dernières nouvelles, votes, staking, dates à venir.",
+ dev_rssfr:"Flux RSS de toutes les nouvelles (français)",dev_rssen:"Flux RSS de toutes les nouvelles (anglais)",dev_rss_n:"Publications officielles X, Telegram, blogues et YouTube, votes, nouvelles versions et presse, dans ton lecteur RSS.",
+ dev_all:"Tous les fichiers et le code",dev_all_n:"Prix, historique, baleines, levier, Telegram, blogues, réseau… dans le dossier data/ du dépôt GitHub, avec le code du Radar et de son agent.",
+ dev_open:"ouvrir&nbsp;↗",dev_cite:"Libre d'utilisation : merci de mettre un lien vers le Radar.",
+ dev_agent:"Demande au Radar dans ASI:One",dev_agent_n:"L'agent {h} répond en français ou en anglais avec les données du Radar : nouvelles, prix, votes, staking, alertes, dates.",dev_agent_q:"quoi de neuf aujourd'hui ?",dev_agent_btn:"Essayer {h} ↗",
+ foot_support:"♥ Soutenir le Radar"
+},{
+ my_title:"My staking",my_sub:"Paste your fetch1… address to see your staked FET, pending rewards, ongoing unstaking and the health of your validators. Read-only: nothing moves in your wallet.",my_lab:"Your public fetch1… address",my_btn:"Check",
+ my_priv:"Your address is not saved or sent to the Radar: your browser asks the Fetch.ai network directly. Never paste your secret phrase (seed) or private key, here or anywhere.",
+ my_bad:"This is not a valid fetch1… address. Check that it is complete (44 characters).",my_eth:"This is an Ethereum address (0x…). Native staking happens on the Fetch.ai network, with a fetch1… address. This address's FET on Ethereum:",my_eth_link:"view on Etherscan ↗",
+ my_load:"Reading the Fetch.ai network…",my_err:"The Fetch.ai network is not answering right now. Try again in a minute.",my_web:"Works on the Radar's website:",
+ my_liquid:"Available",my_liquid_n:"Unstaked FET on this address",my_staked:"Staked",my_staked_n:"With {n} validator(s)",my_rew:"Pending rewards",my_rew_n:"Claim them in your wallet (Keplr, ASI Wallet…)",
+ my_unb:"Unstaking",my_unb_n:"FET being unstaked, locked until the date shown",my_year:"Estimated yearly rewards",my_year_n:"≈ {a}%/year after your validators' commission. An estimate, not guaranteed.",
+ my_vals:"Your validators",my_unbs:"Ongoing unstaking",my_comm:"commission {c}%",my_rew_v:"rewards {r}",my_free:"free on {d}",
+ my_ok:"Active",my_inactive:"Inactive",my_jailed:"Jailed",my_warn:"⚠️ At least one of your validators is earning nothing right now. You can redelegate your FET to an active validator from your wallet.",
+ my_none:"No FET staked on this address.",my_mint:"View this address on Mintscan ↗",
+ dev_title:"For developers and agents",dev_sub:"The Radar's data is public, free and needs no key, updated about every hour. Build on it: a Telegram or Discord bot, an agent, a widget, a website.",
+ dev_json:"Summary for agents and apps (JSON)",dev_json_n:"Price, daily briefing, alerts from the last 48 hours, the 15 latest news items, votes, staking, upcoming dates.",
+ dev_rssfr:"RSS feed of all the news (French)",dev_rssen:"RSS feed of all the news (English)",dev_rss_n:"Official posts from X, Telegram, blogs and YouTube, votes, new releases and press, in your RSS reader.",
+ dev_all:"All the files and the code",dev_all_n:"Price, history, whales, leverage, Telegram, blogs, network… in the data/ folder of the GitHub repository, with the code of the Radar and its agent.",
+ dev_open:"open&nbsp;↗",dev_cite:"Free to use: please link back to the Radar.",
+ dev_agent:"Ask the Radar in ASI:One",dev_agent_n:"The {h} agent answers in English or French with the Radar's data: news, price, votes, staking, alerts, dates.",dev_agent_q:"what's new today?",dev_agent_btn:"Try {h} ↗",
+ foot_support:"♥ Support the Radar"
+});
 function t(k,v){var s=T[LANG][k];if(s==null)s=T.fr[k];if(s==null)return k;if(v&&typeof s==="string")Object.keys(v).forEach(function(n){s=s.split("{"+n+"}").join(v[n])});return s}
 function loc(){return LANG==="fr"?"fr-CA":"en-US"}
 
@@ -201,16 +237,72 @@ B.token=function(){return head("token")+
   '<div class="calc"><h3>'+t("calc_conv")+'</h3><label>'+t("calc_qty")+'<input type="number" inputmode="decimal" min="0" id="ccQty" value="1000"></label><label>'+t("calc_from")+'<select id="ccFrom"><option value="0.43335">AGIX</option><option value="0.433226">OCEAN</option></select></label><div class="res mono" id="ccRes"></div><p class="faint">'+t("calc_conv_note")+'</p></div>'+
  '</div></div>'+
  '<div class="grid2 gap"><div class="card"><h2>'+t("t_id")+'</h2><div class="tw"><table>'+kv(R.TOKEN_ID)+'</table></div></div><div class="card"><h2>'+t("t_supply")+'</h2><div class="supply supplybar"></div><div class="legend supplyleg"></div><div class="tw gap"><table>'+kv(R.SCARCITY)+'</table></div></div></div>'+
- '<div class="card gap"><h2>'+t("t_staking")+'</h2><div class="sub">'+t("t_staking_sub")+'</div><div id="stkLive"></div><div class="tw"><table id="stkTable">'+kv(R.STAKING)+'</table></div><div class="banner warn gap" style="margin-bottom:0"><span class="muted" style="font-size:14px">'+t("t_staking_warn")+'</span></div></div>'+
+ '<div class="card gap"><h2>'+t("t_staking")+'</h2><div class="sub">'+t("t_staking_sub")+'</div><div id="stkLive"></div><div class="tw"><table id="stkTable">'+kv(R.STAKING)+'</table></div><div class="banner warn gap" style="margin-bottom:0"><span class="muted" style="font-size:14px">'+t("t_staking_warn")+'</span></div></div>'+myStakeCard()+
  '<div class="card gap"><h2>'+t("net_title")+'</h2><div class="sub">'+t("net_sub")+'</div><div id="netBox"><div class="empty">—</div></div></div>'+supportCard()};
 B.risks=function(){return head("risks")+'<div class="card"><h2>'+t("r_risks")+'</h2><div class="tw"><table class="stack" id="risk"></table></div></div><div class="card gap"><h2>'+t("r_scams")+'</h2><ul class="scams">'+L(R.SCAMS).map(function(s){return '<li>'+esc(s)+'</li>'}).join("")+'</ul></div>'};
-B.resources=function(){return head("resources")+'<h2 class="sec" style="margin-top:0">'+t("res_links")+'</h2><div class="links" id="links"></div><div class="grid2 gap"><div class="card"><h2>'+t("res_data")+'</h2><div class="tw"><table class="stack" id="dsrc"></table></div></div><div class="card"><h2>'+t("res_about")+'</h2><div class="muted plain">'+t("res_about_txt")+'</div></div></div>'+supportCard()};
+B.resources=function(){return head("resources")+'<h2 class="sec" style="margin-top:0">'+t("res_links")+'</h2><div class="links" id="links"></div><div class="grid2 gap"><div class="card"><h2>'+t("res_data")+'</h2><div class="tw"><table class="stack" id="dsrc"></table></div></div><div class="card"><h2>'+t("res_about")+'</h2><div class="muted plain">'+t("res_about_txt")+'</div></div></div>'+devCard()+supportCard()};
 function supportCard(){
   var s=R.SUPPORT;if(!s||(!s.eth&&!s.native))return "";
   var row=function(lab,a){return a?'<div class="supr"><div class="faint" style="font-size:12.5px">'+t(lab)+'</div><div class="mono addr">'+esc(a)+'<button class="copy" data-copy="'+esc(a)+'" type="button">'+t("copy")+'</button></div><div class="qr" data-qr="'+esc(a)+'"></div></div>':""};
   return '<div class="card gap support"><h2>'+t("sup_title")+'</h2><p class="muted" style="font-size:14px;margin:4px 0 12px">'+t("sup_txt")+'</p><div class="sups">'+row("sup_eth",s.eth)+row("sup_native",s.native)+'</div></div>';
 }
 
+/* ============================ MON STAKING (lecture seule, dans le navigateur) ============================ */
+var FETCH_REST="https://rest-fetchhub.fetch.ai",myReq=0;
+function myStakeCard(){
+  return '<div class="card gap" id="myStk"><h2>'+t("my_title")+'</h2><div class="sub">'+t("my_sub")+'</div>'+
+  '<form class="myf" id="myForm" autocomplete="off" novalidate><label class="sr" for="myAddr">'+esc(t("my_lab"))+'</label><input id="myAddr" type="text" autocapitalize="none" autocomplete="off" autocorrect="off" spellcheck="false" maxlength="80" placeholder="fetch1…"><button class="go" type="submit">'+t("my_btn")+'</button></form>'+
+  '<div id="myRes" aria-live="polite"></div><p class="faint small" style="margin:10px 0 0">'+t("my_priv")+'</p></div>';
+}
+function af(c){return c&&c.amount?Number(c.amount)/1e18:0}
+function afet(list){return af((list||[]).filter(function(b){return b.denom==="afet"})[0])}
+function fetAmt(x){return (x?num(x,x>=100?0:x>=1?2:4):"0")+" FET"}
+function siteLine(){return GH?'':'<p class="muted small" style="margin:6px 0 0">'+t("my_web")+' <a href="'+R.SITE+'#token" target="_blank" rel="noopener">'+esc(R.SITE.replace("https://",""))+' ↗</a></p>'}
+function myStake(raw){
+  var out=$("myRes");if(!out)return;var addr=String(raw||"").trim().toLowerCase();
+  if(/^0x[0-9a-f]{40}$/.test(addr)){out.innerHTML='<p class="muted small">'+t("my_eth")+' <a href="https://etherscan.io/token/'+esc(R.CONTRACT)+'?a='+esc(addr)+'" target="_blank" rel="noopener">'+t("my_eth_link")+'</a></p>';return}
+  if(!/^fetch1[02-9ac-hj-np-z]{38}$/.test(addr)){out.innerHTML='<p class="neg small">'+t("my_bad")+'</p>';return}
+  var q=++myReq;out.innerHTML='<p class="faint small">'+t("my_load")+'</p>';
+  var g=function(p){return fetch(FETCH_REST+p,{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})};
+  Promise.all([g("/cosmos/bank/v1beta1/balances/"+addr),g("/cosmos/staking/v1beta1/delegations/"+addr+"?pagination.limit=100"),g("/cosmos/distribution/v1beta1/delegators/"+addr+"/rewards"),g("/cosmos/staking/v1beta1/delegators/"+addr+"/unbonding_delegations")]).then(function(r){
+    var dels=(r[1].delegation_responses||[]).map(function(d){return {v:d.delegation.validator_address,fet:af(d.balance)}}).filter(function(d){return d.fet>0}).sort(function(a,b){return b.fet-a.fet});
+    var rewBy={};(r[2].rewards||[]).forEach(function(x){rewBy[x.validator_address]=afet(x.reward)});
+    var unb=[];(r[3].unbonding_responses||[]).forEach(function(u){(u.entries||[]).forEach(function(e){unb.push({v:u.validator_address,fet:Number(e.balance)/1e18,end:e.completion_time})})});
+    var need={};dels.concat(unb).forEach(function(d){need[d.v]=1});
+    return Promise.all(Object.keys(need).map(function(v){return g("/cosmos/staking/v1beta1/validators/"+v).then(function(x){return x.validator},function(){return null})})).then(function(vs){
+      if(q!==myReq)return;var V={};vs.forEach(function(v){if(v)V[v.operator_address]=v});
+      renderMy(addr,afet(r[0].balances),dels,afet(r[2].total),rewBy,unb,V);
+    });
+  }).catch(function(){if(q!==myReq)return;out.innerHTML='<p class="neg small">'+t("my_err")+'</p>'+siteLine()});
+}
+function renderMy(addr,bal,dels,rew,rewBy,unb,V){
+  var out=$("myRes");if(!out)return;
+  var staked=dels.reduce(function(s,d){return s+d.fet},0),unbT=unb.reduce(function(s,u){return s+u.fet},0);
+  var k=D.network&&D.network.staking,apr=k&&k.apr_est,yr=0,warn=false;
+  var st=function(v){return !v?["?","var(--ink3)"]:v.jailed?[t("my_jailed"),"var(--bad)"]:v.status==="BOND_STATUS_BONDED"?[t("my_ok"),"var(--good)"]:[t("my_inactive"),"var(--warn)"]};
+  var comm=function(v){return v&&v.commission?Number(v.commission.commission_rates.rate):null};
+  dels.forEach(function(d){var v=V[d.v],c=comm(v);if(!v||v.jailed||v.status!=="BOND_STATUS_BONDED"){warn=true;return}if(apr)yr+=d.fet*apr/100*(1-(c==null?0.05:c))});
+  var val=function(f){return S.price?"≈ "+money(f*S.price,f*S.price>=100?0:2):""};
+  var tiles=[[t("my_liquid"),fetAmt(bal),val(bal)+(val(bal)?" · ":"")+t("my_liquid_n")],[t("my_staked"),fetAmt(staked),val(staked)+(val(staked)?" · ":"")+t("my_staked_n",{n:dels.length})],[t("my_rew"),fetAmt(rew),val(rew)+(val(rew)?" · ":"")+t("my_rew_n")]];
+  if(unbT>0)tiles.push([t("my_unb"),fetAmt(unbT),t("my_unb_n")]);
+  if(apr&&staked>0)tiles.push([t("my_year"),"≈ "+fetAmt(yr),t("my_year_n",{a:num(staked?yr/staked*100:0,1)})]);
+  var name=function(v,a){return esc(v&&v.description&&v.description.moniker?v.description.moniker:a.slice(0,14)+"…")};
+  var vl=dels.map(function(d){var v=V[d.v],s=st(v),c=comm(v);return '<li><span class="pill" style="--c:'+s[1]+'">'+esc(s[0])+'</span><span><b>'+name(v,d.v)+'</b> · '+esc(fetAmt(d.fet))+'<br><span class="faint small">'+(c!=null?esc(t("my_comm",{c:num(c*100,c*100%1?1:0)}))+' · ':'')+esc(t("my_rew_v",{r:fetAmt(rewBy[d.v]||0)}))+'</span></span></li>'}).join("");
+  var ul=unb.sort(function(a,b){return ts(a.end)-ts(b.end)}).map(function(u){return '<li><span class="mono when">'+esc(fmtDate(u.end))+'</span><span>'+esc(fetAmt(u.fet))+' · '+name(V[u.v],u.v)+'<br><span class="faint small">'+esc(t("my_free",{d:fmtDate(u.end)}))+'</span></span></li>'}).join("");
+  out.innerHTML='<div class="kpis" style="margin-top:12px">'+tiles.map(function(i){return kpiHtml(i)}).join("")+'</div>'+
+    (warn?'<div class="banner warn gap" style="margin-bottom:0"><span class="muted" style="font-size:14px">'+t("my_warn")+'</span></div>':'')+
+    (dels.length?'<h3 class="srch">'+t("my_vals")+'</h3><ul class="mini">'+vl+'</ul>':'<p class="muted small" style="margin:12px 0 0">'+t("my_none")+'</p>')+
+    (ul?'<h3 class="srch">'+t("my_unbs")+'</h3><ul class="mini">'+ul+'</ul>':'')+
+    '<p class="small" style="margin:12px 0 0"><a href="https://www.mintscan.io/fetchai/address/'+esc(addr)+'" target="_blank" rel="noopener">'+t("my_mint")+'</a></p>';
+}
+/* ============================ DÉVELOPPEURS ET AGENTS ============================ */
+function devCard(){
+  var row=function(k,n,p){var u=R.SITE+p;return '<div class="devr"><div class="k">'+t(k)+'</div><div class="faint small">'+t(n)+'</div><div class="mono addr small">'+esc(u)+'<button class="copy" data-copy="'+esc(u)+'" type="button">'+t("copy")+'</button> <a href="'+esc(u)+'" target="_blank" rel="noopener">'+t("dev_open")+'</a></div></div>'};
+  var h=R.AGENT_HANDLE,ag=h?'<div class="devr"><div class="k">'+t("dev_agent")+'</div><div class="faint small">'+t("dev_agent_n",{h:esc(h)})+'</div><a class="go" style="margin-top:8px" href="'+esc(asiUrl(h+" "+t("dev_agent_q")))+'" target="_blank" rel="noopener">'+esc(t("dev_agent_btn",{h:h}))+'</a></div>':'';
+  return '<div class="card gap" id="devCard"><h2>'+t("dev_title")+'</h2><div class="sub">'+t("dev_sub")+'</div>'+ag+row("dev_json","dev_json_n","data/agent.json")+row(LANG==="fr"?"dev_rssfr":"dev_rssen","dev_rss_n",LANG==="fr"?"data/feed-fr.xml":"data/feed.xml")+row(LANG==="fr"?"dev_rssen":"dev_rssfr","dev_rss_n",LANG==="fr"?"data/feed.xml":"data/feed-fr.xml")+
+  '<div class="devr"><div class="k">'+t("dev_all")+'</div><div class="faint small">'+t("dev_all_n")+'</div><a class="small" href="'+esc(R.REPO)+'" target="_blank" rel="noopener">'+esc(R.REPO.replace("https://",""))+' ↗</a></div><p class="faint small" style="margin:12px 0 0">'+t("dev_cite")+'</p></div>';
+}
+function goSupport(){try{history.pushState(null,"","#resources")}catch(_){location.hash="resources";return}show("resources",false);var c=document.querySelector("#p-resources .support");if(c&&c.scrollIntoView)setTimeout(function(){c.scrollIntoView({behavior:"smooth",block:"start"})},40)}
 /* ============================ RENDUS ============================ */
 function renderBrief(){
   var el=$("brief");if(!el)return;var b=D.brief&&D.brief.current;
@@ -705,7 +797,7 @@ function build(){
   $("main").innerHTML=R.TABS.map(function(x){return '<section class="panel" id="p-'+x[0]+'">'+B[x[0]]()+'</section>'}).join("");
   $("langBtn").textContent=t("lang_btn");$("langBtn").setAttribute("aria-label",t("lang_label"));
   $("fabTxt").textContent=t("asi_btn");$("sheetTitle").textContent=t("asi_title");$("sheetLead").textContent=t("asi_lead");$("sheetOwnLab").textContent=t("asi_own");$("sheetOwn").placeholder=t("asi_own_ph");$("sheetGo").textContent=t("asi_open");$("sheetAthena").textContent=t("asi_athena");$("sheetIndep").textContent=t("asi_indep");$("sheetClose").setAttribute("aria-label",t("close"));
-  $("footShare").innerHTML=shareBtn(t("share_foot"));$("footWarn").innerHTML=t("foot_warn");$("footIndep").textContent=t("foot_indep");$("footMeta").textContent=t(GH?"foot_meta_gh":"foot_meta",{v:R.VERSION,d:L(R.AS_OF)});showVisits();
+  $("footShare").innerHTML=shareBtn(t("share_foot"))+(R.SUPPORT&&(R.SUPPORT.eth||R.SUPPORT.native)?' <button class="sharebtn" type="button" data-support="1">'+esc(t("foot_support"))+'</button>':'');$("footWarn").innerHTML=t("foot_warn");$("footIndep").textContent=t("foot_indep");$("footMeta").textContent=t(GH?"foot_meta_gh":"foot_meta",{v:R.VERSION,d:L(R.AS_OF)});showVisits();
   each("#rngseg button",function(b){var r=+b.dataset.r;b.textContent=r===1?"24 h":(LANG==="fr"?r+" j":r+"d")});
   renderStatic();renderAllDynamic();bind();
   if(window.ResizeObserver&&$("chartbox")){var ro=new ResizeObserver(function(){drawChart()});ro.observe($("chartbox"))}
@@ -724,11 +816,13 @@ function bind(){
   $("glq").addEventListener("input",function(e){renderGlossary(e.target.value)});
   $("thr").addEventListener("change",function(e){THRESH=+e.target.value;recomputeBig();renderBig()});
   ["cvQty","csQty","csApr","csMo","ccQty","ccFrom"].forEach(function(id){$(id).addEventListener("input",calc)});
+  if($("myForm"))$("myForm").addEventListener("submit",function(e){e.preventDefault();myStake($("myAddr").value)});
 }
 /* Événements globaux (liés une seule fois) */
 document.addEventListener("click",function(e){
   var c=e.target.closest(".copy");if(c){var b=c;copyText(b.dataset.copy,function(ok){b.textContent=ok?t("copied"):t("copy_fail");setTimeout(function(){b.textContent=t("copy")},2500)});return}
   var sb=e.target.closest("[data-share]");if(sb){shareRadar();return}
+  var sp=e.target.closest("[data-support]");if(sp){goSupport();return}
 });
 $("langBtn").addEventListener("click",function(){LANG=LANG==="fr"?"en":"fr";try{localStorage.setItem("radar_lang",LANG)}catch(e){}var keep=curTab;build();curTab=null;show(keep||"today",false)});
 $("fab").addEventListener("click",openSheet);

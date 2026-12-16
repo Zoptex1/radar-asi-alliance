@@ -11,6 +11,8 @@
 <meta property="og:title" content="ASI Alliance Radar · live FET dashboard">
 <meta property="og:description" content="Live FET price, every official ASI Alliance post on X and Telegram, news, whales, leverage and alerts. Free and independent, in English and French.">
 <link rel="canonical" href="https://zoptex1.github.io/radar-asi-alliance/">
+<link rel="alternate" type="application/rss+xml" title="Radar ASI Alliance — toutes les nouvelles" href="https://zoptex1.github.io/radar-asi-alliance/data/feed-fr.xml">
+<link rel="alternate" type="application/rss+xml" title="ASI Alliance Radar — all the news" href="https://zoptex1.github.io/radar-asi-alliance/data/feed.xml">
 <meta property="og:url" content="https://zoptex1.github.io/radar-asi-alliance/">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ASI Alliance Radar","alternateName":"Radar ASI Alliance","url":"https://zoptex1.github.io/radar-asi-alliance/","description":"Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token: live price, official X and Telegram posts, news, leverage, whale transfers and alerts. In English and French.","inLanguage":["en","fr"]}</script>
 <meta property="og:image" content="https://zoptex1.github.io/radar-asi-alliance/og.png">
@@ -166,6 +168,15 @@ details.acc .in b{color:var(--ink)}
 .calc .res{font-size:15px;color:var(--ink);margin:4px 0 6px}
 .calc p{margin:0;font-size:12px}
 .addr{word-break:break-all;font-size:14px}
+.myf{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 4px}
+.myf input{flex:1 1 170px;min-width:0;font:500 15px var(--f-mono);background:var(--bg);color:var(--ink);border:1px solid var(--line2);border-radius:10px;padding:10px 12px;min-height:44px}
+.myf .go{border:0;cursor:pointer;justify-content:center;min-width:96px}
+.mini .pill{justify-self:start;align-self:start}
+.devr .addr{font-size:12.5px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.devr{padding:12px 0;border-top:1px solid var(--line)}
+.devr .k{font-weight:600;font-size:14.5px;margin-bottom:2px}
+#devCard .sub+.devr{border-top:0}
 .sups{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
 .qr{width:150px;margin-top:10px;background:#fff;border-radius:10px;padding:6px}
 .qr svg{display:block;width:100%;height:auto}
@@ -187,8 +198,8 @@ details.acc .in b{color:var(--ink)}
 .sheet .x{all:unset;cursor:pointer;float:right;font:500 22px var(--f-mono);color:var(--ink2);width:44px;height:44px;text-align:center;line-height:44px;margin:-10px -10px 0 0}
 .sheet .x:focus-visible{outline:2px solid var(--accent)}
 .sheet textarea{display:block;width:100%;min-height:72px;margin:6px 0 10px;font:400 16px var(--f-body);background:var(--bg);color:var(--ink);border:1px solid var(--line2);border-radius:10px;padding:10px}
-.sheet .go{display:inline-flex;align-items:center;gap:8px;background:var(--accent2);color:#fff;border-radius:10px;padding:10px 14px;font:600 14px var(--f-body);min-height:44px}
-.sheet .go:hover{text-decoration:none;filter:brightness(1.1)}
+.sheet .go,.card .go{display:inline-flex;align-items:center;gap:8px;background:var(--accent2);color:#fff;border-radius:10px;padding:10px 14px;font:600 14px var(--f-body);min-height:44px}
+.sheet .go:hover,.card .go:hover{text-decoration:none;filter:brightness(1.1)}
 .toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:60;background:#0b1020;border:1px solid var(--line2);border-radius:12px;padding:10px 14px;font-size:14px;transition:all .25s}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 body.noscroll{overflow:hidden}
