@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-16T17:26:23Z",
+ "generated_at": "2026-12-16T17:29:20Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-16T17:28:23Z",
+   "fet": 4999950,
+   "usd": 392996,
+   "from": "0x7ae2643b214bca3e217833415f0ce53f34cdc9ec",
+   "from_label": null,
+   "to": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+   "to_label": "Gate.io: Hot Wallet",
+   "kind": "to_exchange",
+   "hash": "0xb814809e7cac050aaaf14acf85b2e8d2db0fb4129a96fc378702f08df0391404"
+  },
   {
    "time": "2026-12-16T17:14:11Z",
    "fet": 105499,
@@ -490,9 +501,9 @@
  ],
  "flows": {
   "2026-12-16": {
-   "dep": 446674,
+   "dep": 5446624,
    "wd": 739906,
-   "dep_usd": 35421,
+   "dep_usd": 428417,
    "wd_usd": 58304
   }
  },

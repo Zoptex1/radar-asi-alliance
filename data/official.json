@@ -1,46 +1,46 @@
 {
- "generated_at": "2026-12-16T17:26:16Z",
+ "generated_at": "2026-12-16T17:29:13Z",
  "sources": [
   {
    "key": "snet-blog",
    "name": "SingularityNET (blogue)",
    "url": "https://singularitynet.io/blog/",
-   "checked_at": "2026-12-16T17:26:16Z",
+   "checked_at": "2026-12-16T17:29:13Z",
    "last_post": "2026-12-10"
   },
   {
    "key": "asi-blog",
    "name": "ASI Alliance (blogue)",
    "url": "https://superintelligence.io/blog/",
-   "checked_at": "2026-12-16T17:26:16Z",
+   "checked_at": "2026-12-16T17:29:13Z",
    "last_post": "2026-12-11"
   },
   {
    "key": "yt-asi",
    "name": "ASI Alliance (YouTube)",
    "url": "https://www.youtube.com/channel/UC4Ifwf-4s7OHl4ycAUtuxrQ",
-   "checked_at": "2026-12-16T17:26:16Z",
+   "checked_at": "2026-12-16T17:29:13Z",
    "last_post": "2026-10-20"
   },
   {
    "key": "yt-snet",
    "name": "SingularityNET (YouTube)",
    "url": "https://www.youtube.com/channel/UCbTE8vfz5zuEK5uRnc2yjrw",
-   "checked_at": "2026-12-16T17:26:16Z",
+   "checked_at": "2026-12-16T17:29:13Z",
    "last_post": "2026-12-15"
   },
   {
    "key": "yt-fetch",
    "name": "Fetch.ai (YouTube)",
    "url": "https://www.youtube.com/channel/UCrEQK_X2Vm1kCtftlRoodXA",
-   "checked_at": "2026-12-16T17:26:16Z",
+   "checked_at": "2026-12-16T17:29:13Z",
    "last_post": "2025-05-06"
   },
   {
    "key": "yt-cudos",
    "name": "ASI:Cloud (YouTube)",
    "url": "https://www.youtube.com/channel/UCbS48Q09D5xMDCVX0T_OeCw",
-   "checked_at": "2026-12-16T17:26:16Z",
+   "checked_at": "2026-12-16T17:29:13Z",
    "last_post": "2026-01-23"
   }
  ],
@@ -282,7 +282,8 @@
    "time": "2026-01-20T20:47:41Z",
    "title": "Own Your AI Stack. Power the Future with ASI:Cloud",
    "url": "https://www.youtube.com/watch?v=ouvPb8PvG80",
-   "added": "2026-12-16T16:56:26Z"
+   "added": "2026-12-16T16:56:26Z",
+   "title_fr": "Propulsez l'avenir avec ASI:Cloud pour votre pile IA."
   },
   {
    "who": "snet",
@@ -301,7 +302,8 @@
    "time": "2025-11-28T04:54:16Z",
    "title": "Building the AI Backbone for Web3",
    "url": "https://www.youtube.com/watch?v=NQ2OAf8yQXY",
-   "added": "2026-12-16T16:56:26Z"
+   "added": "2026-12-16T16:56:26Z",
+   "title_fr": "Construire la colonne vertébrale de l'IA pour le Web3."
   },
   {
    "who": "snet",
@@ -320,7 +322,8 @@
    "time": "2025-11-13T13:31:43Z",
    "title": "SingularityNET launches ASI:Chain DevNet and Hyperon AGI framework",
    "url": "https://superintelligence.io/singularitynet-launches-asichain-devnet-and-hyperon-agi-framework/",
-   "added": "2026-12-16T17:00:45Z"
+   "added": "2026-12-16T17:00:45Z",
+   "title_fr": "SingularityNET lance ASI:Chain DevNet et le cadre Hyperon AGI."
   },
   {
    "who": "asi",
@@ -329,7 +332,8 @@
    "time": "2025-11-05T15:12:38Z",
    "title": "The Economics of Decentralized Intelligence: Inside the Next-Gen DeAI",
    "url": "https://superintelligence.io/the-economics-of-decentralized-intelligence-inside-the-next-gen-deai/",
-   "added": "2026-12-16T17:00:45Z"
+   "added": "2026-12-16T17:00:45Z",
+   "title_fr": "Économie de l'intelligence décentralisée : au cœur du DeAI."
   },
   {
    "who": "asi",
