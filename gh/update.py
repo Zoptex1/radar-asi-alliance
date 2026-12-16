@@ -266,7 +266,7 @@ def telegram():
 
 # ---------- blogues officiels et Substack ----------
 OFFICIAL_FEEDS = [("snet-blog", "SingularityNET (blogue)", "snet", "https://singularitynet.io/feed/", "https://singularitynet.io/blog/")]
-WP_FEEDS = [("asi-blog", "ASI Alliance (blogue)", "asi", "https://superintelligence.io/wp-json/wp/v2/posts?per_page=15&_fields=date_gmt,link,title",
+WP_FEEDS = [("asi-blog", "ASI Alliance (blogue)", "asi", "https://superintelligence.io/wp-json/wp/v2/posts?per_page=40&_fields=date_gmt,link,title",
              "https://superintelligence.io/blog/")]
 YT = [("yt-asi", "ASI Alliance (YouTube)", "asi", "UC4Ifwf-4s7OHl4ycAUtuxrQ"), ("yt-snet", "SingularityNET (YouTube)", "snet", "UCbTE8vfz5zuEK5uRnc2yjrw"),
       ("yt-fetch", "Fetch.ai (YouTube)", "fetch", "UCrEQK_X2Vm1kCtftlRoodXA"), ("yt-cudos", "ASI:Cloud (YouTube)", "cudos", "UCbS48Q09D5xMDCVX0T_OeCw")]
@@ -339,6 +339,8 @@ def official():
         except Exception as e:
             print("YouTube %s : %s" % (key, e))
     try:
+        if os.environ.get("GITHUB_ACTIONS"):
+            raise RuntimeError("refusé aux serveurs de GitHub (403) : lu par le robot Claude")
         arr = get("https://bengoertzel.substack.com/api/v1/archive?sort=new&limit=5")
         first_run, last = "substack" not in srcs, srcs.get("substack", {}).get("last_post")
         for p in arr:
@@ -395,9 +397,29 @@ def network():
         tax = float(get(FETCH_REST + "/cosmos/distribution/v1beta1/params")["params"]["community_tax"])
         infl = float(get(FETCH_REST + "/cosmos/mint/v1beta1/inflation")["inflation"])
         apr = prov * (1 - tax) / bonded * 100 if bonded else 0
+        try:
+            nval = int(get(FETCH_REST + "/cosmos/staking/v1beta1/validators?status=BOND_STATUS_BONDED&pagination.limit=1&pagination.count_total=true")
+                       ["pagination"]["total"])
+        except Exception:
+            nval = (old.get("staking") or {}).get("validators")
         if bonded > 1e6 and 0 <= tax < 1 and 0 < apr < 60:
+            prev = old.get("staking") or {}
             out["staking"] = {"bonded_fet": bonded, "apr_est": round(apr, 2), "inflation_pct": round(infl * 100, 2),
-                              "community_tax_pct": round(tax * 100, 2), "asof": ISO_NOW, "url": "https://www.mintscan.io/fetchai/validators"}
+                              "community_tax_pct": round(tax * 100, 2), "validators": nval, "asof": ISO_NOW, "url": "https://www.mintscan.io/fetchai/validators"}
+            pb = prev.get("bonded_fet")
+            if pb and abs(bonded / pb - 1) >= 0.05:
+                ch = (bonded / pb - 1) * 100
+                mv = "%.0f" % (abs(bonded - pb) / 1e6)
+                chs = ("%+.0f" % ch).replace("-", "−")
+                down = ch < 0
+                ALERTS.append({"level": "medium", "kind": "news",
+                               "title": {"fr": "Staking : %s M FET %s le staking d'un coup (%s %%)" % (mv, "quittent" if down else "rejoignent", chs),
+                                         "en": "Staking: %sM FET %s staking at once (%s%%)" % (mv, "leave" if down else "join", chs)},
+                               "detail": {"fr": ("Cela arrive quand un validateur est exclu, tombe en panne ou quitte l'ensemble actif. Si tu stakes, "
+                                                 "vérifie que ton validateur est toujours actif.") if down else "Beaucoup de FET viennent d'être mis en staking sur le réseau Fetch.ai.",
+                                          "en": ("This happens when a validator is removed, goes down or leaves the active set. If you stake, check that your "
+                                                 "validator is still active.") if down else "A lot of FET was just staked on the Fetch.ai network."},
+                               "url": "https://www.mintscan.io/fetchai/validators"})
         out["checked"]["staking"] = ISO_NOW
     except Exception as e:
         print("staking : %s" % e)

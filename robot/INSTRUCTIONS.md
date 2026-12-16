@@ -32,6 +32,10 @@ doit rester léger.
   `who` : ASI_Alliance → asi ; SingularityNET, Singularity_Fi, SophiaVerse_AI → snet ; true_agi → trueagi ;
   Fetch_ai, asi1_official, Agentverse_ai → fetch ; CUDOS_ → cudos ; bengoertzel → ben ; HMsheikh4 → humayun.
   Une phrase neutre écrite par toi (français québécois simple, anglais naturel), jamais une citation de plus de 15 mots.
+- Au GRAND passage seulement, ajoute aussi le Substack de Ben Goertzel (Substack refuse les serveurs de GitHub, c'est donc
+  toi qui le lis) : WebFetch `https://bengoertzel.substack.com/api/v1/archive?sort=new&limit=5` avec la question « List each
+  post: post_date, title, canonical_url. ». Billets des 10 derniers jours absents de `data/voices.json` :
+  `{"who":"ben","platform":"substack","date":"AAAA-MM-JJ","text":{"fr":"…","en":"…"},"url":"<canonical_url>"}`.
 - Écris `in/voices.json` (liste, peut être vide `[]`), puis `python3 robot/tools.py voices in/voices.json`.
 - `echo '{"x":true}' > in/sources.json && python3 robot/tools.py sources in/sources.json`.
 
