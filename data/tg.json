@@ -1,19 +1,26 @@
 {
- "generated_at": "2026-12-16T05:00:34Z",
+ "generated_at": "2026-12-16T05:11:30Z",
  "channels": [
   {
    "handle": "snetann",
    "name": "SingularityNET Announcements",
    "last_id": 1709,
    "last_post": "2026-12-15",
-   "checked_at": "2026-12-16T05:00:34Z"
+   "checked_at": "2026-12-16T05:11:30Z"
   },
   {
    "handle": "Fetch_AI_Announcements",
    "name": "Fetch.ai Announcements",
    "last_id": 1648,
    "last_post": "2026-09-20",
-   "checked_at": "2026-12-16T05:00:34Z"
+   "checked_at": "2026-12-16T05:11:30Z"
+  },
+  {
+   "handle": "CUDOSAnnouncement",
+   "name": "ASI:Cloud (CUDOS) Announcements",
+   "last_id": 1161,
+   "last_post": "2026-10-27",
+   "checked_at": "2026-12-16T05:11:30Z"
   }
  ],
  "items": [
@@ -135,6 +142,15 @@
    "added": "2026-12-16T04:45:46Z"
   },
   {
+   "channel": "CUDOSAnnouncement",
+   "who": "cudos",
+   "id": 1161,
+   "time": "2026-10-27T18:59:14Z",
+   "text": "Pay $0 for Singularity Compute's Super Decider via the ASI:Cloud API. The #1 decision model on JevBench, with free inference while supplies last! Get started ➡️…",
+   "url": "https://t.me/CUDOSAnnouncement/1161",
+   "added": "2026-12-16T05:11:30Z"
+  },
+  {
    "channel": "snetann",
    "who": "snet",
    "id": 1695,
@@ -207,6 +223,33 @@
    "added": "2026-12-16T04:45:46Z"
   },
   {
+   "channel": "CUDOSAnnouncement",
+   "who": "cudos",
+   "id": 1160,
+   "time": "2026-09-01T17:58:08Z",
+   "text": "Curious what's coming to 🙌 ASI:Cloud? Tune in to the live session between Joe Honan, CEO @ Singularity Compute, Haley Lowy, Chief of Staff @ SNET and Luke Gniwecki, HoP…",
+   "url": "https://t.me/CUDOSAnnouncement/1160",
+   "added": "2026-12-16T05:11:30Z"
+  },
+  {
+   "channel": "CUDOSAnnouncement",
+   "who": "cudos",
+   "id": 1159,
+   "time": "2026-07-14T10:00:47Z",
+   "text": "MiniMax-M3 just landed on ASI:Cloud. Native multimodal (text + image + video). Tuned for long-horizon coding and agentic work! Per-token billing, no contracts, no…",
+   "url": "https://t.me/CUDOSAnnouncement/1159",
+   "added": "2026-12-16T05:11:30Z"
+  },
+  {
+   "channel": "CUDOSAnnouncement",
+   "who": "cudos",
+   "id": 1157,
+   "time": "2026-06-11T08:23:52Z",
+   "text": "Idea → inference in one sitting on ASI:Cloud → Sign in with email or wallet → Free chat playground on every model card → Generate a key, hit the OpenAI-compatible API…",
+   "url": "https://t.me/CUDOSAnnouncement/1157",
+   "added": "2026-12-16T05:11:30Z"
+  },
+  {
    "channel": "Fetch_AI_Announcements",
    "who": "fetch",
    "id": 1647,
@@ -234,6 +277,51 @@
    "added": "2026-12-16T04:45:46Z"
   },
   {
+   "channel": "CUDOSAnnouncement",
+   "who": "cudos",
+   "id": 1156,
+   "time": "2026-04-13T22:03:32Z",
+   "text": "Dear Community, As part of an ongoing security and compliance review, we have shut down CUDOS' existing validator on ASI Alliance Network. A replacement validator is now…",
+   "url": "https://t.me/CUDOSAnnouncement/1156",
+   "added": "2026-12-16T05:11:30Z"
+  },
+  {
+   "channel": "CUDOSAnnouncement",
+   "who": "cudos",
+   "id": 1155,
+   "time": "2026-03-18T18:25:31Z",
+   "text": "🚀 𝗡𝗲𝘄 𝗠𝗼𝗱𝗲𝗹𝘀 𝗡𝗼𝘄 𝗟𝗶𝘃𝗲 𝗼𝗻 𝗔𝗦𝗜:𝗖𝗹𝗼𝘂𝗱 We've just added three powerful open-weight models to our inference platform - giving developers and builders more choice for their AI…",
+   "url": "https://t.me/CUDOSAnnouncement/1155",
+   "added": "2026-12-16T05:11:30Z"
+  },
+  {
+   "channel": "CUDOSAnnouncement",
+   "who": "cudos",
+   "id": 1154,
+   "time": "2026-02-13T16:24:33Z",
+   "text": "🎙️ Meet Speech on ASI:Cloud Turn audio into text. Turn text into audio. It's that simple. ✨ Transcribe - Upload or record audio (up to 5 min), get accurate transcripts…",
+   "url": "https://t.me/CUDOSAnnouncement/1154",
+   "added": "2026-12-16T05:11:30Z"
+  },
+  {
+   "channel": "CUDOSAnnouncement",
+   "who": "cudos",
+   "id": 1153,
+   "time": "2026-02-09T13:41:03Z",
+   "text": "🚀 New VM rental flow just dropped on ASI:Cloud 3 clean steps to deploy 1️⃣ Pick your machine - filter by vCPUs, RAM, storage. CPU or GPU. 158+ options from $0.02/hr 2️⃣…",
+   "url": "https://t.me/CUDOSAnnouncement/1153",
+   "added": "2026-12-16T05:11:30Z"
+  },
+  {
+   "channel": "CUDOSAnnouncement",
+   "who": "cudos",
+   "id": 1152,
+   "time": "2026-02-06T15:02:40Z",
+   "text": "📣 Fiat payments are now live on ASI:Cloud You can now pay by card and enjoy: 💳 Recurring billing 📊 Usage tracking But mechanically nothing changes: ✅ Wallet login ✅ No…",
+   "url": "https://t.me/CUDOSAnnouncement/1152",
+   "added": "2026-12-16T05:11:30Z"
+  },
+  {
    "channel": "Fetch_AI_Announcements",
    "who": "fetch",
    "id": 1644,
@@ -241,6 +329,33 @@
    "text": "📣 Tune in on the 27th of January at 19:00 UTC for a collective exploration of FetchCoder v2 led by our CTO Devon Bleibtrey alongside the Cosmos Labs crew as we explore…",
    "url": "https://t.me/Fetch_AI_Announcements/1644",
    "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "CUDOSAnnouncement",
+   "who": "cudos",
+   "id": 1151,
+   "time": "2026-01-09T20:39:33Z",
+   "text": "The next evolution of ASI:Cloud is live 🚀 • @WalletConnect login + payments • Improved billing visibility with PDF receipts & email notifications • Cleaner, faster UI…",
+   "url": "https://t.me/CUDOSAnnouncement/1151",
+   "added": "2026-12-16T05:11:30Z"
+  },
+  {
+   "channel": "CUDOSAnnouncement",
+   "who": "cudos",
+   "id": 1150,
+   "time": "2025-12-31T20:12:17Z",
+   "text": "🎉 2025 was a foundational year for 🙌 ASI:Cloud — we evolved from early access to a full-stack, permissionless #AI infrastructure layer. Here’s our year in review and…",
+   "url": "https://t.me/CUDOSAnnouncement/1150",
+   "added": "2026-12-16T05:11:30Z"
+  },
+  {
+   "channel": "CUDOSAnnouncement",
+   "who": "cudos",
+   "id": 1149,
+   "time": "2025-12-22T17:42:19Z",
+   "text": "𝗪𝗲’𝘃𝗲 𝗹𝗮𝘂𝗻𝗰𝗵𝗲𝗱 𝘁𝘄𝗼 𝗮𝗴𝗲𝗻𝘁𝗶𝗰-𝗿𝗲𝗮𝗱𝘆, 𝗼𝗽𝗲𝗻-𝘄𝗲𝗶𝗴𝗵𝘁 𝗠𝗶𝘅𝘁𝘂𝗿𝗲-𝗼𝗳-𝗘𝘅𝗽𝗲𝗿𝘁𝘀 𝗺𝗼𝗱𝗲𝗹𝘀 𝗼𝗻 🙌 𝗔𝗦𝗜:𝗖𝗹𝗼𝘂𝗱 They’re efficient. Permissionless. And live now. 🧠 𝗴𝗽𝘁-𝗼𝘀𝘀-𝟭𝟮𝟬𝗯 A flagship…",
+   "url": "https://t.me/CUDOSAnnouncement/1149",
+   "added": "2026-12-16T05:11:30Z"
   },
   {
    "channel": "Fetch_AI_Announcements",
@@ -252,130 +367,22 @@
    "added": "2026-12-16T04:45:46Z"
   },
   {
-   "channel": "Fetch_AI_Announcements",
-   "who": "fetch",
-   "id": 1642,
-   "time": "2025-11-19T12:27:43Z",
-   "text": "⚡️ The Rise of the Agent Economy: Intelligence, Decentralized We’ve reached an inflection point in technology. For decades, AI has been reactive executing narrow tasks…",
-   "url": "https://t.me/Fetch_AI_Announcements/1642",
-   "added": "2026-12-16T04:45:46Z"
+   "channel": "CUDOSAnnouncement",
+   "who": "cudos",
+   "id": 1145,
+   "time": "2025-12-16T18:54:57Z",
+   "text": "🎓 Two weekends ago at Imperial College, we joined Fetch.ai & SingularityNET to launch an Artificial Superintelligence Alliance Hackathon and showcase the 🙌ASI:Cloud…",
+   "url": "https://t.me/CUDOSAnnouncement/1145",
+   "added": "2026-12-16T05:11:30Z"
   },
   {
-   "channel": "Fetch_AI_Announcements",
-   "who": "fetch",
-   "id": 1641,
-   "time": "2025-11-06T08:53:43Z",
-   "text": "We are pleased to confirm the execution of the first $FET token burn under the \"Every ASI Wallet sign-up to ASI:ONE burns 50 $FET\" campaign announced by Humayun Sheikh…",
-   "url": "https://t.me/Fetch_AI_Announcements/1641",
-   "added": "2026-12-16T04:45:46Z"
-  },
-  {
-   "channel": "Fetch_AI_Announcements",
-   "who": "fetch",
-   "id": 1639,
-   "time": "2025-11-03T22:20:12Z",
-   "text": "Update to the \"Every Sign-Up to asi1.ai burns 50 FET\" campaign Our CEO recently kicked off the Every Sign-Up Burns FET campaign and the community is showing up in force…",
-   "url": "https://t.me/Fetch_AI_Announcements/1639",
-   "added": "2026-12-16T04:45:46Z"
-  },
-  {
-   "channel": "Fetch_AI_Announcements",
-   "who": "fetch",
-   "id": 1638,
-   "time": "2025-11-03T18:22:03Z",
-   "text": "⚡️ Skyfire x Fetch.ai: The First Payment-Ready Image Agent has arrived. Most AI agents generate content. Few can manage payments. The Skyfire Image Generation Agent…",
-   "url": "https://t.me/Fetch_AI_Announcements/1638",
-   "added": "2026-12-16T04:45:46Z"
-  },
-  {
-   "channel": "Fetch_AI_Announcements",
-   "who": "fetch",
-   "id": 1637,
-   "time": "2025-11-03T18:21:42Z",
-   "text": "⚡️ Skyfire x Fetch.ai: The First Payment-Ready Image Agent has arrived. Most AI agents generate content. Few can manage payments. The Skyfire Image Generation Agent…",
-   "url": "https://t.me/Fetch_AI_Announcements/1637",
-   "added": "2026-12-16T04:45:46Z"
-  },
-  {
-   "channel": "Fetch_AI_Announcements",
-   "who": "fetch",
-   "id": 1636,
-   "time": "2025-10-30T14:00:24Z",
-   "text": "💡Every 14 seconds, a woman receives a mammogram that could change her life. Fetch.ai and @SecretNetwork are working together to ensure AI can support that moment with…",
-   "url": "https://t.me/Fetch_AI_Announcements/1636",
-   "added": "2026-12-16T04:45:46Z"
-  },
-  {
-   "channel": "Fetch_AI_Announcements",
-   "who": "fetch",
-   "id": 1635,
-   "time": "2025-10-23T17:35:00Z",
-   "text": "📣 Tune in live today at 20:00 UTC to an open conversation with Fetch.ai CEO - Humayun Sheikh as we openly discuss Ocean's response and claims. 🔗 Tune-in live…",
-   "url": "https://t.me/Fetch_AI_Announcements/1635",
-   "added": "2026-12-16T04:45:46Z"
-  },
-  {
-   "channel": "Fetch_AI_Announcements",
-   "who": "fetch",
-   "id": 1634,
-   "time": "2025-10-22T17:49:39Z",
-   "text": "⚡️ Oxford x Fetch.ai: Advancing Multi-Agent Systems for the LLM Era We're working with academic leaders to bring multi-agent systems (MAS) into the modern age of large…",
-   "url": "https://t.me/Fetch_AI_Announcements/1634",
-   "added": "2026-12-16T04:45:46Z"
-  },
-  {
-   "channel": "Fetch_AI_Announcements",
-   "who": "fetch",
-   "id": 1633,
-   "time": "2025-10-22T15:26:02Z",
-   "text": "📣 We're grateful to all the amazing chain sleuths and web3 investigators who were able to meaningfully contribute to the resolution of the OceanDAO related bounty in…",
-   "url": "https://t.me/Fetch_AI_Announcements/1633",
-   "added": "2026-12-16T04:45:46Z"
-  },
-  {
-   "channel": "Fetch_AI_Announcements",
-   "who": "fetch",
-   "id": 1632,
-   "time": "2025-10-21T12:13:32Z",
-   "text": "📣 A comprehensive on-chain investigation by @bubblemaps has surfaced new details surrounding Ocean Protocol’s sudden exit from the ASI Alliance and the movement of $FET…",
-   "url": "https://t.me/Fetch_AI_Announcements/1632",
-   "added": "2026-12-16T04:45:46Z"
-  },
-  {
-   "channel": "Fetch_AI_Announcements",
-   "who": "fetch",
-   "id": 1631,
-   "time": "2025-10-20T17:06:03Z",
-   "text": "📣 Token holders who acquired $FET before or after the ASI merger was announced, or converted into $FET after the merger was announced, and either held those tokens…",
-   "url": "https://t.me/Fetch_AI_Announcements/1631",
-   "added": "2026-12-16T04:45:46Z"
-  },
-  {
-   "channel": "Fetch_AI_Announcements",
-   "who": "fetch",
-   "id": 1630,
-   "time": "2025-10-15T12:44:05Z",
-   "text": "⚡️ Fetch.ai x Minima: Agentic Integrity Meets On-Chain Proof Fetch.ai and Minima have officially partnered to connect Integritas (Minima’s on-chain proof system) with…",
-   "url": "https://t.me/Fetch_AI_Announcements/1630",
-   "added": "2026-12-16T04:45:46Z"
-  },
-  {
-   "channel": "Fetch_AI_Announcements",
-   "who": "fetch",
-   "id": 1628,
-   "time": "2025-10-14T13:24:46Z",
-   "text": "🧠 FetchCoder Beta: Build Smarter with Agentic AI We're thrilled to launch FetchCoder, a next-gen AI coding agent built for Fetch.ai, Cosmos, and Web3 devs. FetchCoder…",
-   "url": "https://t.me/Fetch_AI_Announcements/1628",
-   "added": "2026-12-16T04:45:46Z"
-  },
-  {
-   "channel": "Fetch_AI_Announcements",
-   "who": "fetch",
-   "id": 1627,
-   "time": "2025-10-13T16:15:16Z",
-   "text": "📣 Join @HMsheikh4and @bengoertzel today at 2pm ET (11amPT/8pmCET) as they discuss the latest questions around Oceans departure from the ASI Alliance 🎙Tune in live on…",
-   "url": "https://t.me/Fetch_AI_Announcements/1627",
-   "added": "2026-12-16T04:45:46Z"
+   "channel": "CUDOSAnnouncement",
+   "who": "cudos",
+   "id": 1144,
+   "time": "2025-12-02T21:12:06Z",
+   "text": "𝗛𝗲𝗿𝗺𝗲𝘀-𝟰-𝟳𝟬𝗕 𝗶𝘀 𝗻𝗼𝘄 𝗹𝗶𝘃𝗲 𝗼𝗻 🙌𝗔𝗦𝗜:𝗖𝗹𝗼𝘂𝗱 A new hybrid-reasoning model developed by Nous Research and fine-tuned on Llama 3.1–70B is now available on ASI:Cloud’s…",
+   "url": "https://t.me/CUDOSAnnouncement/1144",
+   "added": "2026-12-16T05:11:30Z"
   }
  ]
 }
