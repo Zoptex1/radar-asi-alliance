@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-16T05:41:25Z",
+ "generated_at": "2026-12-16T06:12:28Z",
  "channels": [
   {
    "handle": "snetann",
    "name": "SingularityNET Announcements",
    "last_id": 1709,
    "last_post": "2026-12-15",
-   "checked_at": "2026-12-16T05:41:25Z"
+   "checked_at": "2026-12-16T06:12:28Z"
   },
   {
    "handle": "Fetch_AI_Announcements",
    "name": "Fetch.ai Announcements",
    "last_id": 1648,
    "last_post": "2026-09-20",
-   "checked_at": "2026-12-16T05:41:25Z"
+   "checked_at": "2026-12-16T06:12:28Z"
   },
   {
    "handle": "CUDOSAnnouncement",
    "name": "ASI:Cloud (CUDOS) Announcements",
    "last_id": 1161,
    "last_post": "2026-10-27",
-   "checked_at": "2026-12-16T05:41:25Z"
+   "checked_at": "2026-12-16T06:12:28Z"
   }
  ],
  "items": [
@@ -116,7 +116,11 @@
    "text": "✅️ Update for Legacy AGIX Token Holders: The Claim Portal Is Now Open Eligible legacy AGIX holders can now claim their new tokens through two dedicated portals, one for…",
    "body": "✅️ Update for Legacy AGIX Token Holders: The Claim Portal Is Now Open Eligible legacy AGIX holders can now claim their new tokens through two dedicated portals, one for Ethereum holders and one for Cardano holders. Claim amounts are based on balances recorded at the snapshot cutoff on 20 September 2026 at 03:13:23 UTC. There is no deadline to claim. Please use the portal corresponding to the network on which you held your legacy AGIX: • Ethereum (ERC-20): https://singularityfinance.ai/claim-hardfork • Cardano (CNT): https://agix-hardfork.singularitynet.io/ The new AGIX token is issued on Ethereum. Cardano holders must use the Cardano claim portal, but will receive their tokens on Ethereum…",
    "url": "https://t.me/snetann/1703",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "Le portail de réclamation pour les détenteurs d'AGIX hérités est ouvert. Réclamez vos nouveaux jetons via les portails Ethereum ou Cardano selon votre réseau d'origine.",
+    "en": "The claim portal for legacy AGIX holders is open. Claim your new tokens via the Ethereum or Cardano portals depending on your original network."
+   }
   },
   {
    "channel": "snetann",
@@ -126,7 +130,11 @@
    "text": "🟣 Update for Legacy AGIX Token Holders Due to last minute findings on snapshot eligibility we'll need to postpone the claims portal go-live by 24-48 hours. Stay tuned to…",
    "body": "🟣 Update for Legacy AGIX Token Holders Due to last minute findings on snapshot eligibility we'll need to postpone the claims portal go-live by 24-48 hours. Stay tuned to our announcement channels for updates. Thank you for your patience. Stay safe: use only links shared through our official channels. We will never contact you first by DM, ask for your seed phrase or private keys, or ask you to send tokens to make a claim.",
    "url": "https://t.me/snetann/1702",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "En raison de découvertes de dernière minute, l'ouverture du portail de réclamation est retardée de 24 à 48 heures. Restez attentif aux canaux officiels pour les mises à jour.",
+    "en": "Due to last-minute findings, the claim portal opening is delayed by 24-48 hours. Stay tuned to official channels for updates."
+   }
   },
   {
    "channel": "snetann",
@@ -136,7 +144,11 @@
    "text": "✅️ Omega Builders Begins in Less Than an Hour Omega Builders begins in less than an hour, at 15:00 UTC, with Khellar Crawford, Chief AGI Innovation Officer at…",
    "body": "✅️ Omega Builders Begins in Less Than an Hour Omega Builders begins in less than an hour, at 15:00 UTC, with Khellar Crawford, Chief AGI Innovation Officer at SingularityNET, joining today's discussion. Join us to connect with Omega builders, SingularityNET researchers, and developers, discuss Omega's architecture, development, and applications, work through technical questions, and share projects and ideas from across the community. Join the session: https://shorturl.at/R6cgQ —— Stay Up to Date With the Latest SingularityNET News and Updates: X l LinkedIn l Discord l Facebook l Instagram l Linktree",
    "url": "https://t.me/snetann/1701",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "Omega Builders commence dans moins d'une heure à 15h00 UTC avec Khellar Crawford. Rejoignez-nous pour discuter de l'architecture Omega et partager des idées avec la communauté.",
+    "en": "Omega Builders starts in less than an hour at 15:00 UTC with Khellar Crawford. Join us to discuss Omega's architecture and share ideas with the community."
+   }
   },
   {
    "channel": "snetann",
@@ -146,7 +158,11 @@
    "text": "✅️ Omega Builders Community Call Join us for the biweekly Omega Builders session on Friday, November 6th, at 15:00 UTC, with Khellar Crawford, Chief AGI Innovation…",
    "body": "✅️ Omega Builders Community Call Join us for the biweekly Omega Builders session on Friday, November 6th, at 15:00 UTC, with Khellar Crawford, Chief AGI Innovation Officer at SingularityNET. This biweekly community call brings together Omega builders, SingularityNET researchers, and developers to discuss Omega's architecture, development, and applications, work through technical questions, and share projects and ideas from across the community. Add the Omega Builders series to your calendar: https://shorturl.at/R6cgQ Get started with Omega: https://github.com/singnet/Omega —— Stay Up to Date With the Latest SingularityNET News and Updates: X l LinkedIn l Discord l Facebook l Instagram l…",
    "url": "https://t.me/snetann/1700",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "Rejoignez le prochain appel communautaire Omega Builders le vendredi 6 novembre à 15h00 UTC. Discutez de l'architecture Omega et partagez vos projets avec les chercheurs et développeurs.",
+    "en": "Join the next Omega Builders community call on Friday, November 6th at 15:00 UTC. Discuss Omega's architecture and share projects with researchers and developers."
+   }
   },
   {
    "channel": "snetann",
@@ -156,7 +172,11 @@
    "text": "✅️Update for Legacy AGIX Token Holders The initial review period for the legacy AGIX snapshot has concluded. The claim portal opens on 11 November 2026. We will share a…",
    "body": "✅️Update for Legacy AGIX Token Holders The initial review period for the legacy AGIX snapshot has concluded. The claim portal opens on 11 November 2026. We will share a step-by-step guide on our official channels before then. There is no deadline to claim. If you held AGIX on Ethereum, Cardano, Polygon or Arbitrum at the snapshot cutoff (20 September 2026, 03:13:23 UTC), you can check your address and balance here: https://snapshot.singularitynet.io/agix-hardfork-2026/ If your address is missing or your balance is incorrect, you can still email support@singularitynet.io and our team will correct any verified errors. Stay safe: use only links shared through our official channels. We will…",
    "url": "https://t.me/snetann/1699",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "La période de révision initiale est terminée. Le portail de réclamation ouvre le 11 novembre 2026. Vérifiez votre adresse et solde ici avant l'ouverture officielle.",
+    "en": "The initial review period is over. The claim portal opens on November 11, 2026. Check your address and balance here before the official opening."
+   }
   },
   {
    "channel": "snetann",
@@ -166,7 +186,11 @@
    "text": "✅️ MeTTa Coders Biweekly Session Join the next MeTTa Coders session on Friday, October 30, at 2 PM UTC. This biweekly technical series brings together Hyperon…",
    "body": "✅️ MeTTa Coders Biweekly Session Join the next MeTTa Coders session on Friday, October 30, at 2 PM UTC. This biweekly technical series brings together Hyperon researchers and developers to discuss current MeTTa work, including recent developments, implementation, research directions, use cases, and technical questions across the ecosystem. Add the series to your calendar: https://shorturl.at/R6cgQ —— Stay Up to Date With the Latest SingularityNET News and Updates: X l LinkedIn l Discord l Facebook l Instagram l Linktree",
    "url": "https://t.me/snetann/1698",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "Participez à la prochaine session MeTTa Coders le vendredi 30 octobre à 14h00 UTC. Discutez des développements récents et des cas d'utilisation de MeTTa avec les chercheurs.",
+    "en": "Join the next MeTTa Coders session on Friday, October 30 at 2 PM UTC. Discuss recent developments and use cases of MeTTa with researchers."
+   }
   },
   {
    "channel": "snetann",

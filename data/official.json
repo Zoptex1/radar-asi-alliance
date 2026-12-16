@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T05:41:25Z",
+ "generated_at": "2026-12-16T06:12:28Z",
  "sources": [
   {
    "key": "snet-blog",
    "name": "SingularityNET (blogue)",
    "url": "https://singularitynet.io/blog/",
-   "checked_at": "2026-12-16T05:41:25Z",
+   "checked_at": "2026-12-16T06:12:28Z",
    "last_post": "2026-12-10"
   }
  ],
@@ -57,7 +57,8 @@
    "time": "2026-06-09T15:23:11Z",
    "title": "FabricPC: The Neural Side of Our AGI Research",
    "url": "https://singularitynet.io/fabricpc-the-neural-side-of-our-agi-research/",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "title_fr": "FabricPC : Le côté neural de notre recherche en IA générale"
   },
   {
    "who": "snet",
@@ -66,7 +67,8 @@
    "time": "2026-03-04T12:41:25Z",
    "title": "HyperClaw: A Cognitive Orchestration Layer for the Road to AGI",
    "url": "https://singularitynet.io/hyperclaw-a-cognitive-orchestration-layer-for-the-road-to-agi/",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "title_fr": "HyperClaw : Une couche d'orchestration cognitive pour la route vers l'IA générale"
   },
   {
    "who": "snet",
@@ -75,7 +77,8 @@
    "time": "2026-03-03T12:43:26Z",
    "title": "Your Invite to AGI-26: The 19th Annual AGI Conference",
    "url": "https://singularitynet.io/your-invite-to-agi-26-the-19th-annual-agi-conference/",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "title_fr": "Votre invitation à AGI-26 : La 19e Conférence annuelle sur l'IA générale"
   },
   {
    "who": "snet",
@@ -84,7 +87,8 @@
    "time": "2025-12-01T10:00:43Z",
    "title": "Hyperon Progress: From Prototypes to Scalable Intelligence",
    "url": "https://singularitynet.io/hyperon-progress-from-prototypes-to-scalable-intelligence/",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "title_fr": "Progrès d'Hyperon : Des prototypes à l'intelligence évolutive"
   },
   {
    "who": "snet",
