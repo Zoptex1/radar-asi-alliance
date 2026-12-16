@@ -558,6 +558,47 @@
    ]
   },
   {
+   "id": "primus",
+   "org": "snet",
+   "cat": "research",
+   "st": "research",
+   "name": "PRIMUS",
+   "desc": {
+    "fr": "Le modèle cognitif que SingularityNET veut faire tourner sur Hyperon : des boucles qui guident les buts et la découverte de motifs, avec le raisonnement symbolique et l'apprentissage neuronal réunis dans une même mémoire (l'Atomspace). Décrit dans un livre blanc de Ben Goertzel ; encore en recherche.",
+    "en": "The cognitive model SingularityNET aims to run on Hyperon: loops that steer goals and pattern discovery, with symbolic reasoning and neural learning sharing one memory (the Atomspace). Described in a white paper by Ben Goertzel; still in research."
+   },
+   "links": [
+    [
+     "Article",
+     "https://medium.com/singularitynet/singularitynets-progress-towards-beneficial-general-intelligence-bgi-66a266c87f8c"
+    ]
+   ],
+   "kw": [
+    "\\bprimus\\b"
+   ]
+  },
+  {
+   "id": "das",
+   "org": "snet",
+   "cat": "dev",
+   "st": "alpha",
+   "name": "Distributed AtomSpace (DAS)",
+   "desc": {
+    "fr": "La mémoire de connaissances d'Hyperon en version distribuée : elle permet d'interroger de très grosses bases de connaissances depuis MeTTa et de les partager entre plusieurs IA. Sortie en alpha avec Hyperon en avril 2024.",
+    "en": "Hyperon's knowledge store in distributed form: it lets MeTTa query very large knowledge bases and share them between several AIs. Released in alpha with Hyperon in April 2024."
+   },
+   "links": [
+    [
+     "GitHub",
+     "https://github.com/singnet/das"
+    ]
+   ],
+   "kw": [
+    "distributed atom ?space",
+    "atom ?space"
+   ]
+  },
+  {
    "id": "omega-hive",
    "org": "snet",
    "cat": "product",

@@ -4,7 +4,7 @@ Converse sur l'ASI Alliance et le jeton FET à partir des données publiques du 
 (https://zoptex1.github.io/radar-asi-alliance/), mises à jour automatiquement environ chaque heure.
 
 - L'agent tient une vraie conversation grâce à l'IA d'ASI:One : il comprend la question, se souvient des derniers
-  échanges (30 minutes) et répond dans la langue de la personne. Sur Agentverse, aucune clé à fournir : la plateforme
+  échanges (60 minutes) et répond dans la langue de la personne. Sur Agentverse, aucune clé à fournir : la plateforme
   donne à chaque agent hébergé ASI1_API_KEY et ASI1_BASE_URL (compté dans le quota d'IA du compte). Une clé ASI:One
   personnelle, en secret ASI_API_KEY, passe en premier si on préfère utiliser son propre compte ASI:One.
 - Sans clé, si l'IA ne répond pas ou si la limite du jour est atteinte, il répond quand même avec des réponses
@@ -41,7 +41,7 @@ KEY_NAMES = ("ASI_API_KEY", "ASI_ONE_API_KEY", "ASI1_API_KEY")  # la clé person
 LLMS = [("ASI:One", "https://api.asi1.ai/v1/chat/completions", "asi1-mini"),
         ("ASI:One", "https://api.asi1.ai/v1/chat/completions", "asi1"),
         ("ASI:Cloud", "https://inference.asicloud.cudos.org/v1/chat/completions", "asi1-mini")]
-MEMORY_S = 30 * 60   # une conversation est oubliée après 30 minutes sans message
+MEMORY_S = 60 * 60   # une conversation est oubliée après 60 minutes sans message
 KEEP = 8             # messages gardés en mémoire : les 4 dernières questions et réponses
 PER_USER_DAY = 40    # réponses de l'IA par personne et par jour
 ALL_DAY = 400        # réponses de l'IA par jour pour tout le monde ; au-delà, réponses toutes faites
@@ -148,7 +148,7 @@ TXT = {
 ORG_NAMES = {"asi": "ASI Alliance", "fetch": "Fetch.ai", "snet": "SingularityNET", "cudos": "CUDOS",
              "eco": {"fr": "Écosystème", "en": "Ecosystem"}, "past": {"fr": "Ancien membre", "en": "Former member"}}
 ST_NAMES = {"live": {"fr": "en service", "en": "live"}, "beta": {"fr": "bêta", "en": "beta"}, "alpha": {"fr": "alpha", "en": "alpha"},
-            "testnet": {"fr": "testnet", "en": "testnet"}, "program": {"fr": "programme", "en": "program"},
+            "testnet": {"fr": "testnet", "en": "testnet"}, "research": {"fr": "en recherche", "en": "in research"}, "program": {"fr": "programme", "en": "program"},
             "spinoff": {"fr": "projet de l'écosystème", "en": "ecosystem project"}, "past": {"fr": "ancien membre", "en": "former member"}}
 GENERIC = {"fet-token", "asi-alliance", "fetch", "snet", "cudos"}  # trop larges pour décider à eux seuls du sujet
 MOOD_FR = {"Extreme Fear": "peur extrême", "Fear": "peur", "Neutral": "neutre", "Greed": "avidité", "Extreme Greed": "avidité extrême"}
@@ -711,7 +711,7 @@ def ask_llm(ctx, messages, keys):
                 continue
             tried += 1
             try:
-                r = requests.post(url, timeout=(5, 25), json={"model": model, "messages": messages, "temperature": 0.4, "max_tokens": 600},
+                r = requests.post(url, timeout=(5, 20), json={"model": model, "messages": messages, "temperature": 0.4, "max_tokens": 600},
                                   headers=dict(UA, **{"Authorization": "Bearer " + key, "Content-Type": "application/json"}))
             except Exception as e:
                 ctx.logger.warning("IA %s (%s, clé %s) : %s" % (name, model, kname, str(e)[:150]))

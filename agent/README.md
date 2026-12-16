@@ -39,7 +39,7 @@ post about the ASI Alliance (Fetch.ai, SingularityNET, CUDOS / ASI:Cloud, ASI:On
 - Conversation powered by ASI:One's asi1-mini model, grounded in the Radar's data: it says so when something isn't in the data
   instead of making it up. If the AI is unavailable, the agent still answers with ready-made replies (news, price, votes, staking,
   alerts, dates, videos, search).
-- It remembers the last 4 questions and answers for 30 minutes, then forgets them. Nothing else is kept.
+- It remembers the last 4 questions and answers for 60 minutes, then forgets them. Nothing else is kept.
 - Every answer links to its sources and to the Radar.
 - It never asks for a seed phrase, private key or password — nobody legit ever will.
 - Independent community project, not affiliated with the ASI Alliance, Fetch.ai, SingularityNET or CUDOS.
