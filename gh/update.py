@@ -494,13 +494,18 @@ SKIP = re.compile(r"price prediction|prédiction|could (reach|hit|soar|explode)|
                   r"buy now|presale|pré-?vente|best crypto to buy|top \d+ (ai )?(coins|cryptos)|chain of custody|alumin|stewardship", re.I)
 
 
+# un titre doit nommer clairement l'alliance, un de ses membres, un produit ou le jeton (sinon : « ASI » de l'aluminium, etc.)
+KEEP = re.compile(r"fetch[. ]?ai|singularity ?net|superintelligence|asi alliance|alliance asi|\bfet\b|asi:? ?one|\basi1\b|asi:? ?cloud|"
+                  r"asi:? ?chain(?! of custody)|asi:? ?create|agentverse|goertzel|humayun|cudos|uagents|ocean protocol", re.I)
+
+
 def norm(s):
     return re.sub(r"[^a-z0-9à-ÿ]+", " ", (s or "").lower()).strip()[:80]
 
 
 def headlines():
     old = load("data/headlines.json", {}) or {}
-    items = {norm(i["t"]): i for i in old.get("items", []) if not SKIP.search(i["t"])}
+    items = {norm(i["t"]): i for i in old.get("items", []) if not SKIP.search(i["t"]) and KEEP.search(i["t"])}
     for hl, gl, lang in (("en-US", "US", "en"), ("fr-CA", "CA", "fr")):
         try:
             url = "https://news.google.com/rss/search?q=%s&hl=%s&gl=%s&ceid=%s:%s" % (urllib.parse.quote(QUERY + " when:3d"), hl, gl, gl, lang)
@@ -516,7 +521,7 @@ def headlines():
                     dt = parsedate_to_datetime(it.findtext("pubDate")).astimezone(timezone.utc)
                 except Exception:
                     continue
-                if not title or not link.startswith("https://") or SKIP.search(title):
+                if not title or not link.startswith("https://") or SKIP.search(title) or not KEEP.search(title):
                     continue
                 if datetime.now(timezone.utc) - dt > timedelta(days=4) or dt > datetime.now(timezone.utc) + timedelta(hours=1):
                     continue
@@ -657,7 +662,7 @@ def ai_brief():
     except Exception:
         loc = datetime.now(timezone.utc) - timedelta(hours=5)
     gen = b.get("generated_at")
-    fresh = gen and (datetime.now(timezone.utc) - datetime.fromisoformat(gen.replace("Z", "+00:00"))) < timedelta(hours=20)
+    fresh = gen and (datetime.now(timezone.utc) - datetime.fromisoformat(gen.replace("Z", "+00:00"))) < timedelta(hours=11)
     if (fresh or not (6 <= loc.hour < 22) or not os.environ.get("ASI_API_KEY")) and not os.environ.get("RADAR_FORCE_BRIEF"):
         return
     m = load("data/market.json", {}) or {}

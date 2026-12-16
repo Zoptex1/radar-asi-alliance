@@ -47,7 +47,11 @@ jobs:
           echo "Impossible d'enregistrer les données"; exit 1
 
       - name: Préparer le site
-        run: rm -rf in
+        run: |
+          rm -rf in
+          V="${GITHUB_SHA::7}-$(date +%s)"
+          sed -i -E "s#src=\"js/([a-z]+)\.js\"#src=\"js/\1.js?v=$V\"#g" index.html
+          grep -o 'src="js/[^"]*"' index.html
 
       - uses: actions/configure-pages@v5
 
