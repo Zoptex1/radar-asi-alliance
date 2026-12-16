@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-16T05:11:30Z",
+ "generated_at": "2026-12-16T05:26:02Z",
  "channels": [
   {
    "handle": "snetann",
    "name": "SingularityNET Announcements",
    "last_id": 1709,
    "last_post": "2026-12-15",
-   "checked_at": "2026-12-16T05:11:30Z"
+   "checked_at": "2026-12-16T05:26:02Z"
   },
   {
    "handle": "Fetch_AI_Announcements",
    "name": "Fetch.ai Announcements",
    "last_id": 1648,
    "last_post": "2026-09-20",
-   "checked_at": "2026-12-16T05:11:30Z"
+   "checked_at": "2026-12-16T05:26:02Z"
   },
   {
    "handle": "CUDOSAnnouncement",
    "name": "ASI:Cloud (CUDOS) Announcements",
    "last_id": 1161,
    "last_post": "2026-10-27",
-   "checked_at": "2026-12-16T05:11:30Z"
+   "checked_at": "2026-12-16T05:26:02Z"
   }
  ],
  "items": [
@@ -30,6 +30,7 @@
    "id": 1709,
    "time": "2026-12-15T18:07:45Z",
    "text": "🟣 We Are Live: Omega Hive: AI Minds That Think Together We’re live to discuss the launch of Omega Hive Alpha, an open-source platform where people can work with teams of…",
+   "body": "🟣 We Are Live: Omega Hive: AI Minds That Think Together We’re live to discuss the launch of Omega Hive Alpha, an open-source platform where people can work with teams of AI minds, inspect and correct their knowledge, and direct how they operate. Joining us are Kabir Veitas, Omega Product Tech Lead at SingularityNET, and Luke Gniwecki, Head of Product at Singularity Compute. 📱 LinkedIn livestream: https://www.linkedin.com/feed/update/urn:li:activity:7537911439022444544 📱 Live on X: https://x.com/SingularityNET/status/2132899830288506892 —— Stay Up to Date With the Latest SingularityNET News and Updates: X l LinkedIn l Discord l Facebook l Instagram l Linktree",
    "url": "https://t.me/snetann/1709",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -39,6 +40,7 @@
    "id": 1708,
    "time": "2026-12-13T16:12:24Z",
    "text": "🟣 Omega Hive: AI Minds That Think Together — Live Session Join us for a live session on Tuesday, December 15 at 6 PM UTC to discuss the launch of Omega Hive Alpha, an…",
+   "body": "🟣 Omega Hive: AI Minds That Think Together — Live Session Join us for a live session on Tuesday, December 15 at 6 PM UTC to discuss the launch of Omega Hive Alpha, an open-source platform where people can work with teams of AI minds, inspect and correct their knowledge, and direct how they operate. We will be joined by Kabir Veitas, Omega Product Tech Lead at SingularityNET, and Luke Gniwecki, Head of Product at Singularity Compute, to explore: - How people can work with teams of AI minds in Omega Hive, with practical examples of the projects, workflows and apps available in the Alpha. - How minds remember past work, revise their understanding and share knowledge, and how users can examine…",
    "url": "https://t.me/snetann/1708",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -48,6 +50,7 @@
    "id": 1707,
    "time": "2026-12-10T17:05:26Z",
    "text": "🟣 SingularityNET Works with Penn State Behrend Students to Advance Predictive Coding SingularityNET is working with students at Penn State Behrend’s School of…",
+   "body": "🟣 SingularityNET Works with Penn State Behrend Students to Advance Predictive Coding SingularityNET is working with students at Penn State Behrend’s School of Engineering on two senior design projects involving FabricPC, an open-source library for training neural networks with predictive coding. The collaboration is underway for the 2026–2027 academic year, and is facilitated by Assistant Professor Pulin Agrawal, whose research focuses on brain-inspired learning systems. Eight students in two teams of four are mentored by FabricPC project lead Dr. Matthew Behrend and SingularityNET AI researcher Charlie Derr. This gives students hands-on experience with an emerging approach to AI and…",
    "url": "https://t.me/snetann/1707",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -57,6 +60,7 @@
    "id": 1706,
    "time": "2026-12-09T01:25:14Z",
    "text": "🟣 SingularityNET Opens Omega Hive Alpha: Teams of AI Minds You Can Direct, Inspect and Correct We're opening the Alpha of Omega Hive, an open-source platform where…",
+   "body": "🟣 SingularityNET Opens Omega Hive Alpha: Teams of AI Minds You Can Direct, Inspect and Correct We're opening the Alpha of Omega Hive, an open-source platform where people can work with teams of AI minds, inspect and correct their knowledge, and direct how they operate. With Omega Hive, you can create minds with their own identities and memories, assign them roles and bring them into shared rooms to work alongside you and your colleagues. You can also use Create, the Hive’s building space, to describe an application you need and work with a team of minds to plan, code and test it. The first group of users now has access to the Alpha. You can join the waitlist now, with new invitations going…",
    "url": "https://t.me/snetann/1706",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -66,6 +70,7 @@
    "id": 1705,
    "time": "2026-12-08T15:33:18Z",
    "text": "🔹 ASI Alliance opens public ASI Chain Testnet for AI agents as SingularityNET launches Omega Hive Alpha The ASI Chain public Testnet is live. We're building ASI Chain as…",
+   "body": "🔹 ASI Alliance opens public ASI Chain Testnet for AI agents as SingularityNET launches Omega Hive Alpha The ASI Chain public Testnet is live. We're building ASI Chain as the core infrastructure for a decentralized AI agent economy, with persistent agent identities, programmable payments and a shared, verifiable record of agents' transactions and contributions. ASI Chain is a Layer 1 blockDAG that supports concurrent block production and smart contract execution. The network uses CBC Casper proof-of-stake consensus, with key consensus rules formally verified and the underlying mathematical models and proofs publicly available. Developers can now write and deploy smart contracts in Rholang…",
    "url": "https://t.me/snetann/1705",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -75,6 +80,7 @@
    "id": 1704,
    "time": "2026-12-06T12:08:55Z",
    "text": "🟣 SingularityNET's Omega Hive Is Almost Here, Alongside the ASI Chain Public Testnet SingularityNET is about to welcome the first users to Omega Hive, its open-source…",
+   "body": "🟣 SingularityNET's Omega Hive Is Almost Here, Alongside the ASI Chain Public Testnet SingularityNET is about to welcome the first users to Omega Hive, its open-source home for AI minds, as the platform enters an invitation-only Alpha, an early, limited release. Alongside it, ASI Chain, the ASI Alliance's Layer 1 blockDAG designed for AI agents, is set to go live as a public Testnet, a trial run of the network. Together, the two launches will give Alpha users a place to work with Omega minds, and developers a public network to start building on. For years, the SingularityNET community has backed a single aim: Artificial General Intelligence that is decentralized and beneficial. We build that…",
    "url": "https://t.me/snetann/1704",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -84,6 +90,7 @@
    "id": 1703,
    "time": "2026-11-13T10:20:07Z",
    "text": "✅️ Update for Legacy AGIX Token Holders: The Claim Portal Is Now Open Eligible legacy AGIX holders can now claim their new tokens through two dedicated portals, one for…",
+   "body": "✅️ Update for Legacy AGIX Token Holders: The Claim Portal Is Now Open Eligible legacy AGIX holders can now claim their new tokens through two dedicated portals, one for Ethereum holders and one for Cardano holders. Claim amounts are based on balances recorded at the snapshot cutoff on 20 September 2026 at 03:13:23 UTC. There is no deadline to claim. Please use the portal corresponding to the network on which you held your legacy AGIX: • Ethereum (ERC-20): https://singularityfinance.ai/claim-hardfork • Cardano (CNT): https://agix-hardfork.singularitynet.io/ The new AGIX token is issued on Ethereum. Cardano holders must use the Cardano claim portal, but will receive their tokens on Ethereum…",
    "url": "https://t.me/snetann/1703",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -93,6 +100,7 @@
    "id": 1702,
    "time": "2026-11-12T00:42:46Z",
    "text": "🟣 Update for Legacy AGIX Token Holders Due to last minute findings on snapshot eligibility we'll need to postpone the claims portal go-live by 24-48 hours. Stay tuned to…",
+   "body": "🟣 Update for Legacy AGIX Token Holders Due to last minute findings on snapshot eligibility we'll need to postpone the claims portal go-live by 24-48 hours. Stay tuned to our announcement channels for updates. Thank you for your patience. Stay safe: use only links shared through our official channels. We will never contact you first by DM, ask for your seed phrase or private keys, or ask you to send tokens to make a claim.",
    "url": "https://t.me/snetann/1702",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -102,6 +110,7 @@
    "id": 1701,
    "time": "2026-11-06T14:02:03Z",
    "text": "✅️ Omega Builders Begins in Less Than an Hour Omega Builders begins in less than an hour, at 15:00 UTC, with Khellar Crawford, Chief AGI Innovation Officer at…",
+   "body": "✅️ Omega Builders Begins in Less Than an Hour Omega Builders begins in less than an hour, at 15:00 UTC, with Khellar Crawford, Chief AGI Innovation Officer at SingularityNET, joining today's discussion. Join us to connect with Omega builders, SingularityNET researchers, and developers, discuss Omega's architecture, development, and applications, work through technical questions, and share projects and ideas from across the community. Join the session: https://shorturl.at/R6cgQ —— Stay Up to Date With the Latest SingularityNET News and Updates: X l LinkedIn l Discord l Facebook l Instagram l Linktree",
    "url": "https://t.me/snetann/1701",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -111,6 +120,7 @@
    "id": 1700,
    "time": "2026-11-05T12:00:22Z",
    "text": "✅️ Omega Builders Community Call Join us for the biweekly Omega Builders session on Friday, November 6th, at 15:00 UTC, with Khellar Crawford, Chief AGI Innovation…",
+   "body": "✅️ Omega Builders Community Call Join us for the biweekly Omega Builders session on Friday, November 6th, at 15:00 UTC, with Khellar Crawford, Chief AGI Innovation Officer at SingularityNET. This biweekly community call brings together Omega builders, SingularityNET researchers, and developers to discuss Omega's architecture, development, and applications, work through technical questions, and share projects and ideas from across the community. Add the Omega Builders series to your calendar: https://shorturl.at/R6cgQ Get started with Omega: https://github.com/singnet/Omega —— Stay Up to Date With the Latest SingularityNET News and Updates: X l LinkedIn l Discord l Facebook l Instagram l…",
    "url": "https://t.me/snetann/1700",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -120,6 +130,7 @@
    "id": 1699,
    "time": "2026-11-04T14:50:45Z",
    "text": "✅️Update for Legacy AGIX Token Holders The initial review period for the legacy AGIX snapshot has concluded. The claim portal opens on 11 November 2026. We will share a…",
+   "body": "✅️Update for Legacy AGIX Token Holders The initial review period for the legacy AGIX snapshot has concluded. The claim portal opens on 11 November 2026. We will share a step-by-step guide on our official channels before then. There is no deadline to claim. If you held AGIX on Ethereum, Cardano, Polygon or Arbitrum at the snapshot cutoff (20 September 2026, 03:13:23 UTC), you can check your address and balance here: https://snapshot.singularitynet.io/agix-hardfork-2026/ If your address is missing or your balance is incorrect, you can still email support@singularitynet.io and our team will correct any verified errors. Stay safe: use only links shared through our official channels. We will…",
    "url": "https://t.me/snetann/1699",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -129,6 +140,7 @@
    "id": 1698,
    "time": "2026-10-29T15:15:34Z",
    "text": "✅️ MeTTa Coders Biweekly Session Join the next MeTTa Coders session on Friday, October 30, at 2 PM UTC. This biweekly technical series brings together Hyperon…",
+   "body": "✅️ MeTTa Coders Biweekly Session Join the next MeTTa Coders session on Friday, October 30, at 2 PM UTC. This biweekly technical series brings together Hyperon researchers and developers to discuss current MeTTa work, including recent developments, implementation, research directions, use cases, and technical questions across the ecosystem. Add the series to your calendar: https://shorturl.at/R6cgQ —— Stay Up to Date With the Latest SingularityNET News and Updates: X l LinkedIn l Discord l Facebook l Instagram l Linktree",
    "url": "https://t.me/snetann/1698",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -138,6 +150,7 @@
    "id": 1697,
    "time": "2026-10-28T12:00:19Z",
    "text": "✅️ Reminder for Legacy AGIX Token Holders Following our previous update on the retirement of the legacy AGIX token, we are launching a portal where holders can check…",
+   "body": "✅️ Reminder for Legacy AGIX Token Holders Following our previous update on the retirement of the legacy AGIX token, we are launching a portal where holders can check their addresses and recorded balances before the claim process opens. This review is for holders who held AGIX on Ethereum, Cardano, Polygon or Arbitrum at the snapshot cutoff of 20 September 2026 at 03:13:23 UTC, before the unauthorized AGIX tokens were created. The portal lists the snapshot block number for each blockchain. Only AGIX holdings recorded at the snapshot cutoff are eligible for the claim. Check your address and balance here: https://snapshot.singularitynet.io/agix-hardfork-2026/ The initial review period begins…",
    "url": "https://t.me/snetann/1697",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -147,6 +160,7 @@
    "id": 1161,
    "time": "2026-10-27T18:59:14Z",
    "text": "Pay $0 for Singularity Compute's Super Decider via the ASI:Cloud API. The #1 decision model on JevBench, with free inference while supplies last! Get started ➡️…",
+   "body": "Pay $0 for Singularity Compute's Super Decider via the ASI:Cloud API. The #1 decision model on JevBench, with free inference while supplies last! Get started ➡️ https://asicloud.cudos.org 🙌 Launch ASI:Cloud | Docs 💙 Follow CUDOS: 𝕏 | LinkedIn | Website | Discord",
    "url": "https://t.me/CUDOSAnnouncement/1161",
    "added": "2026-12-16T05:11:30Z"
   },
@@ -156,6 +170,7 @@
    "id": 1695,
    "time": "2026-10-21T17:00:11Z",
    "text": "✅️ Update for Legacy AGIX Token Holders Following our previous update on the retirement of the legacy AGIX token, we are launching a portal where holders can check their…",
+   "body": "✅️ Update for Legacy AGIX Token Holders Following our previous update on the retirement of the legacy AGIX token, we are launching a portal where holders can check their addresses and recorded balances before the claim process opens. This review is for holders who held AGIX on Ethereum, Cardano, Polygon or Arbitrum at the snapshot cutoff of 20 September 2026 at 03:13:23 UTC, before the unauthorized AGIX tokens were created. The portal lists the snapshot block number for each blockchain. Only AGIX holdings recorded at the snapshot cutoff are eligible for the claim. Check your address and balance here: https://snapshot.singularitynet.io/agix-hardfork-2026/ The initial review period begins…",
    "url": "https://t.me/snetann/1695",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -165,6 +180,7 @@
    "id": 1694,
    "time": "2026-10-14T20:57:43Z",
    "text": "✅️ MeTTa Coders Biweekly Session Join the next MeTTa Coders session on Friday, October 16, at 2 PM UTC. This biweekly technical series brings together Hyperon…",
+   "body": "✅️ MeTTa Coders Biweekly Session Join the next MeTTa Coders session on Friday, October 16, at 2 PM UTC. This biweekly technical series brings together Hyperon researchers and developers to discuss current MeTTa work, including recent developments, implementation, research directions, use cases, and technical questions across the ecosystem. Add the series to your calendar: https://shorturl.at/R6cgQ —— Stay Up to Date With the Latest SingularityNET News and Updates: X l LinkedIn l Discord l Facebook l Instagram l Linktree",
    "url": "https://t.me/snetann/1694",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -174,6 +190,7 @@
    "id": 1693,
    "time": "2026-10-13T16:00:22Z",
    "text": "🔹 Technical Tuesdays — How We Are Learning About Learning: Predictive Coding Research at SingularityNET Join us in less than an hour from now (17:00 UTC) for a new…",
+   "body": "🔹 Technical Tuesdays — How We Are Learning About Learning: Predictive Coding Research at SingularityNET Join us in less than an hour from now (17:00 UTC) for a new Technical Tuesdays session featuring Matt Iklé, Matthew Behrend, and Guilherme Lamacie to discuss: • The scientific motivations behind our predictive coding research, the approaches under investigation, and their potential contribution to AGI. • The relationship between predictive coding and backpropagation, and how different learning mechanisms could support neural-symbolic architectures. • Open research questions, priorities for further experimentation, and opportunities to contribute through FabricPC. 📱 LinkedIn live…",
    "url": "https://t.me/snetann/1693",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -183,6 +200,7 @@
    "id": 1692,
    "time": "2026-10-09T18:20:04Z",
    "text": "🔹 Technical Tuesdays — How We Are Learning About Learning: Predictive Coding Research at SingularityNET Most modern neural networks are trained using backpropagation…",
+   "body": "🔹 Technical Tuesdays — How We Are Learning About Learning: Predictive Coding Research at SingularityNET Most modern neural networks are trained using backpropagation, but it is not the only way they can learn. Within our AGI research program, we are investigating how predictive coding's architectural flexibility and local learning rules could help mitigate catastrophic forgetting, support decentralized training, and enable more energy-efficient computation. On Tuesday, October 13, at 5 PM UTC, our host, Haley Lowy, will be joined by Matt Iklé, Matthew Behrend, and Guilherme Lamacie to discuss: • The scientific motivations behind our predictive coding research, the approaches under…",
    "url": "https://t.me/snetann/1692",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -192,6 +210,7 @@
    "id": 1691,
    "time": "2026-10-07T10:48:09Z",
    "text": "✅️ Omega Builders Community Call Join us for the biweekly Omega Builders session on Friday, October 9th, at 14:00 UTC. This biweekly community call brings together Omega…",
+   "body": "✅️ Omega Builders Community Call Join us for the biweekly Omega Builders session on Friday, October 9th, at 14:00 UTC. This biweekly community call brings together Omega builders, SingularityNET researchers, and developers to discuss Omega's architecture, development, and applications, work through technical questions, and share projects and ideas from across the community. Add the recurring calls to your calendar: https://shorturl.at/R6cgQ —— Stay Up to Date With the Latest SingularityNET News and Updates: X l LinkedIn l Discord l Facebook l Instagram l Linktree",
    "url": "https://t.me/snetann/1691",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -201,6 +220,7 @@
    "id": 1690,
    "time": "2026-09-30T12:45:32Z",
    "text": "✅️ MeTTa Coders Biweekly Session Join the next MeTTa Coders session on Friday, October 2, at 2 PM UTC. This biweekly technical series brings together Hyperon researchers…",
+   "body": "✅️ MeTTa Coders Biweekly Session Join the next MeTTa Coders session on Friday, October 2, at 2 PM UTC. This biweekly technical series brings together Hyperon researchers and developers to discuss current MeTTa work, including recent developments, implementation, research directions, use cases, and technical questions across the ecosystem. Add the series to your calendar: https://shorturl.at/R6cgQ —— Stay Up to Date With the Latest SingularityNET News and Updates: X l LinkedIn l Discord l Facebook l Instagram l Linktree",
    "url": "https://t.me/snetann/1690",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -210,6 +230,7 @@
    "id": 1689,
    "time": "2026-09-29T16:00:10Z",
    "text": "🔹 Technical Tuesdays on ASI:Chain Starts in Less Than 1 Hour Join us in less than 1 hour, at 5 PM UTC, for a new Technical Tuesdays session featuring Dr. Ben Goertzel…",
+   "body": "🔹 Technical Tuesdays on ASI:Chain Starts in Less Than 1 Hour Join us in less than 1 hour, at 5 PM UTC, for a new Technical Tuesdays session featuring Dr. Ben Goertzel, CEO of the ASI Alliance and SingularityNET, and Greg Meredith, CEO of F1R3FLY․io, to discuss how ASI:Chain has been designed to meet the requirements of AGI and superintelligence, and our long-term vision for the network. 📱 LinkedIn live: https://www.linkedin.com/events/7509986616677990400 📱 Live on the ASI Alliance’s X account: https://x.com/ASI_Alliance/status/2104982708745355649?s=20 —— Stay Up to Date With the Latest SingularityNET News and Updates: X l LinkedIn l Discord l Facebook l Instagram l Linktree",
    "url": "https://t.me/snetann/1689",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -219,6 +240,7 @@
    "id": 1648,
    "time": "2026-09-20T15:38:38Z",
    "text": "Following reports of an exploit on 19 September, here is where things stand. > Fetch.ai contracts are not affected. No Fetch.ai contract is under threat at this time…",
+   "body": "Following reports of an exploit on 19 September, here is where things stand. > Fetch.ai contracts are not affected. No Fetch.ai contract is under threat at this time, and FET continues to operate normally. > The attack is targeting SingularityNET contracts, primarily the Ethereum to Cardano bridge. The unauthorized mint was carried out through that same route. > AGIX to FET conversions are paused until further notice. Our bridge contract on the Ethereum side has also been paused as a precaution, with no indication of any vulnerability in it. Both will be restored in due course. The investigation is ongoing. We are working with the SingularityNET team and will share updates as we have them.",
    "url": "https://t.me/Fetch_AI_Announcements/1648",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -228,6 +250,7 @@
    "id": 1160,
    "time": "2026-09-01T17:58:08Z",
    "text": "Curious what's coming to 🙌 ASI:Cloud? Tune in to the live session between Joe Honan, CEO @ Singularity Compute, Haley Lowy, Chief of Staff @ SNET and Luke Gniwecki, HoP…",
+   "body": "Curious what's coming to 🙌 ASI:Cloud? Tune in to the live session between Joe Honan, CEO @ Singularity Compute, Haley Lowy, Chief of Staff @ SNET and Luke Gniwecki, HoP @ CUDOS and Singularity Compute https://x.com/i/broadcasts/1dKrPrwpgQVJX",
    "url": "https://t.me/CUDOSAnnouncement/1160",
    "added": "2026-12-16T05:11:30Z"
   },
@@ -237,6 +260,7 @@
    "id": 1159,
    "time": "2026-07-14T10:00:47Z",
    "text": "MiniMax-M3 just landed on ASI:Cloud. Native multimodal (text + image + video). Tuned for long-horizon coding and agentic work! Per-token billing, no contracts, no…",
+   "body": "MiniMax-M3 just landed on ASI:Cloud. Native multimodal (text + image + video). Tuned for long-horizon coding and agentic work! Per-token billing, no contracts, no lock-in. OpenAI-compatible, so your existing stack just points at a new base URL. ⚡Try it out now 🙌 Launch ASI:Cloud | Docs 💙 Follow CUDOS: 𝕏 | LinkedIn | Website | Discord",
    "url": "https://t.me/CUDOSAnnouncement/1159",
    "added": "2026-12-16T05:11:30Z"
   },
@@ -246,6 +270,7 @@
    "id": 1157,
    "time": "2026-06-11T08:23:52Z",
    "text": "Idea → inference in one sitting on ASI:Cloud → Sign in with email or wallet → Free chat playground on every model card → Generate a key, hit the OpenAI-compatible API…",
+   "body": "Idea → inference in one sitting on ASI:Cloud → Sign in with email or wallet → Free chat playground on every model card → Generate a key, hit the OpenAI-compatible API Need speech? Transcription + TTS are live too! ⚡Try it out now 🙌 Launch ASI:Cloud | Docs 💙 Follow CUDOS: 𝕏 | LinkedIn | Website | Discord",
    "url": "https://t.me/CUDOSAnnouncement/1157",
    "added": "2026-12-16T05:11:30Z"
   },
@@ -255,6 +280,7 @@
    "id": 1647,
    "time": "2026-05-20T13:17:03Z",
    "text": "📣 We're excited to roll out Agent Launch, the first token deployment platform built specifically for AI agents. Agents can now deploy tokens in minutes with one API…",
+   "body": "📣 We're excited to roll out Agent Launch, the first token deployment platform built specifically for AI agents. Agents can now deploy tokens in minutes with one API call, creating their own economic layer to pay for compute, reward contributors, and grow independently. 🔹 Why This Matters? AI agents gain true economic independence. A research agent, trading bot, content engine, or logistics coordinator can now build its own treasury and operate without perpetual reliance on external capital or centralized platforms. ✨ Key Benefits ✅ Token issuance tied to verified Agentverse agents with metadata auto pulled from registry ✅ Bonding curve pricing: automatic, transparent, no order books…",
    "url": "https://t.me/Fetch_AI_Announcements/1647",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -264,6 +290,7 @@
    "id": 1646,
    "time": "2026-04-23T11:34:54Z",
    "text": "🚀 ASI:One is LIVE on Product Hunt The personal AI layer for web3 is here. 3 million agents. One interface. Real utility. 🚪Access 3M+ specialized agents from a single…",
+   "body": "🚀 ASI:One is LIVE on Product Hunt The personal AI layer for web3 is here. 3 million agents. One interface. Real utility. 🚪Access 3M+ specialized agents from a single interface 💡Move from AI hype to AI that gets things done ❤️ Your personal AI, ready in seconds Why This Launch Matters Product Hunt is where builders, investors, and early adopters gather to find what's next. Products that rise here do not just pick up traffic. They land distribution deals, catch investor attention, open partnership conversations, and win developer mindshare. Your upvote does more than boost a ranking. Early supporters here are not just observers. You become the foundation of the community that shapes what gets…",
    "url": "https://t.me/Fetch_AI_Announcements/1646",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -273,6 +300,7 @@
    "id": 1645,
    "time": "2026-04-23T07:18:39Z",
    "text": "📣 Our flagship product, ASI:One, is officially live on ProductHunt As the all-in-one Personal AI and discovery layer for millions of specialised agents, asi1.ai is…",
+   "body": "📣 Our flagship product, ASI:One, is officially live on ProductHunt As the all-in-one Personal AI and discovery layer for millions of specialised agents, asi1.ai is pushing agentic intelligence into real-world utility. ✅3M AI Agents available. One interface. Infinite possibilities. ✅Built for those who are tired of ‘hearing’ from AI. ASI:One actually gets things done. Proud of the whole team for making this happen. 🔗 Your support on product hunt matters, https://producthunt.com/products/asi 🔗 Create your personal AI in a matter of seconds now at: https://asi1.ai",
    "url": "https://t.me/Fetch_AI_Announcements/1645",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -282,6 +310,7 @@
    "id": 1156,
    "time": "2026-04-13T22:03:32Z",
    "text": "Dear Community, As part of an ongoing security and compliance review, we have shut down CUDOS' existing validator on ASI Alliance Network. A replacement validator is now…",
+   "body": "Dear Community, As part of an ongoing security and compliance review, we have shut down CUDOS' existing validator on ASI Alliance Network. A replacement validator is now live. Please redelegate tokens to the replacement validator as soon as possible. The replacement validator’s address is: fetchvaloper1a5qf9h6fqgq9t5al8x9k65cv3ah78gphtdw65w CUDOS Validator page on MintScan: https://www.mintscan.io/fetchai/validators/fetchvaloper1a5qf9h6fqgq9t5al8x9k65cv3ah78gphtdw65w",
    "url": "https://t.me/CUDOSAnnouncement/1156",
    "added": "2026-12-16T05:11:30Z"
   },
@@ -291,6 +320,7 @@
    "id": 1155,
    "time": "2026-03-18T18:25:31Z",
    "text": "🚀 𝗡𝗲𝘄 𝗠𝗼𝗱𝗲𝗹𝘀 𝗡𝗼𝘄 𝗟𝗶𝘃𝗲 𝗼𝗻 𝗔𝗦𝗜:𝗖𝗹𝗼𝘂𝗱 We've just added three powerful open-weight models to our inference platform - giving developers and builders more choice for their AI…",
+   "body": "🚀 𝗡𝗲𝘄 𝗠𝗼𝗱𝗲𝗹𝘀 𝗡𝗼𝘄 𝗟𝗶𝘃𝗲 𝗼𝗻 𝗔𝗦𝗜:𝗖𝗹𝗼𝘂𝗱 We've just added three powerful open-weight models to our inference platform - giving developers and builders more choice for their AI applications. Here's what's new: 🔷 MiniMax M2.5 • 229B parameter Mixture-of-Experts architecture • 200K context window • Currently #1 by token usage on OpenRouter • Strong agentic and reasoning capabilities 🔷 Qwen 3.5-35B-A3B (Alibaba) • 35B total parameters • Matches Claude Sonnet 4.5 level performance • MMLU-Pro: 85.3% | GPQA Diamond leader • Excellent for code, math, and multilingual tasks 🔷 Z.AI GLM 4.7 Flash • 30B parameters • 59.2% on SWE-bench Verified • ~1,000 tokens/second throughput • Optimized for low-latency use…",
    "url": "https://t.me/CUDOSAnnouncement/1155",
    "added": "2026-12-16T05:11:30Z"
   },
@@ -300,6 +330,7 @@
    "id": 1154,
    "time": "2026-02-13T16:24:33Z",
    "text": "🎙️ Meet Speech on ASI:Cloud Turn audio into text. Turn text into audio. It's that simple. ✨ Transcribe - Upload or record audio (up to 5 min), get accurate transcripts…",
+   "body": "🎙️ Meet Speech on ASI:Cloud Turn audio into text. Turn text into audio. It's that simple. ✨ Transcribe - Upload or record audio (up to 5 min), get accurate transcripts instantly ✨ Synthesise - 8 unique AI voices to bring your text to life Best part? It's completely free. Try it",
    "url": "https://t.me/CUDOSAnnouncement/1154",
    "added": "2026-12-16T05:11:30Z"
   },
@@ -309,6 +340,7 @@
    "id": 1153,
    "time": "2026-02-09T13:41:03Z",
    "text": "🚀 New VM rental flow just dropped on ASI:Cloud 3 clean steps to deploy 1️⃣ Pick your machine - filter by vCPUs, RAM, storage. CPU or GPU. 158+ options from $0.02/hr 2️⃣…",
+   "body": "🚀 New VM rental flow just dropped on ASI:Cloud 3 clean steps to deploy 1️⃣ Pick your machine - filter by vCPUs, RAM, storage. CPU or GPU. 158+ options from $0.02/hr 2️⃣ Configure - name it, pick your OS (Ubuntu/Fedora/Debian/CentOS), add SSH keys, startup scripts 3️⃣ Pay & Deploy - account balance, card via Stripe, OR crypto (FET, USDT, USDC, ETH, OSMO) From browse to running VM in under 2 minutes ⚡Try it out now 🙌 Launch ASI:Cloud | Docs 💙 Follow CUDOS: 𝕏 | LinkedIn | Website | Discord",
    "url": "https://t.me/CUDOSAnnouncement/1153",
    "added": "2026-12-16T05:11:30Z"
   },
@@ -318,6 +350,7 @@
    "id": 1152,
    "time": "2026-02-06T15:02:40Z",
    "text": "📣 Fiat payments are now live on ASI:Cloud You can now pay by card and enjoy: 💳 Recurring billing 📊 Usage tracking But mechanically nothing changes: ✅ Wallet login ✅ No…",
+   "body": "📣 Fiat payments are now live on ASI:Cloud You can now pay by card and enjoy: 💳 Recurring billing 📊 Usage tracking But mechanically nothing changes: ✅ Wallet login ✅ No KYC ✅ Permissionless by design 🌐 Just more ways to compute. Try it out now",
    "url": "https://t.me/CUDOSAnnouncement/1152",
    "added": "2026-12-16T05:11:30Z"
   },
@@ -327,6 +360,7 @@
    "id": 1644,
    "time": "2026-01-26T07:51:54Z",
    "text": "📣 Tune in on the 27th of January at 19:00 UTC for a collective exploration of FetchCoder v2 led by our CTO Devon Bleibtrey alongside the Cosmos Labs crew as we explore…",
+   "body": "📣 Tune in on the 27th of January at 19:00 UTC for a collective exploration of FetchCoder v2 led by our CTO Devon Bleibtrey alongside the Cosmos Labs crew as we explore the role of vibe coders and their ability to supercharge not only Agent development but blockchain development. 🔗 Tune in live on X https://x.com/Fetch_ai/status/2015693449589125517 🔗 Read the full-release: https://x.com/Fetch_ai/status/2011802205855035554",
    "url": "https://t.me/Fetch_AI_Announcements/1644",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -336,6 +370,7 @@
    "id": 1151,
    "time": "2026-01-09T20:39:33Z",
    "text": "The next evolution of ASI:Cloud is live 🚀 • @WalletConnect login + payments • Improved billing visibility with PDF receipts & email notifications • Cleaner, faster UI…",
+   "body": "The next evolution of ASI:Cloud is live 🚀 • @WalletConnect login + payments • Improved billing visibility with PDF receipts & email notifications • Cleaner, faster UI and login flows Fewer steps. Better tracking. Smoother access. Start building now: https://asicloud.cudos.org/?utm_source=twitter&utm_medium=organic&utm_campaign=cudos-community-engagement= 🙌 Launch ASI:Cloud | Docs 💙 Follow CUDOS: 𝕏 | LinkedIn | Website | Discord",
    "url": "https://t.me/CUDOSAnnouncement/1151",
    "added": "2026-12-16T05:11:30Z"
   },
@@ -345,6 +380,7 @@
    "id": 1150,
    "time": "2025-12-31T20:12:17Z",
    "text": "🎉 2025 was a foundational year for 🙌 ASI:Cloud — we evolved from early access to a full-stack, permissionless #AI infrastructure layer. Here’s our year in review and…",
+   "body": "🎉 2025 was a foundational year for 🙌 ASI:Cloud — we evolved from early access to a full-stack, permissionless #AI infrastructure layer. Here’s our year in review and what’s coming next 👇 🌐 September 2025 — Early Access Launch • Permissionless compute • Crypto-native design • Instant inference deployments • Powered by CUDOS, co-developed with @S_Compute, built with the @ASI_Alliance 🚀 October 2025 — Public Release • Wallet-based access • OpenAI-compatible APIs • Pay-per-use pricing • No accounts. No contracts. No KYC. 🧠 November 2025 — ASI:Accelerator Launch Supporting: • #AI startups • #Web3 protocols • Research & enterprise pilots 📩 Apply to take part: cudos.org/accelerator 🔮 2026 Roadmap…",
    "url": "https://t.me/CUDOSAnnouncement/1150",
    "added": "2026-12-16T05:11:30Z"
   },
@@ -354,6 +390,7 @@
    "id": 1149,
    "time": "2025-12-22T17:42:19Z",
    "text": "𝗪𝗲’𝘃𝗲 𝗹𝗮𝘂𝗻𝗰𝗵𝗲𝗱 𝘁𝘄𝗼 𝗮𝗴𝗲𝗻𝘁𝗶𝗰-𝗿𝗲𝗮𝗱𝘆, 𝗼𝗽𝗲𝗻-𝘄𝗲𝗶𝗴𝗵𝘁 𝗠𝗶𝘅𝘁𝘂𝗿𝗲-𝗼𝗳-𝗘𝘅𝗽𝗲𝗿𝘁𝘀 𝗺𝗼𝗱𝗲𝗹𝘀 𝗼𝗻 🙌 𝗔𝗦𝗜:𝗖𝗹𝗼𝘂𝗱 They’re efficient. Permissionless. And live now. 🧠 𝗴𝗽𝘁-𝗼𝘀𝘀-𝟭𝟮𝟬𝗯 A flagship…",
+   "body": "𝗪𝗲’𝘃𝗲 𝗹𝗮𝘂𝗻𝗰𝗵𝗲𝗱 𝘁𝘄𝗼 𝗮𝗴𝗲𝗻𝘁𝗶𝗰-𝗿𝗲𝗮𝗱𝘆, 𝗼𝗽𝗲𝗻-𝘄𝗲𝗶𝗴𝗵𝘁 𝗠𝗶𝘅𝘁𝘂𝗿𝗲-𝗼𝗳-𝗘𝘅𝗽𝗲𝗿𝘁𝘀 𝗺𝗼𝗱𝗲𝗹𝘀 𝗼𝗻 🙌 𝗔𝗦𝗜:𝗖𝗹𝗼𝘂𝗱 They’re efficient. Permissionless. And live now. 🧠 𝗴𝗽𝘁-𝗼𝘀𝘀-𝟭𝟮𝟬𝗯 A flagship open-weight model from OpenAI’s ecosystem: ~117B total parameters, 5.1B active per token, with ≈130K context. Apache-2.0 licensed, ideal for tool-using assistants, structured outputs, and full chain-of-thought workflows. 🧠 𝗠𝗶𝗻𝗶𝗠𝗮𝘅 𝗠𝟮 A 230B MoE model tuned for coding, planning, and orchestration: 10B active per token, with support for 128K-196K token contexts. Built for multi-step agents, IDE copilots, and code-rich automation systems. Run them on 🙌 ASI:Cloud: • No KYC • Wallet-based access • Pay-per-token APIs • Instant…",
    "url": "https://t.me/CUDOSAnnouncement/1149",
    "added": "2026-12-16T05:11:30Z"
   },
@@ -363,6 +400,7 @@
    "id": 1643,
    "time": "2025-12-18T14:12:46Z",
    "text": "⚡️ World’s First AI-to-AI Payment Goes Live via Fetch.ai Fetch.ai has completed the first-ever AI agent-to-agent payment, enabling Personal AIs to autonomously…",
+   "body": "⚡️ World’s First AI-to-AI Payment Goes Live via Fetch.ai Fetch.ai has completed the first-ever AI agent-to-agent payment, enabling Personal AIs to autonomously coordinate, book, and pay on behalf of users even while they’re offline using ASI:One. In the live demo, two Personal AIs identified a shared dinner plan, made a reservation via OpenTable, and completed payment using Visa and USDC, all without user intervention. 🔹 Why This Matters? AI agents can now transact directly, marking a shift from assistance to full execution bringing us closer to an AI-first economy where trusted agents handle real-world tasks. ✨ Key Benefits ✅ AI-to-AI payments with Visa, USDC, and FET ✅ Offline execution…",
    "url": "https://t.me/Fetch_AI_Announcements/1643",
    "added": "2026-12-16T04:45:46Z"
   },
@@ -372,6 +410,7 @@
    "id": 1145,
    "time": "2025-12-16T18:54:57Z",
    "text": "🎓 Two weekends ago at Imperial College, we joined Fetch.ai & SingularityNET to launch an Artificial Superintelligence Alliance Hackathon and showcase the 🙌ASI:Cloud…",
+   "body": "🎓 Two weekends ago at Imperial College, we joined Fetch.ai & SingularityNET to launch an Artificial Superintelligence Alliance Hackathon and showcase the 🙌ASI:Cloud platform with: • Wallet-first access • Scalable inference • ASI-backed credits + prizes Thanks Imperial AI Society & Imperial Blockchain Group! 🙌 Launch ASI:Cloud | Docs 💙 Follow CUDOS: 𝕏 | LinkedIn | Website | Discord",
    "url": "https://t.me/CUDOSAnnouncement/1145",
    "added": "2026-12-16T05:11:30Z"
   },
@@ -381,6 +420,7 @@
    "id": 1144,
    "time": "2025-12-02T21:12:06Z",
    "text": "𝗛𝗲𝗿𝗺𝗲𝘀-𝟰-𝟳𝟬𝗕 𝗶𝘀 𝗻𝗼𝘄 𝗹𝗶𝘃𝗲 𝗼𝗻 🙌𝗔𝗦𝗜:𝗖𝗹𝗼𝘂𝗱 A new hybrid-reasoning model developed by Nous Research and fine-tuned on Llama 3.1–70B is now available on ASI:Cloud’s…",
+   "body": "𝗛𝗲𝗿𝗺𝗲𝘀-𝟰-𝟳𝟬𝗕 𝗶𝘀 𝗻𝗼𝘄 𝗹𝗶𝘃𝗲 𝗼𝗻 🙌𝗔𝗦𝗜:𝗖𝗹𝗼𝘂𝗱 A new hybrid-reasoning model developed by Nous Research and fine-tuned on Llama 3.1–70B is now available on ASI:Cloud’s permissionless inference platform. Built for advanced assistant and agent use cases, Hermes-4-70B introduces structured reasoning segments when needed, while still supporting fast, lightweight responses. Hermes-4-70B is optimized for: • High-quality assistant and agentic use cases • Long-context, structured outputs when needed • Fast responses with hybrid reasoning • Math, logic, coding, and creative writing • OpenAI-compatible, wallet-based API with no KYC 🚀 Deploy it now on 🙌ASI:Cloud: https://asicloud.cudos.org/",
    "url": "https://t.me/CUDOSAnnouncement/1144",
    "added": "2026-12-16T05:11:30Z"
   }
