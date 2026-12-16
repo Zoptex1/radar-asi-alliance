@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-16T14:51:52Z",
+ "generated_at": "2026-12-16T15:17:03Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-16T14:55:35Z",
+   "fet": 128925,
+   "usd": 10314,
+   "from": "0x844701e4d6fb9f5f41495f7d3868cfd7380cde4d",
+   "from_label": null,
+   "to": "0xd874e487e151948671393adbe346e1acea7a3350",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0x47bff07a306e2e571fdc5570398971ffbb86d9b9736add90797eefb4e31bc2fe"
+  },
   {
    "time": "2026-12-16T14:40:59Z",
    "fet": 181359,
