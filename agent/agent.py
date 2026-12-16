@@ -3,15 +3,17 @@
 Converse sur l'ASI Alliance et le jeton FET à partir des données publiques du Radar
 (https://zoptex1.github.io/radar-asi-alliance/), mises à jour automatiquement environ chaque heure.
 
-- Avec le secret Agentverse ASI_API_KEY (une clé ASI:One), l'agent tient une vraie conversation grâce au modèle
-  asi1-mini : il comprend la question, se souvient des derniers échanges (30 minutes) et répond dans la langue de
-  la personne.
+- L'agent tient une vraie conversation grâce à l'IA d'ASI:One : il comprend la question, se souvient des derniers
+  échanges (30 minutes) et répond dans la langue de la personne. Sur Agentverse, aucune clé à fournir : la plateforme
+  donne à chaque agent hébergé ASI1_API_KEY et ASI1_BASE_URL (compté dans le quota d'IA du compte). Une clé ASI:One
+  personnelle, en secret ASI_API_KEY, passe en premier si on préfère utiliser son propre compte ASI:One.
 - Sans clé, si l'IA ne répond pas ou si la limite du jour est atteinte, il répond quand même avec des réponses
   toutes faites (prix, votes, staking, alertes, dates, vidéos, recherche dans les nouvelles), en français ou en anglais.
-La clé reste dans les secrets d'Agentverse : elle n'est jamais écrite dans ce code ni dans les journaux.
+Les clés ne sont jamais écrites dans ce code ni dans les journaux.
 
-Chats about the ASI Alliance and FET using the Radar's public data. With an ASI:One key (Agentverse secret
-ASI_API_KEY) it holds a real conversation through asi1-mini; without one it falls back to ready-made answers.
+Chats about the ASI Alliance and FET using the Radar's public data, through ASI:One's AI (on Agentverse it uses the
+ASI1_API_KEY / ASI1_BASE_URL the platform gives every hosted agent); if the AI is unavailable it falls back to
+ready-made answers.
 Not financial advice.
 """
 import hashlib
@@ -35,7 +37,7 @@ from uagents_core.contrib.protocols.chat import (
 SITE = "https://zoptex1.github.io/radar-asi-alliance/"
 DATA_URL = SITE + "data/agent.json"
 UA = {"User-Agent": "RadarASI-agent/2.0 (+https://github.com/Zoptex1/radar-asi-alliance)"}
-KEY_NAMES = ("ASI_API_KEY", "ASI_ONE_API_KEY", "ASI1_API_KEY")
+KEY_NAMES = ("ASI_API_KEY", "ASI_ONE_API_KEY", "ASI1_API_KEY")  # la clé personnelle d'abord, celle d'Agentverse ensuite
 LLMS = [("ASI:One", "https://api.asi1.ai/v1/chat/completions", "asi1-mini"),
         ("ASI:One", "https://api.asi1.ai/v1/chat/completions", "asi1"),
         ("ASI:Cloud", "https://inference.asicloud.cudos.org/v1/chat/completions", "asi1-mini")]
@@ -496,18 +498,18 @@ def data_block(d, lg):
     bb = b.get(lg) or b.get("en") or {}
     if bb.get("headline"):
         L.append("Daily summary (%s): %s" % (b.get("date") or "?", bb["headline"]))
-        L += ["  - " + clip(x, 300) for x in (bb.get("points") or [])[:8]]
+        L += ["  - " + clip(x, 240) for x in (bb.get("points") or [])[:6]]
     al = d.get("alerts") or []
     L.append("Alerts in the last 48 h:" if al else "Alerts in the last 48 h: none")
-    for a in al[:6]:
-        L.append("- %s | %s | %s%s" % (when(a.get("time")), tr(a.get("title"), lg), clip(tr(a.get("detail"), lg), 220),
+    for a in al[:5]:
+        L.append("- %s | %s | %s%s" % (when(a.get("time")), tr(a.get("title"), lg), clip(tr(a.get("detail"), lg), 160),
                                          (" | " + a["url"]) if a.get("url") else ""))
     news = d.get("news") or []
     if news:
         L.append("Latest news (newest first):")
-        for n in news[:15]:
+        for n in news[:12]:
             L.append("- %s | %s (%s) | %s | %s" % (when(n.get("time")), n.get("source") or "?", n.get("kind") or "?",
-                                                   clip(tr(n.get("title"), lg), 260), n.get("url") or ""))
+                                                   clip(tr(n.get("title"), lg), 200), n.get("url") or ""))
     vs = d.get("videos") or []
     if vs:
         L.append("Latest official videos:")
@@ -543,14 +545,26 @@ def llm_messages(question: str, d, conv: dict, lg: str):
     return msgs
 
 
+def agentverse_base():
+    base = str(os.environ.get("ASI1_BASE_URL") or globals().get("ASI1_BASE_URL") or "").strip().rstrip("/")
+    return base if base.startswith("https://") else ""
+
+
 def api_keys():
-    """Clés ASI trouvées dans les secrets (nom, valeur), sans doublon. La valeur n'est jamais écrite dans les journaux."""
-    out, seen = [], set()
+    """Clés ASI trouvées (nom, valeur, adresses à essayer), sans doublon. La valeur n'est jamais écrite dans les journaux.
+    La clé qu'Agentverse donne aux agents hébergés (ASI1_API_KEY) ne marche qu'avec son adresse ASI1_BASE_URL."""
+    out, seen, base = [], set(), agentverse_base()
     for n in KEY_NAMES:
         v = os.environ.get(n) or globals().get(n)
-        if isinstance(v, str) and len(v.strip()) > 10 and v.strip() not in seen:
-            seen.add(v.strip())
-            out.append((n, v.strip()))
+        if not (isinstance(v, str) and len(v.strip()) > 10) or v.strip() in seen:
+            continue
+        v = v.strip()
+        seen.add(v)
+        if n == "ASI1_API_KEY" and base:
+            eps = [("Agentverse", base + "/chat/completions", "asi1-mini"), ("Agentverse", base + "/chat/completions", "asi1")]
+        else:
+            eps = LLMS
+        out.append((n, v, eps))
     return out
 
 
@@ -559,7 +573,7 @@ def fp(key: str) -> str:
 
 
 def llm_allowed(ctx, sender: str) -> bool:
-    if (st_get(ctx, "llm_pause_until") or 0) > time.time():
+    if (st_get(ctx, "llm_pause") or 0) > time.time():
         return False
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     q = st_get(ctx, "llm_quota")
@@ -588,21 +602,21 @@ def ask_llm(ctx, messages, keys):
     pref = pref if isinstance(pref, dict) else {}
     keys = sorted(keys, key=lambda nk: 0 if fp(nk[1]) == pref.get("k") else 1)
     start = time.time()
-    for kname, key in keys:
+    for kname, key, eps in keys:
         if fp(key) in dead:
             continue
-        order = list(range(len(LLMS)))
+        order = list(range(len(eps)))
         if fp(key) == pref.get("k") and pref.get("i") in order:
             order.remove(pref["i"])
             order.insert(0, pref["i"])
         bad_urls, tried, refused = set(), 0, 0
         for i in order:
-            name, url, model = LLMS[i]
+            name, url, model = eps[i]
             if url in bad_urls or time.time() - start > 30:
                 continue
             tried += 1
             try:
-                r = requests.post(url, timeout=(5, 25), json={"model": model, "messages": messages, "temperature": 0.4, "max_tokens": 700},
+                r = requests.post(url, timeout=(5, 25), json={"model": model, "messages": messages, "temperature": 0.4, "max_tokens": 600},
                                   headers=dict(UA, **{"Authorization": "Bearer " + key, "Content-Type": "application/json"}))
             except Exception as e:
                 ctx.logger.warning("IA %s (%s, clé %s) : %s" % (name, model, kname, str(e)[:150]))
@@ -625,7 +639,7 @@ def ask_llm(ctx, messages, keys):
                 bad_urls.add(url)
                 refused += 1
             elif r.status_code in (402, 429):
-                st_set(ctx, "llm_pause_until", time.time() + PAUSE_S)
+                st_set(ctx, "llm_pause", time.time() + PAUSE_S)
                 return None
         if tried and refused == tried:
             dead[fp(key)] = now + DEAD_KEY_S
@@ -691,9 +705,10 @@ protocol = Protocol(spec=chat_protocol_spec)
 
 @agent.on_event("startup")
 async def startup(ctx: Context):
-    names = [n for n, _ in api_keys()]
-    ctx.logger.info("Radar ASI Alliance prêt · clés ASI trouvées : %s" % (
-        ", ".join(names) if names else "aucune (ajoute le secret ASI_API_KEY ; en attendant, réponses toutes faites)"))
+    names = [n for n, _, _ in api_keys()]
+    host = re.sub(r"^https://([^/]+).*$", r"\1", agentverse_base()) or "aucune"
+    ctx.logger.info("Radar ASI Alliance prêt · clés ASI : %s · adresse IA d'Agentverse : %s" % (
+        ", ".join(names) if names else "aucune (réponses toutes faites)", host))
 
 
 @protocol.on_message(ChatMessage)
