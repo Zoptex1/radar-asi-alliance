@@ -1,8 +1,30 @@
 {
- "generated_at": "2026-12-16T17:00:56Z",
+ "generated_at": "2026-12-16T17:20:24Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-16T17:14:11Z",
+   "fet": 105499,
+   "usd": 8313,
+   "from": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "from_label": "Coinbase Exchange: Hot Wallet",
+   "to": "0x841ed663f2636863d40be4ee76243377dff13a34",
+   "to_label": "Robinhood 5",
+   "kind": "from_exchange",
+   "hash": "0x0aa255a6167800d896d4d8ac9017d8115a63607bbd769dfc9e0722babfed920e"
+  },
+  {
+   "time": "2026-12-16T17:04:59Z",
+   "fet": 634407,
+   "usd": 49991,
+   "from": "0x58edf78281334335effa23101bbe3371b6a36a51",
+   "from_label": "KuCoin: Hot Wallet",
+   "to": "0xf8191d98ae98d2f7abdfb63a9b0b812b93c873aa",
+   "to_label": "Wintermute 4",
+   "kind": "from_exchange",
+   "hash": "0xa95e2b601ba43d572108e7f48cbb6ffa1e727c4594811ea08298da089469dd54"
+  },
   {
    "time": "2026-12-16T16:44:35Z",
    "fet": 446674,
@@ -469,9 +491,9 @@
  "flows": {
   "2026-12-16": {
    "dep": 446674,
-   "wd": 0,
+   "wd": 739906,
    "dep_usd": 35421,
-   "wd_usd": 0
+   "wd_usd": 58304
   }
  },
  "flows_since": "2026-12-16T16:56:35Z"
