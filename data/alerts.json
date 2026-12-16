@@ -1,8 +1,57 @@
 {
- "generated_at": "2026-12-16T11:47:04Z",
- "items": [],
+ "generated_at": "2026-12-16T12:30:03Z",
+ "items": [
+  {
+   "id": "whale-0xcbac13966ab4e80fd2",
+   "time": "2026-12-16T12:30:03Z",
+   "level": "medium",
+   "kind": "whale",
+   "title": {
+    "fr": "Gros dépôt de 13,2 M FET (≈ 1,1 M$) vers Coinbase Exchange: Hot Wallet",
+    "en": "Large deposit of 13.2M FET (≈ $1.1M) into Coinbase Exchange: Hot Wallet"
+   },
+   "detail": {
+    "fr": "Des jetons déposés sur une bourse sont prêts à être vendus. Pression possible, pas certaine.",
+    "en": "Tokens deposited on an exchange are ready to be sold. Possible pressure, not certain."
+   },
+   "url": "https://etherscan.io/tx/0xcbac13966ab4e80fd20d91a642f966597d8d732075e13b1da376ead15e01184c",
+   "pushed": true
+  },
+  {
+   "id": "whale-0x2d9ea0c94cc9502824",
+   "time": "2026-12-16T12:30:03Z",
+   "level": "medium",
+   "kind": "whale",
+   "title": {
+    "fr": "Gros retrait de 10,0 M FET (≈ 808 k$) de Coinbase Exchange: Hot Wallet",
+    "en": "Large withdrawal of 10.0M FET (≈ $808k) from Coinbase Exchange: Hot Wallet"
+   },
+   "detail": {
+    "fr": "Un retrait signale souvent une mise de côté (portefeuille personnel, staking).",
+    "en": "A withdrawal often signals holding (personal wallet, staking)."
+   },
+   "url": "https://etherscan.io/tx/0x2d9ea0c94cc950282494a9e4ae2eea8a39598e78222b6eaf2762f6a798ea4e1e",
+   "pushed": true
+  },
+  {
+   "id": "ev-2026-12-17-athena asi one s deep work mod",
+   "time": "2026-12-16T12:30:03Z",
+   "level": "medium",
+   "kind": "event",
+   "title": {
+    "fr": "Demain : Athena, le mode travail approfondi d'ASI:One, se lance sur Product Hunt.",
+    "en": "Tomorrow: Athena, ASI:One's deep-work mode, launches on Product Hunt."
+   },
+   "detail": {
+    "fr": "Rappel du calendrier du Radar.",
+    "en": "Reminder from the Radar's calendar."
+   },
+   "url": "https://x.com/Fetch_ai",
+   "pushed": true
+  }
+ ],
  "state": {
-  "last_price": 0.0809,
-  "last_check": "2026-12-16T11:47:04Z"
+  "last_price": 0.0808,
+  "last_check": "2026-12-16T12:30:03Z"
  }
 }

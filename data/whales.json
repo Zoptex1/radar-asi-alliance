@@ -1,8 +1,52 @@
 {
- "generated_at": "2026-12-16T11:46:59Z",
+ "generated_at": "2026-12-16T12:29:57Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-16T12:23:59Z",
+   "fet": 13237155,
+   "usd": 1069562,
+   "from": "0xb3c56e069573fa91290841ca33036fee25216f41",
+   "from_label": null,
+   "to": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "to_label": "Coinbase Exchange: Hot Wallet",
+   "kind": "to_exchange",
+   "hash": "0xcbac13966ab4e80fd20d91a642f966597d8d732075e13b1da376ead15e01184c"
+  },
+  {
+   "time": "2026-12-16T12:21:11Z",
+   "fet": 10000000,
+   "usd": 808000,
+   "from": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "from_label": "Coinbase Exchange: Hot Wallet",
+   "to": "0x77fb357f55bef5a70d30663955f8c9f35794df0e",
+   "to_label": "eToro 4",
+   "kind": "from_exchange",
+   "hash": "0x2d9ea0c94cc950282494a9e4ae2eea8a39598e78222b6eaf2762f6a798ea4e1e"
+  },
+  {
+   "time": "2026-12-16T12:15:23Z",
+   "fet": 688480,
+   "usd": 55629,
+   "from": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+   "from_label": "Gate.io: Hot Wallet",
+   "to": "0xd6451047ab0f297d81baf531b55d90108f3d14e9",
+   "to_label": null,
+   "kind": "from_exchange",
+   "hash": "0x4efa295beeaeba7868d66903a1994532f20337d8ae3603b3d540f392913e0bf7"
+  },
+  {
+   "time": "2026-12-16T12:03:11Z",
+   "fet": 274652,
+   "usd": 22192,
+   "from": "0x14e51143b3a5de4b4ec392680010e170c458ecc8",
+   "from_label": null,
+   "to": "0x9d38093cbcfab5eba3983b54b43292bc14e82e84",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0x4e382ac9b4d3d334634b33e8ed3e52c29991add575841111613158d4294c3474"
+  },
   {
    "time": "2026-12-16T11:40:35Z",
    "fet": 444348,
