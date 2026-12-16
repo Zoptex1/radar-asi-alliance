@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-16T23:11:34Z",
+ "generated_at": "2026-12-16T23:20:48Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0805,
-  "chg24_pct": -0.494,
-  "chg7_pct": -6.504,
-  "chg30_pct": -39.2,
-  "btc_chg7_pct": -12.5,
+  "usd": 0.0807,
+  "chg24_pct": -0.247,
+  "chg7_pct": -5.944,
+  "chg30_pct": -39.0,
+  "btc_chg7_pct": -12.359,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin et que les autres jetons d'IA (FET −6,5 %, Bitcoin −12,5 %, jetons d'IA −10,2 % en moyenne) : il résiste mieux que le marché.",
-   "en": "Over 7 days, FET is doing better than Bitcoin and the other AI tokens (FET −6.5%, Bitcoin −12.5%, AI tokens −10.2% on average): it is holding up better than the market."
+   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin et que les autres jetons d'IA (FET −5,9 %, Bitcoin −12,4 %, jetons d'IA −10,1 % en moyenne) : il résiste mieux que le marché.",
+   "en": "Over 7 days, FET is doing better than Bitcoin and the other AI tokens (FET −5.9%, Bitcoin −12.4%, AI tokens −10.1% on average): it is holding up better than the market."
   },
   "market_mood": {
    "value": 6,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-16T23:11:37Z"
+  "asof": "2026-12-16T23:20:50Z"
  },
  "brief": {
   "date": "2026-12-16",
@@ -352,12 +352,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 560968297,
+  "bonded_fet": 560968301,
   "apr_est": 9.3,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-16T23:11:34Z",
+  "asof": "2026-12-16T23:20:48Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
@@ -1196,6 +1196,51 @@
     },
     "url": "https://t.me/snetann/1698"
    }
+  },
+  {
+   "id": "primus",
+   "name": "PRIMUS",
+   "org": "snet",
+   "cat": "research",
+   "st": "research",
+   "desc": {
+    "fr": "Le modèle cognitif que SingularityNET veut faire tourner sur Hyperon : des boucles qui guident les buts et la découverte de motifs, avec le raisonnement symbolique et l'apprentissage neuronal réunis dans une même mémoire (l'Atomspace). Décrit dans un livre blanc de Ben Goertzel ; encore en recherche.",
+    "en": "The cognitive model SingularityNET aims to run on Hyperon: loops that steer goals and pattern discovery, with symbolic reasoning and neural learning sharing one memory (the Atomspace). Described in a white paper by Ben Goertzel; still in research."
+   },
+   "links": [
+    [
+     "Article",
+     "https://medium.com/singularitynet/singularitynets-progress-towards-beneficial-general-intelligence-bgi-66a266c87f8c"
+    ]
+   ],
+   "kw": [
+    "\\bprimus\\b"
+   ],
+   "n30": 0,
+   "last": null
+  },
+  {
+   "id": "das",
+   "name": "Distributed AtomSpace (DAS)",
+   "org": "snet",
+   "cat": "dev",
+   "st": "alpha",
+   "desc": {
+    "fr": "La mémoire de connaissances d'Hyperon en version distribuée : elle permet d'interroger de très grosses bases de connaissances depuis MeTTa et de les partager entre plusieurs IA. Sortie en alpha avec Hyperon en avril 2024.",
+    "en": "Hyperon's knowledge store in distributed form: it lets MeTTa query very large knowledge bases and share them between several AIs. Released in alpha with Hyperon in April 2024."
+   },
+   "links": [
+    [
+     "GitHub",
+     "https://github.com/singnet/das"
+    ]
+   ],
+   "kw": [
+    "distributed atom ?space",
+    "atom ?space"
+   ],
+   "n30": 0,
+   "last": null
   },
   {
    "id": "omega-hive",
