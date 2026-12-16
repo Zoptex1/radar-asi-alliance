@@ -1,0 +1,63 @@
+{
+ "generated_at": "2026-12-16T02:45:00Z",
+ "source": "Blockscout (Ethereum), étiquettes publiques",
+ "min_fet": 100000,
+ "window": "2026-12-16T02:05:59Z",
+ "items": [
+  {
+   "time": "2026-12-16T02:41:47Z",
+   "fet": 2793995,
+   "usd": 231343,
+   "from": "0x4a4aaa0155237881fbd5c34bfae16e985a7b068d",
+   "from_label": "OKX 154",
+   "to": "0xb0a27099582833c0cb8c7a0565759ff145113d64",
+   "to_label": "OKX 153",
+   "kind": "exchange_internal",
+   "hash": "0x1b9148a81019915eac2b7358af58425dd1c86d8524ef5e73a3d556b742f6e14a"
+  },
+  {
+   "time": "2026-12-16T02:37:35Z",
+   "fet": 244897,
+   "usd": 20277,
+   "from": "0x57483d84305357f22e293a55bb7ddc2798352d40",
+   "from_label": "Bybit (dépôt)",
+   "to": "0x187c9fbf5bd0f266883c03f320260c407c7b4100",
+   "to_label": "Bybit Wallet 26",
+   "kind": "exchange_internal",
+   "hash": "0x4ac08ce5dd139636624d7624e77b103320bec5e16697ef782b56039f123c1d08"
+  },
+  {
+   "time": "2026-12-16T02:24:47Z",
+   "fet": 445924,
+   "usd": 36923,
+   "from": "0xdc2692379ef39a8a115ccdf56080645d35d1eb20",
+   "from_label": null,
+   "to": "0xab782bc7d4a2b306825de5a7730034f8f63ee1bc",
+   "to_label": "Bitvavo Hot 3",
+   "kind": "to_exchange",
+   "hash": "0xfecf762aead6346d576145378f7b42f1e1f62fc18cebbb0c90aa552c39ebca23"
+  },
+  {
+   "time": "2026-12-16T02:15:59Z",
+   "fet": 445924,
+   "usd": 36923,
+   "from": "0xf8191d98ae98d2f7abdfb63a9b0b812b93c873aa",
+   "from_label": "Wintermute 4",
+   "to": "0xdc2692379ef39a8a115ccdf56080645d35d1eb20",
+   "to_label": null,
+   "kind": "from_market_maker",
+   "hash": "0x6b9b821ddaa32b431088ffb7c476af576be1a0ad26b52039b64473cd6d57399d"
+  },
+  {
+   "time": "2026-12-16T02:12:35Z",
+   "fet": 244897,
+   "usd": 20277,
+   "from": "0xf8191d98ae98d2f7abdfb63a9b0b812b93c873aa",
+   "from_label": "Wintermute 4",
+   "to": "0x57483d84305357f22e293a55bb7ddc2798352d40",
+   "to_label": "Bybit (dépôt)",
+   "kind": "to_exchange",
+   "hash": "0xfda1fb4aeb71e989a4617cf36ce211f9ebc55332274130211f075df206366219"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "generated_at": "2026-12-16T03:06:09Z",
+ "source": "Binance FET/USDT",
+ "price": 0.083,
+ "chg24": 0.973,
+ "hi24": 0.0853,
+ "lo24": 0.0797,
+ "vol_binance_usdt": 4449852,
+ "circ": 2311508384,
+ "total": 2714000000,
+ "fx": {
+  "CAD": 1.4432,
+  "EUR": 0.93171,
+  "date": "2026-12-15",
+  "src": "Frankfurter (BCE)"
+ },
+ "fng": {
+  "value": 6,
+  "label": "Extreme Fear",
+  "date": "2026-12-16",
+  "src": "alternative.me"
+ },
+ "netflow": {
+  "asof": "2026-12-15T23:10:00Z",
+  "d1": 980350,
+  "d1_dep": 2130000,
+  "d1_wd": 1150000,
+  "d30": 9730000,
+  "dep30": 39060000,
+  "wd30": 29330000,
+  "days_in": 15,
+  "days": 29,
+  "src": "Coinglass",
+  "url": "https://www.coinglass.com/exchange-netflow/FET"
+ }
+}

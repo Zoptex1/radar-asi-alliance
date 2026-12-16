@@ -1,0 +1,40 @@
+{
+ "generated_at": "2026-12-16T04:12:00Z",
+ "items": [
+  {
+   "date": "2026-12-11",
+   "tag": "net",
+   "impact": "neu",
+   "title": {
+    "fr": "Point produits de l'alliance (édition 21) : testnet d'ASI Chain, portefeuilles et pont d'essai",
+    "en": "Alliance product update (edition 21): ASI Chain testnet, wallets and test bridge"
+   },
+   "summary": {
+    "fr": "Du 26 nov. au 10 déc. : testnet public d'ASI Chain (8 déc.), nouvelles versions du portefeuille, transferts d'essai entre ASI Chain et Ethereum Sepolia, alpha d'Omega Hive. Les jetons de test n'ont aucune valeur.",
+    "en": "Nov 26 to Dec 10: public ASI Chain testnet (Dec 8), new wallet releases, test transfers between ASI Chain and Ethereum Sepolia, Omega Hive alpha. Test tokens have no value."
+   },
+   "source_name": "Blogue ASI Alliance",
+   "url": "https://superintelligence.io/asi-product-development-updates-edition-21/",
+   "id": "5e2966983cdf",
+   "added": "2026-12-16T04:12:00Z"
+  },
+  {
+   "date": "2026-11-13",
+   "tag": "token",
+   "impact": "neu",
+   "title": {
+    "fr": "Anciens AGIX : le portail de réclamation est ouvert",
+    "en": "Legacy AGIX: the claim portal is open"
+   },
+   "summary": {
+    "fr": "Après la faille de septembre, les détenteurs admissibles d'anciens AGIX peuvent réclamer leurs nouveaux AGIX (Ethereum ou Cardano, reçus sur Ethereum), sans date limite. Passe seulement par les liens officiels.",
+    "en": "After the September exploit, eligible legacy AGIX holders can claim their new AGIX (Ethereum or Cardano, received on Ethereum), with no deadline. Use only the official links."
+   },
+   "source_name": "SingularityNET (Telegram)",
+   "url": "https://t.me/snetann/1703",
+   "id": "bb5e25f03a7c",
+   "added": "2026-12-16T04:12:00Z"
+  }
+ ],
+ "sources": []
+}

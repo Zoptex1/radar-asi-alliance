@@ -1,0 +1,217 @@
+{
+ "generated_at": "2026-12-16T04:12:00Z",
+ "items": [
+  {
+   "who": "fetch",
+   "platform": "x",
+   "date": "2026-12-15",
+   "text": {
+    "fr": "Annonce le lancement d'Athena, le mode travail approfondi d'ASI:One, sur Product Hunt le 17 décembre.",
+    "en": "Announces the launch of Athena, ASI:One's deep-work mode, on Product Hunt on December 17."
+   },
+   "url": "https://x.com/Fetch_ai"
+  },
+  {
+   "who": "snet",
+   "platform": "telegram",
+   "date": "2026-12-15",
+   "text": {
+    "fr": "Annonce un direct sur Omega Hive Alpha avec Kabir Veitas (SingularityNET) et Luke Gniwecki (Singularity Compute).",
+    "en": "Announces a livestream on Omega Hive Alpha with Kabir Veitas (SingularityNET) and Luke Gniwecki (Singularity Compute)."
+   },
+   "url": "https://t.me/snetann/1709",
+   "added": "2026-12-16T04:12:00Z"
+  },
+  {
+   "who": "snet",
+   "platform": "telegram",
+   "date": "2026-12-10",
+   "text": {
+    "fr": "SingularityNET travaille avec des étudiants de Penn State Behrend sur deux projets autour de FabricPC, sa bibliothèque libre de « codage prédictif ».",
+    "en": "SingularityNET is working with Penn State Behrend students on two projects around FabricPC, its open-source predictive coding library."
+   },
+   "url": "https://t.me/snetann/1707",
+   "added": "2026-12-16T04:12:00Z"
+  },
+  {
+   "who": "snet",
+   "platform": "x",
+   "date": "2026-12-10",
+   "text": {
+    "fr": "Présente l'album « Plight of the Humans » de Desdemona's Dream : la robot Desdemona au chant, Ben Goertzel au clavier.",
+    "en": "Presents the album \"Plight of the Humans\" by Desdemona's Dream: the robot Desdemona on vocals, Ben Goertzel on keyboards."
+   },
+   "url": "https://x.com/SingularityNET/status/2131100027749904495",
+   "added": "2026-12-16T04:12:00Z"
+  },
+  {
+   "who": "ben",
+   "platform": "x",
+   "date": "2026-12-08",
+   "text": {
+    "fr": "Se demande pourquoi des dirigeants d'OpenAI proposent un « point d'arrêt mondial de l'IA » qu'il juge irréaliste.",
+    "en": "Asks why OpenAI executives are proposing a \"globally agreed AI stopping point\", which he sees as unworkable."
+   },
+   "url": "https://x.com/bengoertzel"
+  },
+  {
+   "who": "snet",
+   "platform": "x",
+   "date": "2026-12-08",
+   "text": {
+    "fr": "Annonce l'alpha d'Omega Hive, où des équipes d'IA travaillent avec des humains selon des règles fixées par les utilisateurs.",
+    "en": "Announces the Omega Hive alpha, where teams of AI minds work with people under rules set by their users."
+   },
+   "url": "https://x.com/SingularityNET/status/2130473652307309037",
+   "added": "2026-12-16T04:12:00Z"
+  },
+  {
+   "who": "asi",
+   "platform": "x",
+   "date": "2026-12-08",
+   "text": {
+    "fr": "Annonce le testnet public d'ASI Chain; Ben Goertzel y voit l'aboutissement de la vision qu'il avait en fondant SingularityNET en 2017.",
+    "en": "Announces the public ASI Chain testnet; Ben Goertzel sees it as the realization of the vision he had when founding SingularityNET in 2017."
+   },
+   "url": "https://x.com/ASI_Alliance/status/2130324170152055232",
+   "added": "2026-12-16T04:12:00Z"
+  },
+  {
+   "who": "ben",
+   "platform": "x",
+   "date": "2026-12-05",
+   "text": {
+    "fr": "Sort de sa réserve habituelle pour commenter la chute des prix crypto, en s'appuyant sur sa longue expérience des marchés.",
+    "en": "Breaks his usual silence on crypto prices to comment on the sell-off, drawing on his long experience of the markets."
+   },
+   "url": "https://x.com/bengoertzel"
+  },
+  {
+   "who": "ben",
+   "platform": "x",
+   "date": "2026-12-03",
+   "text": {
+    "fr": "Fil sur les contradictions de la politique américaine en matière d'IA face à la Chine; selon lui, il faut suivre l'argent.",
+    "en": "Thread on contradictions in US AI policy toward China; his take is to follow the money."
+   },
+   "url": "https://x.com/bengoertzel/status/2128563582157869296"
+  },
+  {
+   "who": "ben",
+   "platform": "substack",
+   "date": "2026-12-03",
+   "text": {
+    "fr": "Billet sur la question de savoir si l'IA peut casser le chiffrement.",
+    "en": "Post on whether AI can crack encryption."
+   },
+   "url": "https://bengoertzel.substack.com/p/whats-the-deal-with-ai-cracking-encryption",
+   "added": "2026-12-16T04:12:00Z"
+  },
+  {
+   "who": "asi",
+   "platform": "x",
+   "date": "2026-11-26",
+   "text": {
+    "fr": "Relaie l'avis de Ben Goertzel sur les dépenses en infrastructure d'IA : la vraie question n'est pas la bulle, mais qui peut se permettre d'être un peu en avance.",
+    "en": "Shares Ben Goertzel's view on AI infrastructure spending: the real question is not the bubble, but who can afford to be a little early."
+   },
+   "url": "https://x.com/ASI_Alliance",
+   "added": "2026-12-16T04:12:00Z"
+  },
+  {
+   "who": "ben",
+   "platform": "substack",
+   "date": "2026-11-24",
+   "text": {
+    "fr": "Billet sur deux façons de lire un krach et la reprise qui suit.",
+    "en": "Post on two ways of reading a crash and the recovery that follows."
+   },
+   "url": "https://bengoertzel.substack.com/p/two-logics-of-crash-and-recovery",
+   "added": "2026-12-16T04:12:00Z"
+  },
+  {
+   "who": "ben",
+   "platform": "substack",
+   "date": "2026-11-19",
+   "text": {
+    "fr": "Billet sur les raisons de plusieurs krachs simultanés sur les marchés.",
+    "en": "Post on why so many markets crashed at the same time."
+   },
+   "url": "https://bengoertzel.substack.com/p/why-were-there-so-many-crashes-at",
+   "added": "2026-12-16T04:12:00Z"
+  },
+  {
+   "who": "ben",
+   "platform": "substack",
+   "date": "2026-11-17",
+   "text": {
+    "fr": "Billet : les géants de la tech pourraient-ils faire chuter l'économie même si leur pari sur l'AGI est juste?",
+    "en": "Post asking whether Big Tech could crash the economy even if its AGI bet is basically right."
+   },
+   "url": "https://bengoertzel.substack.com/p/could-big-tech-crash-the-economy",
+   "added": "2026-12-16T04:12:00Z"
+  },
+  {
+   "who": "ben",
+   "platform": "substack",
+   "date": "2026-11-16",
+   "text": {
+    "fr": "Billet intitulé « Who Brought Down Jensen Huang? », sur le patron de Nvidia.",
+    "en": "Post titled \"Who Brought Down Jensen Huang?\", about Nvidia's CEO."
+   },
+   "url": "https://bengoertzel.substack.com/p/who-brought-down-jensen-huang",
+   "added": "2026-12-16T04:12:00Z"
+  },
+  {
+   "who": "snet",
+   "platform": "telegram",
+   "date": "2026-11-13",
+   "text": {
+    "fr": "Les anciens détenteurs d'AGIX admissibles peuvent réclamer leurs nouveaux AGIX par un portail officiel, sans date limite.",
+    "en": "Eligible legacy AGIX holders can claim their new AGIX through an official portal, with no deadline."
+   },
+   "url": "https://t.me/snetann/1703",
+   "added": "2026-12-16T04:12:00Z"
+  },
+  {
+   "who": "ben",
+   "platform": "x",
+   "date": "2026-10-06",
+   "text": {
+    "fr": "Fil épinglé: comment une AGI bénéfique pourrait réellement émerger, en 20 étapes exigeantes mais faisables.",
+    "en": "Pinned thread: how beneficial AGI may actually emerge, in 20 demanding but feasible steps."
+   },
+   "url": "https://x.com/bengoertzel"
+  },
+  {
+   "who": "ben",
+   "platform": "substack",
+   "date": "2026-09-23",
+   "text": {
+    "fr": "Texte: l'impact social des centimilliardaires de la tech tient surtout à leur mainmise sur les ressources numériques communes.",
+    "en": "Essay: tech centibillionaires' main social impact is their capture of shared digital resources."
+   },
+   "url": "https://bengoertzel.substack.com/p/the-plight-of-the-centibillionaires"
+  },
+  {
+   "who": "ben",
+   "platform": "substack",
+   "date": "2026-09-22",
+   "text": {
+    "fr": "Texte: combiner l'architecture GOLEM et l'environnement Iter pour que des agents qui s'améliorent eux-mêmes gardent leurs objectifs.",
+    "en": "Essay: combining the GOLEM architecture with the Iter runtime so self-improving agents keep their goals."
+   },
+   "url": "https://bengoertzel.substack.com/p/harmonizing-progress-and-safety-in"
+  },
+  {
+   "who": "ben",
+   "platform": "x",
+   "date": "2026-05-06",
+   "text": {
+    "fr": "Article: en quel sens les grands modèles de langage pourraient-ils être conscients?",
+    "en": "Article: in what sense might large language models be conscious?"
+   },
+   "url": "https://x.com/bengoertzel/status/2052116268245803497"
+  }
+ ]
+}
