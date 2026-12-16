@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-16T22:56:40Z",
+ "generated_at": "2026-12-16T22:58:59Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0806,
-  "chg24_pct": -0.371,
-  "chg7_pct": -7.25,
-  "chg30_pct": -39.1,
-  "btc_chg7_pct": -12.762,
+  "usd": 0.0805,
+  "chg24_pct": -0.494,
+  "chg7_pct": -7.044,
+  "chg30_pct": -39.2,
+  "btc_chg7_pct": -12.733,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin et que les autres jetons d'IA (FET −7,2 %, Bitcoin −12,8 %, jetons d'IA −10,4 % en moyenne) : il résiste mieux que le marché.",
-   "en": "Over 7 days, FET is doing better than Bitcoin and the other AI tokens (FET −7.2%, Bitcoin −12.8%, AI tokens −10.4% on average): it is holding up better than the market."
+   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin et que les autres jetons d'IA (FET −7,0 %, Bitcoin −12,7 %, jetons d'IA −10,3 % en moyenne) : il résiste mieux que le marché.",
+   "en": "Over 7 days, FET is doing better than Bitcoin and the other AI tokens (FET −7.0%, Bitcoin −12.7%, AI tokens −10.3% on average): it is holding up better than the market."
   },
   "market_mood": {
    "value": 6,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-16T22:56:43Z"
+  "asof": "2026-12-16T22:59:01Z"
  },
  "brief": {
   "date": "2026-12-16",
@@ -357,7 +357,7 @@
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-16T22:56:40Z",
+  "asof": "2026-12-16T22:58:59Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
@@ -942,7 +942,7 @@
    "links": [
     [
      "GitHub",
-     "https://github.com/fetchai/fetchcoder"
+     "https://github.com/fetchai/fetchcoder-releases"
     ]
    ],
    "kw": [
@@ -1541,6 +1541,10 @@
     "en": "EVM-compatible layer-2 network to tokenize the AI economy, born from the merger of SingularityDAO, Cogito Finance and SelfKey (SFI token since February 2025)."
    },
    "links": [
+    [
+     "Site",
+     "https://singularityfinance.ai"
+    ],
     [
      "X",
      "https://x.com/Singularity_Fi"

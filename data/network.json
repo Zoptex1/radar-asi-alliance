@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-16T22:56:40Z",
+ "generated_at": "2026-12-16T22:58:59Z",
  "staking": {
   "bonded_fet": 560968297,
   "apr_est": 9.3,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-16T22:56:40Z",
+  "asof": "2026-12-16T22:58:59Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "proposals": [
@@ -315,6 +315,34 @@
    "added": "2026-12-16T16:56:26Z"
   },
   {
+   "repo": "fetchai/fetchcoder-releases",
+   "label": {
+    "fr": "FetchCoder (Fetch.ai)",
+    "en": "FetchCoder (Fetch.ai)"
+   },
+   "who": "fetch",
+   "tag": "v2.0.0-beta.1",
+   "name": "FetchCoder v2.0.0-beta.1",
+   "date": "2026-01-07T10:54:07Z",
+   "pre": true,
+   "url": "https://github.com/fetchai/fetchcoder-releases/releases/tag/v2.0.0-beta.1",
+   "added": "2026-12-16T22:58:59Z"
+  },
+  {
+   "repo": "fetchai/fetchcoder-releases",
+   "label": {
+    "fr": "FetchCoder (Fetch.ai)",
+    "en": "FetchCoder (Fetch.ai)"
+   },
+   "who": "fetch",
+   "tag": "v2.0.0-alpha.1",
+   "name": "FetchCoder v2.0.0-alpha.1",
+   "date": "2025-12-29T12:23:50Z",
+   "pre": true,
+   "url": "https://github.com/fetchai/fetchcoder-releases/releases/tag/v2.0.0-alpha.1",
+   "added": "2026-12-16T22:58:59Z"
+  },
+  {
    "repo": "trueagi-io/hyperon-experimental",
    "label": {
     "fr": "Hyperon et MeTTa (SingularityNET)",
@@ -344,8 +372,8 @@
   }
  ],
  "checked": {
-  "staking": "2026-12-16T22:56:40Z",
-  "gov": "2026-12-16T22:56:40Z",
-  "dev": "2026-12-16T22:56:40Z"
+  "staking": "2026-12-16T22:58:59Z",
+  "gov": "2026-12-16T22:58:59Z",
+  "dev": "2026-12-16T22:58:59Z"
  }
 }
