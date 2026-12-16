@@ -1,35 +1,35 @@
 {
- "generated_at": "2026-12-16T04:14:51Z",
+ "generated_at": "2026-12-16T11:41:26Z",
  "current": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "fr": {
-   "headline": "Le FET tient autour de 0,083 $ dans un marché crypto en peur extrême; Athena (ASI:One) arrive sur Product Hunt le 17 décembre.",
+   "headline": "Le FET reste autour de 0,082 $ dans un marché en peur extrême; Athena (ASI:One) arrive sur Product Hunt demain.",
    "points": [
-    "Prix : 0,0830 $, +1 % en 24 h, +3,8 % sur 7 jours glissants et −37 % sur 30 jours (Binance).",
-    "Marché : l'indice de peur et d'avidité est à 6 sur 100 (peur extrême) depuis le krach du 4 décembre, qui a fait chuter presque toutes les cryptos.",
-    "Comparaison : sur 7 jours, le FET fait mieux que le Bitcoin (−5,2 %) et que les autres jetons d'IA (−7,3 % en moyenne).",
-    "Levier : financement neutre (environ +0,004 % par 8 h) et positions ouvertes stables : pas d'excès de paris d'un côté (Gate, KuCoin, MEXC).",
-    "Flux : environ 1 M$ de FET sont entrés nets sur les bourses le 15 décembre, et 9,7 M$ sur 30 jours (Coinglass) : plus de jetons prêts à être vendus que retirés.",
+    "Prix : 0,0816 $, −1,9 % en 24 h, 0 % sur 7 jours glissants et −38 % sur 30 jours (Binance).",
+    "Marché : l'indice de peur et d'avidité est à 6 sur 100 (peur extrême) depuis le krach du 4 décembre. Le Bitcoin recule de 10 % sur 7 jours.",
+    "Comparaison : sur 7 jours, le FET tient mieux que le Bitcoin (−10,2 %) et que les autres jetons d'IA (−9,3 % en moyenne).",
+    "Levier : financement neutre (+0,010 % par 8 h), mais les positions ouvertes ont baissé d'environ 12 % en 24 h sur Gate (Gate, KuCoin, MEXC).",
+    "Flux : environ 1 M$ de FET sont entrés nets sur les bourses le 15 décembre, et 9,7 M$ sur 30 jours (Coinglass).",
     "Bithumb : il reste environ trois semaines pour retirer ses FET avant la fermeture des retraits, le 7 janvier."
    ],
    "watch": [
-    "17 déc.: lancement d'Athena, le mode travail approfondi d'ASI:One, sur Product Hunt.",
-    "Fin décembre: déblocage mensuel possible d'environ 2,6 M FET (à confirmer)."
+    "17 déc. : lancement d'Athena, le mode travail approfondi d'ASI:One, sur Product Hunt.",
+    "7 janv. : fin des retraits de FET sur Bithumb (Corée)."
    ]
   },
   "en": {
-   "headline": "FET holds around $0.083 in a crypto market gripped by extreme fear; Athena (ASI:One) hits Product Hunt on December 17.",
+   "headline": "FET stays near $0.082 in an extreme-fear market; Athena (ASI:One) hits Product Hunt tomorrow.",
    "points": [
-    "Price: $0.0830, +1% in 24h, +3.8% over a rolling 7 days and −37% over 30 days (Binance).",
-    "Market: the Fear & Greed Index sits at 6 out of 100 (extreme fear) since the December 4 crash, which pulled down almost every crypto.",
-    "Comparison: over 7 days, FET is doing better than Bitcoin (−5.2%) and the other AI tokens (−7.3% on average).",
-    "Leverage: neutral funding (about +0.004% per 8h) and stable open interest: no excess of bets on one side (Gate, KuCoin, MEXC).",
-    "Flows: about $1M of FET flowed net into exchanges on December 15, and $9.7M over 30 days (Coinglass): more tokens ready to sell than withdrawn.",
+    "Price: $0.0816, −1.9% in 24h, 0% over a rolling 7 days and −38% over 30 days (Binance).",
+    "Market: the Fear & Greed Index sits at 6 out of 100 (extreme fear) since the December 4 crash. Bitcoin is down 10% over 7 days.",
+    "Comparison: over 7 days, FET is holding up better than Bitcoin (−10.2%) and the other AI tokens (−9.3% on average).",
+    "Leverage: neutral funding (+0.010% per 8h), but open interest fell about 12% in 24h on Gate (Gate, KuCoin, MEXC).",
+    "Flows: about $1M of FET flowed net into exchanges on December 15, and $9.7M over 30 days (Coinglass).",
     "Bithumb: about three weeks left to withdraw FET before withdrawals close on January 7."
    ],
    "watch": [
     "Dec 17: launch of Athena, ASI:One's deep-work mode, on Product Hunt.",
-    "Late December: possible monthly unlock of about 2.6M FET (to be confirmed)."
+    "Jan 7: FET withdrawals close on Bithumb (Korea)."
    ]
   },
   "sources": [
@@ -55,5 +55,39 @@
    ]
   ]
  },
- "archive": []
+ "archive": [
+  {
+   "date": "2026-12-15",
+   "fr": {
+    "headline": "Le FET tient autour de 0,083 $ dans un marché crypto en peur extrême; Athena (ASI:One) arrive sur Product Hunt le 17 décembre.",
+    "points": [
+     "Prix : 0,0830 $, +1 % en 24 h, +3,8 % sur 7 jours glissants et −37 % sur 30 jours (Binance).",
+     "Marché : l'indice de peur et d'avidité est à 6 sur 100 (peur extrême) depuis le krach du 4 décembre, qui a fait chuter presque toutes les cryptos.",
+     "Comparaison : sur 7 jours, le FET fait mieux que le Bitcoin (−5,2 %) et que les autres jetons d'IA (−7,3 % en moyenne).",
+     "Levier : financement neutre (environ +0,004 % par 8 h) et positions ouvertes stables : pas d'excès de paris d'un côté (Gate, KuCoin, MEXC).",
+     "Flux : environ 1 M$ de FET sont entrés nets sur les bourses le 15 décembre, et 9,7 M$ sur 30 jours (Coinglass) : plus de jetons prêts à être vendus que retirés.",
+     "Bithumb : il reste environ trois semaines pour retirer ses FET avant la fermeture des retraits, le 7 janvier."
+    ],
+    "watch": [
+     "17 déc.: lancement d'Athena, le mode travail approfondi d'ASI:One, sur Product Hunt.",
+     "Fin décembre: déblocage mensuel possible d'environ 2,6 M FET (à confirmer)."
+    ]
+   },
+   "en": {
+    "headline": "FET holds around $0.083 in a crypto market gripped by extreme fear; Athena (ASI:One) hits Product Hunt on December 17.",
+    "points": [
+     "Price: $0.0830, +1% in 24h, +3.8% over a rolling 7 days and −37% over 30 days (Binance).",
+     "Market: the Fear & Greed Index sits at 6 out of 100 (extreme fear) since the December 4 crash, which pulled down almost every crypto.",
+     "Comparison: over 7 days, FET is doing better than Bitcoin (−5.2%) and the other AI tokens (−7.3% on average).",
+     "Leverage: neutral funding (about +0.004% per 8h) and stable open interest: no excess of bets on one side (Gate, KuCoin, MEXC).",
+     "Flows: about $1M of FET flowed net into exchanges on December 15, and $9.7M over 30 days (Coinglass): more tokens ready to sell than withdrawn.",
+     "Bithumb: about three weeks left to withdraw FET before withdrawals close on January 7."
+    ],
+    "watch": [
+     "Dec 17: launch of Athena, ASI:One's deep-work mode, on Product Hunt.",
+     "Late December: possible monthly unlock of about 2.6M FET (to be confirmed)."
+    ]
+   }
+  }
+ ]
 }

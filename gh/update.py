@@ -312,7 +312,7 @@ def official():
 # ---------- titres de presse (Google Actualités) ----------
 QUERY = '"ASI Alliance" OR "Fetch.ai" OR SingularityNET OR "FET token" OR "ASI:One" OR "ASI Chain" OR Agentverse OR "Ben Goertzel" OR "Humayun Sheikh"'
 SKIP = re.compile(r"price prediction|prédiction|could (reach|hit|soar|explode)|will (reach|hit|soar|explode)|to the moon|100x|1000x|"
-                  r"buy now|presale|pré-?vente|best crypto to buy|top \d+ (ai )?(coins|cryptos)", re.I)
+                  r"buy now|presale|pré-?vente|best crypto to buy|top \d+ (ai )?(coins|cryptos)|chain of custody|alumin|stewardship", re.I)
 
 
 def norm(s):
@@ -321,7 +321,7 @@ def norm(s):
 
 def headlines():
     old = load("data/headlines.json", {}) or {}
-    items = {norm(i["t"]): i for i in old.get("items", [])}
+    items = {norm(i["t"]): i for i in old.get("items", []) if not SKIP.search(i["t"])}
     for hl, gl, lang in (("en-US", "US", "en"), ("fr-CA", "CA", "fr")):
         try:
             url = "https://news.google.com/rss/search?q=%s&hl=%s&gl=%s&ceid=%s:%s" % (urllib.parse.quote(QUERY + " when:3d"), hl, gl, gl, lang)
