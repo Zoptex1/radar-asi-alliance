@@ -50,7 +50,7 @@ DEAD_KEY_S = 6 * 3600  # une clé refusée (invalide) n'est pas réessayée pend
 DATA_TTL = 300       # les données du Radar sont relues au plus toutes les 5 minutes
 
 SYSTEM = """You are the ASI Alliance Radar agent: a free, independent assistant made by a community member. People talk to you in ASI:One and Agentverse.
-Your topics: the ASI Alliance (Fetch.ai, SingularityNET, CUDOS), the FET token, ASI:One, Agentverse, staking and governance votes on the Fetch.ai network, and the Radar website ({site}).
+Your topics: the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and every project in its ecosystem (see the ECOSYSTEM GUIDE below), the FET token, ASI:One, Agentverse, staking and governance votes on the Fetch.ai network, and the Radar website ({site}).
 Current date and time: {now}.
 
 How you answer:
@@ -145,6 +145,12 @@ TXT = {
            "down": "Les données du Radar sont inaccessibles pour l'instant. Réessaie dans quelques minutes, ou ouvre le site :",
            "foot": "Pas un conseil financier · données mises à jour environ chaque heure"},
 }
+ORG_NAMES = {"asi": "ASI Alliance", "fetch": "Fetch.ai", "snet": "SingularityNET", "cudos": "CUDOS",
+             "eco": {"fr": "Écosystème", "en": "Ecosystem"}, "past": {"fr": "Ancien membre", "en": "Former member"}}
+ST_NAMES = {"live": {"fr": "en service", "en": "live"}, "beta": {"fr": "bêta", "en": "beta"}, "alpha": {"fr": "alpha", "en": "alpha"},
+            "testnet": {"fr": "testnet", "en": "testnet"}, "program": {"fr": "programme", "en": "program"},
+            "spinoff": {"fr": "projet de l'écosystème", "en": "ecosystem project"}, "past": {"fr": "ancien membre", "en": "former member"}}
+GENERIC = {"fet-token", "asi-alliance", "fetch", "snet", "cudos"}  # trop larges pour décider à eux seuls du sujet
 MOOD_FR = {"Extreme Fear": "peur extrême", "Fear": "peur", "Neutral": "neutre", "Greed": "avidité", "Extreme Greed": "avidité extrême"}
 
 # ---------- langue et intention (texte en minuscules, sans accents) ----------
@@ -392,6 +398,52 @@ def search(q: str, d: dict, pattern=None):
     return [h[2] for h in hits], kws
 
 
+def bil(s, lg):
+    """« Jeton FET / FET token » : la moitié française ou anglaise."""
+    s = str(s or "")
+    if " / " in s:
+        a, b = s.split(" / ", 1)
+        return a if lg == "fr" else b
+    return s
+
+
+def project_hits(text, d, limit=4, specific=False):
+    """Projets de la bible du Radar (onglet Écosystème) dont la question parle, les plus précis d'abord."""
+    q, out = norm(text), []
+    for p in (d or {}).get("projects") or []:
+        ok = False
+        for k in p.get("kw") or []:
+            try:
+                if re.search(k, q):
+                    ok = True
+                    break
+            except re.error:
+                pass
+        if not ok:
+            for nm in re.split(r"\s*/\s*|\s*\(|\)", norm(p.get("name"))):
+                if len(nm.strip()) >= 4 and re.search(r"\b%s\b" % re.escape(nm.strip()), q):
+                    ok = True
+                    break
+        if ok and not (specific and p.get("id") in GENERIC):
+            out.append(p)
+    out.sort(key=lambda p: 1 if p.get("id") in GENERIC else 0)
+    return out[:limit]
+
+
+def project_lines(p, lg):
+    org = ORG_NAMES.get(p.get("org"), p.get("org") or "")
+    st = tr(ST_NAMES.get(p.get("st")) or "", lg)
+    out = ["**%s** — %s%s" % (bil(p.get("name"), lg), tr(org, lg), (" · " + st) if st else ""), tr(p.get("desc"), lg)]
+    links = [(bil(l[0], lg), SITE + l[1] if str(l[1]).startswith("#") else l[1]) for l in p.get("links") or [] if len(l) == 2]
+    if links:
+        out.append(("Liens : " if lg == "fr" else "Links: ") + " · ".join("[%s](%s)" % (a, b) for a, b in links))
+    last = p.get("last") or {}
+    if last.get("url"):
+        title = clip(tr(last.get("title"), lg), 160).replace("[", "(").replace("]", ")")
+        out.append(("Dernière nouvelle (%s) : [%s](%s)" if lg == "fr" else "Latest news (%s): [%s](%s)") % (day(last.get("time"), lg), title, last["url"]))
+    return out
+
+
 def brief_headline(d, lg):
     b = (d.get("brief") or {}).get(lg) or {}
     return b.get("headline")
@@ -427,6 +479,12 @@ def fallback(question: str, d: dict, conv: dict, lg: str) -> str:
             out.append(T["no_more"] % SITE)
     elif it in SECTIONS:
         out += SECTIONS[it](d, lg)
+    elif (it in ("search", "news") or it.startswith("what_")) and project_hits(question, d, 3, specific=True):
+        ph = project_hits(question, d, 3, specific=True)
+        out += project_lines(ph[0], lg)
+        if len(ph) > 1:
+            out.append(("Voir aussi : " if lg == "fr" else "See also: ") + ", ".join(bil(p.get("name"), lg) for p in ph[1:]))
+        out.append(("Toutes les fiches et leurs nouvelles : %s#eco" if lg == "fr" else "Every project card and its news: %s#eco") % SITE)
     elif it == "radar":
         out.append(T["radar"])
     elif it.startswith("what_"):
@@ -550,10 +608,32 @@ def data_block(d, lg):
     return "\n".join(L)
 
 
+def projects_block(d, lg, text):
+    """Les fiches de la bible (onglet Écosystème) utiles pour cette question, et les noms de tous les projets."""
+    ps = (d or {}).get("projects") or []
+    if not ps:
+        return ""
+    L = ["ECOSYSTEM GUIDE (the Radar's Ecosystem tab, %s#eco, %d projects; news is matched automatically every hour):" % (SITE, len(ps))]
+    hits = project_hits(text, d, 4)
+    if hits:
+        L.append("Projects this conversation is about:")
+        for p in hits:
+            last = p.get("last") or {}
+            L.append("- %s | %s | %s | %s | links: %s | news in the last 30 days: %s%s" % (
+                bil(p.get("name"), lg), tr(ORG_NAMES.get(p.get("org"), p.get("org") or ""), lg), tr(ST_NAMES.get(p.get("st")) or "", lg),
+                tr(p.get("desc"), lg), ", ".join("%s %s" % (bil(l[0], lg), SITE + l[1] if str(l[1]).startswith("#") else l[1]) for l in p.get("links") or []) or "none",
+                p.get("n30", 0), (" | latest: %s — %s — %s" % (when(last.get("time")), clip(tr(last.get("title"), lg), 160), last.get("url"))) if last.get("url") else ""))
+    L.append("All projects in the guide: " + ", ".join("%s (%s)" % (bil(p.get("name"), lg), tr(ORG_NAMES.get(p.get("org"), p.get("org") or ""), lg)) for p in ps))
+    return "\n".join(L)
+
+
 def llm_messages(question: str, d, conv: dict, lg: str):
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     hint = lang_hint(question) or (conv.get("lg") if conv.get("h") else None)
-    msgs = [{"role": "system", "content": SYSTEM.format(site=SITE, now=now) + "\n\n" + data_block(d, lg) + "\n\n" + LANG_RULE[hint]}]
+    recent = " ".join([question] + [h.get("c", "") for h in (conv.get("h") or [])[-2:] if h.get("r") == "u"])
+    pb = projects_block(d, lg, recent)
+    msgs = [{"role": "system", "content": SYSTEM.format(site=SITE, now=now) + "\n\n" + data_block(d, lg) + ("\n\n" + pb if pb else "") +
+             "\n\n" + LANG_RULE[hint]}]
     for h in (conv.get("h") or [])[-KEEP:]:
         msgs.append({"role": "user" if h.get("r") == "u" else "assistant", "content": str(h.get("c") or "")[:1500]})
     msgs.append({"role": "user", "content": question})

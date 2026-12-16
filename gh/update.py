@@ -8,6 +8,8 @@ Lit : Binance (data-api.binance.vision), alternative.me, Frankfurter, Gate, KuCo
 Blockscout (Ethereum), chaînes Telegram officielles (t.me/s), blogues officiels (RSS et WordPress),
 chaînes YouTube officielles (RSS), réseau Fetch.ai (API publique : staking, votes), versions des
 logiciels sur GitHub, Google Actualités (RSS).
+Garde aussi toutes les nouvelles depuis le début (data/archive.json) et la « bible » des projets de l'alliance
+(data/projects.json : chaque projet de gh/projects.json avec ses nouvelles trouvées par mots-clés).
 """
 import html
 import json
@@ -16,6 +18,7 @@ import re
 import subprocess
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -376,7 +379,10 @@ DEV_REPOS = [("fetchai/fetchd", "Réseau Fetch.ai (logiciel des nœuds)", "Fetch
              ("asi-alliance/asi-chain", "ASI Chain", "ASI Chain", "asi"),
              ("F1R3FLY-io/f1r3fly", "F1R3FLY (moteur d'ASI Chain)", "F1R3FLY (ASI Chain engine)", "asi"),
              ("trueagi-io/hyperon-experimental", "Hyperon et MeTTa (SingularityNET)", "Hyperon and MeTTa (SingularityNET)", "snet"),
-             ("singnet/snet-daemon", "Plateforme SingularityNET", "SingularityNET platform", "snet")]
+             ("singnet/snet-daemon", "Plateforme SingularityNET", "SingularityNET platform", "snet"),
+             ("trueagi-io/FabricPC", "FabricPC (SingularityNET)", "FabricPC (SingularityNET)", "snet"),
+             ("asi-alliance/OmegaClaw-Core", "Omega / OmegaClaw (SingularityNET)", "Omega / OmegaClaw (SingularityNET)", "snet"),
+             ("fetchai/fetchcoder", "FetchCoder (Fetch.ai)", "FetchCoder (Fetch.ai)", "fetch")]
 
 
 def iso_z(s):
@@ -489,14 +495,16 @@ def network():
 
 
 # ---------- titres de presse (Google Actualités) ----------
-QUERY = '"ASI Alliance" OR "Fetch.ai" OR SingularityNET OR "FET token" OR "ASI:One" OR "ASI Chain" OR Agentverse OR "Ben Goertzel" OR "Humayun Sheikh"'
+QUERY = ('"ASI Alliance" OR "Fetch.ai" OR SingularityNET OR "FET token" OR "ASI:One" OR "ASI Chain" OR Agentverse OR "Ben Goertzel" '
+         'OR "Humayun Sheikh" OR "ASI:Cloud" OR CUDOS OR Hyperon OR "Omega Hive" OR OmegaClaw OR FabricPC OR "ASI:Create" OR "Deep Funding"')
 SKIP = re.compile(r"price prediction|prédiction|could (reach|hit|soar|explode)|will (reach|hit|soar|explode)|to the moon|100x|1000x|"
                   r"buy now|presale|pré-?vente|best crypto to buy|top \d+ (ai )?(coins|cryptos)|chain of custody|alumin|stewardship", re.I)
 
 
 # un titre doit nommer clairement l'alliance, un de ses membres, un produit ou le jeton (sinon : « ASI » de l'aluminium, etc.)
 KEEP = re.compile(r"fetch[. ]?ai|singularity ?net|superintelligence|asi alliance|alliance asi|\bfet\b|asi:? ?one|\basi1\b|asi:? ?cloud|"
-                  r"asi:? ?chain(?! of custody)|asi:? ?create|agentverse|goertzel|humayun|cudos|uagents|ocean protocol", re.I)
+                  r"asi:? ?chain(?! of custody)|asi:? ?create|agentverse|goertzel|humayun|cudos|uagents|ocean protocol|hyperon|omega ?hive|"
+                  r"omega ?claw|fabric ?pc|deep ?funding|fetchcoder|matterhorn", re.I)
 
 
 def norm(s):
@@ -787,6 +795,73 @@ def merged_items():
     return sorted(out, key=lambda x: x["time"], reverse=True)
 
 
+# ---------- archives complètes et « bible » des projets ----------
+def fold(s):
+    """minuscules, sans accents (pour chercher les mots-clés des projets)"""
+    s = unicodedata.normalize("NFD", str(s or "").lower().replace("\u2019", "'"))
+    return "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
+
+
+def project_seed():
+    out = []
+    for p in (load("gh/projects.json", {}) or {}).get("projects", []):
+        try:
+            out.append((p, [re.compile(k) for k in p.get("kw", [])]))
+        except re.error as e:
+            print("bible : mot-clé invalide pour %s : %s" % (p.get("id"), e))
+    return out
+
+
+def tag(text, seed):
+    t = fold(text)
+    return [p["id"] for p, pats in seed if any(r.search(t) for r in pats)]
+
+
+def archive():
+    """Toutes les nouvelles depuis le début, sans jamais en perdre (data/archive.json), avec les projets qu'elles touchent."""
+    seed = project_seed()
+    old = load("data/archive.json", {}) or {}
+    items = {i["url"]: i for i in old.get("items", []) if i.get("url") and i.get("time")}
+    bodies = {}
+    for i in (load("data/tg.json", {}) or {}).get("items", []):
+        if i.get("url"):
+            bodies[i["url"]] = clean(i.get("body") or i.get("text") or "")[:600]
+    added = 0
+    for n in merged_items():
+        prev = items.get(n["url"])
+        if prev:
+            prev["title"], prev["source"] = n["title"], n.get("source") or prev.get("source", "")
+        else:
+            items[n["url"]] = {"time": n["time"], "kind": n["kind"], "source": n.get("source") or "", "title": n["title"], "url": n["url"], "added": ISO_NOW}
+            added += 1
+        if bodies.get(n["url"]):
+            items[n["url"]]["x"] = bodies[n["url"]]
+    for i in items.values():
+        tt = i.get("title") or {}
+        i["p"] = tag(" ".join([tt.get("en") or "", tt.get("fr") or "", i.get("source") or "", i.get("x") or ""]), seed)
+    arr = sorted(items.values(), key=lambda x: x["time"], reverse=True)
+    save("data/archive.json", {"generated_at": ISO_NOW, "count": len(arr), "since": arr[-1]["time"] if arr else None, "items": arr})
+    print("archives : %d nouvelles gardées (%d ajoutées)" % (len(arr), added))
+
+
+def bible():
+    """La fiche de chaque projet de l'alliance (gh/projects.json) avec ses nouvelles les plus récentes."""
+    seed = project_seed()
+    arc = (load("data/archive.json", {}) or {}).get("items", [])
+    cut30 = (datetime.now(timezone.utc) - timedelta(days=30)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    out, orgs = [], {}
+    for p, _ in seed:
+        ms = [i for i in arc if p["id"] in (i.get("p") or [])]
+        q = {k: v for k, v in p.items() if k != "kw"}
+        q.update({"n_all": len(ms), "n30": sum(1 for i in ms if i["time"] >= cut30), "last": ms[0]["time"] if ms else None,
+                  "mentions": [{k: i.get(k) for k in ("time", "kind", "source", "title", "url")} for i in ms[:6]]})
+        out.append(q)
+        orgs[p["org"]] = orgs.get(p["org"], 0) + 1
+    save("data/projects.json", {"generated_at": ISO_NOW, "count": len(out), "orgs": orgs, "archive_count": len(arc),
+                                "archive_since": arc[-1]["time"] if arc else None, "projects": out})
+    print("bible : %d projets, %d avec des nouvelles" % (len(out), sum(1 for q in out if q["n_all"])))
+
+
 def agent_feed():
     m = load("data/market.json", {}) or {}
     pe = load("data/peers.json", {}) or {}
@@ -804,6 +879,7 @@ def agent_feed():
     cut48 = (datetime.now(timezone.utc) - timedelta(hours=48)).strftime("%Y-%m-%dT%H:%M:%SZ")
     news = merged_items()
     fng = m.get("fng") if isinstance(m.get("fng"), dict) else {}
+    seedkw = {p["id"]: p.get("kw", []) for p, _ in project_seed()}
     out = {"name": "ASI Alliance Radar", "site": SITE, "generated_at": ISO_NOW,
            "about": {"en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
                      "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."},
@@ -816,7 +892,11 @@ def agent_feed():
            "votes": [p for p in net.get("proposals", []) if p.get("status") == "voting"] or net.get("proposals", [])[:2],
            "staking": net.get("staking"),
            "releases": net.get("releases", [])[:3],
-           "next_dates": facts.get("dates_a_venir", [])[:5]}
+           "next_dates": facts.get("dates_a_venir", [])[:5],
+           "projects": [{"id": q["id"], "name": q["name"], "org": q["org"], "cat": q.get("cat"), "st": q.get("st"), "desc": q.get("desc"),
+                         "links": (q.get("links") or [])[:2], "kw": seedkw.get(q["id"], []),
+                         "n30": q.get("n30", 0), "last": (q.get("mentions") or [None])[0]}
+                        for q in (load("data/projects.json", {}) or {}).get("projects", [])]}
     for a in out["alerts"]:
         a.pop("pushed", None)
     save("data/agent.json", out)
@@ -844,6 +924,7 @@ def agent_feed():
 if __name__ == "__main__":
     for name, fn in (("prix", price), ("historique", history), ("carnet", book), ("marché", market), ("levier", derivs),
                      ("comparaison", peers), ("baleines", whales), ("telegram", telegram), ("blogues", official), ("réseau", network),
-                     ("titres", headlines), ("ia_traduction", ai_translate), ("ia_point", ai_brief), ("alertes", alerts), ("téléphones", push), ("données ouvertes", agent_feed)):
+                     ("titres", headlines), ("ia_traduction", ai_translate), ("ia_point", ai_brief), ("alertes", alerts), ("téléphones", push), ("archives", archive), ("bible", bible),
+                     ("données ouvertes", agent_feed)):
         step(name, fn)
     subprocess.run([sys.executable, "robot/tools.py", "validate"])

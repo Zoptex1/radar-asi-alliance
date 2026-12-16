@@ -26,6 +26,8 @@ The page opens in English, or in French if your phone or browser is set to Frenc
 ## Build on it (free, no key)
 - `data/agent.json`: a compact summary for agents and apps (price, daily briefing, alerts from the last 48 hours,
   the 15 latest news items, votes, staking, upcoming dates), rebuilt about every hour.
+- `data/projects.json`: the ecosystem guide, every alliance project (members, products, research tools, networks, programs,
+  ecosystem projects) with its status, official links and latest news. `data/archive.json`: every news item since the start.
 - RSS: `data/feed.xml` (English) and `data/feed-fr.xml` (French), with every official post, network vote, software
   release and headline.
 - Every other file in `data/` (price history, whales, leverage, Telegram, blogs, network…).
@@ -56,6 +58,9 @@ de langue en tout temps.
   deux fois par jour, écrit le point du jour. Ses étapes : `robot/INSTRUCTIONS.md`.
 - **Alertes sur téléphone, gratuites :** installe l'app ntfy et abonne-toi à `radar-asi-alliance-alertes` (français) ou
   `radar-asi-alliance-alerts` (anglais). C'est GitHub qui les envoie.
+- **La bible de l'écosystème :** l'onglet Écosystème présente chaque projet de l'alliance (produits, recherche, réseaux,
+  programmes, projets de l'écosystème) avec ses liens et ses nouvelles, plus les archives complètes, avec recherche
+  (`data/projects.json`, `data/archive.json`).
 - **Pour bâtir dessus (gratuit, sans clé) :** `data/agent.json` (résumé pour agents et applis), flux RSS `data/feed-fr.xml`
   et `data/feed.xml`, tous les fichiers du dossier `data/`, et un agent Agentverse prêt à héberger dans `agent/`, qui répond
   dans ASI:One avec ces données. Merci de mettre un lien vers le Radar.

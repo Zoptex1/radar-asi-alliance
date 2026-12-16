@@ -108,6 +108,12 @@ en:{why_a:"What it's for",why_b:"How to read it",live:"Live",updated:"Updated",a
 };
 /* Textes ajoutés : Mon staking, développeurs, soutien */
 (function(fr,en){var k;for(k in fr)T.fr[k]=fr[k];for(k in en)T.en[k]=en[k]})({
+ eco_search:"Chercher un projet ou une nouvelle (ex. FabricPC, Omega Hive, staking)…",eco_count:"{n} projets · {m} nouvelles en archives depuis le {d} · mis à jour {t}",eco_count0:"{n} projets",
+ eco_news:"{n} nouvelle(s)",eco_30:"{n} ce mois-ci",eco_last:"dernière {t}",eco_none:"Aucune nouvelle repérée pour l'instant.",eco_all_news:"Toutes ses nouvelles",eco_empty:"Aucun projet ne correspond. Les nouvelles qui en parlent sont peut-être plus bas, dans les archives.",
+ eco_loading:"Chargement de la liste des projets…",eco_go:"Voir les {n} projets de l'écosystème →",
+ arc_title:"Archives complètes",arc_sub:"Chaque nouvelle repérée par le Radar, gardée pour toujours, de la plus récente à la plus ancienne. Cherche avec la case en haut, ou touche « Toutes ses nouvelles » sur un projet.",
+ arc_for:"Nouvelles sur {p}",arc_clear:"Toutes les archives",arc_none:"Aucune nouvelle ne correspond.",arc_loading:"Chargement des archives…",arc_n:"{n} nouvelle(s)",
+ arc_kind:{telegram:"Telegram",blog:"Blogue",video:"Vidéo",press:"Presse",x:"X",substack:"Substack",youtube:"YouTube",news:"Vérifié",vote:"Vote",release:"Version"},
  my_title:"Mon staking",my_sub:"Colle ton adresse fetch1… pour voir tes FET stakés, tes récompenses en attente, tes retraits en cours et l'état de tes validateurs. Lecture seule : rien ne bouge dans ton portefeuille.",my_lab:"Ton adresse publique fetch1…",my_btn:"Vérifier",
  my_priv:"Ton adresse n'est ni enregistrée ni envoyée au Radar : ton navigateur interroge directement le réseau Fetch.ai. Ne colle jamais ta phrase secrète (seed) ni ta clé privée, ici ou ailleurs.",
  my_bad:"Ce n'est pas une adresse fetch1… valide. Vérifie qu'elle est complète (44 caractères).",my_eth:"C'est une adresse Ethereum (0x…). Le staking natif se fait sur le réseau Fetch.ai, avec une adresse fetch1…. Les FET de cette adresse sur Ethereum :",my_eth_link:"voir sur Etherscan ↗",
@@ -125,6 +131,12 @@ en:{why_a:"What it's for",why_b:"How to read it",live:"Live",updated:"Updated",a
  dev_agent:"Demande au Radar dans ASI:One",dev_agent_n:"L'agent {h} répond en français ou en anglais avec les données du Radar : nouvelles, prix, votes, staking, alertes, dates.",dev_agent_q:"quoi de neuf aujourd'hui ?",dev_agent_btn:"Parler à l'agent dans ASI:One ↗",sheet_agent:"Ou demande directement à l'agent du Radar ({h}) : il répond avec les données à jour du Radar.",sheet_agent_go:"Ouvrir l'agent ↗",
  foot_support:"♥ Soutenir le Radar"
 },{
+ eco_search:"Search a project or a news item (e.g. FabricPC, Omega Hive, staking)…",eco_count:"{n} projects · {m} news items archived since {d} · updated {t}",eco_count0:"{n} projects",
+ eco_news:"{n} news item(s)",eco_30:"{n} this month",eco_last:"latest {t}",eco_none:"No news spotted yet.",eco_all_news:"All its news",eco_empty:"No project matches. News about it may be further down, in the archive.",
+ eco_loading:"Loading the project list…",eco_go:"See the {n} ecosystem projects →",
+ arc_title:"Full archive",arc_sub:"Every news item the Radar has spotted, kept forever, newest first. Search with the box at the top, or tap \"All its news\" on a project.",
+ arc_for:"News about {p}",arc_clear:"Whole archive",arc_none:"No news item matches.",arc_loading:"Loading the archive…",arc_n:"{n} news item(s)",
+ arc_kind:{telegram:"Telegram",blog:"Blog",video:"Video",press:"Press",x:"X",substack:"Substack",youtube:"YouTube",news:"Verified",vote:"Vote",release:"Release"},
  my_title:"My staking",my_sub:"Paste your fetch1… address to see your staked FET, pending rewards, ongoing unstaking and the health of your validators. Read-only: nothing moves in your wallet.",my_lab:"Your public fetch1… address",my_btn:"Check",
  my_priv:"Your address is not saved or sent to the Radar: your browser asks the Fetch.ai network directly. Never paste your secret phrase (seed) or private key, here or anywhere.",
  my_bad:"This is not a valid fetch1… address. Check that it is complete (44 characters).",my_eth:"This is an Ethereum address (0x…). Native staking happens on the Fetch.ai network, with a fetch1… address. This address's FET on Ethereum:",my_eth_link:"view on Etherscan ↗",
@@ -228,7 +240,8 @@ B.levier=function(){return head("levier")+'<div id="lvBody"></div><div class="ca
 B.compare=function(){return head("compare")+'<div id="cpBody"></div><div class="card gap"><h2>'+t("cp_why")+'</h2><div class="muted howto">'+t("cp_why_txt")+'</div></div>'};
 B.calendar=function(){return head("calendar")+'<div class="cal" id="cal"></div>'};
 B.chain=function(){return head("chain")+'<div class="grid4" id="chainc"></div><div class="grid2 gap"><div class="card"><h2>'+t("ch_plain")+'</h2><div class="muted plain">'+L(R.CHAIN_PLAIN)+'</div></div><div class="card"><h2>'+t("ch_road")+'</h2><ul class="tl" id="road"></ul></div></div><div class="card gap"><h2>'+t("ch_try")+'</h2><div class="sub">'+t("ch_try_sub")+'</div><div class="muted" style="font-size:14px">'+t("ch_try_txt")+'</div></div>'};
-B.alliance=function(){return head("alliance")+'<div class="grid4" id="members"></div><div class="grid2 gap"><div class="card"><h2>'+t("a_gov")+'</h2><div class="sub">'+t("a_gov_sub")+'</div><div class="tw"><table id="gov"></table></div></div><div class="card"><h2>'+t("a_tl")+'</h2><ul class="tl" id="tline"></ul></div></div><div class="card gap"><h2>'+t("a_stack")+'</h2><div class="sub">'+t("a_stack_sub")+'</div><div class="tw"><table id="stack"></table></div></div>'};
+B.eco=function(){return head("eco")+'<div class="filters"><input type="search" id="eq" placeholder="'+esc(t("eco_search"))+'" aria-label="'+esc(t("eco_search"))+'"><div class="seg" id="eorg" role="group">'+R.EORG.map(function(o){return '<button type="button" data-o="'+o[0]+'" aria-pressed="'+(eview.org===o[0])+'">'+esc(L(o[1]))+'</button>'}).join("")+'</div></div><p class="faint small" id="ecoStats" style="margin:0 0 12px"></p><div class="ecogrid" id="ecoGrid"><div class="empty">'+t("eco_loading")+'</div></div><div class="card gap" id="arcCard"><h2 id="arcHead">'+t("arc_title")+'</h2><div class="sub">'+t("arc_sub")+'</div><div class="feed" id="arcFeed"><div class="empty">'+t("arc_loading")+'</div></div><div style="text-align:center;margin-top:14px"><button class="chip" id="arcMore" type="button">'+t("n_more")+'</button></div></div>'};
+B.alliance=function(){return head("alliance")+'<div class="grid4" id="members"></div><div class="grid2 gap"><div class="card"><h2>'+t("a_gov")+'</h2><div class="sub">'+t("a_gov_sub")+'</div><div class="tw"><table id="gov"></table></div></div><div class="card"><h2>'+t("a_tl")+'</h2><ul class="tl" id="tline"></ul></div></div><div class="card gap"><h2>'+t("a_stack")+'</h2><div class="sub">'+t("a_stack_sub")+'</div><div class="tw"><table id="stack"></table></div><p style="margin:12px 0 0"><a class="chip" href="#eco" id="ecoGo">'+esc(t("eco_go",{n:(D.projects&&D.projects.count)||"40+"}))+'</a></p></div>'};
 B.token=function(){return head("token")+
  '<div class="card"><h2>'+t("t_contract")+'</h2><div class="sub">'+t("t_contract_sub")+'</div><div class="mono addr">'+esc(R.CONTRACT)+'<button class="copy" data-copy="'+esc(R.CONTRACT)+'" type="button">'+t("copy")+'</button> <a href="https://etherscan.io/token/'+esc(R.CONTRACT)+'" target="_blank" rel="noopener" style="font-size:12.5px;margin-left:8px">'+t("etherscan")+'</a></div></div>'+
  '<div class="card gap"><h2>'+t("calc")+'</h2><div class="sub">'+t("calc_sub")+'</div><div class="calcs">'+
@@ -374,6 +387,7 @@ function renderNext(){
 }
 /* --- Nouvelles --- */
 var nview={tag:"all",src:"all",q:"",lim:30};
+var eview={org:"all",q:"",proj:null,lim:30};
 var OFFICIAL_HOSTS=/(^|\.)(superintelligence\.io|fetch\.ai|singularitynet\.io|cudos\.org|asi1\.ai|substack\.com|agentverse\.ai)$/i;
 function hostOf(u){try{return new URL(u).hostname}catch(e){return ""}}
 function dayTs(d){var x=String(d||"");return x.length<=10?Date.parse(x+"T12:00:00Z"):ts(x)}
@@ -453,6 +467,42 @@ function renderSources(){
   var mc=S2.media_checked_at;if(D.headlines&&D.headlines.generated_at&&(!mc||ts(D.headlines.generated_at)>ts(mc)))mc=D.headlines.generated_at;
   h+='<h3 class="srch">'+t("srcs_media")+' <span class="faint mono">· '+esc(chk(mc))+'</span></h3>';
   el.innerHTML=h;
+}
+/* --- Écosystème : la « bible » des projets et les archives complètes --- */
+function fold(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/\u2019/g,"'")}
+function bil(s){s=String(s||"");var i=s.indexOf(" / ");return i>0?(LANG==="fr"?s.slice(0,i):s.slice(i+3)):s}
+function ecoProj(id){return ((D.projects&&D.projects.projects)||[]).filter(function(x){return x.id===id})[0]}
+function ecoCard(p){
+  var s=R.EST[p.st]||R.EST.live,stx=p.status?L(p.status):L(s),org=(R.EORG.filter(function(o){return o[0]===p.org})[0]||[0,{fr:p.org,en:p.org}])[1];
+  var links=(p.links||[]).map(function(l){var u=String(l[1]||""),lab=bil(l[0]);return u.charAt(0)==="#"?'<a class="chip" href="'+esc(u)+'">'+esc(lab)+'</a>':'<a class="chip" href="'+esc(safeUrl(u))+'" target="_blank" rel="noopener">'+esc(lab)+' ↗</a>'}).join("");
+  var ms=p.mentions||[],news;
+  if(ms.length)news='<details class="ecomen"><summary>'+esc(t("eco_news",{n:p.n_all}))+(p.n30?' · '+esc(t("eco_30",{n:p.n30})):'')+' · '+esc(t("eco_last",{t:ago(p.last)}))+'</summary><ul>'+ms.map(function(m){var tt=m.title||{};return '<li><span class="mono faint">'+esc(fmtDate(m.time))+'</span> <a href="'+esc(safeUrl(m.url))+'" target="_blank" rel="noopener">'+esc(tt[LANG]||tt.en||"")+'</a>'+(m.source?' <span class="faint">· '+esc(m.source)+'</span>':'')+'</li>'}).join("")+'</ul><button type="button" class="chip" data-proj="'+esc(p.id)+'">'+esc(t("eco_all_news"))+(p.n_all>ms.length?' ('+p.n_all+')':'')+' →</button></details>';
+  else news='<p class="faint small" style="margin:0">'+t("eco_none")+'</p>';
+  return '<article class="card eco" id="eco-'+esc(p.id)+'"><div class="ecohd"><h3>'+esc(bil(p.name))+'</h3><span class="pill" style="--c:'+s.c+'">'+esc(stx)+'</span></div><div class="faint small ecometa">'+esc(L(org))+' · '+esc(L(R.ECAT[p.cat]||{fr:p.cat,en:p.cat}))+'</div><p>'+esc(L(p.desc))+'</p>'+(links?'<div class="ecolinks">'+links+'</div>':'')+news+'</article>';
+}
+function arcItem(i){
+  var tt=i.title||{},kinds=T[LANG].arc_kind||{};
+  var chips=(i.p||[]).filter(function(id){return id!=="fet-token"&&id!==eview.proj}).slice(0,4).map(function(id){var p=ecoProj(id);return p?'<button type="button" class="tag ptag" data-proj="'+esc(id)+'">'+esc(bil(p.name))+'</button>':''}).join("");
+  return '<article class="item"><div class="d">'+esc(fmtDate(i.time))+'</div><div><h3><a href="'+esc(safeUrl(i.url))+'" target="_blank" rel="noopener">'+esc(tt[LANG]||tt.en||"")+'</a></h3><div class="meta src"><span class="tag">'+esc(kinds[i.kind]||i.kind||"")+'</span>'+(i.source?'<span class="faint">'+esc(i.source)+'</span>':'')+chips+'</div></div></article>';
+}
+var arcLoading=false;
+function loadArchive(){if(arcLoading||D.archive)return;arcLoading=true;loadJson("archive").then(function(a){arcLoading=false;if(a&&a.items){D.archive=a;renderEco()}})}
+function renderEco(){
+  var grid=$("ecoGrid");if(!grid)return;
+  var P=(D.projects&&D.projects.projects)||[],q=fold(eview.q.trim());
+  each("#eorg button",function(x){x.setAttribute("aria-pressed",String(x.dataset.o===eview.org))});
+  if(P.length){
+    var ps=P.filter(function(p){if(eview.org!=="all"&&p.org!==eview.org)return false;return !q||fold(p.name+" "+p.desc.fr+" "+p.desc.en+" "+p.id).indexOf(q)>=0});
+    grid.innerHTML=ps.map(ecoCard).join("")||'<div class="empty">'+t("eco_empty")+'</div>';
+    var pj=D.projects;$("ecoStats").textContent=pj.archive_since?t("eco_count",{n:pj.count,m:pj.archive_count,d:fmtDate(pj.archive_since),t:ago(pj.generated_at)}):t("eco_count0",{n:pj.count});
+  }
+  var A=D.archive&&D.archive.items;
+  if(!A){if(curTab==="eco")loadArchive();return}
+  var list=A.filter(function(i){if(eview.proj&&(i.p||[]).indexOf(eview.proj)<0)return false;if(!q)return true;var tt=i.title||{};return fold((tt.fr||"")+" "+(tt.en||"")+" "+(i.source||"")).indexOf(q)>=0});
+  var pp=eview.proj&&ecoProj(eview.proj);
+  $("arcHead").innerHTML=pp?esc(t("arc_for",{p:bil(pp.name)}))+' <span class="faint small">('+esc(t("arc_n",{n:list.length}))+')</span> <button type="button" class="chip" id="arcClear">'+esc(t("arc_clear"))+'</button>':esc(t("arc_title"))+' <span class="faint small">('+esc(t("arc_n",{n:list.length}))+')</span>';
+  $("arcFeed").innerHTML=list.slice(0,eview.lim).map(arcItem).join("")||'<div class="empty">'+t("arc_none")+'</div>';
+  $("arcMore").style.display=list.length>eview.lim?"":"none";
 }
 /* --- Alertes --- */
 function alertsRecent(h){return ((D.alerts&&D.alerts.items)||[]).filter(function(a){return a&&a.time&&Date.now()-ts(a.time)<h*3600e3}).sort(function(a,b){return ts(b.time)-ts(a.time)})}
@@ -741,13 +791,14 @@ function loadJson(name){var u=function(){return "data/"+name+".json?ts="+Date.no
   return jget(u(),7000).catch(function(){return new Promise(function(ok){setTimeout(ok,1500)}).then(function(){return jget(u(),7000)})})
     .catch(function(){return new Promise(function(ok){setTimeout(ok,4000)}).then(function(){return jget(u(),9000)})}).catch(function(){return null})}
 function refreshData(first){
-  return Promise.all(["market","history","news","brief","voices","whales","book","events","derivs","peers","alerts","sources","tg","headlines","official","network"].map(loadJson)).then(function(r){
+  return Promise.all(["market","history","news","brief","voices","whales","book","events","derivs","peers","alerts","sources","tg","headlines","official","network","projects"].map(loadJson)).then(function(r){
     if(r[0])applyMarket(r[0]);if(r[1]&&r[1].daily)D.history=r[1];D.news=r[2]||D.news;D.brief=r[3]||D.brief;D.voices=r[4]||D.voices;D.whales=r[5]||D.whales;D.book=r[6]||D.book;D.events=r[7]||D.events;
-    D.derivs=r[8]||D.derivs;D.peers=r[9]||D.peers;D.alerts=r[10]||D.alerts;D.sources=r[11]||D.sources;D.tg=r[12]||D.tg;D.headlines=r[13]||D.headlines;D.official=r[14]||D.official;D.network=r[15]||D.network;
+    D.derivs=r[8]||D.derivs;D.peers=r[9]||D.peers;D.alerts=r[10]||D.alerts;D.sources=r[11]||D.sources;D.tg=r[12]||D.tg;D.headlines=r[13]||D.headlines;D.official=r[14]||D.official;D.network=r[15]||D.network;D.projects=r[16]||D.projects;
+    if(D.archive&&!first)D.archive=null;
     renderAllDynamic();if(first||!st.live)loadSeries(rangeDays);
   });
 }
-function renderAllDynamic(){renderAlerts();renderBrief();renderPrice();renderNews();renderVoices();renderLevier();renderCompare();renderFlow();renderOnchain();renderNetwork();renderBig();renderCal();renderNext();renderFresh();calc();if(curTab==="book"&&!st.book)renderBookSnap()}
+function renderAllDynamic(){renderAlerts();renderBrief();renderPrice();renderNews();renderVoices();renderLevier();renderCompare();renderFlow();renderOnchain();renderNetwork();renderBig();renderCal();renderNext();renderFresh();renderEco();calc();if(curTab==="book"&&!st.book)renderBookSnap()}
 /* --- Couche « direct » : fonctionne seulement si la page est hébergée sur un site web --- */
 function loadLive(){
   return jget("https://api.coingecko.com/api/v3/coins/fetch-ai?localization=false&tickers=false&community_data=false&developer_data=false&sparkline=false",6000).then(function(j){
@@ -782,6 +833,7 @@ function show(id,scroll){
   if(id==="today")drawChart();
   if(id==="levier")drawOi();
   if(id==="whales")renderBig();
+  if(id==="eco"){renderEco();loadArchive()}
   var act=document.querySelector('#tabs a[data-t="'+id+'"]');if(act&&act.scrollIntoView)try{act.scrollIntoView({block:"nearest",inline:"center"})}catch(_){}
   document.title=L(R.TABS.filter(function(x){return x[0]===id})[0][1])+" · "+(LANG==="fr"?"Radar ASI Alliance":"ASI Alliance Radar");
   if(scroll)window.scrollTo(0,0);
@@ -816,6 +868,11 @@ function bind(){
   $("glq").addEventListener("input",function(e){renderGlossary(e.target.value)});
   $("thr").addEventListener("change",function(e){THRESH=+e.target.value;recomputeBig();renderBig()});
   ["cvQty","csQty","csApr","csMo","ccQty","ccFrom"].forEach(function(id){$(id).addEventListener("input",calc)});
+  $("eq").addEventListener("input",function(e){eview.q=e.target.value;eview.lim=30;renderEco()});
+  $("eorg").addEventListener("click",function(e){var b=e.target.closest("button[data-o]");if(b){eview.org=b.dataset.o;renderEco()}});
+  $("arcMore").addEventListener("click",function(){eview.lim+=30;renderEco()});
+  $("p-eco").addEventListener("click",function(e){var b=e.target.closest("[data-proj]");if(b){eview.proj=b.dataset.proj;eview.lim=30;renderEco();var c=$("arcCard");if(c&&c.scrollIntoView)c.scrollIntoView({behavior:"smooth",block:"start"});return}
+    if(e.target.closest("#arcClear")){eview.proj=null;eview.lim=30;renderEco()}});
   if($("myForm"))$("myForm").addEventListener("submit",function(e){e.preventDefault();myStake($("myAddr").value)});
 }
 /* Événements globaux (liés une seule fois) */
