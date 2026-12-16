@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-16T04:47:25Z",
+ "generated_at": "2026-12-16T04:53:06Z",
  "channels": [
   {
    "handle": "snetann",
    "name": "SingularityNET Announcements",
    "last_id": 1709,
    "last_post": "2026-12-15",
-   "checked_at": "2026-12-16T04:47:25Z"
+   "checked_at": "2026-12-16T04:53:06Z"
   },
   {
    "handle": "Fetch_AI_Announcements",
    "name": "Fetch.ai Announcements",
    "last_id": 1648,
    "last_post": "2026-09-20",
-   "checked_at": "2026-12-16T04:47:25Z"
+   "checked_at": "2026-12-16T04:53:06Z"
   }
  ],
  "items": [
