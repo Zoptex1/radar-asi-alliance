@@ -1,8 +1,30 @@
 {
- "generated_at": "2026-12-16T06:26:29Z",
+ "generated_at": "2026-12-16T07:18:41Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-16T06:53:59Z",
+   "fet": 328528,
+   "usd": 26742,
+   "from": "0x1edf71427a6164ce2213676060ce6d7e65c158e5",
+   "from_label": null,
+   "to": "0x7f604d597c15b2e2f60dc645844f68b1d781b752",
+   "to_label": "Bitstamp 61",
+   "kind": "to_exchange",
+   "hash": "0xc5b74d10ef67480c96ebcd03add7783783c25fc6b9249cebb8832431d8109041"
+  },
+  {
+   "time": "2026-12-16T06:52:47Z",
+   "fet": 328528,
+   "usd": 26742,
+   "from": "0x28cc933fecf280e720299b1258e8680355d8841f",
+   "from_label": null,
+   "to": "0x1edf71427a6164ce2213676060ce6d7e65c158e5",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0x2a876f41d32e0343fe71f00f6067694ae0d735d0f4f768ed88b2ca0456436511"
+  },
   {
    "time": "2026-12-16T06:20:35Z",
    "fet": 444389,

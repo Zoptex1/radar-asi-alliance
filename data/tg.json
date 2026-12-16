@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-16T06:26:12Z",
+ "generated_at": "2026-12-16T07:18:32Z",
  "channels": [
   {
    "handle": "snetann",
    "name": "SingularityNET Announcements",
    "last_id": 1709,
    "last_post": "2026-12-15",
-   "checked_at": "2026-12-16T06:26:12Z"
+   "checked_at": "2026-12-16T07:18:32Z"
   },
   {
    "handle": "Fetch_AI_Announcements",
    "name": "Fetch.ai Announcements",
    "last_id": 1648,
    "last_post": "2026-09-20",
-   "checked_at": "2026-12-16T06:26:12Z"
+   "checked_at": "2026-12-16T07:18:32Z"
   },
   {
    "handle": "CUDOSAnnouncement",
    "name": "ASI:Cloud (CUDOS) Announcements",
    "last_id": 1161,
    "last_post": "2026-10-27",
-   "checked_at": "2026-12-16T06:26:12Z"
+   "checked_at": "2026-12-16T07:18:32Z"
   }
  ],
  "items": [
@@ -284,7 +284,11 @@
    "text": "✅️ Omega Builders Community Call Join us for the biweekly Omega Builders session on Friday, October 9th, at 14:00 UTC. This biweekly community call brings together Omega…",
    "body": "✅️ Omega Builders Community Call Join us for the biweekly Omega Builders session on Friday, October 9th, at 14:00 UTC. This biweekly community call brings together Omega builders, SingularityNET researchers, and developers to discuss Omega's architecture, development, and applications, work through technical questions, and share projects and ideas from across the community. Add the recurring calls to your calendar: https://shorturl.at/R6cgQ —— Stay Up to Date With the Latest SingularityNET News and Updates: X l LinkedIn l Discord l Facebook l Instagram l Linktree",
    "url": "https://t.me/snetann/1691",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "Rejoignez l'appel communautaire Omega Builders le vendredi 9 octobre à 14h00 UTC pour discuter de l'architecture et des projets.",
+    "en": "Join the Omega Builders community call on Friday, October 9th at 14:00 UTC to discuss architecture and projects."
+   }
   },
   {
    "channel": "snetann",
@@ -294,7 +298,11 @@
    "text": "✅️ MeTTa Coders Biweekly Session Join the next MeTTa Coders session on Friday, October 2, at 2 PM UTC. This biweekly technical series brings together Hyperon researchers…",
    "body": "✅️ MeTTa Coders Biweekly Session Join the next MeTTa Coders session on Friday, October 2, at 2 PM UTC. This biweekly technical series brings together Hyperon researchers and developers to discuss current MeTTa work, including recent developments, implementation, research directions, use cases, and technical questions across the ecosystem. Add the series to your calendar: https://shorturl.at/R6cgQ —— Stay Up to Date With the Latest SingularityNET News and Updates: X l LinkedIn l Discord l Facebook l Instagram l Linktree",
    "url": "https://t.me/snetann/1690",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "Participez à la session MeTTa Coders le vendredi 2 octobre à 14h00 UTC pour explorer les développements et cas d'utilisation techniques.",
+    "en": "Join the MeTTa Coders session on Friday, October 2nd at 2 PM UTC to explore technical developments and use cases."
+   }
   },
   {
    "channel": "snetann",
@@ -304,7 +312,11 @@
    "text": "🔹 Technical Tuesdays on ASI:Chain Starts in Less Than 1 Hour Join us in less than 1 hour, at 5 PM UTC, for a new Technical Tuesdays session featuring Dr. Ben Goertzel…",
    "body": "🔹 Technical Tuesdays on ASI:Chain Starts in Less Than 1 Hour Join us in less than 1 hour, at 5 PM UTC, for a new Technical Tuesdays session featuring Dr. Ben Goertzel, CEO of the ASI Alliance and SingularityNET, and Greg Meredith, CEO of F1R3FLY․io, to discuss how ASI:Chain has been designed to meet the requirements of AGI and superintelligence, and our long-term vision for the network. 📱 LinkedIn live: https://www.linkedin.com/events/7509986616677990400 📱 Live on the ASI Alliance’s X account: https://x.com/ASI_Alliance/status/2104982708745355649?s=20 —— Stay Up to Date With the Latest SingularityNET News and Updates: X l LinkedIn l Discord l Facebook l Instagram l Linktree",
    "url": "https://t.me/snetann/1689",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "Dr. Ben Goertzel et Greg Meredith discutent de la conception d'ASI:Chain pour l'AGI lors de Technical Tuesdays ce soir à 17h00 UTC.",
+    "en": "Dr. Ben Goertzel and Greg Meredith discuss ASI:Chain's AGI design during Technical Tuesdays tonight at 5 PM UTC."
+   }
   },
   {
    "channel": "Fetch_AI_Announcements",
@@ -314,7 +326,11 @@
    "text": "Following reports of an exploit on 19 September, here is where things stand. > Fetch.ai contracts are not affected. No Fetch.ai contract is under threat at this time…",
    "body": "Following reports of an exploit on 19 September, here is where things stand. > Fetch.ai contracts are not affected. No Fetch.ai contract is under threat at this time, and FET continues to operate normally. > The attack is targeting SingularityNET contracts, primarily the Ethereum to Cardano bridge. The unauthorized mint was carried out through that same route. > AGIX to FET conversions are paused until further notice. Our bridge contract on the Ethereum side has also been paused as a precaution, with no indication of any vulnerability in it. Both will be restored in due course. The investigation is ongoing. We are working with the SingularityNET team and will share updates as we have them.",
    "url": "https://t.me/Fetch_AI_Announcements/1648",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "Les contrats Fetch.ai sont intacts après l'exploitation des contrats SingularityNET; les conversions AGIX vers FET sont suspendues temporairement.",
+    "en": "Fetch.ai contracts remain intact after SingularityNET contract exploit; AGIX to FET conversions are temporarily suspended."
+   }
   },
   {
    "channel": "CUDOSAnnouncement",
@@ -324,7 +340,11 @@
    "text": "Curious what's coming to 🙌 ASI:Cloud? Tune in to the live session between Joe Honan, CEO @ Singularity Compute, Haley Lowy, Chief of Staff @ SNET and Luke Gniwecki, HoP…",
    "body": "Curious what's coming to 🙌 ASI:Cloud? Tune in to the live session between Joe Honan, CEO @ Singularity Compute, Haley Lowy, Chief of Staff @ SNET and Luke Gniwecki, HoP @ CUDOS and Singularity Compute https://x.com/i/broadcasts/1dKrPrwpgQVJX",
    "url": "https://t.me/CUDOSAnnouncement/1160",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "sum": {
+    "fr": "Assistez à la session en direct sur ASI:Cloud avec Joe Honan, Haley Lowy et Luke Gniwecki pour découvrir les prochaines fonctionnalités.",
+    "en": "Watch the live session on ASI:Cloud with Joe Honan, Haley Lowy, and Luke Gniwecki to discover upcoming features."
+   }
   },
   {
    "channel": "CUDOSAnnouncement",
@@ -334,7 +354,11 @@
    "text": "MiniMax-M3 just landed on ASI:Cloud. Native multimodal (text + image + video). Tuned for long-horizon coding and agentic work! Per-token billing, no contracts, no…",
    "body": "MiniMax-M3 just landed on ASI:Cloud. Native multimodal (text + image + video). Tuned for long-horizon coding and agentic work! Per-token billing, no contracts, no lock-in. OpenAI-compatible, so your existing stack just points at a new base URL. ⚡Try it out now 🙌 Launch ASI:Cloud | Docs 💙 Follow CUDOS: 𝕏 | LinkedIn | Website | Discord",
    "url": "https://t.me/CUDOSAnnouncement/1159",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "sum": {
+    "fr": "MiniMax-M3 est disponible sur ASI:Cloud : multimodal, optimisé pour le codage, facturation à l'unité et compatible OpenAI.",
+    "en": "MiniMax-M3 is now on ASI:Cloud: multimodal, coding-optimized, pay-per-token, and OpenAI-compatible."
+   }
   },
   {
    "channel": "CUDOSAnnouncement",
