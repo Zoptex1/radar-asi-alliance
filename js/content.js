@@ -17,7 +17,8 @@ R.ASI_ONE = "https://asi1.ai";
 R.SITE = "https://zoptex1.github.io/radar-asi-alliance/";
 R.REPO = "https://github.com/Zoptex1/radar-asi-alliance";
 /* Pseudo de l'agent du Radar sur Agentverse / ASI:One (ex. "@RadarASI"). Laisser null tant qu'il n'est pas en ligne. */
-R.AGENT_HANDLE = null;
+R.AGENT_HANDLE = "@asiallianceradar";
+R.AGENT_URL = "https://asi1.ai/ai/agent1qtupt6zyuxpc32um8v7pdudls44wg3clhqeg2a4mhtfzuwva7y385ke0jkg";
 
 R.TABS = [
  ["today",{fr:"Aujourd'hui",en:"Today"}],["learn",{fr:"Débuter",en:"Start here"}],["news",{fr:"Nouvelles",en:"News"}],

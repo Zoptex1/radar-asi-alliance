@@ -122,7 +122,7 @@ en:{why_a:"What it's for",why_b:"How to read it",live:"Live",updated:"Updated",a
  dev_rssfr:"Flux RSS de toutes les nouvelles (français)",dev_rssen:"Flux RSS de toutes les nouvelles (anglais)",dev_rss_n:"Publications officielles X, Telegram, blogues et YouTube, votes, nouvelles versions et presse, dans ton lecteur RSS.",
  dev_all:"Tous les fichiers et le code",dev_all_n:"Prix, historique, baleines, levier, Telegram, blogues, réseau… dans le dossier data/ du dépôt GitHub, avec le code du Radar et de son agent.",
  dev_open:"ouvrir&nbsp;↗",dev_cite:"Libre d'utilisation : merci de mettre un lien vers le Radar.",
- dev_agent:"Demande au Radar dans ASI:One",dev_agent_n:"L'agent {h} répond en français ou en anglais avec les données du Radar : nouvelles, prix, votes, staking, alertes, dates.",dev_agent_q:"quoi de neuf aujourd'hui ?",dev_agent_btn:"Essayer {h} ↗",
+ dev_agent:"Demande au Radar dans ASI:One",dev_agent_n:"L'agent {h} répond en français ou en anglais avec les données du Radar : nouvelles, prix, votes, staking, alertes, dates.",dev_agent_q:"quoi de neuf aujourd'hui ?",dev_agent_btn:"Parler à l'agent dans ASI:One ↗",sheet_agent:"Ou demande directement à l'agent du Radar ({h}) : il répond avec les données à jour du Radar.",sheet_agent_go:"Ouvrir l'agent ↗",
  foot_support:"♥ Soutenir le Radar"
 },{
  my_title:"My staking",my_sub:"Paste your fetch1… address to see your staked FET, pending rewards, ongoing unstaking and the health of your validators. Read-only: nothing moves in your wallet.",my_lab:"Your public fetch1… address",my_btn:"Check",
@@ -139,7 +139,7 @@ en:{why_a:"What it's for",why_b:"How to read it",live:"Live",updated:"Updated",a
  dev_rssfr:"RSS feed of all the news (French)",dev_rssen:"RSS feed of all the news (English)",dev_rss_n:"Official posts from X, Telegram, blogs and YouTube, votes, new releases and press, in your RSS reader.",
  dev_all:"All the files and the code",dev_all_n:"Price, history, whales, leverage, Telegram, blogs, network… in the data/ folder of the GitHub repository, with the code of the Radar and its agent.",
  dev_open:"open&nbsp;↗",dev_cite:"Free to use: please link back to the Radar.",
- dev_agent:"Ask the Radar in ASI:One",dev_agent_n:"The {h} agent answers in English or French with the Radar's data: news, price, votes, staking, alerts, dates.",dev_agent_q:"what's new today?",dev_agent_btn:"Try {h} ↗",
+ dev_agent:"Ask the Radar in ASI:One",dev_agent_n:"The {h} agent answers in English or French with the Radar's data: news, price, votes, staking, alerts, dates.",dev_agent_q:"what's new today?",dev_agent_btn:"Talk to the agent in ASI:One ↗",sheet_agent:"Or ask the Radar's own agent ({h}) directly: it answers with the Radar's latest data.",sheet_agent_go:"Open the agent ↗",
  foot_support:"♥ Support the Radar"
 });
 function t(k,v){var s=T[LANG][k];if(s==null)s=T.fr[k];if(s==null)return k;if(v&&typeof s==="string")Object.keys(v).forEach(function(n){s=s.split("{"+n+"}").join(v[n])});return s}
@@ -298,7 +298,7 @@ function renderMy(addr,bal,dels,rew,rewBy,unb,V){
 /* ============================ DÉVELOPPEURS ET AGENTS ============================ */
 function devCard(){
   var row=function(k,n,p){var u=R.SITE+p;return '<div class="devr"><div class="k">'+t(k)+'</div><div class="faint small">'+t(n)+'</div><div class="mono addr small">'+esc(u)+'<button class="copy" data-copy="'+esc(u)+'" type="button">'+t("copy")+'</button> <a href="'+esc(u)+'" target="_blank" rel="noopener">'+t("dev_open")+'</a></div></div>'};
-  var h=R.AGENT_HANDLE,ag=h?'<div class="devr"><div class="k">'+t("dev_agent")+'</div><div class="faint small">'+t("dev_agent_n",{h:esc(h)})+'</div><a class="go" style="margin-top:8px" href="'+esc(asiUrl(h+" "+t("dev_agent_q")))+'" target="_blank" rel="noopener">'+esc(t("dev_agent_btn",{h:h}))+'</a></div>':'';
+  var h=R.AGENT_HANDLE,ag=h?'<div class="devr"><div class="k">'+t("dev_agent")+'</div><div class="faint small">'+t("dev_agent_n",{h:esc(h)})+'</div><a class="go" style="margin-top:8px" href="'+esc(safeUrl(R.AGENT_URL||asiUrl(h+" "+t("dev_agent_q"))))+'" target="_blank" rel="noopener">'+esc(t("dev_agent_btn",{h:h}))+'</a></div>':'';
   return '<div class="card gap" id="devCard"><h2>'+t("dev_title")+'</h2><div class="sub">'+t("dev_sub")+'</div>'+ag+row("dev_json","dev_json_n","data/agent.json")+row(LANG==="fr"?"dev_rssfr":"dev_rssen","dev_rss_n",LANG==="fr"?"data/feed-fr.xml":"data/feed.xml")+row(LANG==="fr"?"dev_rssen":"dev_rssfr","dev_rss_n",LANG==="fr"?"data/feed.xml":"data/feed-fr.xml")+
   '<div class="devr"><div class="k">'+t("dev_all")+'</div><div class="faint small">'+t("dev_all_n")+'</div><a class="small" href="'+esc(R.REPO)+'" target="_blank" rel="noopener">'+esc(R.REPO.replace("https://",""))+' ↗</a></div><p class="faint small" style="margin:12px 0 0">'+t("dev_cite")+'</p></div>';
 }
@@ -796,7 +796,7 @@ function build(){
   $("tabs").innerHTML=R.TABS.map(function(x){return '<a href="#'+x[0]+'" data-t="'+x[0]+'">'+esc(L(x[1]))+'</a>'}).join("");
   $("main").innerHTML=R.TABS.map(function(x){return '<section class="panel" id="p-'+x[0]+'">'+B[x[0]]()+'</section>'}).join("");
   $("langBtn").textContent=t("lang_btn");$("langBtn").setAttribute("aria-label",t("lang_label"));
-  $("fabTxt").textContent=t("asi_btn");$("sheetTitle").textContent=t("asi_title");$("sheetLead").textContent=t("asi_lead");$("sheetOwnLab").textContent=t("asi_own");$("sheetOwn").placeholder=t("asi_own_ph");$("sheetGo").textContent=t("asi_open");$("sheetAthena").textContent=t("asi_athena");$("sheetIndep").textContent=t("asi_indep");$("sheetClose").setAttribute("aria-label",t("close"));
+  $("fabTxt").textContent=t("asi_btn");$("sheetTitle").textContent=t("asi_title");$("sheetLead").textContent=t("asi_lead");$("sheetOwnLab").textContent=t("asi_own");$("sheetOwn").placeholder=t("asi_own_ph");$("sheetGo").textContent=t("asi_open");$("sheetAthena").textContent=t("asi_athena");if($("sheetAgent"))$("sheetAgent").innerHTML=R.AGENT_HANDLE&&R.AGENT_URL?esc(t("sheet_agent",{h:R.AGENT_HANDLE}))+' <a href="'+esc(safeUrl(R.AGENT_URL))+'" target="_blank" rel="noopener">'+esc(t("sheet_agent_go"))+'</a>':"";$("sheetIndep").textContent=t("asi_indep");$("sheetClose").setAttribute("aria-label",t("close"));
   $("footShare").innerHTML=shareBtn(t("share_foot"))+(R.SUPPORT&&(R.SUPPORT.eth||R.SUPPORT.native)?' <button class="sharebtn" type="button" data-support="1">'+esc(t("foot_support"))+'</button>':'');$("footWarn").innerHTML=t("foot_warn");$("footIndep").textContent=t("foot_indep");$("footMeta").textContent=t(GH?"foot_meta_gh":"foot_meta",{v:R.VERSION,d:L(R.AS_OF)});showVisits();
   each("#rngseg button",function(b){var r=+b.dataset.r;b.textContent=r===1?"24 h":(LANG==="fr"?r+" j":r+"d")});
   renderStatic();renderAllDynamic();bind();

@@ -160,7 +160,8 @@ def build_answer(question: str, d: dict) -> str:
             out += ["- %s" % (a.get("title") or {}).get(lg) for a in al[:3]]
         out += ["", T["ask"]]
     out += ["", "🔗 %s" % SITE, "_%s_" % T["foot"]]
-    return "\n".join(x for x in out if x is not None)
+    # ASI:One lit les « $ » comme des formules mathématiques : on les échappe pour qu'ils s'affichent tels quels.
+    return "\n".join(x for x in out if x is not None).replace("$", "\\$")
 
 
 def fetch_data() -> dict:
