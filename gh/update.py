@@ -366,7 +366,10 @@ SYS_RULES = ("Tu écris pour un tableau de bord communautaire sur l'ASI Alliance
 def ai_chat(system, user, max_tokens=1200):
     tries = []
     if os.environ.get("ASI_API_KEY"):
-        tries.append(("https://inference.asicloud.cudos.org/v1/chat/completions", os.environ["ASI_API_KEY"], "asi1-mini", "ASI:One (asi1-mini)", {}))
+        k = os.environ["ASI_API_KEY"]
+        # la même clé peut venir d'ASI:Cloud (asi1-mini gratuit) ou d'ASI:One (asi1.ai) : on essaie les deux
+        tries.append(("https://inference.asicloud.cudos.org/v1/chat/completions", k, "asi1-mini", "ASI:One (asi1-mini, ASI:Cloud)", {}))
+        tries.append(("https://api.asi1.ai/v1/chat/completions", k, "asi1-mini", "ASI:One (asi1-mini)", {}))
     if not tries:
         print("IA : aucune clé ASI_API_KEY dans les secrets GitHub, les résumés restent faits par le robot Claude")
         return None
