@@ -1061,6 +1061,12 @@ def v_network(d):
         if not txt_ok(x.get("tag"), 40): err(f, p + " tag")
 
 
+def v_push(d):
+    f = "push"
+    if not iso_ok(d.get("generated_at")): err(f, "generated_at")
+    if not isinstance(d.get("sent"), list) or len(d["sent"]) > 300: err(f, "sent")
+
+
 def v_robot(d):
     f = "robot"
     if not iso_ok(d.get("generated_at")): err(f, "generated_at")
@@ -1097,8 +1103,8 @@ def v_sources(d):
 
 
 CHECKS = {"market": v_market, "history": v_history, "news": v_news, "brief": v_brief, "voices": v_voices, "whales": v_whales, "book": v_book, "events": v_events,
-          "derivs": v_derivs, "peers": v_peers, "alerts": v_alerts, "sources": v_sources, "network": v_network, "robot": v_robot}
-OPTIONAL = {"derivs", "peers", "alerts", "sources", "network", "robot"}
+          "derivs": v_derivs, "peers": v_peers, "alerts": v_alerts, "sources": v_sources, "network": v_network, "robot": v_robot, "push": v_push}
+OPTIONAL = {"derivs", "peers", "alerts", "sources", "network", "robot", "push"}
 
 
 def cmd_validate():

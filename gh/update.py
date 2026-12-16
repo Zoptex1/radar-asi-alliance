@@ -43,6 +43,12 @@ def get(url, raw=False, timeout=25, headers=None):
     return b.decode("utf-8", "replace") if raw else json.loads(b)
 
 
+def post_json(url, obj, timeout=20):
+    req = urllib.request.Request(url, data=json.dumps(obj).encode("utf-8"), headers=dict(UA, **{"Content-Type": "application/json"}), method="POST")
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.status
+
+
 def load(path, default=None):
     try:
         with open(path, encoding="utf-8") as f:
@@ -688,14 +694,52 @@ def ai_brief():
 
 
 # ---------- alertes ----------
+SITE = "https://zoptex1.github.io/radar-asi-alliance/"
+NTFY = {"fr": "radar-asi-alliance-alertes", "en": "radar-asi-alliance-alerts"}  # sujets publics de l'app gratuite ntfy
+
+
 def alerts():
     save("in/alerts.json", ALERTS[:5])
     tool("alerts", "in/alerts.json")
 
 
+def push():
+    """Envoie les nouvelles alertes sur les téléphones abonnés (app gratuite ntfy), sans doublon. État : data/push.json."""
+    al = (load("data/alerts.json", {}) or {}).get("items", [])
+    st = load("data/push.json", None)
+    if st is None:  # premier passage : on n'envoie pas les vieilles alertes
+        save("data/push.json", {"generated_at": ISO_NOW, "sent": [a["id"] for a in al][:300]})
+        print("téléphones : départ (%d anciennes alertes ignorées)" % len(al))
+        return
+    sent = list(st.get("sent") or [])
+    try:
+        from zoneinfo import ZoneInfo
+        hour = datetime.now(ZoneInfo("America/Toronto")).hour
+    except Exception:
+        hour = (datetime.now(timezone.utc) - timedelta(hours=5)).hour
+    day = 7 <= hour < 23
+    now = datetime.now(timezone.utc)
+    todo = [a for a in al if a.get("id") not in sent and a.get("time") and now - datetime.fromisoformat(a["time"].replace("Z", "+00:00")) < timedelta(hours=12)
+            and (a.get("level") == "high" or (a.get("level") == "medium" and day))]
+    n = 0
+    for a in sorted(todo, key=lambda a: a.get("level") != "high")[:5]:
+        try:
+            for lg, topic in NTFY.items():
+                title, detail = (a.get("title") or {}).get(lg) or "", (a.get("detail") or {}).get(lg) or ""
+                post_json("https://ntfy.sh/", {"topic": topic, "title": title[:150], "message": (detail or title)[:600],
+                                               "priority": 4 if a.get("level") == "high" else 3,
+                                               "tags": ["rotating_light" if a.get("level") == "high" else "bell"], "click": a.get("url") or SITE})
+            sent.append(a["id"])
+            n += 1
+        except Exception as e:
+            print("téléphones : %s" % e)
+    save("data/push.json", {"generated_at": ISO_NOW, "sent": sent[-300:], "last_push": ISO_NOW if n else st.get("last_push")})
+    print("téléphones : %d alerte(s) envoyée(s)" % n)
+
+
 if __name__ == "__main__":
     for name, fn in (("prix", price), ("historique", history), ("carnet", book), ("marché", market), ("levier", derivs),
                      ("comparaison", peers), ("baleines", whales), ("telegram", telegram), ("blogues", official), ("réseau", network),
-                     ("titres", headlines), ("ia_traduction", ai_translate), ("ia_point", ai_brief), ("alertes", alerts)):
+                     ("titres", headlines), ("ia_traduction", ai_translate), ("ia_point", ai_brief), ("alertes", alerts), ("téléphones", push)):
         step(name, fn)
     subprocess.run([sys.executable, "robot/tools.py", "validate"])

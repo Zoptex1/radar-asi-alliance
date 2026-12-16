@@ -3,10 +3,9 @@
 Le site GitHub de Jam (dépôt `Zoptex1/radar-asi-alliance`) fait déjà tout seul, gratuitement, environ chaque heure :
 prix, levier, comparaison, baleines et flux vers les bourses, chaînes Telegram officielles, blogues officiels,
 chaînes YouTube officielles, votes et staking du réseau Fetch.ai, nouvelles versions des logiciels, titres de presse,
-alertes chiffrées et traductions par ASI:One. **Toi, tu fais seulement ce que GitHub ne peut pas faire gratuitement :**
+alertes, notifications sur téléphone (app gratuite ntfy) et traductions par ASI:One. **Toi, tu fais seulement ce que GitHub ne peut pas faire gratuitement :**
 
-- à **chaque** passage (environ toutes les 2 heures) : les publications X des comptes officiels, et les notifications
-  d'alerte sur le téléphone de Jam ;
+- à **chaque** passage (environ toutes les 2 heures) : les publications X des comptes officiels ;
 - au passage de **5 h 47** et à celui de **17 h 47** (heure de Toronto) seulement : en plus, les nouvelles vérifiées, les
   dates à venir et le point du jour.
 
@@ -59,9 +58,8 @@ doit rester léger.
    conseil d'achat ou de vente, aucune prédiction. Sources utiles : Binance, alternative.me, Gate, Blockscout, Mintscan.
    Puis `python3 robot/tools.py brief in/brief.json`.
 
-## 3. Notifications (à chaque passage)
-`python3 robot/tools.py notify -` affiche « A POUSSER : » suivi des alertes à envoyer, ou « RIEN A POUSSER ».
-Il retient lui-même ce qui a déjà été envoyé (fichier `data/robot.json`) : pas de doublon.
+## 3. Notifications
+Rien à faire : GitHub envoie lui-même les alertes sur les téléphones abonnés (app gratuite ntfy), sans doublon.
 
 ## 4. Vérifier
 `python3 robot/tools.py validate`. Si un fichier est invalide, remets sa version du dépôt : `git checkout -- data/<fichier>.json`,
@@ -69,7 +67,7 @@ puis relance `validate`.
 
 ## 5. Enregistrer sur GitHub (le site public se met à jour tout seul après)
 ```
-git add data/voices.json data/news.json data/brief.json data/events.json data/sources.json data/robot.json
+git add data/voices.json data/news.json data/brief.json data/events.json data/sources.json
 git commit -q -m "Robot Claude $(date -u +'%Y-%m-%d %H:%M') UTC"
 git -c push.negotiate=true push -q origin HEAD:main
 ```
@@ -83,8 +81,6 @@ Si les outils `mcp__claude-artifacts__get_artifact` et `mcp__claude-artifacts__p
 chemin complet). Si `read` vaut `users`, `org` ou `public`, ajoute `shared_live`. Outils absents ou échec : saute, et dis
 « artifact sauté » dans le bilan.
 
-## 7. Message final (envoyé en notification sur le téléphone de Jam)
-- Si l'étape 3 a affiché « A POUSSER : » : commence par `🚨 Alerte FET`, une ligne par alerte (titre et détail en français
-  simple), puis `Radar : https://zoptex1.github.io/radar-asi-alliance/`. Le bilan technique vient après, sur une ligne.
-- Sinon, une seule ligne : `Mise à jour de routine, aucune alerte.` suivie du bilan (publications X ajoutées, point du jour
-  oui/non, GitHub ok/échec, artifact ok/sauté).
+## 7. Message final
+Une seule ligne : `Mise à jour de routine.` suivie du bilan (publications X ajoutées, point du jour oui/non, GitHub ok/échec,
+artifact ok/sauté). Les alertes ne passent plus par ce message : GitHub les envoie lui-même.
