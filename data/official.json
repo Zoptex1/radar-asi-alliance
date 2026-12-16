@@ -1,46 +1,46 @@
 {
- "generated_at": "2026-12-16T16:56:26Z",
+ "generated_at": "2026-12-16T17:00:45Z",
  "sources": [
   {
    "key": "snet-blog",
    "name": "SingularityNET (blogue)",
    "url": "https://singularitynet.io/blog/",
-   "checked_at": "2026-12-16T16:56:26Z",
+   "checked_at": "2026-12-16T17:00:45Z",
    "last_post": "2026-12-10"
   },
   {
    "key": "asi-blog",
    "name": "ASI Alliance (blogue)",
    "url": "https://superintelligence.io/blog/",
-   "checked_at": "2026-12-16T16:56:26Z",
-   "last_post": null
+   "checked_at": "2026-12-16T17:00:45Z",
+   "last_post": "2026-12-11"
   },
   {
    "key": "yt-asi",
    "name": "ASI Alliance (YouTube)",
    "url": "https://www.youtube.com/channel/UC4Ifwf-4s7OHl4ycAUtuxrQ",
-   "checked_at": "2026-12-16T16:56:26Z",
+   "checked_at": "2026-12-16T17:00:45Z",
    "last_post": "2026-10-20"
   },
   {
    "key": "yt-snet",
    "name": "SingularityNET (YouTube)",
    "url": "https://www.youtube.com/channel/UCbTE8vfz5zuEK5uRnc2yjrw",
-   "checked_at": "2026-12-16T16:56:26Z",
+   "checked_at": "2026-12-16T17:00:45Z",
    "last_post": "2026-12-15"
   },
   {
    "key": "yt-fetch",
    "name": "Fetch.ai (YouTube)",
    "url": "https://www.youtube.com/channel/UCrEQK_X2Vm1kCtftlRoodXA",
-   "checked_at": "2026-12-16T16:56:26Z",
+   "checked_at": "2026-12-16T17:00:45Z",
    "last_post": "2025-05-06"
   },
   {
    "key": "yt-cudos",
    "name": "ASI:Cloud (YouTube)",
    "url": "https://www.youtube.com/channel/UCbS48Q09D5xMDCVX0T_OeCw",
-   "checked_at": "2026-12-16T16:56:26Z",
+   "checked_at": "2026-12-16T17:00:45Z",
    "last_post": "2026-01-23"
   }
  ],
@@ -66,6 +66,16 @@
    "title_fr": "Qui devrait contrôler l'IA générale ? #AGI #IA #AIDécentralisée"
   },
   {
+   "who": "asi",
+   "platform": "blog",
+   "source": "ASI Alliance (blogue)",
+   "time": "2026-12-11T11:31:31Z",
+   "title": "ASI Product & Development Updates — Edition 21",
+   "url": "https://superintelligence.io/asi-product-development-updates-edition-21/",
+   "added": "2026-12-16T17:00:45Z",
+   "title_fr": "Mises à jour produits et développement ASI — Édition 21"
+  },
+  {
    "who": "snet",
    "platform": "blog",
    "source": "SingularityNET (blogue)",
@@ -84,6 +94,16 @@
    "url": "https://singularitynet.io/singularitynet-opens-omega-hive-alpha-teams-of-ai-minds-you-can-direct-inspect-and-correct/",
    "added": "2026-12-16T05:11:30Z",
    "title_fr": "SingularityNET ouvre l'Alpha d'Omega Hive : des équipes d'esprits IA que vous pouvez diriger, inspecter et corriger."
+  },
+  {
+   "who": "asi",
+   "platform": "blog",
+   "source": "ASI Alliance (blogue)",
+   "time": "2026-12-08T19:28:23Z",
+   "title": "ASI Alliance opens public ASI Chain Testnet for AI agents as SingularityNET launches Omega Hive Alpha",
+   "url": "https://superintelligence.io/asi-alliance-opens-public-asi-chain-testnet-for-ai-agents-as-singularitynet-launches-omega-hive-alpha/",
+   "added": "2026-12-16T17:00:45Z",
+   "title_fr": "L'Alliance ASI ouvre le testnet public de la chaîne ASI alors que SingularityNET lance Omega Hive Alpha"
   },
   {
    "who": "snet",
@@ -112,7 +132,8 @@
    "time": "2026-10-06T17:51:09Z",
    "title": "ASI:Chain: The Decentralized Infrastructure for AGI and Superintelligence",
    "url": "https://www.youtube.com/watch?v=dt_8NxrABOA",
-   "added": "2026-12-16T16:56:26Z"
+   "added": "2026-12-16T16:56:26Z",
+   "title_fr": "ASI:Chain : L'infrastructure décentralisée pour l'IA générale et la superintelligence"
   },
   {
    "who": "asi",
@@ -121,7 +142,8 @@
    "time": "2026-09-17T10:43:45Z",
    "title": "Omega: Beyond the Claw",
    "url": "https://www.youtube.com/watch?v=5VrAZhZ83Qo",
-   "added": "2026-12-16T16:56:26Z"
+   "added": "2026-12-16T16:56:26Z",
+   "title_fr": "Omega : Au-delà de la griffe"
   },
   {
    "who": "snet",
@@ -180,6 +202,15 @@
    "title_fr": "Annonce du programme de troisième cycle de l'Institut californien pour la science humaine dédié à l'IAG."
   },
   {
+   "who": "asi",
+   "platform": "blog",
+   "source": "ASI Alliance (blogue)",
+   "time": "2026-06-23T14:12:07Z",
+   "title": "ASI:Create Enters Closed Beta",
+   "url": "https://superintelligence.io/asicreate-enters-closed-beta/",
+   "added": "2026-12-16T17:00:45Z"
+  },
+  {
    "who": "snet",
    "platform": "blog",
    "source": "SingularityNET (blogue)",
@@ -208,6 +239,15 @@
    "url": "https://singularitynet.io/your-invite-to-agi-26-the-19th-annual-agi-conference/",
    "added": "2026-12-16T05:11:30Z",
    "title_fr": "Votre invitation à AGI-26 : La 19e Conférence annuelle sur l'IA générale"
+  },
+  {
+   "who": "asi",
+   "platform": "blog",
+   "source": "ASI Alliance (blogue)",
+   "time": "2026-02-10T17:32:48Z",
+   "title": "The ASI:Create Closed Alpha: Building the Future of Decentralized AI, One Agent at a Time",
+   "url": "https://superintelligence.io/the-asicreate-closed-alpha-building-the-future-of-decentralized-ai-one-agent-at-a-time/",
+   "added": "2026-12-16T17:00:45Z"
   },
   {
    "who": "cudos",
@@ -266,6 +306,33 @@
    "title_fr": "SingularityNET lance ASI:Chain DevNet et le cadre Hyperon AGI"
   },
   {
+   "who": "asi",
+   "platform": "blog",
+   "source": "ASI Alliance (blogue)",
+   "time": "2025-11-13T13:31:43Z",
+   "title": "SingularityNET launches ASI:Chain DevNet and Hyperon AGI framework",
+   "url": "https://superintelligence.io/singularitynet-launches-asichain-devnet-and-hyperon-agi-framework/",
+   "added": "2026-12-16T17:00:45Z"
+  },
+  {
+   "who": "asi",
+   "platform": "blog",
+   "source": "ASI Alliance (blogue)",
+   "time": "2025-11-05T15:12:38Z",
+   "title": "The Economics of Decentralized Intelligence: Inside the Next-Gen DeAI",
+   "url": "https://superintelligence.io/the-economics-of-decentralized-intelligence-inside-the-next-gen-deai/",
+   "added": "2026-12-16T17:00:45Z"
+  },
+  {
+   "who": "asi",
+   "platform": "blog",
+   "source": "ASI Alliance (blogue)",
+   "time": "2025-11-03T15:54:28Z",
+   "title": "Getting Started with the ASI:Chain DevNet",
+   "url": "https://superintelligence.io/getting-started-with-the-asichain-devnet/",
+   "added": "2026-12-16T17:00:45Z"
+  },
+  {
    "who": "cudos",
    "platform": "youtube",
    "source": "ASI:Cloud (YouTube)",
@@ -273,6 +340,24 @@
    "title": "Walkthrough - Inside ASI:Cloud Live",
    "url": "https://www.youtube.com/watch?v=3cNojlxOdzs",
    "added": "2026-12-16T16:56:26Z"
+  },
+  {
+   "who": "asi",
+   "platform": "blog",
+   "source": "ASI Alliance (blogue)",
+   "time": "2025-09-23T10:00:23Z",
+   "title": "ASI:Cloud Launches to Deliver Permissionless AI Infrastructure for Developers, Enterprises, and Web3 Builders",
+   "url": "https://superintelligence.io/asicloud-launch/",
+   "added": "2026-12-16T17:00:45Z"
+  },
+  {
+   "who": "asi",
+   "platform": "blog",
+   "source": "ASI Alliance (blogue)",
+   "time": "2025-09-19T16:16:04Z",
+   "title": "Tokenized Intelligence: Data, Models, and Marketplace Design on ASI Chain",
+   "url": "https://superintelligence.io/tokenized-intelligence-data-models-and-marketplace-design-on-asi-chain/",
+   "added": "2026-12-16T17:00:45Z"
   },
   {
    "who": "snet",
@@ -285,6 +370,60 @@
    "title_fr": "Conversation du Dr Ben Goertzel avec le Dr Gary Marcus au Sommet mondial de l'IA 2025"
   },
   {
+   "who": "asi",
+   "platform": "blog",
+   "source": "ASI Alliance (blogue)",
+   "time": "2025-09-01T16:01:16Z",
+   "title": "Beyond Blocks: Shards, Consensus, and the Modular Architecture of ASI Chain",
+   "url": "https://superintelligence.io/beyond-blocks-shards-consensus-and-the-modular-architecture-of-asi-chain/",
+   "added": "2026-12-16T17:00:45Z"
+  },
+  {
+   "who": "asi",
+   "platform": "blog",
+   "source": "ASI Alliance (blogue)",
+   "time": "2025-08-25T14:13:05Z",
+   "title": "ASI – Pulse Series 🗞️ – Aug 5 to Aug 25, 2025",
+   "url": "https://superintelligence.io/asi-pulse-aug-5-to-aug-25-2025/",
+   "added": "2026-12-16T17:00:45Z"
+  },
+  {
+   "who": "asi",
+   "platform": "blog",
+   "source": "ASI Alliance (blogue)",
+   "time": "2025-08-20T13:47:54Z",
+   "title": "Meet the Winners – Review of the ASI Hackathon at ETHGlobal NYC",
+   "url": "https://superintelligence.io/ethglobal-nyc-winners/",
+   "added": "2026-12-16T17:00:45Z"
+  },
+  {
+   "who": "asi",
+   "platform": "blog",
+   "source": "ASI Alliance (blogue)",
+   "time": "2025-08-17T12:37:28Z",
+   "title": "Inside the Kernel: How MeTTa Powers a New Class of Decentralized AI",
+   "url": "https://superintelligence.io/metta-kernel-decentralized-ai/",
+   "added": "2026-12-16T17:00:45Z"
+  },
+  {
+   "who": "asi",
+   "platform": "blog",
+   "source": "ASI Alliance (blogue)",
+   "time": "2025-07-29T13:37:33Z",
+   "title": "Why We Are Building ASI Chain: The First Layer 1 Blockchain Designed for Advanced AI Applications",
+   "url": "https://superintelligence.io/building-asi-chain/",
+   "added": "2026-12-16T17:00:45Z"
+  },
+  {
+   "who": "asi",
+   "platform": "blog",
+   "source": "ASI Alliance (blogue)",
+   "time": "2025-07-16T08:53:08Z",
+   "title": "Artificial Superintelligence (ASI) Alliance and SingularityNET appoint David Taylor as CMO amid quest to deliver open-source AGI",
+   "url": "https://superintelligence.io/artificial-superintelligence-asi-alliance-and-singularitynet-appoint-david-taylor-as-cmo-amid-quest-to-deliver-open-source-agi/",
+   "added": "2026-12-16T17:00:45Z"
+  },
+  {
    "who": "fetch",
    "platform": "youtube",
    "source": "Fetch.ai (YouTube)",
@@ -292,6 +431,42 @@
    "title": "Back-and-Forth Agent Communication in ASI:One",
    "url": "https://www.youtube.com/watch?v=aqsqH0HJjXI",
    "added": "2026-12-16T16:56:26Z"
+  },
+  {
+   "who": "asi",
+   "platform": "blog",
+   "source": "ASI Alliance (blogue)",
+   "time": "2025-04-23T18:10:23Z",
+   "title": "Building Greener AI Infrastructure with CUDOS Intercloud",
+   "url": "https://superintelligence.io/building-greener-ai-infrastructure-with-cudos-intercloud/",
+   "added": "2026-12-16T17:00:45Z"
+  },
+  {
+   "who": "asi",
+   "platform": "blog",
+   "source": "ASI Alliance (blogue)",
+   "time": "2025-04-23T01:03:35Z",
+   "title": "Welcome to the ASI Developer Forum – Now Soft-Launched",
+   "url": "https://superintelligence.io/asi-developer-forum/",
+   "added": "2026-12-16T17:00:45Z"
+  },
+  {
+   "who": "asi",
+   "platform": "blog",
+   "source": "ASI Alliance (blogue)",
+   "time": "2025-04-21T17:42:05Z",
+   "title": "Season 12 of the Ocean Protocol $5000 FET Zealy Community Campaign!",
+   "url": "https://superintelligence.io/season-12-ocean-zealy/",
+   "added": "2026-12-16T17:00:45Z"
+  },
+  {
+   "who": "asi",
+   "platform": "blog",
+   "source": "ASI Alliance (blogue)",
+   "time": "2025-04-20T18:23:10Z",
+   "title": "Powering the Future of AI: Inside the ASI Alliance Compute Infrastructure",
+   "url": "https://superintelligence.io/powering-the-future-of-ai-inside-the-asi-alliance-compute-infrastructure/",
+   "added": "2026-12-16T17:00:45Z"
   },
   {
    "who": "fetch",
@@ -328,6 +503,15 @@
    "title": "First Agent | Blockchain AI | Fetch.ai",
    "url": "https://www.youtube.com/watch?v=vGzIA-XDKl4",
    "added": "2026-12-16T16:56:26Z"
+  },
+  {
+   "who": "asi",
+   "platform": "blog",
+   "source": "ASI Alliance (blogue)",
+   "time": "2025-03-10T07:49:36Z",
+   "title": "Functionland Integrates ASI-1 Mini with to Enable an Autonomous AI Ecosystem",
+   "url": "https://superintelligence.io/functionland-integrates-asi-1-mini-with-to-enable-an-autonomous-ai-ecosystem/",
+   "added": "2026-12-16T17:00:45Z"
   }
  ]
 }

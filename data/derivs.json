@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-16T16:56:31Z",
+ "generated_at": "2026-12-16T17:00:48Z",
  "venues": [
   {
    "name": "MEXC",
-   "funding": 2e-06,
-   "oi_fet": 59015040,
-   "oi_usd": 4668090,
-   "asof": "2026-12-16T16:56:28Z",
+   "funding": -8e-06,
+   "oi_fet": 59458910,
+   "oi_usd": 4715092,
+   "asof": "2026-12-16T17:00:44Z",
    "url": "https://futures.mexc.com/exchange/FET_USDT"
   },
   {
    "name": "KuCoin",
    "funding": 0.0001,
-   "oi_fet": 29836900,
-   "oi_usd": 2366066,
-   "asof": "2026-12-16T16:56:31Z",
+   "oi_fet": 30149480,
+   "oi_usd": 2390854,
+   "asof": "2026-12-16T17:00:48Z",
    "url": "https://www.kucoin.com/futures/trade/FETUSDTM"
   },
   {
@@ -23,22 +23,18 @@
    "oi_usd": 1273796,
    "asof": "2026-12-16T16:00:00Z",
    "url": "https://www.gate.com/futures/USDT/FET_USDT",
-   "funding": 2.6e-06
+   "funding": -1.82e-05
   }
  ],
  "gate": {
   "asof": "2026-12-16T16:00:00Z",
   "oi_usd": 1273796,
   "oi_fet": 16144434,
-  "oi_chg24": -6.37,
+  "oi_chg24": -7.15,
   "lsr_account": 2.124,
   "liq_long_24h": 1648,
   "liq_short_24h": 0,
   "series": [
-   [
-    1797350400000,
-    1360385
-   ],
    [
     1797354000000,
     1371858
@@ -138,10 +134,10 @@
   ]
  },
  "agg": null,
- "funding_avg": 3e-05,
+ "funding_avg": 2.13e-05,
  "level": "calm",
  "verdict": {
-  "fr": "Financement neutre (+0,003 % par 8 h) : pas d'excès de levier d'un côté ou de l'autre. Positions ouvertes assez stables sur 24 h (−6,4 %). Sur Gate, 68 % des comptes parient à la hausse.",
-  "en": "Neutral funding (+0.003% per 8h): no excess leverage on either side. Open interest fairly stable over 24h (−6.4%). On Gate, 68% of accounts are betting on a rise."
+  "fr": "Financement neutre (+0,002 % par 8 h) : pas d'excès de levier d'un côté ou de l'autre. Positions ouvertes assez stables sur 24 h (−7,2 %). Sur Gate, 68 % des comptes parient à la hausse.",
+  "en": "Neutral funding (+0.002% per 8h): no excess leverage on either side. Open interest fairly stable over 24h (−7.2%). On Gate, 68% of accounts are betting on a rise."
  }
 }
