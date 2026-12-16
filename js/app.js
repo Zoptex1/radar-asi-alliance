@@ -641,7 +641,10 @@ function applyMarket(m){
   if(m.circ)S.circ=m.circ;if(m.total)S.total=m.total;if(m.fng)S.fng=m.fng;
   if(m.fx){if(m.fx.CAD)st.fx.CAD=m.fx.CAD;if(m.fx.EUR)st.fx.EUR=m.fx.EUR}
 }
-function loadJson(name){return jget("data/"+name+".json?ts="+Date.now(),7000).catch(function(){return null})}
+function loadJson(name){var u=function(){return "data/"+name+".json?ts="+Date.now()};
+  /* un raté passager du serveur (503 pendant une mise en ligne) : on réessaie 2 fois avant d'abandonner */
+  return jget(u(),7000).catch(function(){return new Promise(function(ok){setTimeout(ok,1500)}).then(function(){return jget(u(),7000)})})
+    .catch(function(){return new Promise(function(ok){setTimeout(ok,4000)}).then(function(){return jget(u(),9000)})}).catch(function(){return null})}
 function refreshData(first){
   return Promise.all(["market","history","news","brief","voices","whales","book","events","derivs","peers","alerts","sources","tg","headlines","official","network"].map(loadJson)).then(function(r){
     if(r[0])applyMarket(r[0]);if(r[1]&&r[1].daily)D.history=r[1];D.news=r[2]||D.news;D.brief=r[3]||D.brief;D.voices=r[4]||D.voices;D.whales=r[5]||D.whales;D.book=r[6]||D.book;D.events=r[7]||D.events;
