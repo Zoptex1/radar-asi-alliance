@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-16T23:20:48Z",
- "count": 46,
+ "generated_at": "2026-12-16T23:27:11Z",
+ "count": 47,
  "orgs": {
   "asi": 6,
   "fetch": 13,
   "snet": 14,
   "cudos": 2,
   "past": 1,
-  "eco": 10
+  "eco": 11
  },
  "archive_count": 114,
  "archive_since": "2025-03-10T07:49:36Z",
@@ -1990,12 +1990,44 @@
    "org": "eco",
    "cat": "spinoff",
    "st": "spinoff",
-   "name": "Jam Galaxy",
+   "name": "Jam Galaxy (Desdemona's Dream)",
    "desc": {
-    "fr": "Projet musical de l'écosystème SingularityNET qui mêle création musicale et IA.",
-    "en": "Music project in the SingularityNET ecosystem that blends music making and AI."
+    "fr": "Projet musical de l'écosystème SingularityNET : une plateforme de musique et un groupe mené par la robote chanteuse Desdemona (conçue par Hanson Robotics, avec l'IA de SingularityNET) et Ben Goertzel au clavier. Le groupe s'appelle maintenant Desdemona's Dream.",
+    "en": "Music project in the SingularityNET ecosystem: a music platform and a band fronted by the robot singer Desdemona (built by Hanson Robotics, with SingularityNET's AI) and Ben Goertzel on keyboards. The band is now called Desdemona's Dream."
    },
    "links": [],
+   "n_all": 1,
+   "n30": 1,
+   "last": "2026-12-10T12:00:00Z",
+   "mentions": [
+    {
+     "time": "2026-12-10T12:00:00Z",
+     "kind": "x",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Presents the album \"Plight of the Humans\" by Desdemona's Dream: the robot Desdemona on vocals, Ben Goertzel on keyboards.",
+      "fr": "Présente l'album « Plight of the Humans » de Desdemona's Dream : la robot Desdemona au chant, Ben Goertzel au clavier."
+     },
+     "url": "https://x.com/SingularityNET/status/2131100027749904495"
+    }
+   ]
+  },
+  {
+   "id": "awakening-health",
+   "org": "eco",
+   "cat": "spinoff",
+   "st": "spinoff",
+   "name": "Awakening Health (Grace)",
+   "desc": {
+    "fr": "Coentreprise lancée en 2020 par Hanson Robotics et Singularity Studio (issue de SingularityNET) pour des robots en santé. Son robot Grace, une « sœur » de Sophia, devait aider le personnel soignant, surtout auprès des aînés.",
+    "en": "Joint venture launched in 2020 by Hanson Robotics and Singularity Studio (a SingularityNET spinoff) for healthcare robots. Its robot Grace, a \"sister\" of Sophia, was meant to help care staff, especially with seniors."
+   },
+   "links": [
+    [
+     "Site",
+     "https://awakening.health/"
+    ]
+   ],
    "n_all": 0,
    "n30": 0,
    "last": null,
