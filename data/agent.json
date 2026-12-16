@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-16T22:21:26Z",
+ "generated_at": "2026-12-16T22:23:08Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0799,
-  "chg24_pct": -1.236,
-  "chg7_pct": -6.44,
-  "chg30_pct": -39.6,
-  "btc_chg7_pct": -12.245,
+  "usd": 0.0801,
+  "chg24_pct": -0.989,
+  "chg7_pct": -6.425,
+  "chg30_pct": -39.5,
+  "btc_chg7_pct": -12.32,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin et que les autres jetons d'IA (FET −6,4 %, Bitcoin −12,2 %, jetons d'IA −10,4 % en moyenne) : il résiste mieux que le marché.",
-   "en": "Over 7 days, FET is doing better than Bitcoin and the other AI tokens (FET −6.4%, Bitcoin −12.2%, AI tokens −10.4% on average): it is holding up better than the market."
+   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin et que les autres jetons d'IA (FET −6,4 %, Bitcoin −12,3 %, jetons d'IA −10,3 % en moyenne) : il résiste mieux que le marché.",
+   "en": "Over 7 days, FET is doing better than Bitcoin and the other AI tokens (FET −6.4%, Bitcoin −12.3%, AI tokens −10.3% on average): it is holding up better than the market."
   },
   "market_mood": {
    "value": 6,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-16T22:21:28Z"
+  "asof": "2026-12-16T22:23:10Z"
  },
  "brief": {
   "date": "2026-12-16",
@@ -362,7 +362,7 @@
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-16T22:21:26Z",
+  "asof": "2026-12-16T22:23:08Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
