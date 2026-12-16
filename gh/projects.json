@@ -965,14 +965,38 @@
    "org": "eco",
    "cat": "spinoff",
    "st": "spinoff",
-   "name": "Jam Galaxy",
+   "name": "Jam Galaxy (Desdemona's Dream)",
    "desc": {
-    "fr": "Projet musical de l'écosystème SingularityNET qui mêle création musicale et IA.",
-    "en": "Music project in the SingularityNET ecosystem that blends music making and AI."
+    "fr": "Projet musical de l'écosystème SingularityNET : une plateforme de musique et un groupe mené par la robote chanteuse Desdemona (conçue par Hanson Robotics, avec l'IA de SingularityNET) et Ben Goertzel au clavier. Le groupe s'appelle maintenant Desdemona's Dream.",
+    "en": "Music project in the SingularityNET ecosystem: a music platform and a band fronted by the robot singer Desdemona (built by Hanson Robotics, with SingularityNET's AI) and Ben Goertzel on keyboards. The band is now called Desdemona's Dream."
    },
    "links": [],
    "kw": [
-    "jam galaxy"
+    "jam galaxy",
+    "desdemona"
+   ]
+  },
+  {
+   "id": "awakening-health",
+   "org": "eco",
+   "cat": "spinoff",
+   "st": "spinoff",
+   "name": "Awakening Health (Grace)",
+   "desc": {
+    "fr": "Coentreprise lancée en 2020 par Hanson Robotics et Singularity Studio (issue de SingularityNET) pour des robots en santé. Son robot Grace, une « sœur » de Sophia, devait aider le personnel soignant, surtout auprès des aînés.",
+    "en": "Joint venture launched in 2020 by Hanson Robotics and Singularity Studio (a SingularityNET spinoff) for healthcare robots. Its robot Grace, a \"sister\" of Sophia, was meant to help care staff, especially with seniors."
+   },
+   "links": [
+    [
+     "Site",
+     "https://awakening.health/"
+    ]
+   ],
+   "kw": [
+    "awakening health",
+    "\\bgrace\\b(?= (the )?robot| robot)",
+    "robot grace",
+    "robote grace"
    ]
   },
   {
