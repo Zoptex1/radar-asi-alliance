@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-16T08:17:42Z",
+ "generated_at": "2026-12-16T09:18:37Z",
  "channels": [
   {
    "handle": "snetann",
    "name": "SingularityNET Announcements",
    "last_id": 1709,
    "last_post": "2026-12-15",
-   "checked_at": "2026-12-16T08:17:42Z"
+   "checked_at": "2026-12-16T09:18:37Z"
   },
   {
    "handle": "Fetch_AI_Announcements",
    "name": "Fetch.ai Announcements",
    "last_id": 1648,
    "last_post": "2026-09-20",
-   "checked_at": "2026-12-16T08:17:42Z"
+   "checked_at": "2026-12-16T09:18:37Z"
   },
   {
    "handle": "CUDOSAnnouncement",
    "name": "ASI:Cloud (CUDOS) Announcements",
    "last_id": 1161,
    "last_post": "2026-10-27",
-   "checked_at": "2026-12-16T08:17:42Z"
+   "checked_at": "2026-12-16T09:18:37Z"
   }
  ],
  "items": [
@@ -452,7 +452,11 @@
    "text": "🎙️ Meet Speech on ASI:Cloud Turn audio into text. Turn text into audio. It's that simple. ✨ Transcribe - Upload or record audio (up to 5 min), get accurate transcripts…",
    "body": "🎙️ Meet Speech on ASI:Cloud Turn audio into text. Turn text into audio. It's that simple. ✨ Transcribe - Upload or record audio (up to 5 min), get accurate transcripts instantly ✨ Synthesise - 8 unique AI voices to bring your text to life Best part? It's completely free. Try it",
    "url": "https://t.me/CUDOSAnnouncement/1154",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "sum": {
+    "fr": "ASI:Cloud lance Speech on ASI, un outil gratuit de transcription et synthèse vocale IA simple et instantané.",
+    "en": "ASI:Cloud launches Speech on ASI, a free, simple, and instant AI transcription and voice synthesis tool."
+   }
   },
   {
    "channel": "CUDOSAnnouncement",
@@ -462,7 +466,11 @@
    "text": "🚀 New VM rental flow just dropped on ASI:Cloud 3 clean steps to deploy 1️⃣ Pick your machine - filter by vCPUs, RAM, storage. CPU or GPU. 158+ options from $0.02/hr 2️⃣…",
    "body": "🚀 New VM rental flow just dropped on ASI:Cloud 3 clean steps to deploy 1️⃣ Pick your machine - filter by vCPUs, RAM, storage. CPU or GPU. 158+ options from $0.02/hr 2️⃣ Configure - name it, pick your OS (Ubuntu/Fedora/Debian/CentOS), add SSH keys, startup scripts 3️⃣ Pay & Deploy - account balance, card via Stripe, OR crypto (FET, USDT, USDC, ETH, OSMO) From browse to running VM in under 2 minutes ⚡Try it out now 🙌 Launch ASI:Cloud | Docs 💙 Follow CUDOS: 𝕏 | LinkedIn | Website | Discord",
    "url": "https://t.me/CUDOSAnnouncement/1153",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "sum": {
+    "fr": "ASI:Cloud propose un nouveau flux de location de VM en trois étapes, avec paiement crypto ou carte via Stripe.",
+    "en": "ASI:Cloud introduces a new three-step VM rental flow with crypto or card payments via Stripe."
+   }
   },
   {
    "channel": "CUDOSAnnouncement",
@@ -472,7 +480,11 @@
    "text": "📣 Fiat payments are now live on ASI:Cloud You can now pay by card and enjoy: 💳 Recurring billing 📊 Usage tracking But mechanically nothing changes: ✅ Wallet login ✅ No…",
    "body": "📣 Fiat payments are now live on ASI:Cloud You can now pay by card and enjoy: 💳 Recurring billing 📊 Usage tracking But mechanically nothing changes: ✅ Wallet login ✅ No KYC ✅ Permissionless by design 🌐 Just more ways to compute. Try it out now",
    "url": "https://t.me/CUDOSAnnouncement/1152",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "sum": {
+    "fr": "Les paiements par fiat sont activés sur ASI:Cloud pour la facturation récurrente, sans changer l'accès sans KYC.",
+    "en": "Fiat payments are now live on ASI:Cloud for recurring billing, without changing the no-KYC access model."
+   }
   },
   {
    "channel": "Fetch_AI_Announcements",
@@ -482,7 +494,11 @@
    "text": "📣 Tune in on the 27th of January at 19:00 UTC for a collective exploration of FetchCoder v2 led by our CTO Devon Bleibtrey alongside the Cosmos Labs crew as we explore…",
    "body": "📣 Tune in on the 27th of January at 19:00 UTC for a collective exploration of FetchCoder v2 led by our CTO Devon Bleibtrey alongside the Cosmos Labs crew as we explore the role of vibe coders and their ability to supercharge not only Agent development but blockchain development. 🔗 Tune in live on X https://x.com/Fetch_ai/status/2015693449589125517 🔗 Read the full-release: https://x.com/Fetch_ai/status/2011802205855035554",
    "url": "https://t.me/Fetch_AI_Announcements/1644",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "Écoutez le 27 janvier à 19h UTC une discussion sur FetchCoder v2 avec le CTO Devon Bleibtrey et Cosmos Labs.",
+    "en": "Tune in Jan 27 at 19:00 UTC for a discussion on FetchCoder v2 with CTO Devon Bleibtrey and Cosmos Labs."
+   }
   },
   {
    "channel": "CUDOSAnnouncement",
@@ -492,7 +508,11 @@
    "text": "The next evolution of ASI:Cloud is live 🚀 • @WalletConnect login + payments • Improved billing visibility with PDF receipts & email notifications • Cleaner, faster UI…",
    "body": "The next evolution of ASI:Cloud is live 🚀 • @WalletConnect login + payments • Improved billing visibility with PDF receipts & email notifications • Cleaner, faster UI and login flows Fewer steps. Better tracking. Smoother access. Start building now: https://asicloud.cudos.org/?utm_source=twitter&utm_medium=organic&utm_campaign=cudos-community-engagement= 🙌 Launch ASI:Cloud | Docs 💙 Follow CUDOS: 𝕏 | LinkedIn | Website | Discord",
    "url": "https://t.me/CUDOSAnnouncement/1151",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "sum": {
+    "fr": "La nouvelle version d'ASI:Cloud intègre WalletConnect, des reçus PDF et une interface utilisateur améliorée pour plus de fluidité.",
+    "en": "The new ASI:Cloud version integrates WalletConnect, PDF receipts, and an improved UI for smoother user experience."
+   }
   },
   {
    "channel": "CUDOSAnnouncement",
@@ -502,7 +522,11 @@
    "text": "🎉 2025 was a foundational year for 🙌 ASI:Cloud — we evolved from early access to a full-stack, permissionless #AI infrastructure layer. Here’s our year in review and…",
    "body": "🎉 2025 was a foundational year for 🙌 ASI:Cloud — we evolved from early access to a full-stack, permissionless #AI infrastructure layer. Here’s our year in review and what’s coming next 👇 🌐 September 2025 — Early Access Launch • Permissionless compute • Crypto-native design • Instant inference deployments • Powered by CUDOS, co-developed with @S_Compute, built with the @ASI_Alliance 🚀 October 2025 — Public Release • Wallet-based access • OpenAI-compatible APIs • Pay-per-use pricing • No accounts. No contracts. No KYC. 🧠 November 2025 — ASI:Accelerator Launch Supporting: • #AI startups • #Web3 protocols • Research & enterprise pilots 📩 Apply to take part: cudos.org/accelerator 🔮 2026 Roadmap…",
    "url": "https://t.me/CUDOSAnnouncement/1150",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "sum": {
+    "fr": "ASI:Cloud célèbre sa transition vers une infrastructure IA permissionless complète en 2025, avec un accélérateur et une roadmap 2026.",
+    "en": "ASI:Cloud celebrates its evolution into full-stack permissionless AI infrastructure in 2025, featuring an accelerator and 2026 roadmap."
+   }
   },
   {
    "channel": "CUDOSAnnouncement",
