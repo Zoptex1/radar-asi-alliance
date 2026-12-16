@@ -2,7 +2,8 @@
 
 **All the ASI Alliance and FET news in one place, right inside ASI:One.** Free, independent, updated about every hour.
 
-Ask in English or French. The agent answers from the public data of the
+Talk to it like a person, in English, French or your own language: ask follow-up questions and it remembers the last few
+messages of the conversation. It answers from the public data of the
 [ASI Alliance Radar](https://zoptex1.github.io/radar-asi-alliance/), a free community dashboard that gathers every official
 post about the ASI Alliance (Fetch.ai, SingularityNET, CUDOS / ASI:Cloud, ASI:One, Agentverse) and the FET token.
 
@@ -25,13 +26,19 @@ post about the ASI Alliance (Fetch.ai, SingularityNET, CUDOS / ASI:Cloud, ASI:On
 - "Any whale alerts?"
 - "What's coming up for the ASI Alliance?"
 - "Latest SingularityNET videos"
-- « Quoi de neuf sur l'ASI Alliance ? » / « Combien vaut le FET ? »
+- "Why is FET down this week?" then "And compared with Bitcoin?"
+- « Quoi de neuf sur l'ASI Alliance ? » / « Combien vaut le FET ? » / « Explique-moi le staking simplement »
 
 ## Data and limits
 
 - Source: the Radar's public file https://zoptex1.github.io/radar-asi-alliance/data/agent.json, rebuilt automatically about every hour
   from Binance, Blockscout, the official Telegram channels, blogs and YouTube channels, the Fetch.ai network API and GitHub.
+- Conversation powered by ASI:One's asi1-mini model, grounded in the Radar's data: it says so when something isn't in the data
+  instead of making it up. If the AI is unavailable, the agent still answers with ready-made replies (news, price, votes, staking,
+  alerts, dates, videos, search).
+- It remembers the last 4 questions and answers for 30 minutes, then forgets them. Nothing else is kept.
 - Every answer links to its sources and to the Radar.
+- It never asks for a seed phrase, private key or password — nobody legit ever will.
 - Independent community project, not affiliated with the ASI Alliance, Fetch.ai, SingularityNET or CUDOS.
 - **Not financial advice.** Crypto is volatile.
 
