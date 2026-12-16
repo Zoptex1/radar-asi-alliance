@@ -14,6 +14,7 @@ Chats about the ASI Alliance and FET using the Radar's public data. With an ASI:
 ASI_API_KEY) it holds a real conversation through asi1-mini; without one it falls back to ready-made answers.
 Not financial advice.
 """
+import hashlib
 import os
 import re
 import time
@@ -42,7 +43,8 @@ MEMORY_S = 30 * 60   # une conversation est oubliée après 30 minutes sans mess
 KEEP = 8             # messages gardés en mémoire : les 4 dernières questions et réponses
 PER_USER_DAY = 40    # réponses de l'IA par personne et par jour
 ALL_DAY = 400        # réponses de l'IA par jour pour tout le monde ; au-delà, réponses toutes faites
-PAUSE_S = 30 * 60    # si ASI:One refuse (limite atteinte ou clé refusée), on attend 30 minutes avant de réessayer
+PAUSE_S = 30 * 60    # si ASI:One dit « limite atteinte », on attend 30 minutes avant de réessayer
+DEAD_KEY_S = 6 * 3600  # une clé refusée (invalide) n'est pas réessayée pendant 6 heures
 DATA_TTL = 300       # les données du Radar sont relues au plus toutes les 5 minutes
 
 SYSTEM = """You are the ASI Alliance Radar agent: a free, independent assistant made by a community member. People talk to you in ASI:One and Agentverse.
@@ -162,7 +164,8 @@ INTENTS = [
     ("thanks", r"^\s*(thanks?|thank you|thx|ty|merci( beaucoup| bien)?|parfait|super|genial|cool|ok|okay|d'accord|nice|great|top)\b"
                r"[\s,!.]*[\w']{0,14}[\s!.]*$"),
     ("more", r"^\s*(more|plus|encore|next|suivant|la suite|et (apres|ensuite)|d'autres|autres|others?|more news|plus de nouvelles)\s*[?!.]*\s*$"),
-    ("price", r"\bprice|\bprix\b|\bcours\b|how much|combien (vaut|coute)|\bvaut\b|\bworth\b|market ?cap|capitalisation|\bchart\b|graphique"),
+    ("price", r"\bprice|\bprix\b|\bcours\b|how much|combien (vaut|coute)|\ba combien\b|\bvaut\b|\bvaleur\b|\bworth\b|market ?cap|"
+              r"capitalisation|\bchart\b|graphique"),
     ("votes", r"\bvotes?\b|governance|gouvernance|proposals?|propositions?|\bdao\b"),
     ("staking", r"stak|validat|\bapr\b|\bapy\b|rendement|yield|delegat|deleguer|unbond|recompense|rewards?"),
     ("alerts", r"alert|whale|baleine|warning|danger"),
@@ -540,12 +543,19 @@ def llm_messages(question: str, d, conv: dict, lg: str):
     return msgs
 
 
-def api_key():
+def api_keys():
+    """Clés ASI trouvées dans les secrets (nom, valeur), sans doublon. La valeur n'est jamais écrite dans les journaux."""
+    out, seen = [], set()
     for n in KEY_NAMES:
         v = os.environ.get(n) or globals().get(n)
-        if isinstance(v, str) and len(v.strip()) > 10:
-            return v.strip()
-    return None
+        if isinstance(v, str) and len(v.strip()) > 10 and v.strip() not in seen:
+            seen.add(v.strip())
+            out.append((n, v.strip()))
+    return out
+
+
+def fp(key: str) -> str:
+    return hashlib.sha256(key.encode()).hexdigest()[:12]
 
 
 def llm_allowed(ctx, sender: str) -> bool:
@@ -569,45 +579,58 @@ def clean_llm(txt) -> str:
     return t[:3500]
 
 
-def ask_llm(ctx, messages, key):
-    order = list(range(len(LLMS)))
+def ask_llm(ctx, messages, keys):
+    """Essaie chaque clé valide sur ASI:One puis ASI:Cloud ; retient la combinaison qui marche."""
+    now = time.time()
+    dead = st_get(ctx, "llm_dead_keys")
+    dead = {k: t for k, t in dead.items() if t > now} if isinstance(dead, dict) else {}
     pref = st_get(ctx, "llm_pref")
-    if isinstance(pref, int) and pref in order:
-        order.remove(pref)
-        order.insert(0, pref)
-    start, dead, tried, refused = time.time(), set(), 0, 0
-    for i in order:
-        name, url, model = LLMS[i]
-        if url in dead or time.time() - start > 30:
+    pref = pref if isinstance(pref, dict) else {}
+    keys = sorted(keys, key=lambda nk: 0 if fp(nk[1]) == pref.get("k") else 1)
+    start = time.time()
+    for kname, key in keys:
+        if fp(key) in dead:
             continue
-        tried += 1
-        try:
-            r = requests.post(url, timeout=(5, 25), json={"model": model, "messages": messages, "temperature": 0.4, "max_tokens": 700},
-                              headers=dict(UA, **{"Authorization": "Bearer " + key, "Content-Type": "application/json"}))
-        except Exception as e:
-            ctx.logger.warning("IA %s (%s) : %s" % (name, model, str(e)[:150]))
-            dead.add(url)
-            continue
-        if r.status_code == 200:
+        order = list(range(len(LLMS)))
+        if fp(key) == pref.get("k") and pref.get("i") in order:
+            order.remove(pref["i"])
+            order.insert(0, pref["i"])
+        bad_urls, tried, refused = set(), 0, 0
+        for i in order:
+            name, url, model = LLMS[i]
+            if url in bad_urls or time.time() - start > 30:
+                continue
+            tried += 1
             try:
-                txt = clean_llm(r.json()["choices"][0]["message"]["content"])
-            except Exception:
-                txt = ""
-            if txt:
-                if pref != i:
-                    st_set(ctx, "llm_pref", i)
-                return txt
-            ctx.logger.warning("IA %s (%s) : réponse vide" % (name, model))
-            continue
-        ctx.logger.warning("IA %s (%s) : HTTP %s %s" % (name, model, r.status_code, (r.text or "")[:160].replace(key, "***")))
-        if r.status_code in (401, 403):
-            dead.add(url)
-            refused += 1
-        elif r.status_code in (402, 429):
-            st_set(ctx, "llm_pause_until", time.time() + PAUSE_S)
-            return None
-    if tried and refused == tried:
-        st_set(ctx, "llm_pause_until", time.time() + PAUSE_S)
+                r = requests.post(url, timeout=(5, 25), json={"model": model, "messages": messages, "temperature": 0.4, "max_tokens": 700},
+                                  headers=dict(UA, **{"Authorization": "Bearer " + key, "Content-Type": "application/json"}))
+            except Exception as e:
+                ctx.logger.warning("IA %s (%s, clé %s) : %s" % (name, model, kname, str(e)[:150]))
+                bad_urls.add(url)
+                continue
+            if r.status_code == 200:
+                try:
+                    txt = clean_llm(r.json()["choices"][0]["message"]["content"])
+                except Exception:
+                    txt = ""
+                if txt:
+                    if pref.get("k") != fp(key) or pref.get("i") != i:
+                        st_set(ctx, "llm_pref", {"k": fp(key), "i": i})
+                    return txt
+                ctx.logger.warning("IA %s (%s, clé %s) : réponse vide" % (name, model, kname))
+                continue
+            ctx.logger.warning("IA %s (%s, clé %s) : HTTP %s %s" % (name, model, kname, r.status_code,
+                                                                   (r.text or "")[:160].replace(key, "***")))
+            if r.status_code in (401, 403):
+                bad_urls.add(url)
+                refused += 1
+            elif r.status_code in (402, 429):
+                st_set(ctx, "llm_pause_until", time.time() + PAUSE_S)
+                return None
+        if tried and refused == tried:
+            dead[fp(key)] = now + DEAD_KEY_S
+            st_set(ctx, "llm_dead_keys", dead)
+            ctx.logger.warning("Clé %s refusée partout : mise de côté pour 6 h" % kname)
     return None
 
 
@@ -639,15 +662,17 @@ def save_conv(ctx, sender: str, conv: dict, now: float):
 
 
 def reply_to(ctx, sender: str, question: str):
-    """Renvoie la réponse affichée et le mode utilisé ("ia" ou "simple")."""
+    """Renvoie la réponse affichée, le mode utilisé ("ia" ou "simple") et la langue."""
     now = time.time()
-    conv = load_conv(ctx, sender, now)
+    session = str(getattr(ctx, "session", "") or "")
+    cid = sender + ("|" + session if session else "")  # un fil de discussion ASI:One = une conversation
+    conv = load_conv(ctx, cid, now)
     lg = lang_of(question, conv.get("lg"))
     d = get_data(ctx)
     answer, mode = None, "simple"
-    key = api_key()
-    if key and llm_allowed(ctx, sender):
-        answer = ask_llm(ctx, llm_messages(question, d, conv, lg), key)
+    keys = api_keys()
+    if keys and llm_allowed(ctx, sender):
+        answer = ask_llm(ctx, llm_messages(question, d, conv, lg), keys)
         if answer:
             mode = "ia"
     if not answer:
@@ -656,7 +681,7 @@ def reply_to(ctx, sender: str, question: str):
     conv["h"] = (conv.get("h") or []) + [{"r": "u", "c": question[:800]}, {"r": "a", "c": answer[:1500]}]
     conv["n"] = conv.get("n", 0) + 1
     conv["lg"] = lg
-    save_conv(ctx, sender, conv, now)
+    save_conv(ctx, cid, conv, now)
     return shown, mode, lg
 
 
@@ -666,14 +691,16 @@ protocol = Protocol(spec=chat_protocol_spec)
 
 @agent.on_event("startup")
 async def startup(ctx: Context):
-    ctx.logger.info("Radar ASI Alliance prêt · conversation par IA : %s" % (
-        "oui (clé ASI trouvée)" if api_key() else "non (pas de secret ASI_API_KEY : réponses toutes faites)"))
+    names = [n for n, _ in api_keys()]
+    ctx.logger.info("Radar ASI Alliance prêt · clés ASI trouvées : %s" % (
+        ", ".join(names) if names else "aucune (ajoute le secret ASI_API_KEY ; en attendant, réponses toutes faites)"))
 
 
 @protocol.on_message(ChatMessage)
 async def handle_chat(ctx: Context, sender: str, msg: ChatMessage):
     await ctx.send(sender, ChatAcknowledgement(timestamp=datetime.now(timezone.utc), acknowledged_msg_id=msg.msg_id))
-    question = " ".join(item.text for item in msg.content if isinstance(item, TextContent)).strip()[:2000]
+    question = " ".join(item.text for item in msg.content if isinstance(item, TextContent))
+    question = re.sub(r"(^|\s)@[A-Za-z0-9_]{3,}\b", " ", question).strip()[:2000]
     if not question:
         return
     try:
