@@ -1,46 +1,46 @@
 {
- "generated_at": "2026-12-16T18:04:58Z",
+ "generated_at": "2026-12-16T18:33:15Z",
  "sources": [
   {
    "key": "snet-blog",
    "name": "SingularityNET (blogue)",
    "url": "https://singularitynet.io/blog/",
-   "checked_at": "2026-12-16T18:04:58Z",
+   "checked_at": "2026-12-16T18:33:15Z",
    "last_post": "2026-12-10"
   },
   {
    "key": "asi-blog",
    "name": "ASI Alliance (blogue)",
    "url": "https://superintelligence.io/blog/",
-   "checked_at": "2026-12-16T18:04:58Z",
+   "checked_at": "2026-12-16T18:33:15Z",
    "last_post": "2026-12-11"
   },
   {
    "key": "yt-asi",
    "name": "ASI Alliance (YouTube)",
    "url": "https://www.youtube.com/channel/UC4Ifwf-4s7OHl4ycAUtuxrQ",
-   "checked_at": "2026-12-16T18:04:58Z",
+   "checked_at": "2026-12-16T18:33:15Z",
    "last_post": "2026-10-20"
   },
   {
    "key": "yt-snet",
    "name": "SingularityNET (YouTube)",
    "url": "https://www.youtube.com/channel/UCbTE8vfz5zuEK5uRnc2yjrw",
-   "checked_at": "2026-12-16T18:04:58Z",
+   "checked_at": "2026-12-16T18:33:15Z",
    "last_post": "2026-12-15"
   },
   {
    "key": "yt-fetch",
    "name": "Fetch.ai (YouTube)",
    "url": "https://www.youtube.com/channel/UCrEQK_X2Vm1kCtftlRoodXA",
-   "checked_at": "2026-12-16T18:04:58Z",
+   "checked_at": "2026-12-16T18:33:15Z",
    "last_post": "2025-05-06"
   },
   {
    "key": "yt-cudos",
    "name": "ASI:Cloud (YouTube)",
    "url": "https://www.youtube.com/channel/UCbS48Q09D5xMDCVX0T_OeCw",
-   "checked_at": "2026-12-16T18:04:58Z",
+   "checked_at": "2026-12-16T18:33:15Z",
    "last_post": "2026-01-23"
   }
  ],
@@ -432,7 +432,8 @@
    "time": "2025-07-29T13:37:33Z",
    "title": "Why We Are Building ASI Chain: The First Layer 1 Blockchain Designed for Advanced AI Applications",
    "url": "https://superintelligence.io/building-asi-chain/",
-   "added": "2026-12-16T17:00:45Z"
+   "added": "2026-12-16T17:00:45Z",
+   "title_fr": "Pourquoi nous construisons la chaîne ASI : La première blockchain de couche 1 conçue pour les applications d'IA avancées."
   },
   {
    "who": "asi",
@@ -441,7 +442,8 @@
    "time": "2025-07-16T08:53:08Z",
    "title": "Artificial Superintelligence (ASI) Alliance and SingularityNET appoint David Taylor as CMO amid quest to deliver open-source AGI",
    "url": "https://superintelligence.io/artificial-superintelligence-asi-alliance-and-singularitynet-appoint-david-taylor-as-cmo-amid-quest-to-deliver-open-source-agi/",
-   "added": "2026-12-16T17:00:45Z"
+   "added": "2026-12-16T17:00:45Z",
+   "title_fr": "L'Alliance ASI et SingularityNET nomment David Taylor comme directeur du marketing alors qu'ils visent à fournir une IA générale open source."
   },
   {
    "who": "fetch",
@@ -450,7 +452,8 @@
    "time": "2025-05-06T08:04:19Z",
    "title": "Back-and-Forth Agent Communication in ASI:One",
    "url": "https://www.youtube.com/watch?v=aqsqH0HJjXI",
-   "added": "2026-12-16T16:56:26Z"
+   "added": "2026-12-16T16:56:26Z",
+   "title_fr": "Communication agent par agent dans ASI:One."
   },
   {
    "who": "asi",
@@ -459,7 +462,8 @@
    "time": "2025-04-23T18:10:23Z",
    "title": "Building Greener AI Infrastructure with CUDOS Intercloud",
    "url": "https://superintelligence.io/building-greener-ai-infrastructure-with-cudos-intercloud/",
-   "added": "2026-12-16T17:00:45Z"
+   "added": "2026-12-16T17:00:45Z",
+   "title_fr": "Construire une infrastructure d'IA plus verte avec le réseau intercloud de CUDOS."
   },
   {
    "who": "asi",

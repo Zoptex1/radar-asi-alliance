@@ -1,0 +1,411 @@
+{
+ "name": "ASI Alliance Radar",
+ "site": "https://zoptex1.github.io/radar-asi-alliance/",
+ "generated_at": "2026-12-16T18:33:15Z",
+ "about": {
+  "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
+  "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
+ },
+ "price": {
+  "usd": 0.0786,
+  "chg24_pct": -3.202,
+  "chg7_pct": -6.872,
+  "chg30_pct": -40.6,
+  "btc_chg7_pct": -16.112,
+  "vs_market": {
+   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin et que les autres jetons d'IA (FET −6,9 %, Bitcoin −16,1 %, jetons d'IA −12,9 % en moyenne) : il résiste mieux que le marché.",
+   "en": "Over 7 days, FET is doing better than Bitcoin and the other AI tokens (FET −6.9%, Bitcoin −16.1%, AI tokens −12.9% on average): it is holding up better than the market."
+  },
+  "market_mood": {
+   "value": 6,
+   "label": "Extreme Fear"
+  },
+  "asof": "2026-12-16T18:33:17Z"
+ },
+ "brief": {
+  "date": "2026-12-16",
+  "fr": {
+   "headline": "Le FET reste autour de 0,082 $ dans un marché en peur extrême; Athena (ASI:One) arrive sur Product Hunt demain.",
+   "points": [
+    "Prix : 0,0816 $, −1,9 % en 24 h, 0 % sur 7 jours glissants et −38 % sur 30 jours (Binance).",
+    "Marché : l'indice de peur et d'avidité est à 6 sur 100 (peur extrême) depuis le krach du 4 décembre. Le Bitcoin recule de 10 % sur 7 jours.",
+    "Comparaison : sur 7 jours, le FET tient mieux que le Bitcoin (−10,2 %) et que les autres jetons d'IA (−9,3 % en moyenne).",
+    "Levier : financement neutre (+0,010 % par 8 h), mais les positions ouvertes ont baissé d'environ 12 % en 24 h sur Gate (Gate, KuCoin, MEXC).",
+    "Flux : environ 1 M$ de FET sont entrés nets sur les bourses le 15 décembre, et 9,7 M$ sur 30 jours (Coinglass).",
+    "Bithumb : il reste environ trois semaines pour retirer ses FET avant la fermeture des retraits, le 7 janvier."
+   ],
+   "watch": [
+    "17 déc. : lancement d'Athena, le mode travail approfondi d'ASI:One, sur Product Hunt.",
+    "7 janv. : fin des retraits de FET sur Bithumb (Corée)."
+   ]
+  },
+  "en": {
+   "headline": "FET stays near $0.082 in an extreme-fear market; Athena (ASI:One) hits Product Hunt tomorrow.",
+   "points": [
+    "Price: $0.0816, −1.9% in 24h, 0% over a rolling 7 days and −38% over 30 days (Binance).",
+    "Market: the Fear & Greed Index sits at 6 out of 100 (extreme fear) since the December 4 crash. Bitcoin is down 10% over 7 days.",
+    "Comparison: over 7 days, FET is holding up better than Bitcoin (−10.2%) and the other AI tokens (−9.3% on average).",
+    "Leverage: neutral funding (+0.010% per 8h), but open interest fell about 12% in 24h on Gate (Gate, KuCoin, MEXC).",
+    "Flows: about $1M of FET flowed net into exchanges on December 15, and $9.7M over 30 days (Coinglass).",
+    "Bithumb: about three weeks left to withdraw FET before withdrawals close on January 7."
+   ],
+   "watch": [
+    "Dec 17: launch of Athena, ASI:One's deep-work mode, on Product Hunt.",
+    "Jan 7: FET withdrawals close on Bithumb (Korea)."
+   ]
+  },
+  "sources": [
+   [
+    "Binance",
+    "https://www.binance.com/en/trade/FET_USDT"
+   ],
+   [
+    "Coinglass",
+    "https://www.coinglass.com/exchange-netflow/FET"
+   ],
+   [
+    "alternative.me",
+    "https://alternative.me/crypto/fear-and-greed-index/"
+   ],
+   [
+    "Gate",
+    "https://www.gate.com/futures/USDT/FET_USDT"
+   ],
+   [
+    "Fetch.ai (X)",
+    "https://x.com/Fetch_ai"
+   ]
+  ],
+  "generated_at": "2026-12-16T11:41:26Z"
+ },
+ "alerts": [
+  {
+   "id": "whale-0xcbac13966ab4e80fd2",
+   "time": "2026-12-16T12:30:03Z",
+   "level": "medium",
+   "kind": "whale",
+   "title": {
+    "fr": "Gros dépôt de 13,2 M FET (≈ 1,1 M$) vers Coinbase Exchange: Hot Wallet",
+    "en": "Large deposit of 13.2M FET (≈ $1.1M) into Coinbase Exchange: Hot Wallet"
+   },
+   "detail": {
+    "fr": "Des jetons déposés sur une bourse sont prêts à être vendus. Pression possible, pas certaine.",
+    "en": "Tokens deposited on an exchange are ready to be sold. Possible pressure, not certain."
+   },
+   "url": "https://etherscan.io/tx/0xcbac13966ab4e80fd20d91a642f966597d8d732075e13b1da376ead15e01184c"
+  },
+  {
+   "id": "whale-0x2d9ea0c94cc9502824",
+   "time": "2026-12-16T12:30:03Z",
+   "level": "medium",
+   "kind": "whale",
+   "title": {
+    "fr": "Gros retrait de 10,0 M FET (≈ 808 k$) de Coinbase Exchange: Hot Wallet",
+    "en": "Large withdrawal of 10.0M FET (≈ $808k) from Coinbase Exchange: Hot Wallet"
+   },
+   "detail": {
+    "fr": "Un retrait signale souvent une mise de côté (portefeuille personnel, staking).",
+    "en": "A withdrawal often signals holding (personal wallet, staking)."
+   },
+   "url": "https://etherscan.io/tx/0x2d9ea0c94cc950282494a9e4ae2eea8a39598e78222b6eaf2762f6a798ea4e1e"
+  },
+  {
+   "id": "ev-2026-12-17-athena asi one s deep work mod",
+   "time": "2026-12-16T12:30:03Z",
+   "level": "medium",
+   "kind": "event",
+   "title": {
+    "fr": "Demain : Athena, le mode travail approfondi d'ASI:One, se lance sur Product Hunt.",
+    "en": "Tomorrow: Athena, ASI:One's deep-work mode, launches on Product Hunt."
+   },
+   "detail": {
+    "fr": "Rappel du calendrier du Radar.",
+    "en": "Reminder from the Radar's calendar."
+   },
+   "url": "https://x.com/Fetch_ai"
+  }
+ ],
+ "news": [
+  {
+   "time": "2026-12-16T08:02:16Z",
+   "kind": "press",
+   "source": "www.tokenpost.com",
+   "title": {
+    "en": "Fetch.ai Holds Near $0.08 as Binance Taker Selling Outpaces Buying",
+    "fr": "Fetch.ai se maintient près de 0,08 $ alors que les ventes au comptant sur Binance dépassent les achats."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LUXhydkVUMEdLdGJuWGNELTdCT2k0QzJsTzdIX3M1RDUtWGdnb196NFVIOGY0OVdQdTVZT1I2a1Zocl9DMWYxVms0Y294aW9TYm0wWU5qRVJnZw?oc=5"
+  },
+  {
+   "time": "2026-12-15T18:07:45Z",
+   "kind": "telegram",
+   "source": "SingularityNET",
+   "title": {
+    "en": "SingularityNET launches Omega Hive Alpha, an open-source platform for collaborating with AI teams.",
+    "fr": "SingularityNET lance Omega Hive Alpha, une plateforme open-source pour collaborer avec des équipes d'IA."
+   },
+   "url": "https://t.me/snetann/1709"
+  },
+  {
+   "time": "2026-12-15T12:00:00Z",
+   "kind": "x",
+   "source": "Fetch.ai",
+   "title": {
+    "en": "Announces the launch of Athena, ASI:One's deep-work mode, on Product Hunt on December 17.",
+    "fr": "Annonce le lancement d'Athena, le mode travail approfondi d'ASI:One, sur Product Hunt le 17 décembre."
+   },
+   "url": "https://x.com/Fetch_ai"
+  },
+  {
+   "time": "2026-12-15T11:50:18Z",
+   "kind": "video",
+   "source": "SingularityNET (YouTube)",
+   "title": {
+    "en": "Who Will Raise AGI? #AI #AGI #DecentralizedAGI",
+    "fr": "Qui développera l'IA générale ? #IA #AGI #AGIDécentralisé"
+   },
+   "url": "https://www.youtube.com/watch?v=y9Royyf2rBI"
+  },
+  {
+   "time": "2026-12-14T08:15:19Z",
+   "kind": "release",
+   "source": "GitHub",
+   "title": {
+    "en": "Fetch.ai network (node software): new version v0.15.2",
+    "fr": "Réseau Fetch.ai (logiciel des nœuds) : nouvelle version v0.15.2"
+   },
+   "url": "https://github.com/fetchai/fetchd/releases/tag/v0.15.2"
+  },
+  {
+   "time": "2026-12-14T08:00:00Z",
+   "kind": "press",
+   "source": "Binance",
+   "title": {
+    "en": "Community Information and Market Sentiment #fet | Binance Square",
+    "fr": "Informations sur la communauté et sentiment du marché #fet | Binance Square"
+   },
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0MGZwVTZfUjRJdGZqZ1d1XzFUbVVzQjdOTDBvQUc5ak1wNDBvZVZqYXlzQ3VpT2lFb2FNNUM0eHpMZW5PZV83YnVsT3lTcHVVbmxBdEV0WTA?oc=5"
+  },
+  {
+   "time": "2026-12-14T05:38:00Z",
+   "kind": "press",
+   "source": "TradingView",
+   "title": {
+    "en": "SingularityNET to Hold Live Stream on X on December 15",
+    "fr": "SingularityNET tiendra un direct sur X le 15 décembre."
+   },
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRV9lbThlTnpnN2NGYkNtckw2djhCNVBpUEYzU3J4d041OFpNeFhZeDZEMjFKc2lVUk1CZjk2bURRaEdlTmw4TG42TmFCVGUxV2ZTYUdYanAza2kyY1JURlNTbk9ZVnBhZ0RGdXlJWUVYdk5sRHpWY1BaZm5nNzVTbmdSdXlWalF4clo1cHFYbUlNQ1JEUVlHVGo2MldnckpKRWZXZG9YOFJGQ3BsRmVod21n?oc=5"
+  },
+  {
+   "time": "2026-12-13T16:12:24Z",
+   "kind": "telegram",
+   "source": "SingularityNET",
+   "title": {
+    "en": "Live session on December 15 to discuss the launch of Omega Hive Alpha and its features.",
+    "fr": "Session en direct le 15 décembre pour discuter du lancement d'Omega Hive Alpha et de ses fonctionnalités."
+   },
+   "url": "https://t.me/snetann/1708"
+  },
+  {
+   "time": "2026-12-12T16:14:54Z",
+   "kind": "video",
+   "source": "SingularityNET (YouTube)",
+   "title": {
+    "en": "Who Should Control AGI? #AGI #AI #DecentralizedAI",
+    "fr": "Qui devrait contrôler l'IA générale ? #AGI #IA #AIDécentralisée"
+   },
+   "url": "https://www.youtube.com/watch?v=JRYjkCX8EdI"
+  },
+  {
+   "time": "2026-12-11T11:31:31Z",
+   "kind": "blog",
+   "source": "ASI Alliance (blogue)",
+   "title": {
+    "en": "ASI Product & Development Updates — Edition 21",
+    "fr": "Mises à jour produits et développement ASI — Édition 21"
+   },
+   "url": "https://superintelligence.io/asi-product-development-updates-edition-21/"
+  },
+  {
+   "time": "2026-12-10T17:05:26Z",
+   "kind": "telegram",
+   "source": "SingularityNET",
+   "title": {
+    "en": "SingularityNET partners with Penn State Behrend University on projects using the FabricPC library.",
+    "fr": "SingularityNET collabore avec l'Université Penn State Behrend sur des projets utilisant la bibliothèque FabricPC."
+   },
+   "url": "https://t.me/snetann/1707"
+  },
+  {
+   "time": "2026-12-10T17:03:59Z",
+   "kind": "blog",
+   "source": "SingularityNET (blogue)",
+   "title": {
+    "en": "SingularityNET Works with Penn State Behrend Students to Advance Predictive Coding",
+    "fr": "SingularityNET travaille avec les étudiants de Penn State Behrend pour faire avancer le codage prédictif."
+   },
+   "url": "https://singularitynet.io/singularitynet-works-with-penn-state-behrend-students-to-advance-predictive-coding/"
+  },
+  {
+   "time": "2026-12-10T12:00:00Z",
+   "kind": "x",
+   "source": "SingularityNET",
+   "title": {
+    "en": "Presents the album \"Plight of the Humans\" by Desdemona's Dream: the robot Desdemona on vocals, Ben Goertzel on keyboards.",
+    "fr": "Présente l'album « Plight of the Humans » de Desdemona's Dream : la robot Desdemona au chant, Ben Goertzel au clavier."
+   },
+   "url": "https://x.com/SingularityNET/status/2131100027749904495"
+  },
+  {
+   "time": "2026-12-09T01:25:14Z",
+   "kind": "telegram",
+   "source": "SingularityNET",
+   "title": {
+    "en": "Omega Hive Alpha opens: create AIs, inspect their knowledge, and direct their work.",
+    "fr": "Ouverture de l'Alpha d'Omega Hive : créez des IA, inspectez leurs connaissances et dirigez leur travail."
+   },
+   "url": "https://t.me/snetann/1706"
+  },
+  {
+   "time": "2026-12-08T22:50:44Z",
+   "kind": "blog",
+   "source": "SingularityNET (blogue)",
+   "title": {
+    "en": "SingularityNET Opens Omega Hive Alpha: Teams of AI Minds You Can Direct, Inspect and Correct",
+    "fr": "SingularityNET ouvre l'Alpha d'Omega Hive : des équipes d'esprits IA que vous pouvez diriger, inspecter et corriger."
+   },
+   "url": "https://singularitynet.io/singularitynet-opens-omega-hive-alpha-teams-of-ai-minds-you-can-direct-inspect-and-correct/"
+  }
+ ],
+ "videos": [
+  {
+   "time": "2026-12-15T11:50:18Z",
+   "kind": "video",
+   "source": "SingularityNET (YouTube)",
+   "title": {
+    "en": "Who Will Raise AGI? #AI #AGI #DecentralizedAGI",
+    "fr": "Qui développera l'IA générale ? #IA #AGI #AGIDécentralisé"
+   },
+   "url": "https://www.youtube.com/watch?v=y9Royyf2rBI"
+  },
+  {
+   "time": "2026-12-12T16:14:54Z",
+   "kind": "video",
+   "source": "SingularityNET (YouTube)",
+   "title": {
+    "en": "Who Should Control AGI? #AGI #AI #DecentralizedAI",
+    "fr": "Qui devrait contrôler l'IA générale ? #AGI #IA #AIDécentralisée"
+   },
+   "url": "https://www.youtube.com/watch?v=JRYjkCX8EdI"
+  },
+  {
+   "time": "2026-11-24T18:42:40Z",
+   "kind": "video",
+   "source": "SingularityNET (YouTube)",
+   "title": {
+    "en": "Accelerating Biomedical Research and Drug Discovery with Hyperon",
+    "fr": "Accélérer la recherche biomédicale et la découverte de médicaments avec Hyperon"
+   },
+   "url": "https://www.youtube.com/watch?v=VZHNXoVvTDY"
+  }
+ ],
+ "votes": [
+  {
+   "id": "44",
+   "title": "Recover expired ibc client on Injective",
+   "summary": "Replace 07-tendermint-81 with 07-tendermint-91.",
+   "status": "passed",
+   "submit": "2026-12-08T21:55:16Z",
+   "voting_end": "2026-12-13T21:55:16Z",
+   "tally": {
+    "yes": 403356895,
+    "no": 0,
+    "abstain": 0,
+    "no_with_veto": 0
+   },
+   "url": "https://www.mintscan.io/fetchai/proposals/44"
+  },
+  {
+   "id": "43",
+   "title": "Post-Emergency Maintenance Upgrade (v0.15.2)",
+   "summary": "This is the regular maintenance software upgrade follow-up, succeeding the emergency upgrade v0.15.2-rc0. Please see [here](https://github.com/fetchai/genesis-fetchhub/blob/main/fetchhub-4/12-software-upgrade-v0.15.2.md) for details.",
+   "status": "passed",
+   "submit": "2026-12-08T17:05:38Z",
+   "voting_end": "2026-12-13T17:05:38Z",
+   "tally": {
+    "yes": 405225002,
+    "no": 0,
+    "abstain": 0,
+    "no_with_veto": 0
+   },
+   "url": "https://www.mintscan.io/fetchai/proposals/43"
+  }
+ ],
+ "staking": {
+  "bonded_fet": 560965842,
+  "apr_est": 9.3,
+  "inflation_pct": 3.0,
+  "community_tax_pct": 2.0,
+  "validators": 63,
+  "asof": "2026-12-16T18:33:15Z",
+  "url": "https://www.mintscan.io/fetchai/validators"
+ },
+ "releases": [
+  {
+   "repo": "fetchai/fetchd",
+   "label": {
+    "fr": "Réseau Fetch.ai (logiciel des nœuds)",
+    "en": "Fetch.ai network (node software)"
+   },
+   "who": "fetch",
+   "tag": "v0.15.2",
+   "name": "Post-emergency upgrade: Switching to public fetchai/cosmos-sdk v0.20.1",
+   "date": "2026-12-14T08:15:19Z",
+   "pre": true,
+   "url": "https://github.com/fetchai/fetchd/releases/tag/v0.15.2",
+   "added": "2026-12-16T16:56:26Z"
+  },
+  {
+   "repo": "fetchai/fetchd",
+   "label": {
+    "fr": "Réseau Fetch.ai (logiciel des nœuds)",
+    "en": "Fetch.ai network (node software)"
+   },
+   "who": "fetch",
+   "tag": "v0.15.2-rc0",
+   "name": "sec-update-dec-1-2026: Private vuln. fixes from Cosmos",
+   "date": "2026-12-04T19:06:24Z",
+   "pre": false,
+   "url": "https://github.com/fetchai/fetchd/releases/tag/v0.15.2-rc0",
+   "added": "2026-12-16T16:56:26Z"
+  },
+  {
+   "repo": "fetchai/uAgents",
+   "label": {
+    "fr": "uAgents (agents de Fetch.ai)",
+    "en": "uAgents (Fetch.ai agents)"
+   },
+   "who": "fetch",
+   "tag": "core@0.4.12",
+   "name": "core@0.4.12",
+   "date": "2026-10-13T10:34:41Z",
+   "pre": false,
+   "url": "https://github.com/fetchai/uAgents/releases/tag/core%400.4.12",
+   "added": "2026-12-16T16:56:26Z"
+  }
+ ],
+ "next_dates": [
+  {
+   "date": "2026-12-17",
+   "fr": "Athena, le mode travail approfondi d'ASI:One, se lance sur Product Hunt.",
+   "en": "Athena, ASI:One's deep-work mode, launches on Product Hunt.",
+   "url": "https://x.com/Fetch_ai"
+  },
+  {
+   "date": "2027-01-07",
+   "fr": "Dernier jour pour retirer ses FET de Bithumb (fin à 6 h UTC, 1 h à Toronto).",
+   "en": "Last day to withdraw FET from Bithumb (ends 06:00 UTC).",
+   "url": "https://www.bithumb.com"
+  }
+ ]
+}

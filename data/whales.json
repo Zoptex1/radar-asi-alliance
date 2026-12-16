@@ -1,8 +1,30 @@
 {
- "generated_at": "2026-12-16T18:05:18Z",
+ "generated_at": "2026-12-16T18:33:26Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-16T18:26:47Z",
+   "fet": 120973,
+   "usd": 9508,
+   "from": "0x7ce672223ca12c990f179034645bdf8348472442",
+   "from_label": "Robinhood Cumberland Deposit 1",
+   "to": "0x3a61da6d37493e2f248a6832f49b52af0a6f4fbb",
+   "to_label": "WalletSimple",
+   "kind": "from_exchange",
+   "hash": "0x293222aa91fd047f1c36e2679039a4edee7f1cd4c6fee217e9f74f14d2436610"
+  },
+  {
+   "time": "2026-12-16T18:25:23Z",
+   "fet": 120973,
+   "usd": 9508,
+   "from": "0x841ed663f2636863d40be4ee76243377dff13a34",
+   "from_label": "Robinhood 5",
+   "to": "0x7ce672223ca12c990f179034645bdf8348472442",
+   "to_label": "Robinhood Cumberland Deposit 1",
+   "kind": "to_exchange",
+   "hash": "0x71d9500e957ccc6c71ca3f9e2f36e3d9c41e34fe5e6b35842ac48e7d4d7b54d0"
+  },
   {
    "time": "2026-12-16T17:56:47Z",
    "fet": 337285,
@@ -534,10 +556,10 @@
  ],
  "flows": {
   "2026-12-16": {
-   "dep": 5783909,
-   "wd": 739906,
-   "dep_usd": 454894,
-   "wd_usd": 58304
+   "dep": 5904882,
+   "wd": 860879,
+   "dep_usd": 464402,
+   "wd_usd": 67812
   }
  },
  "flows_since": "2026-12-16T16:56:35Z"
