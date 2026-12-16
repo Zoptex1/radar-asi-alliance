@@ -256,7 +256,7 @@ function myStakeCard(){
 }
 function af(c){return c&&c.amount?Number(c.amount)/1e18:0}
 function afet(list){return af((list||[]).filter(function(b){return b.denom==="afet"})[0])}
-function fetAmt(x){return (x?num(x,x>=100?0:x>=1?2:4):"0")+" FET"}
+function fetAmt(x){return (!x?"0":x<1e-4?"< "+num(1e-4,4):num(x,x>=100?0:x>=1?2:4))+" FET"}
 function siteLine(){return GH?'':'<p class="muted small" style="margin:6px 0 0">'+t("my_web")+' <a href="'+R.SITE+'#token" target="_blank" rel="noopener">'+esc(R.SITE.replace("https://",""))+' ↗</a></p>'}
 function myStake(raw){
   var out=$("myRes");if(!out)return;var addr=String(raw||"").trim().toLowerCase();
@@ -282,7 +282,7 @@ function renderMy(addr,bal,dels,rew,rewBy,unb,V){
   var st=function(v){return !v?["?","var(--ink3)"]:v.jailed?[t("my_jailed"),"var(--bad)"]:v.status==="BOND_STATUS_BONDED"?[t("my_ok"),"var(--good)"]:[t("my_inactive"),"var(--warn)"]};
   var comm=function(v){return v&&v.commission?Number(v.commission.commission_rates.rate):null};
   dels.forEach(function(d){var v=V[d.v],c=comm(v);if(!v||v.jailed||v.status!=="BOND_STATUS_BONDED"){warn=true;return}if(apr)yr+=d.fet*apr/100*(1-(c==null?0.05:c))});
-  var val=function(f){return S.price?"≈ "+money(f*S.price,f*S.price>=100?0:2):""};
+  var val=function(f){var x=f*(S.price||0);return x>=0.01?"≈ "+money(x,x>=100?0:2):""};
   var tiles=[[t("my_liquid"),fetAmt(bal),val(bal)+(val(bal)?" · ":"")+t("my_liquid_n")],[t("my_staked"),fetAmt(staked),val(staked)+(val(staked)?" · ":"")+t("my_staked_n",{n:dels.length})],[t("my_rew"),fetAmt(rew),val(rew)+(val(rew)?" · ":"")+t("my_rew_n")]];
   if(unbT>0)tiles.push([t("my_unb"),fetAmt(unbT),t("my_unb_n")]);
   if(apr&&staked>0)tiles.push([t("my_year"),"≈ "+fetAmt(yr),t("my_year_n",{a:num(staked?yr/staked*100:0,1)})]);
