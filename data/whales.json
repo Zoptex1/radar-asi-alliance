@@ -1,8 +1,74 @@
 {
- "generated_at": "2026-12-16T13:32:34Z",
+ "generated_at": "2026-12-16T14:25:18Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-16T14:16:35Z",
+   "fet": 348682,
+   "usd": 27929,
+   "from": "0xdc2692379ef39a8a115ccdf56080645d35d1eb20",
+   "from_label": null,
+   "to": "0xab782bc7d4a2b306825de5a7730034f8f63ee1bc",
+   "to_label": "Bitvavo: Hot 3",
+   "kind": "to_exchange",
+   "hash": "0xe3a836986f5ca174815fa2c4aed3ebb19445d2f5238d21416dab478b63f9522d"
+  },
+  {
+   "time": "2026-12-16T14:10:35Z",
+   "fet": 164731,
+   "usd": 13195,
+   "from": "0x4dfdb9c9027d902efc8e52c02bacd1e04b7f70b0",
+   "from_label": null,
+   "to": "0xb334a61a6209f14b5fa5f1684a4ed7621f66e1ef",
+   "to_label": "BtcTurk 17",
+   "kind": "wallet_to_wallet",
+   "hash": "0xbdb59ed9832167b20859d4c2f20ef0f44ebda2be1f1c5e42f55b07419ef1ad76"
+  },
+  {
+   "time": "2026-12-16T14:06:59Z",
+   "fet": 164731,
+   "usd": 13195,
+   "from": "0x037741ef196087b26abfb173b64d05df23fadc72",
+   "from_label": null,
+   "to": "0x4dfdb9c9027d902efc8e52c02bacd1e04b7f70b0",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0x010aafa76ab6a01df51518f534afde4208ed52d02985bddb96d1459f1a9a1b59"
+  },
+  {
+   "time": "2026-12-16T14:04:59Z",
+   "fet": 348682,
+   "usd": 27929,
+   "from": "0x58edf78281334335effa23101bbe3371b6a36a51",
+   "from_label": "KuCoin: Hot Wallet",
+   "to": "0xdc2692379ef39a8a115ccdf56080645d35d1eb20",
+   "to_label": null,
+   "kind": "from_exchange",
+   "hash": "0xc729a5260dbdee54e89bf75b0dece6f483726ade442e183935a165cc18b4a271"
+  },
+  {
+   "time": "2026-12-16T13:57:11Z",
+   "fet": 104627,
+   "usd": 8381,
+   "from": "0x1a720ce7dea32e0074d2e4599cbf0739397677a4",
+   "from_label": null,
+   "to": "0x9b0c45d46d386cedd98873168c36efd0dcba8d46",
+   "to_label": "Revolut 3",
+   "kind": "wallet_to_wallet",
+   "hash": "0xaa1ed2756215c95e1fc8e71aec1c3d58dc23a8952d8f58ae3df237e9c7d8c876"
+  },
+  {
+   "time": "2026-12-16T13:36:23Z",
+   "fet": 104702,
+   "usd": 8387,
+   "from": "0x187c9fbf5bd0f266883c03f320260c407c7b4100",
+   "from_label": "Bybit: Wallet 26",
+   "to": "0x1a720ce7dea32e0074d2e4599cbf0739397677a4",
+   "to_label": null,
+   "kind": "from_exchange",
+   "hash": "0x3c1b809928d6cf7506f681204412cf8c7bca03ac098cf0af81a15d632ddb64a5"
+  },
   {
    "time": "2026-12-16T13:02:11Z",
    "fet": 9795892,
