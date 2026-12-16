@@ -1,46 +1,46 @@
 {
- "generated_at": "2026-12-16T18:33:15Z",
+ "generated_at": "2026-12-16T18:35:34Z",
  "sources": [
   {
    "key": "snet-blog",
    "name": "SingularityNET (blogue)",
    "url": "https://singularitynet.io/blog/",
-   "checked_at": "2026-12-16T18:33:15Z",
+   "checked_at": "2026-12-16T18:35:34Z",
    "last_post": "2026-12-10"
   },
   {
    "key": "asi-blog",
    "name": "ASI Alliance (blogue)",
    "url": "https://superintelligence.io/blog/",
-   "checked_at": "2026-12-16T18:33:15Z",
+   "checked_at": "2026-12-16T18:35:34Z",
    "last_post": "2026-12-11"
   },
   {
    "key": "yt-asi",
    "name": "ASI Alliance (YouTube)",
    "url": "https://www.youtube.com/channel/UC4Ifwf-4s7OHl4ycAUtuxrQ",
-   "checked_at": "2026-12-16T18:33:15Z",
+   "checked_at": "2026-12-16T18:35:34Z",
    "last_post": "2026-10-20"
   },
   {
    "key": "yt-snet",
    "name": "SingularityNET (YouTube)",
    "url": "https://www.youtube.com/channel/UCbTE8vfz5zuEK5uRnc2yjrw",
-   "checked_at": "2026-12-16T18:33:15Z",
+   "checked_at": "2026-12-16T18:35:34Z",
    "last_post": "2026-12-15"
   },
   {
    "key": "yt-fetch",
    "name": "Fetch.ai (YouTube)",
    "url": "https://www.youtube.com/channel/UCrEQK_X2Vm1kCtftlRoodXA",
-   "checked_at": "2026-12-16T18:33:15Z",
+   "checked_at": "2026-12-16T18:35:34Z",
    "last_post": "2025-05-06"
   },
   {
    "key": "yt-cudos",
    "name": "ASI:Cloud (YouTube)",
    "url": "https://www.youtube.com/channel/UCbS48Q09D5xMDCVX0T_OeCw",
-   "checked_at": "2026-12-16T18:33:15Z",
+   "checked_at": "2026-12-16T18:35:34Z",
    "last_post": "2026-01-23"
   }
  ],
@@ -472,7 +472,8 @@
    "time": "2025-04-23T01:03:35Z",
    "title": "Welcome to the ASI Developer Forum – Now Soft-Launched",
    "url": "https://superintelligence.io/asi-developer-forum/",
-   "added": "2026-12-16T17:00:45Z"
+   "added": "2026-12-16T17:00:45Z",
+   "title_fr": "Bienvenue sur le forum des développeurs ASI – maintenant en lancement doux."
   },
   {
    "who": "asi",
@@ -481,7 +482,8 @@
    "time": "2025-04-21T17:42:05Z",
    "title": "Season 12 of the Ocean Protocol $5000 FET Zealy Community Campaign!",
    "url": "https://superintelligence.io/season-12-ocean-zealy/",
-   "added": "2026-12-16T17:00:45Z"
+   "added": "2026-12-16T17:00:45Z",
+   "title_fr": "Saison 12 de la campagne communautaire Ocean Protocol $5000 FET Zealy !"
   },
   {
    "who": "asi",
@@ -490,7 +492,8 @@
    "time": "2025-04-20T18:23:10Z",
    "title": "Powering the Future of AI: Inside the ASI Alliance Compute Infrastructure",
    "url": "https://superintelligence.io/powering-the-future-of-ai-inside-the-asi-alliance-compute-infrastructure/",
-   "added": "2026-12-16T17:00:45Z"
+   "added": "2026-12-16T17:00:45Z",
+   "title_fr": "Alimenter l'avenir de l'IA : au cœur de l'infrastructure de calcul de l'Alliance ASI."
   },
   {
    "who": "fetch",
@@ -499,7 +502,8 @@
    "time": "2025-03-25T11:17:33Z",
    "title": "uAgents Installation | Blockchain AI | Fetch.ai",
    "url": "https://www.youtube.com/watch?v=UrFAJVtCwHk",
-   "added": "2026-12-16T16:56:26Z"
+   "added": "2026-12-16T16:56:26Z",
+   "title_fr": "Installation d'uAgents | IA Blockchain | Fetch.ai"
   },
   {
    "who": "fetch",
