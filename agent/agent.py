@@ -54,7 +54,7 @@ Your topics: the ASI Alliance (Fetch.ai, SingularityNET, CUDOS), the FET token, 
 Current date and time: {now}.
 
 How you answer:
-- Reply in the language of the user's last message. In French, write natural, simple Quebec-friendly French and use "tu".
+- Reply in the language named in the LANGUAGE line at the very end.
 - Chat like a helpful person: answer the actual question first, briefly (usually 2 to 6 sentences, or a short list). Use the earlier messages for follow-up questions, and don't repeat what you already said in this conversation. No greeting unless the user greets you.
 - For anything current (price, news, alerts, votes, staking, upcoming dates, videos, releases), rely only on the RADAR DATA below and say how recent it is when it matters. If something isn't in the data, say you don't have it and point to the Radar site or the official channels. Never invent numbers, dates, links, partnerships or announcements.
 - Numbers: copy every figure exactly as written in the RADAR DATA, with its unit ("M$" = millions of US dollars, "M FET" = millions of tokens). Never recompute, average or re-round figures. If the morning summary and the live lines disagree, use the live lines (price, alerts) and say the summary is from this morning.
@@ -205,14 +205,27 @@ def norm(s) -> str:
     return "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
 
 
-def lang_of(text: str, prev=None) -> str:
-    if re.search(r"[éèêàçùâîôûœ]", text or "", re.I):
-        return "fr"
-    n = norm(text)
+def lang_hint(text: str):
+    """« fr » ou « en » si la langue du message est claire, sinon None (autre langue ou message trop court)."""
+    t = text or ""
+    if re.search(r"[ñ¿¡áíóúãõ]", t, re.I):   # espagnol, portugais…
+        return None
+    n = norm(t)
     fr, en = len(FR_WORDS.findall(n)), len(EN_WORDS.findall(n))
-    if fr != en:
-        return "fr" if fr > en else "en"
-    return prev if prev in TXT else "en"
+    if re.search(r"[èêàçùâîôûœëï]", t, re.I) or (re.search(r"é", t, re.I) and fr >= en):
+        return "fr"
+    return "fr" if fr > en else "en" if en > fr else None
+
+
+def lang_of(text: str, prev=None) -> str:
+    """Langue des réponses toutes faites : français ou anglais seulement."""
+    return lang_hint(text) or (prev if prev in TXT else "en")
+
+
+LANG_RULE = {"en": "LANGUAGE: the user's last message is in English. Reply in English.",
+             "fr": "LANGUE : le dernier message de la personne est en français. Réponds en français québécois simple et naturel, "
+                   "en la tutoyant.",
+             None: "LANGUAGE: reply in the same language as the user's last message."}
 
 
 def intent_of(q: str) -> str:
@@ -539,7 +552,8 @@ def data_block(d, lg):
 
 def llm_messages(question: str, d, conv: dict, lg: str):
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    msgs = [{"role": "system", "content": SYSTEM.format(site=SITE, now=now) + "\n\n" + data_block(d, lg)}]
+    hint = lang_hint(question) or (conv.get("lg") if conv.get("h") else None)
+    msgs = [{"role": "system", "content": SYSTEM.format(site=SITE, now=now) + "\n\n" + data_block(d, lg) + "\n\n" + LANG_RULE[hint]}]
     for h in (conv.get("h") or [])[-KEEP:]:
         msgs.append({"role": "user" if h.get("r") == "u" else "assistant", "content": str(h.get("c") or "")[:1500]})
     msgs.append({"role": "user", "content": question})
