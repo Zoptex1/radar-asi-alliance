@@ -1,8 +1,30 @@
 {
- "generated_at": "2026-12-16T15:57:56Z",
+ "generated_at": "2026-12-16T16:37:13Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-16T16:35:11Z",
+   "fet": 800000,
+   "usd": 62960,
+   "from": "0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23",
+   "from_label": "KuCoin: Hot Wallet",
+   "to": "0x58edf78281334335effa23101bbe3371b6a36a51",
+   "to_label": "KuCoin: Hot Wallet",
+   "kind": "exchange_internal",
+   "hash": "0xdc78d5e0a2a70ffd2a9083dc3c9031f0b63d11d79d00ee069bf01cfecd66d3dd"
+  },
+  {
+   "time": "2026-12-16T16:31:11Z",
+   "fet": 446674,
+   "usd": 35153,
+   "from": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "from_label": "Coinbase Exchange: Hot Wallet",
+   "to": "0xdc2692379ef39a8a115ccdf56080645d35d1eb20",
+   "to_label": null,
+   "kind": "from_exchange",
+   "hash": "0xa2aea4f87d215fd2eabfe777f01d4adccf1ba142fe032b1e757cd24abe2cdef1"
+  },
   {
    "time": "2026-12-16T15:49:11Z",
    "fet": 199996,
