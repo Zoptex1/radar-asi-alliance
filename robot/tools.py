@@ -196,6 +196,7 @@ def cmd_whales(path):
     items = {}
     for it in old.get("items", []):
         items[(it["hash"], round(it["fet"]))] = it
+    flows = dict(old.get("flows") or {})
     added = 0
     for t in raw:
         try:
@@ -214,12 +215,20 @@ def cmd_whales(path):
             items[key] = {"time": tm.strftime("%Y-%m-%dT%H:%M:%SZ"), "fet": round(fet), "usd": round(fet * px) if px else None,
                           "from": frm, "from_label": fl[:60] if fl else None, "to": to, "to_label": tl[:60] if tl else None,
                           "kind": classify(fl, tl, frm, to), "hash": h}
+            if items[key]["kind"] in ("to_exchange", "from_exchange"):
+                side = "dep" if items[key]["kind"] == "to_exchange" else "wd"
+                day = flows.setdefault(tm.strftime("%Y-%m-%d"), {"dep": 0, "wd": 0, "dep_usd": 0, "wd_usd": 0})
+                day[side] += round(fet)
+                day[side + "_usd"] += round(fet * px) if px else 0
             added += 1
         except Exception as e:
             print("transfert ignoré:", e)
     cut = (NOW - timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ")
     lst = sorted([i for i in items.values() if i["time"] >= cut], key=lambda i: i["time"], reverse=True)[:200]
-    save("whales", {"generated_at": ISO_NOW, "source": "Blockscout (Ethereum), étiquettes publiques", "min_fet": minf, "items": lst})
+    cutd = (NOW - timedelta(days=60)).strftime("%Y-%m-%d")
+    flows = {d: v for d, v in sorted(flows.items()) if d >= cutd}
+    save("whales", {"generated_at": ISO_NOW, "source": "Blockscout (Ethereum), étiquettes publiques", "min_fet": minf, "items": lst,
+                    "flows": flows, "flows_since": old.get("flows_since") or ISO_NOW})
     print("whales: %d ajoutés, %d gardés" % (added, len(lst)))
 
 
@@ -723,19 +732,70 @@ def cmd_alerts(path):
                 a["detail"]["fr"], a["detail"]["en"], a["url"])
         except Exception as e:
             print("alerte manuelle ignorée", e)
-    push = [a for a in items if not a.get("pushed") and age_h(a["time"]) < 12 and (a["level"] == "high" or (a["level"] == "medium" and daytime))]
-    for a in push:
-        a["pushed"] = True
     cut = (NOW - timedelta(days=30)).strftime("%Y-%m-%dT%H:%M:%SZ")
     items = sorted([i for i in items if i["time"] >= cut], key=lambda i: i["time"], reverse=True)[:60]
     save("alerts", {"generated_at": ISO_NOW, "items": items, "state": state})
-    print("alerts: %d nouvelle(s), %d gardée(s)" % (len(new), len(items)))
+    print("alerts: %d nouvelle(s), %d gardée(s) (notifications : commande notify)" % (len(new), len(items)))
+
+
+def cmd_notify(path=None):
+    """Alertes à envoyer sur le téléphone de Jam, sans doublon. L'état est gardé dans data/robot.json (écrit par le robot Claude)."""
+    rb = load("robot", {}) or {}
+    done = list(rb.get("notified") or [])
+    loc = local_now()
+    daytime = 7 <= loc.hour < 23
+    push = [a for a in (load("alerts", {}) or {}).get("items", []) if a.get("id") not in done and age_h(a.get("time")) < 12
+            and (a.get("level") == "high" or (a.get("level") == "medium" and daytime))]
+    done += [a["id"] for a in push]
+    save("robot", {"generated_at": ISO_NOW, "notified": done[-300:], "last_notify": ISO_NOW if push else rb.get("last_notify"),
+                   "runs": int(rb.get("runs") or 0) + 1})
     if push:
         print("A POUSSER :")
-        for a in sorted(push, key=lambda a: a["level"] != "high"):
+        for a in sorted(push, key=lambda a: a.get("level") != "high"):
             print(" - [%s] %s : %s" % ("IMPORTANT" if a["level"] == "high" else "à surveiller", a["title"]["fr"], a["detail"]["fr"]))
     else:
         print("RIEN A POUSSER")
+
+
+def cmd_facts(path=None):
+    """Résumé des chiffres frais pour le point du jour du robot Claude (lecture seule)."""
+    m = load("market", {}) or {}
+    pe = load("peers", {}) or {}
+    dv = load("derivs", {}) or {}
+    w = load("whales", {}) or {}
+    n = load("network", {}) or {}
+    items = pe.get("items", [])
+    fet = next((i for i in items if i.get("sym") == "FET"), {})
+    btc = next((i for i in items if i.get("sym") == "BTC"), {})
+    ai = [i["chg7"] for i in items if i.get("group") == "ai" and isinstance(i.get("chg7"), (int, float))]
+    d = (load("history", {}) or {}).get("daily") or []
+    chg30 = round((m["price"] / d[-31][4] - 1) * 100, 1) if m.get("price") and len(d) >= 31 and d[-31][4] else None
+    cut = (NOW - timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    dep = sum(i.get("usd") or 0 for i in w.get("items", []) if i.get("kind") == "to_exchange" and i.get("time", "") >= cut)
+    wd = sum(i.get("usd") or 0 for i in w.get("items", []) if i.get("kind") == "from_exchange" and i.get("time", "") >= cut)
+    loc = local_now()
+    today = loc.strftime("%Y-%m-%d")
+    lim = (loc + timedelta(days=30)).strftime("%Y-%m-%d")
+    dates = [{"date": dd, "fr": a, "en": b, "url": u} for dd, a, b, u in KEY_DATES if today <= dd <= lim]
+    for e in (load("events", {}) or {}).get("items", []):
+        try:
+            if today <= e["date"][:10] <= lim:
+                dates.append({"date": e["date"][:10], "fr": e["title"]["fr"], "en": e["title"]["en"], "url": e.get("url")})
+        except Exception:
+            pass
+    out = {"date_toronto": today, "heure_toronto": loc.strftime("%H:%M"), "prix_usd": m.get("price"), "var_24h_pct": m.get("chg24"),
+           "var_7j_pct": fet.get("chg7"), "var_30j_pct": chg30, "bitcoin_7j_pct": btc.get("chg7"),
+           "jetons_ia_7j_moyenne_pct": round(sum(ai) / len(ai), 1) if ai else None, "comparaison": (pe.get("verdict") or {}).get("fr"),
+           "humeur_marche_sur_100": (m.get("fng") or {}).get("value") if isinstance(m.get("fng"), dict) else m.get("fng"),
+           "levier": (dv.get("verdict") or {}).get("fr"), "gros_transferts_24h_usd": {"vers_les_bourses": round(dep), "depuis_les_bourses": round(wd),
+           "note": "transferts de 100 000 FET et plus sur Ethereum (Blockscout)"},
+           "staking": n.get("staking"), "votes": [{"id": p.get("id"), "titre": p.get("title"), "statut": p.get("status"), "fin": p.get("voting_end"), "lien": p.get("url")}
+                                                  for p in n.get("proposals", []) if p.get("status") == "voting" or age_h(p.get("submit")) < 72],
+           "versions_recentes": [{"logiciel": r.get("label", {}).get("fr"), "version": r.get("tag"), "nom": r.get("name"), "date": r.get("date"), "lien": r.get("url")}
+                                 for r in n.get("releases", []) if age_h(r.get("date")) < 72],
+           "dates_a_venir": sorted(dates, key=lambda x: x["date"]),
+           "fraicheur_h": {k: round(age_h((load(k, {}) or {}).get("generated_at")), 1) for k in ("market", "peers", "derivs", "whales", "network")}}
+    print(json.dumps(out, ensure_ascii=False, indent=1))
 
 
 # ---------------- validation ----------------
@@ -874,6 +934,7 @@ def v_voices(v):
 def v_whales(w):
     f = "whales"
     if not iso_ok(w.get("generated_at")): err(f, "generated_at")
+    v_flows(w)
     it = w.get("items")
     if not isinstance(it, list) or len(it) > 200: err(f, "items"); return
     for i, x in enumerate(it):
@@ -958,6 +1019,54 @@ def v_peers(d):
     if not bil(d.get("verdict"), 500, empty=True): err(f, "verdict")
 
 
+def v_flows(w):
+    f = "whales"
+    fl = w.get("flows")
+    if fl is None:
+        return
+    if not isinstance(fl, dict) or len(fl) > 62: err(f, "flows"); return
+    for d, v in fl.items():
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(d)) or not isinstance(v, dict): err(f, "flows " + str(d)[:12]); continue
+        for k in ("dep", "wd", "dep_usd", "wd_usd"):
+            if not isinstance(v.get(k), (int, float)) or v[k] < 0: err(f, "flows %s %s" % (d, k))
+    if w.get("flows_since") is not None and not iso_ok(w["flows_since"]): err(f, "flows_since")
+
+
+def v_network(d):
+    f = "network"
+    if not iso_ok(d.get("generated_at")): err(f, "generated_at")
+    stk = d.get("staking")
+    if stk is not None:
+        if not isinstance(stk.get("bonded_fet"), (int, float)) or stk["bonded_fet"] <= 0: err(f, "staking.bonded_fet")
+        if not isinstance(stk.get("apr_est"), (int, float)) or not 0 < stk["apr_est"] < 60: err(f, "staking.apr_est")
+        if not iso_ok(stk.get("asof")): err(f, "staking.asof")
+        if stk.get("url") is not None and not https(stk["url"]): err(f, "staking.url")
+    props = d.get("proposals")
+    if not isinstance(props, list) or len(props) > 20: err(f, "proposals"); props = []
+    for i, x in enumerate(props):
+        p = "proposal %d" % i
+        if not str(x.get("id", "")).isdigit(): err(f, p + " id")
+        if not txt_ok(x.get("title"), 200): err(f, p + " title")
+        if x.get("status") not in ("voting", "passed", "rejected", "deposit", "failed", "other"): err(f, p + " status")
+        if not https(x.get("url")): err(f, p + " url")
+        for k in ("submit", "voting_end"):
+            if x.get(k) is not None and not iso_ok(x[k]): err(f, p + " " + k)
+    rel = d.get("releases")
+    if not isinstance(rel, list) or len(rel) > 30: err(f, "releases"); rel = []
+    for i, x in enumerate(rel):
+        p = "release %d" % i
+        if not str(x.get("url", "")).startswith("https://github.com/"): err(f, p + " url")
+        if not iso_ok(x.get("date")): err(f, p + " date")
+        if not bil(x.get("label"), 80): err(f, p + " label")
+        if not txt_ok(x.get("tag"), 40): err(f, p + " tag")
+
+
+def v_robot(d):
+    f = "robot"
+    if not iso_ok(d.get("generated_at")): err(f, "generated_at")
+    if not isinstance(d.get("notified"), list) or len(d["notified"]) > 300: err(f, "notified")
+
+
 def v_alerts(d):
     f = "alerts"
     if not iso_ok(d.get("generated_at")): err(f, "generated_at")
@@ -988,8 +1097,8 @@ def v_sources(d):
 
 
 CHECKS = {"market": v_market, "history": v_history, "news": v_news, "brief": v_brief, "voices": v_voices, "whales": v_whales, "book": v_book, "events": v_events,
-          "derivs": v_derivs, "peers": v_peers, "alerts": v_alerts, "sources": v_sources}
-OPTIONAL = {"derivs", "peers", "alerts", "sources"}
+          "derivs": v_derivs, "peers": v_peers, "alerts": v_alerts, "sources": v_sources, "network": v_network, "robot": v_robot}
+OPTIONAL = {"derivs", "peers", "alerts", "sources", "network", "robot"}
 
 
 def cmd_validate():
@@ -1020,7 +1129,7 @@ def cmd_validate():
 if __name__ == "__main__":
     cmds = {"hourly": cmd_hourly, "history": cmd_history, "book": cmd_book, "market": cmd_market, "whales": cmd_whales, "news": cmd_news,
             "voices": cmd_voices, "events": cmd_events, "brief": cmd_brief, "derivs": cmd_derivs, "peers": cmd_peers, "sources": cmd_sources,
-            "alerts": cmd_alerts}
+            "alerts": cmd_alerts, "notify": cmd_notify, "facts": cmd_facts}
     if len(sys.argv) >= 2 and sys.argv[1] == "validate":
         cmd_validate()
     elif len(sys.argv) >= 3 and sys.argv[1] in cmds:

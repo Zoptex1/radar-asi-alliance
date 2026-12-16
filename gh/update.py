@@ -5,7 +5,9 @@ Bibliothèque standard seulement. Chaque bloc est indépendant : si une source �
 fichier est gardé (la page affiche son âge). Les contrôles de fraîcheur et de cohérence sont
 faits par robot/tools.py, le même outil que le robot Claude.
 Lit : Binance (data-api.binance.vision), alternative.me, Frankfurter, Gate, KuCoin, MEXC,
-Blockscout (Ethereum), chaînes Telegram officielles (t.me/s), Google Actualités (RSS).
+Blockscout (Ethereum), chaînes Telegram officielles (t.me/s), blogues officiels (RSS et WordPress),
+chaînes YouTube officielles (RSS), réseau Fetch.ai (API publique : staking, votes), versions des
+logiciels sur GitHub, Google Actualités (RSS).
 """
 import html
 import json
@@ -32,8 +34,10 @@ FET = "0xaea46A60368A7bD060eec7DF8CBa43b7EF41Ad85"
 ALERTS = []  # alertes manuelles ajoutées pendant ce passage (nouvelles annonces officielles)
 
 
-def get(url, raw=False, timeout=25):
-    req = urllib.request.Request(url, headers=UA)
+def get(url, raw=False, timeout=25, headers=None):
+    h = dict(UA)
+    h.update(headers or {})
+    req = urllib.request.Request(url, headers=h)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         b = r.read()
     return b.decode("utf-8", "replace") if raw else json.loads(b)
@@ -173,7 +177,13 @@ def label(a):
 def whales():
     base = "https://eth.blockscout.com/api/v2/tokens/%s/transfers" % FET
     items, params = [], ""
-    for _ in range(4):
+    # remonter jusqu'au passage précédent (GitHub ne passe pas toujours à l'heure), 6 h au plus
+    try:
+        since = datetime.fromisoformat((load("data/whales.json", {}) or {})["generated_at"].replace("Z", "+00:00")) - timedelta(minutes=10)
+    except Exception:
+        since = datetime.now(timezone.utc) - timedelta(minutes=90)
+    since = max(since, datetime.now(timezone.utc) - timedelta(hours=6))
+    for _ in range(14):
         j = get(base + params)
         page = j.get("items") or []
         for t in page:
@@ -189,7 +199,7 @@ def whales():
         if not nxt or not page:
             break
         oldest = datetime.fromisoformat(page[-1]["timestamp"].replace("Z", "+00:00"))
-        if datetime.now(timezone.utc) - oldest > timedelta(minutes=25):
+        if oldest < since:
             break
         params = "?" + urllib.parse.urlencode(nxt)
     save("in/transfers.json", items)
@@ -256,6 +266,11 @@ def telegram():
 
 # ---------- blogues officiels et Substack ----------
 OFFICIAL_FEEDS = [("snet-blog", "SingularityNET (blogue)", "snet", "https://singularitynet.io/feed/", "https://singularitynet.io/blog/")]
+WP_FEEDS = [("asi-blog", "ASI Alliance (blogue)", "asi", "https://superintelligence.io/wp-json/wp/v2/posts?per_page=15&_fields=date_gmt,link,title",
+             "https://superintelligence.io/blog/")]
+YT = [("yt-asi", "ASI Alliance (YouTube)", "asi", "UC4Ifwf-4s7OHl4ycAUtuxrQ"), ("yt-snet", "SingularityNET (YouTube)", "snet", "UCbTE8vfz5zuEK5uRnc2yjrw"),
+      ("yt-fetch", "Fetch.ai (YouTube)", "fetch", "UCrEQK_X2Vm1kCtftlRoodXA"), ("yt-cudos", "ASI:Cloud (YouTube)", "cudos", "UCbS48Q09D5xMDCVX0T_OeCw")]
+YT_NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 
 
 def official():
@@ -289,6 +304,40 @@ def official():
             srcs[key] = {"key": key, "name": name, "url": home, "checked_at": ISO_NOW, "last_post": last}
         except Exception as e:
             print("blogue %s : %s" % (key, e))
+    for key, name, who, api, home in WP_FEEDS:
+        try:
+            first_run, last = key not in srcs, srcs.get(key, {}).get("last_post")
+            posts = []
+            for p in get(api, timeout=40):
+                link, title = (p.get("link") or "").strip(), clean((p.get("title") or {}).get("rendered") or "")
+                dt = datetime.fromisoformat(str(p.get("date_gmt"))[:19]).replace(tzinfo=timezone.utc)
+                if title and link.startswith("https://") and dt <= now + timedelta(hours=1):
+                    posts.append((dt, title, link))
+            for dt, title, link in posts:
+                # un lot d'anciens billets republiés d'un coup (4 ou plus en 3 h) n'est pas une nouvelle
+                if sum(1 for d2, _, _ in posts if abs((d2 - dt).total_seconds()) < 3 * 3600) >= 4:
+                    continue
+                add(key, name, who, "blog", title, link, dt, first_run)
+                if not last or dt.strftime("%Y-%m-%d") > last:
+                    last = dt.strftime("%Y-%m-%d")
+            srcs[key] = {"key": key, "name": name, "url": home, "checked_at": ISO_NOW, "last_post": last}
+        except Exception as e:
+            print("blogue %s : %s" % (key, e))
+    for key, name, who, cid in YT:
+        try:
+            root = ET.fromstring(get("https://www.youtube.com/feeds/videos.xml?channel_id=" + cid, raw=True, timeout=30))
+            last = srcs.get(key, {}).get("last_post")
+            for e in root.findall("a:entry", YT_NS)[:5]:
+                vid, title = (e.findtext("yt:videoId", "", YT_NS) or "").strip(), clean(e.findtext("a:title", "", YT_NS) or "")
+                dt = datetime.fromisoformat((e.findtext("a:published", "", YT_NS) or "").replace("Z", "+00:00")).astimezone(timezone.utc)
+                if not re.fullmatch(r"[\w-]{11}", vid) or not title or dt > now + timedelta(hours=1):
+                    continue
+                add(key, name, who, "youtube", title, "https://www.youtube.com/watch?v=" + vid, dt, True)  # vidéos : pas d'alerte
+                if not last or dt.strftime("%Y-%m-%d") > last:
+                    last = dt.strftime("%Y-%m-%d")
+            srcs[key] = {"key": key, "name": name, "url": "https://www.youtube.com/channel/" + cid, "checked_at": ISO_NOW, "last_post": last}
+        except Exception as e:
+            print("YouTube %s : %s" % (key, e))
     try:
         arr = get("https://bengoertzel.substack.com/api/v1/archive?sort=new&limit=5")
         first_run, last = "substack" not in srcs, srcs.get("substack", {}).get("last_post")
@@ -304,9 +353,111 @@ def official():
                             "last_post": last}
     except Exception as e:
         print("Substack : %s" % e)
-    lst = sorted(items.values(), key=lambda i: i["time"], reverse=True)[:40]
+    lst = sorted(items.values(), key=lambda i: i["time"], reverse=True)[:70]
     save("data/official.json", {"generated_at": ISO_NOW, "sources": list(srcs.values()), "items": lst})
     print("blogues : %d publications gardées" % len(lst))
+
+
+# ---------- réseau Fetch.ai (staking, votes) et versions des logiciels ----------
+FETCH_REST = "https://rest-fetchhub.fetch.ai"
+GOV_URL = "https://www.mintscan.io/fetchai/proposals/%s"
+GOV_STATUS = {"PROPOSAL_STATUS_VOTING_PERIOD": "voting", "PROPOSAL_STATUS_PASSED": "passed", "PROPOSAL_STATUS_REJECTED": "rejected",
+              "PROPOSAL_STATUS_DEPOSIT_PERIOD": "deposit", "PROPOSAL_STATUS_FAILED": "failed"}
+DEV_REPOS = [("fetchai/fetchd", "Réseau Fetch.ai (logiciel des nœuds)", "Fetch.ai network (node software)", "fetch"),
+             ("fetchai/uAgents", "uAgents (agents de Fetch.ai)", "uAgents (Fetch.ai agents)", "fetch"),
+             ("asi-alliance/asi-chain", "ASI Chain", "ASI Chain", "asi"),
+             ("F1R3FLY-io/f1r3fly", "F1R3FLY (moteur d'ASI Chain)", "F1R3FLY (ASI Chain engine)", "asi"),
+             ("trueagi-io/hyperon-experimental", "Hyperon et MeTTa (SingularityNET)", "Hyperon and MeTTa (SingularityNET)", "snet"),
+             ("singnet/snet-daemon", "Plateforme SingularityNET", "SingularityNET platform", "snet")]
+
+
+def iso_z(s):
+    s = str(s or "")
+    if not s or s.startswith("0001"):
+        return None
+    return datetime.fromisoformat(s[:19]).replace(tzinfo=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def fet_amt(v):
+    try:
+        return round(int(str(v).split(".")[0]) / 1e18)
+    except Exception:
+        return 0
+
+
+def network():
+    old = load("data/network.json", {}) or {}
+    out = {"generated_at": ISO_NOW, "staking": old.get("staking"), "proposals": old.get("proposals", []), "releases": old.get("releases", []),
+           "checked": dict(old.get("checked") or {})}
+    try:
+        bonded = fet_amt(get(FETCH_REST + "/cosmos/staking/v1beta1/pool")["pool"]["bonded_tokens"])
+        prov = float(get(FETCH_REST + "/cosmos/mint/v1beta1/annual_provisions")["annual_provisions"]) / 1e18
+        tax = float(get(FETCH_REST + "/cosmos/distribution/v1beta1/params")["params"]["community_tax"])
+        infl = float(get(FETCH_REST + "/cosmos/mint/v1beta1/inflation")["inflation"])
+        apr = prov * (1 - tax) / bonded * 100 if bonded else 0
+        if bonded > 1e6 and 0 <= tax < 1 and 0 < apr < 60:
+            out["staking"] = {"bonded_fet": bonded, "apr_est": round(apr, 2), "inflation_pct": round(infl * 100, 2),
+                              "community_tax_pct": round(tax * 100, 2), "asof": ISO_NOW, "url": "https://www.mintscan.io/fetchai/validators"}
+        out["checked"]["staking"] = ISO_NOW
+    except Exception as e:
+        print("staking : %s" % e)
+    try:
+        was = {p["id"]: p for p in out["proposals"]}
+        props = []
+        for p in get(FETCH_REST + "/cosmos/gov/v1/proposals?pagination.reverse=true&pagination.limit=8").get("proposals", []):
+            pid = str(p.get("id") or "")
+            if not pid.isdigit():
+                continue
+            stt = GOV_STATUS.get(p.get("status"), "other")
+            tl = p.get("final_tally_result") or {}
+            if stt == "voting":
+                try:
+                    tl = get(FETCH_REST + "/cosmos/gov/v1/proposals/%s/tally" % pid).get("tally") or tl
+                except Exception:
+                    pass
+            item = {"id": pid, "title": (clean(p.get("title") or "") or "Proposition #" + pid)[:200], "summary": excerpt(clean(p.get("summary") or ""), 300),
+                    "status": stt, "submit": iso_z(p.get("submit_time")), "voting_end": iso_z(p.get("voting_end_time")),
+                    "tally": {k: fet_amt(tl.get(k + "_count", tl.get(k, 0))) for k in ("yes", "no", "abstain", "no_with_veto")}, "url": GOV_URL % pid}
+            props.append(item)
+            if stt == "voting" and old and (was.get(pid) or {}).get("status") != "voting":
+                fin = (item["voting_end"] or "")[:10]
+                ALERTS.append({"level": "medium", "kind": "news", "title": {"fr": "Vote en cours sur le réseau Fetch.ai : %s" % item["title"][:150],
+                               "en": "Vote open on the Fetch.ai network: %s" % item["title"][:150]},
+                               "detail": {"fr": "Proposition #%s. Fin du vote le %s (UTC)." % (pid, fin), "en": "Proposal #%s. Voting ends %s (UTC)." % (pid, fin)},
+                               "url": item["url"]})
+        if props:
+            out["proposals"] = props
+        out["checked"]["gov"] = ISO_NOW
+    except Exception as e:
+        print("votes : %s" % e)
+    hdr = {"Accept": "application/vnd.github+json"}
+    if os.environ.get("GITHUB_TOKEN"):
+        hdr["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
+    rel = {r["url"]: r for r in out["releases"]}
+    ok = 0
+    for repo, lfr, len_, who in DEV_REPOS:
+        try:
+            for v in get("https://api.github.com/repos/%s/releases?per_page=3" % repo, headers=hdr)[:2]:
+                url, dt = v.get("html_url") or "", iso_z(v.get("published_at"))
+                if v.get("draft") or not url.startswith("https://github.com/") or not dt:
+                    continue
+                prev = rel.get(url)
+                rel[url] = {"repo": repo, "label": {"fr": lfr, "en": len_}, "who": who, "tag": str(v.get("tag_name") or "")[:40],
+                            "name": clean(v.get("name") or "")[:120], "date": dt, "pre": bool(v.get("prerelease")), "url": url,
+                            "added": (prev or {}).get("added") or ISO_NOW}
+                fresh = datetime.now(timezone.utc) - datetime.fromisoformat(dt.replace("Z", "+00:00")) < timedelta(days=3)
+                if not prev and old.get("releases") is not None and repo == "fetchai/fetchd" and fresh:
+                    ALERTS.append({"level": "medium", "kind": "news", "title": {"fr": "Mise à jour du logiciel du réseau Fetch.ai : %s" % rel[url]["tag"],
+                                   "en": "Fetch.ai network software update: %s" % rel[url]["tag"]},
+                                   "detail": {"fr": rel[url]["name"] or rel[url]["tag"], "en": rel[url]["name"] or rel[url]["tag"]}, "url": url})
+            ok += 1
+        except Exception as e:
+            print("versions %s : %s" % (repo, e))
+    out["releases"] = sorted(rel.values(), key=lambda r: r["date"], reverse=True)[:24]
+    if ok:
+        out["checked"]["dev"] = ISO_NOW
+    save("data/network.json", out)
+    print("réseau : staking %s, %d vote(s), %d version(s)" % ("ok" if out.get("staking") else "—", len(out["proposals"]), len(out["releases"])))
 
 
 # ---------- titres de presse (Google Actualités) ----------
@@ -460,6 +611,16 @@ def ai_translate():
     print("IA : %d élément(s) traduits ou résumés" % n)
 
 
+def flows_summary():
+    """Gros transferts (100 000 FET et plus) vers et depuis les bourses, calculés à partir de Blockscout."""
+    w = load("data/whales.json", {}) or {}
+    cut = (datetime.now(timezone.utc) - timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    dep = sum(i.get("usd") or 0 for i in w.get("items", []) if i.get("kind") == "to_exchange" and i.get("time", "") >= cut)
+    wd = sum(i.get("usd") or 0 for i in w.get("items", []) if i.get("kind") == "from_exchange" and i.get("time", "") >= cut)
+    return {"periode": "24 dernières heures", "depots_usd": round(dep), "retraits_usd": round(wd), "net_usd": round(dep - wd),
+            "note": "gros transferts de 100 000 FET et plus sur Ethereum seulement"}
+
+
 def ai_brief():
     b = load("data/brief.json", {}) or {}
     try:
@@ -480,7 +641,8 @@ def ai_brief():
         for i in (load(path, {}) or {}).get(key, [])[:4]:
             latest.append({"date": i.get("time", "")[:10], "titre": i.get(tkey, "")[:200], "lien": i.get("url")})
     facts = {"date_toronto": loc.strftime("%Y-%m-%d"), "prix_usd": m.get("price"), "variation_24h_pct": m.get("chg24"),
-             "variation_7j_pct": fet.get("chg7"), "humeur_marche": m.get("fng"), "flux_bourses": m.get("netflow"),
+             "variation_7j_pct": fet.get("chg7"), "humeur_marche": m.get("fng"), "flux_bourses": flows_summary(),
+             "votes_en_cours": [p["title"] for p in (load("data/network.json", {}) or {}).get("proposals", []) if p.get("status") == "voting"],
              "comparaison": (pe.get("verdict") or {}).get("fr"), "levier": (dv.get("verdict") or {}).get("fr"), "dernieres_nouvelles": latest}
     user = ("Écris le point du jour à partir de ces faits SEULEMENT. Format JSON : {\"fr\":{\"headline\":\"une phrase\",\"points\":[4 à 6 "
             "phrases courtes],\"watch\":[1 à 3 éléments à surveiller]},\"en\":{même chose en anglais}}. Chiffres arrondis, ton calme et "
@@ -511,6 +673,7 @@ def alerts():
 
 if __name__ == "__main__":
     for name, fn in (("prix", price), ("historique", history), ("carnet", book), ("marché", market), ("levier", derivs),
-                     ("comparaison", peers), ("baleines", whales), ("telegram", telegram), ("blogues", official), ("titres", headlines), ("ia_traduction", ai_translate), ("ia_point", ai_brief), ("alertes", alerts)):
+                     ("comparaison", peers), ("baleines", whales), ("telegram", telegram), ("blogues", official), ("réseau", network),
+                     ("titres", headlines), ("ia_traduction", ai_translate), ("ia_point", ai_brief), ("alertes", alerts)):
         step(name, fn)
     subprocess.run([sys.executable, "robot/tools.py", "validate"])
