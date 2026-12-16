@@ -1,46 +1,46 @@
 {
- "generated_at": "2026-12-16T17:20:13Z",
+ "generated_at": "2026-12-16T17:26:16Z",
  "sources": [
   {
    "key": "snet-blog",
    "name": "SingularityNET (blogue)",
    "url": "https://singularitynet.io/blog/",
-   "checked_at": "2026-12-16T17:20:13Z",
+   "checked_at": "2026-12-16T17:26:16Z",
    "last_post": "2026-12-10"
   },
   {
    "key": "asi-blog",
    "name": "ASI Alliance (blogue)",
    "url": "https://superintelligence.io/blog/",
-   "checked_at": "2026-12-16T17:20:13Z",
+   "checked_at": "2026-12-16T17:26:16Z",
    "last_post": "2026-12-11"
   },
   {
    "key": "yt-asi",
    "name": "ASI Alliance (YouTube)",
    "url": "https://www.youtube.com/channel/UC4Ifwf-4s7OHl4ycAUtuxrQ",
-   "checked_at": "2026-12-16T17:20:13Z",
+   "checked_at": "2026-12-16T17:26:16Z",
    "last_post": "2026-10-20"
   },
   {
    "key": "yt-snet",
    "name": "SingularityNET (YouTube)",
    "url": "https://www.youtube.com/channel/UCbTE8vfz5zuEK5uRnc2yjrw",
-   "checked_at": "2026-12-16T17:20:13Z",
+   "checked_at": "2026-12-16T17:26:16Z",
    "last_post": "2026-12-15"
   },
   {
    "key": "yt-fetch",
    "name": "Fetch.ai (YouTube)",
    "url": "https://www.youtube.com/channel/UCrEQK_X2Vm1kCtftlRoodXA",
-   "checked_at": "2026-12-16T17:20:13Z",
+   "checked_at": "2026-12-16T17:26:16Z",
    "last_post": "2025-05-06"
   },
   {
    "key": "yt-cudos",
    "name": "ASI:Cloud (YouTube)",
    "url": "https://www.youtube.com/channel/UCbS48Q09D5xMDCVX0T_OeCw",
-   "checked_at": "2026-12-16T17:20:13Z",
+   "checked_at": "2026-12-16T17:26:16Z",
    "last_post": "2026-01-23"
   }
  ],
@@ -212,7 +212,8 @@
    "time": "2026-06-23T14:12:07Z",
    "title": "ASI:Create Enters Closed Beta",
    "url": "https://superintelligence.io/asicreate-enters-closed-beta/",
-   "added": "2026-12-16T17:00:45Z"
+   "added": "2026-12-16T17:00:45Z",
+   "title_fr": "ASI:Create entre en bêta fermée."
   },
   {
    "who": "snet",
@@ -251,7 +252,8 @@
    "time": "2026-02-10T17:32:48Z",
    "title": "The ASI:Create Closed Alpha: Building the Future of Decentralized AI, One Agent at a Time",
    "url": "https://superintelligence.io/the-asicreate-closed-alpha-building-the-future-of-decentralized-ai-one-agent-at-a-time/",
-   "added": "2026-12-16T17:00:45Z"
+   "added": "2026-12-16T17:00:45Z",
+   "title_fr": "L'alpha fermé ASI:Create : bâtir l'avenir de l'IA décentralisée, un agent à la fois."
   },
   {
    "who": "cudos",
@@ -260,7 +262,8 @@
    "time": "2026-01-23T21:02:22Z",
    "title": "Build your own AI with ASI:Cloud using one OpenAI compatible API",
    "url": "https://www.youtube.com/watch?v=C0Pi6km3h1g",
-   "added": "2026-12-16T16:56:26Z"
+   "added": "2026-12-16T16:56:26Z",
+   "title_fr": "Créez votre propre IA avec ASI:Cloud via une API compatible OpenAI."
   },
   {
    "who": "cudos",
@@ -269,7 +272,8 @@
    "time": "2026-01-21T21:23:56Z",
    "title": "From GPUs to AI Apps: Understanding the AI Compute Stack",
    "url": "https://www.youtube.com/watch?v=JmqLnhIZTac",
-   "added": "2026-12-16T16:56:26Z"
+   "added": "2026-12-16T16:56:26Z",
+   "title_fr": "Des GPU aux applications IA : comprendre la pile de calcul IA."
   },
   {
    "who": "cudos",
