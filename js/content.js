@@ -14,6 +14,7 @@ R.BITHUMB_END = Date.UTC(2027,0,7,6,0,0);
 /* Adresses de soutien (dons en FET). Vides = section cachée. */
 R.SUPPORT = {eth:"", native:"fetch1g88eaggrdf75phw0gew7424kptvv4a822phr3j"};
 R.ASI_ONE = "https://asi1.ai";
+R.SITE = "https://zoptex1.github.io/radar-asi-alliance/";
 
 R.TABS = [
  ["today",{fr:"Aujourd'hui",en:"Today"}],["learn",{fr:"Débuter",en:"Start here"}],["news",{fr:"Nouvelles",en:"News"}],

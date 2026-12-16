@@ -10,7 +10,9 @@
 <meta property="og:site_name" content="ASI Alliance Radar">
 <meta property="og:title" content="ASI Alliance Radar · live FET dashboard">
 <meta property="og:description" content="Live FET price, every official ASI Alliance post on X and Telegram, news, whales, leverage and alerts. Free and independent, in English and French.">
+<link rel="canonical" href="https://zoptex1.github.io/radar-asi-alliance/">
 <meta property="og:url" content="https://zoptex1.github.io/radar-asi-alliance/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ASI Alliance Radar","alternateName":"Radar ASI Alliance","url":"https://zoptex1.github.io/radar-asi-alliance/","description":"Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token: live price, official X and Telegram posts, news, leverage, whale transfers and alerts. In English and French.","inLanguage":["en","fr"]}</script>
 <meta property="og:image" content="https://zoptex1.github.io/radar-asi-alliance/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -70,6 +72,9 @@ button{font-family:inherit}
 .ph{margin-bottom:18px}
 .ph h1{font-size:clamp(24px,4vw,32px);margin-bottom:6px}
 .ph p{margin:0;color:var(--ink2);max-width:75ch}
+.phrow{display:flex;align-items:center;gap:12px;margin-bottom:6px}.phrow h1{flex:1;margin:0}
+.sharebtn{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:7px;font:600 13px var(--f-body);padding:8px 14px;min-height:20px;border-radius:99px;border:1px solid var(--line2);color:var(--ink);background:var(--panel);white-space:nowrap}
+.sharebtn:hover{border-color:var(--accent)}.sharebtn:focus-visible{outline:2px solid var(--accent)}.sharebtn svg{width:15px;height:15px;flex:none}
 .why{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line2);border-radius:14px;background:linear-gradient(180deg,rgba(139,140,255,.08),rgba(139,140,255,.02));margin-bottom:18px;overflow:hidden}
 .why > div{padding:14px 18px}
 .why > div + div{border-left:1px solid var(--line2)}
@@ -123,7 +128,7 @@ details.acc .in b{color:var(--ink)}
 .kpi .v{font:600 21px var(--f-mono);letter-spacing:-.02em;margin-top:4px}
 .kpi .n{font-size:12px;color:var(--ink3);margin-top:2px}
 .pos{color:var(--good)}.neg{color:var(--bad)}
-.foot{margin-top:50px;border-top:1px solid var(--line);padding:26px 0 48px;color:var(--ink3);font-size:12.5px}
+.foot{margin-top:50px;border-top:1px solid var(--line);padding:26px 0 104px;color:var(--ink3);font-size:12.5px}
 #tkChg,#statusText{white-space:nowrap}@media(max-width:480px){#statusText{display:none}}
 .status.ok .dot{background:var(--good)}
 .langbtn{all:unset;cursor:pointer;font:600 12px var(--f-mono);padding:6px 10px;border:1px solid var(--line2);border-radius:8px;color:var(--ink);background:var(--panel)}
@@ -342,6 +347,7 @@ tr.me td{background:rgba(139,140,255,.08)}
   <p style="margin:0 0 8px" id="footIndep"></p>
   <p style="margin:0" id="footMeta"></p>
   <p style="margin:8px 0 0" id="footVisits"></p>
+  <p style="margin:14px 0 0" id="footShare"></p>
 </div></footer>
 <button class="fab" id="fab" type="button" aria-haspopup="dialog"><i></i><span id="fabTxt">ASI:One</span></button>
 <div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheetTitle"><div class="box">
