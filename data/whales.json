@@ -1,8 +1,30 @@
 {
- "generated_at": "2026-12-16T17:39:55Z",
+ "generated_at": "2026-12-16T18:05:18Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-16T17:56:47Z",
+   "fet": 337285,
+   "usd": 26511,
+   "from": "0x8afd8542540a2c5ce26d01ac3ae6cc1e9c32568f",
+   "from_label": "KuCoin Deposit",
+   "to": "0x58edf78281334335effa23101bbe3371b6a36a51",
+   "to_label": "KuCoin: Hot Wallet",
+   "kind": "exchange_internal",
+   "hash": "0xe59d43e5f5ddc8af0c8536c35500fc9fce997bce2fe986a306d5a12ab410f611"
+  },
+  {
+   "time": "2026-12-16T17:40:23Z",
+   "fet": 119835,
+   "usd": 9419,
+   "from": "0xa7a5c7602bd8a0b156980b9c41efa781e1af208f",
+   "from_label": null,
+   "to": "0xb334a61a6209f14b5fa5f1684a4ed7621f66e1ef",
+   "to_label": "BtcTurk 17",
+   "kind": "wallet_to_wallet",
+   "hash": "0x3ee3138f240506f21513bbdf3e2ac52b20260119d35de299d3c7b877129310d1"
+  },
   {
    "time": "2026-12-16T17:33:35Z",
    "fet": 337285,

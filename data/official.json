@@ -1,46 +1,46 @@
 {
- "generated_at": "2026-12-16T17:39:45Z",
+ "generated_at": "2026-12-16T18:04:58Z",
  "sources": [
   {
    "key": "snet-blog",
    "name": "SingularityNET (blogue)",
    "url": "https://singularitynet.io/blog/",
-   "checked_at": "2026-12-16T17:39:45Z",
+   "checked_at": "2026-12-16T18:04:58Z",
    "last_post": "2026-12-10"
   },
   {
    "key": "asi-blog",
    "name": "ASI Alliance (blogue)",
    "url": "https://superintelligence.io/blog/",
-   "checked_at": "2026-12-16T17:39:45Z",
+   "checked_at": "2026-12-16T18:04:58Z",
    "last_post": "2026-12-11"
   },
   {
    "key": "yt-asi",
    "name": "ASI Alliance (YouTube)",
    "url": "https://www.youtube.com/channel/UC4Ifwf-4s7OHl4ycAUtuxrQ",
-   "checked_at": "2026-12-16T17:39:45Z",
+   "checked_at": "2026-12-16T18:04:58Z",
    "last_post": "2026-10-20"
   },
   {
    "key": "yt-snet",
    "name": "SingularityNET (YouTube)",
    "url": "https://www.youtube.com/channel/UCbTE8vfz5zuEK5uRnc2yjrw",
-   "checked_at": "2026-12-16T17:39:45Z",
+   "checked_at": "2026-12-16T18:04:58Z",
    "last_post": "2026-12-15"
   },
   {
    "key": "yt-fetch",
    "name": "Fetch.ai (YouTube)",
    "url": "https://www.youtube.com/channel/UCrEQK_X2Vm1kCtftlRoodXA",
-   "checked_at": "2026-12-16T17:39:45Z",
+   "checked_at": "2026-12-16T18:04:58Z",
    "last_post": "2025-05-06"
   },
   {
    "key": "yt-cudos",
    "name": "ASI:Cloud (YouTube)",
    "url": "https://www.youtube.com/channel/UCbS48Q09D5xMDCVX0T_OeCw",
-   "checked_at": "2026-12-16T17:39:45Z",
+   "checked_at": "2026-12-16T18:04:58Z",
    "last_post": "2026-01-23"
   }
  ],
@@ -392,7 +392,8 @@
    "time": "2025-09-01T16:01:16Z",
    "title": "Beyond Blocks: Shards, Consensus, and the Modular Architecture of ASI Chain",
    "url": "https://superintelligence.io/beyond-blocks-shards-consensus-and-the-modular-architecture-of-asi-chain/",
-   "added": "2026-12-16T17:00:45Z"
+   "added": "2026-12-16T17:00:45Z",
+   "title_fr": "Au-delà des blocs : fragments, consensus et architecture modulaire d'ASI Chain."
   },
   {
    "who": "asi",
@@ -401,7 +402,8 @@
    "time": "2025-08-25T14:13:05Z",
    "title": "ASI – Pulse Series 🗞️ – Aug 5 to Aug 25, 2025",
    "url": "https://superintelligence.io/asi-pulse-aug-5-to-aug-25-2025/",
-   "added": "2026-12-16T17:00:45Z"
+   "added": "2026-12-16T17:00:45Z",
+   "title_fr": "ASI – Série Pulse 🗞️ – 5 au 25 août 2025."
   },
   {
    "who": "asi",
@@ -410,7 +412,8 @@
    "time": "2025-08-20T13:47:54Z",
    "title": "Meet the Winners – Review of the ASI Hackathon at ETHGlobal NYC",
    "url": "https://superintelligence.io/ethglobal-nyc-winners/",
-   "added": "2026-12-16T17:00:45Z"
+   "added": "2026-12-16T17:00:45Z",
+   "title_fr": "Rencontrez les lauréats – Bilan du hackathon ASI à ETHGlobal NYC."
   },
   {
    "who": "asi",
@@ -419,7 +422,8 @@
    "time": "2025-08-17T12:37:28Z",
    "title": "Inside the Kernel: How MeTTa Powers a New Class of Decentralized AI",
    "url": "https://superintelligence.io/metta-kernel-decentralized-ai/",
-   "added": "2026-12-16T17:00:45Z"
+   "added": "2026-12-16T17:00:45Z",
+   "title_fr": "Dans le noyau : comment MeTTa alimente une nouvelle classe d'IA décentralisée."
   },
   {
    "who": "asi",
