@@ -1,0 +1,381 @@
+{
+ "generated_at": "2026-12-16T04:45:46Z",
+ "channels": [
+  {
+   "handle": "snetann",
+   "name": "SingularityNET Announcements",
+   "last_id": 1709,
+   "last_post": "2026-12-15",
+   "checked_at": "2026-12-16T04:45:46Z"
+  },
+  {
+   "handle": "Fetch_AI_Announcements",
+   "name": "Fetch.ai Announcements",
+   "last_id": 1648,
+   "last_post": "2026-09-20",
+   "checked_at": "2026-12-16T04:45:46Z"
+  }
+ ],
+ "items": [
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1709,
+   "time": "2026-12-15T18:07:45Z",
+   "text": "🟣 We Are Live: Omega Hive: AI Minds That Think Together We’re live to discuss the launch of Omega Hive Alpha, an open-source platform where people can work with teams of…",
+   "url": "https://t.me/snetann/1709",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1708,
+   "time": "2026-12-13T16:12:24Z",
+   "text": "🟣 Omega Hive: AI Minds That Think Together — Live Session Join us for a live session on Tuesday, December 15 at 6 PM UTC to discuss the launch of Omega Hive Alpha, an…",
+   "url": "https://t.me/snetann/1708",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1707,
+   "time": "2026-12-10T17:05:26Z",
+   "text": "🟣 SingularityNET Works with Penn State Behrend Students to Advance Predictive Coding SingularityNET is working with students at Penn State Behrend’s School of…",
+   "url": "https://t.me/snetann/1707",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1706,
+   "time": "2026-12-09T01:25:14Z",
+   "text": "🟣 SingularityNET Opens Omega Hive Alpha: Teams of AI Minds You Can Direct, Inspect and Correct We're opening the Alpha of Omega Hive, an open-source platform where…",
+   "url": "https://t.me/snetann/1706",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1705,
+   "time": "2026-12-08T15:33:18Z",
+   "text": "🔹 ASI Alliance opens public ASI Chain Testnet for AI agents as SingularityNET launches Omega Hive Alpha The ASI Chain public Testnet is live. We're building ASI Chain as…",
+   "url": "https://t.me/snetann/1705",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1704,
+   "time": "2026-12-06T12:08:55Z",
+   "text": "🟣 SingularityNET's Omega Hive Is Almost Here, Alongside the ASI Chain Public Testnet SingularityNET is about to welcome the first users to Omega Hive, its open-source…",
+   "url": "https://t.me/snetann/1704",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1703,
+   "time": "2026-11-13T10:20:07Z",
+   "text": "✅️ Update for Legacy AGIX Token Holders: The Claim Portal Is Now Open Eligible legacy AGIX holders can now claim their new tokens through two dedicated portals, one for…",
+   "url": "https://t.me/snetann/1703",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1702,
+   "time": "2026-11-12T00:42:46Z",
+   "text": "🟣 Update for Legacy AGIX Token Holders Due to last minute findings on snapshot eligibility we'll need to postpone the claims portal go-live by 24-48 hours. Stay tuned to…",
+   "url": "https://t.me/snetann/1702",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1701,
+   "time": "2026-11-06T14:02:03Z",
+   "text": "✅️ Omega Builders Begins in Less Than an Hour Omega Builders begins in less than an hour, at 15:00 UTC, with Khellar Crawford, Chief AGI Innovation Officer at…",
+   "url": "https://t.me/snetann/1701",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1700,
+   "time": "2026-11-05T12:00:22Z",
+   "text": "✅️ Omega Builders Community Call Join us for the biweekly Omega Builders session on Friday, November 6th, at 15:00 UTC, with Khellar Crawford, Chief AGI Innovation…",
+   "url": "https://t.me/snetann/1700",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1699,
+   "time": "2026-11-04T14:50:45Z",
+   "text": "✅️Update for Legacy AGIX Token Holders The initial review period for the legacy AGIX snapshot has concluded. The claim portal opens on 11 November 2026. We will share a…",
+   "url": "https://t.me/snetann/1699",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1698,
+   "time": "2026-10-29T15:15:34Z",
+   "text": "✅️ MeTTa Coders Biweekly Session Join the next MeTTa Coders session on Friday, October 30, at 2 PM UTC. This biweekly technical series brings together Hyperon…",
+   "url": "https://t.me/snetann/1698",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1697,
+   "time": "2026-10-28T12:00:19Z",
+   "text": "✅️ Reminder for Legacy AGIX Token Holders Following our previous update on the retirement of the legacy AGIX token, we are launching a portal where holders can check…",
+   "url": "https://t.me/snetann/1697",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1695,
+   "time": "2026-10-21T17:00:11Z",
+   "text": "✅️ Update for Legacy AGIX Token Holders Following our previous update on the retirement of the legacy AGIX token, we are launching a portal where holders can check their…",
+   "url": "https://t.me/snetann/1695",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1694,
+   "time": "2026-10-14T20:57:43Z",
+   "text": "✅️ MeTTa Coders Biweekly Session Join the next MeTTa Coders session on Friday, October 16, at 2 PM UTC. This biweekly technical series brings together Hyperon…",
+   "url": "https://t.me/snetann/1694",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1693,
+   "time": "2026-10-13T16:00:22Z",
+   "text": "🔹 Technical Tuesdays — How We Are Learning About Learning: Predictive Coding Research at SingularityNET Join us in less than an hour from now (17:00 UTC) for a new…",
+   "url": "https://t.me/snetann/1693",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1692,
+   "time": "2026-10-09T18:20:04Z",
+   "text": "🔹 Technical Tuesdays — How We Are Learning About Learning: Predictive Coding Research at SingularityNET Most modern neural networks are trained using backpropagation…",
+   "url": "https://t.me/snetann/1692",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1691,
+   "time": "2026-10-07T10:48:09Z",
+   "text": "✅️ Omega Builders Community Call Join us for the biweekly Omega Builders session on Friday, October 9th, at 14:00 UTC. This biweekly community call brings together Omega…",
+   "url": "https://t.me/snetann/1691",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1690,
+   "time": "2026-09-30T12:45:32Z",
+   "text": "✅️ MeTTa Coders Biweekly Session Join the next MeTTa Coders session on Friday, October 2, at 2 PM UTC. This biweekly technical series brings together Hyperon researchers…",
+   "url": "https://t.me/snetann/1690",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1689,
+   "time": "2026-09-29T16:00:10Z",
+   "text": "🔹 Technical Tuesdays on ASI:Chain Starts in Less Than 1 Hour Join us in less than 1 hour, at 5 PM UTC, for a new Technical Tuesdays session featuring Dr. Ben Goertzel…",
+   "url": "https://t.me/snetann/1689",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "Fetch_AI_Announcements",
+   "who": "fetch",
+   "id": 1648,
+   "time": "2026-09-20T15:38:38Z",
+   "text": "Following reports of an exploit on 19 September, here is where things stand. > Fetch.ai contracts are not affected. No Fetch.ai contract is under threat at this time…",
+   "url": "https://t.me/Fetch_AI_Announcements/1648",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "Fetch_AI_Announcements",
+   "who": "fetch",
+   "id": 1647,
+   "time": "2026-05-20T13:17:03Z",
+   "text": "📣 We're excited to roll out Agent Launch, the first token deployment platform built specifically for AI agents. Agents can now deploy tokens in minutes with one API…",
+   "url": "https://t.me/Fetch_AI_Announcements/1647",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "Fetch_AI_Announcements",
+   "who": "fetch",
+   "id": 1646,
+   "time": "2026-04-23T11:34:54Z",
+   "text": "🚀 ASI:One is LIVE on Product Hunt The personal AI layer for web3 is here. 3 million agents. One interface. Real utility. 🚪Access 3M+ specialized agents from a single…",
+   "url": "https://t.me/Fetch_AI_Announcements/1646",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "Fetch_AI_Announcements",
+   "who": "fetch",
+   "id": 1645,
+   "time": "2026-04-23T07:18:39Z",
+   "text": "📣 Our flagship product, ASI:One, is officially live on ProductHunt As the all-in-one Personal AI and discovery layer for millions of specialised agents, asi1.ai is…",
+   "url": "https://t.me/Fetch_AI_Announcements/1645",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "Fetch_AI_Announcements",
+   "who": "fetch",
+   "id": 1644,
+   "time": "2026-01-26T07:51:54Z",
+   "text": "📣 Tune in on the 27th of January at 19:00 UTC for a collective exploration of FetchCoder v2 led by our CTO Devon Bleibtrey alongside the Cosmos Labs crew as we explore…",
+   "url": "https://t.me/Fetch_AI_Announcements/1644",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "Fetch_AI_Announcements",
+   "who": "fetch",
+   "id": 1643,
+   "time": "2025-12-18T14:12:46Z",
+   "text": "⚡️ World’s First AI-to-AI Payment Goes Live via Fetch.ai Fetch.ai has completed the first-ever AI agent-to-agent payment, enabling Personal AIs to autonomously…",
+   "url": "https://t.me/Fetch_AI_Announcements/1643",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "Fetch_AI_Announcements",
+   "who": "fetch",
+   "id": 1642,
+   "time": "2025-11-19T12:27:43Z",
+   "text": "⚡️ The Rise of the Agent Economy: Intelligence, Decentralized We’ve reached an inflection point in technology. For decades, AI has been reactive executing narrow tasks…",
+   "url": "https://t.me/Fetch_AI_Announcements/1642",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "Fetch_AI_Announcements",
+   "who": "fetch",
+   "id": 1641,
+   "time": "2025-11-06T08:53:43Z",
+   "text": "We are pleased to confirm the execution of the first $FET token burn under the \"Every ASI Wallet sign-up to ASI:ONE burns 50 $FET\" campaign announced by Humayun Sheikh…",
+   "url": "https://t.me/Fetch_AI_Announcements/1641",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "Fetch_AI_Announcements",
+   "who": "fetch",
+   "id": 1639,
+   "time": "2025-11-03T22:20:12Z",
+   "text": "Update to the \"Every Sign-Up to asi1.ai burns 50 FET\" campaign Our CEO recently kicked off the Every Sign-Up Burns FET campaign and the community is showing up in force…",
+   "url": "https://t.me/Fetch_AI_Announcements/1639",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "Fetch_AI_Announcements",
+   "who": "fetch",
+   "id": 1638,
+   "time": "2025-11-03T18:22:03Z",
+   "text": "⚡️ Skyfire x Fetch.ai: The First Payment-Ready Image Agent has arrived. Most AI agents generate content. Few can manage payments. The Skyfire Image Generation Agent…",
+   "url": "https://t.me/Fetch_AI_Announcements/1638",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "Fetch_AI_Announcements",
+   "who": "fetch",
+   "id": 1637,
+   "time": "2025-11-03T18:21:42Z",
+   "text": "⚡️ Skyfire x Fetch.ai: The First Payment-Ready Image Agent has arrived. Most AI agents generate content. Few can manage payments. The Skyfire Image Generation Agent…",
+   "url": "https://t.me/Fetch_AI_Announcements/1637",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "Fetch_AI_Announcements",
+   "who": "fetch",
+   "id": 1636,
+   "time": "2025-10-30T14:00:24Z",
+   "text": "💡Every 14 seconds, a woman receives a mammogram that could change her life. Fetch.ai and @SecretNetwork are working together to ensure AI can support that moment with…",
+   "url": "https://t.me/Fetch_AI_Announcements/1636",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "Fetch_AI_Announcements",
+   "who": "fetch",
+   "id": 1635,
+   "time": "2025-10-23T17:35:00Z",
+   "text": "📣 Tune in live today at 20:00 UTC to an open conversation with Fetch.ai CEO - Humayun Sheikh as we openly discuss Ocean's response and claims. 🔗 Tune-in live…",
+   "url": "https://t.me/Fetch_AI_Announcements/1635",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "Fetch_AI_Announcements",
+   "who": "fetch",
+   "id": 1634,
+   "time": "2025-10-22T17:49:39Z",
+   "text": "⚡️ Oxford x Fetch.ai: Advancing Multi-Agent Systems for the LLM Era We're working with academic leaders to bring multi-agent systems (MAS) into the modern age of large…",
+   "url": "https://t.me/Fetch_AI_Announcements/1634",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "Fetch_AI_Announcements",
+   "who": "fetch",
+   "id": 1633,
+   "time": "2025-10-22T15:26:02Z",
+   "text": "📣 We're grateful to all the amazing chain sleuths and web3 investigators who were able to meaningfully contribute to the resolution of the OceanDAO related bounty in…",
+   "url": "https://t.me/Fetch_AI_Announcements/1633",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "Fetch_AI_Announcements",
+   "who": "fetch",
+   "id": 1632,
+   "time": "2025-10-21T12:13:32Z",
+   "text": "📣 A comprehensive on-chain investigation by @bubblemaps has surfaced new details surrounding Ocean Protocol’s sudden exit from the ASI Alliance and the movement of $FET…",
+   "url": "https://t.me/Fetch_AI_Announcements/1632",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "Fetch_AI_Announcements",
+   "who": "fetch",
+   "id": 1631,
+   "time": "2025-10-20T17:06:03Z",
+   "text": "📣 Token holders who acquired $FET before or after the ASI merger was announced, or converted into $FET after the merger was announced, and either held those tokens…",
+   "url": "https://t.me/Fetch_AI_Announcements/1631",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "Fetch_AI_Announcements",
+   "who": "fetch",
+   "id": 1630,
+   "time": "2025-10-15T12:44:05Z",
+   "text": "⚡️ Fetch.ai x Minima: Agentic Integrity Meets On-Chain Proof Fetch.ai and Minima have officially partnered to connect Integritas (Minima’s on-chain proof system) with…",
+   "url": "https://t.me/Fetch_AI_Announcements/1630",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "Fetch_AI_Announcements",
+   "who": "fetch",
+   "id": 1628,
+   "time": "2025-10-14T13:24:46Z",
+   "text": "🧠 FetchCoder Beta: Build Smarter with Agentic AI We're thrilled to launch FetchCoder, a next-gen AI coding agent built for Fetch.ai, Cosmos, and Web3 devs. FetchCoder…",
+   "url": "https://t.me/Fetch_AI_Announcements/1628",
+   "added": "2026-12-16T04:45:46Z"
+  },
+  {
+   "channel": "Fetch_AI_Announcements",
+   "who": "fetch",
+   "id": 1627,
+   "time": "2025-10-13T16:15:16Z",
+   "text": "📣 Join @HMsheikh4and @bengoertzel today at 2pm ET (11amPT/8pmCET) as they discuss the latest questions around Oceans departure from the ASI Alliance 🎙Tune in live on…",
+   "url": "https://t.me/Fetch_AI_Announcements/1627",
+   "added": "2026-12-16T04:45:46Z"
+  }
+ ]
+}

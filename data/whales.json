@@ -1,9 +1,41 @@
 {
- "generated_at": "2026-12-16T02:45:00Z",
+ "generated_at": "2026-12-16T04:45:57Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
- "window": "2026-12-16T02:05:59Z",
  "items": [
+  {
+   "time": "2026-12-16T04:30:59Z",
+   "fet": 6983534,
+   "usd": 575443,
+   "from": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+   "from_label": "Gate.io: Hot Wallet",
+   "to": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+   "to_label": "Gate.io: Deposit Address",
+   "kind": "exchange_internal",
+   "hash": "0x02c3a1b60a87c6cb025f096784bf29ae47e08826d9f62bcfd1eb13f3197b89eb"
+  },
+  {
+   "time": "2026-12-16T04:18:11Z",
+   "fet": 133296,
+   "usd": 10984,
+   "from": "0x93c9ac925309be5489b4739f3fed50f2ea1d4dd1",
+   "from_label": null,
+   "to": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0x1ee5d2215abc1cf67b926b6c0d03d053a19a42509c437027d7f0630d345a1a6d"
+  },
+  {
+   "time": "2026-12-16T04:13:11Z",
+   "fet": 133296,
+   "usd": 10984,
+   "from": "0xa8481bf73577fe5bfcd4725edf81026dc19919df",
+   "from_label": null,
+   "to": "0x93c9ac925309be5489b4739f3fed50f2ea1d4dd1",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0x64d8e1153ca9f8efcdac065abcdc9b0af8f0754567da308ac8a57c954f28cdeb"
+  },
   {
    "time": "2026-12-16T02:41:47Z",
    "fet": 2793995,
