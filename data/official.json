@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T05:33:08Z",
+ "generated_at": "2026-12-16T05:41:25Z",
  "sources": [
   {
    "key": "snet-blog",
    "name": "SingularityNET (blogue)",
    "url": "https://singularitynet.io/blog/",
-   "checked_at": "2026-12-16T05:33:08Z",
+   "checked_at": "2026-12-16T05:41:25Z",
    "last_post": "2026-12-10"
   }
  ],
@@ -17,7 +17,8 @@
    "time": "2026-12-10T17:03:59Z",
    "title": "SingularityNET Works with Penn State Behrend Students to Advance Predictive Coding",
    "url": "https://singularitynet.io/singularitynet-works-with-penn-state-behrend-students-to-advance-predictive-coding/",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "title_fr": "SingularityNET travaille avec les étudiants de Penn State Behrend pour faire avancer le codage prédictif."
   },
   {
    "who": "snet",
@@ -26,7 +27,8 @@
    "time": "2026-12-08T22:50:44Z",
    "title": "SingularityNET Opens Omega Hive Alpha: Teams of AI Minds You Can Direct, Inspect and Correct",
    "url": "https://singularitynet.io/singularitynet-opens-omega-hive-alpha-teams-of-ai-minds-you-can-direct-inspect-and-correct/",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "title_fr": "SingularityNET ouvre l'Alpha d'Omega Hive : des équipes d'esprits IA que vous pouvez diriger, inspecter et corriger."
   },
   {
    "who": "snet",
@@ -35,7 +37,8 @@
    "time": "2026-09-09T22:25:30Z",
    "title": "OmegaClaw Becomes Omega",
    "url": "https://singularitynet.io/omegaclaw-becomes-omega/",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "title_fr": "OmegaClaw devient Omega."
   },
   {
    "who": "snet",
@@ -44,7 +47,8 @@
    "time": "2026-07-23T02:06:03Z",
    "title": "Announcing the California Institute for Human Science (CIHS) Graduate Program Dedicated to AGI – AGI Is Now a Discipline You Can Earn a Degree In",
    "url": "https://singularitynet.io/announcing-the-california-institute-for-human-science-cihs-graduate-program-dedicated-to-agi-agi-is-now-a-discipline-you-can-earn-a-degree-in/",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "title_fr": "Annonce du programme de troisième cycle de l'Institut californien pour la science humaine dédié à l'IAG."
   },
   {
    "who": "snet",

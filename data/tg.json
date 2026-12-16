@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-16T05:33:08Z",
+ "generated_at": "2026-12-16T05:41:25Z",
  "channels": [
   {
    "handle": "snetann",
    "name": "SingularityNET Announcements",
    "last_id": 1709,
    "last_post": "2026-12-15",
-   "checked_at": "2026-12-16T05:33:08Z"
+   "checked_at": "2026-12-16T05:41:25Z"
   },
   {
    "handle": "Fetch_AI_Announcements",
    "name": "Fetch.ai Announcements",
    "last_id": 1648,
    "last_post": "2026-09-20",
-   "checked_at": "2026-12-16T05:33:08Z"
+   "checked_at": "2026-12-16T05:41:25Z"
   },
   {
    "handle": "CUDOSAnnouncement",
    "name": "ASI:Cloud (CUDOS) Announcements",
    "last_id": 1161,
    "last_post": "2026-10-27",
-   "checked_at": "2026-12-16T05:33:08Z"
+   "checked_at": "2026-12-16T05:41:25Z"
   }
  ],
  "items": [
@@ -32,7 +32,11 @@
    "text": "🟣 We Are Live: Omega Hive: AI Minds That Think Together We’re live to discuss the launch of Omega Hive Alpha, an open-source platform where people can work with teams of…",
    "body": "🟣 We Are Live: Omega Hive: AI Minds That Think Together We’re live to discuss the launch of Omega Hive Alpha, an open-source platform where people can work with teams of AI minds, inspect and correct their knowledge, and direct how they operate. Joining us are Kabir Veitas, Omega Product Tech Lead at SingularityNET, and Luke Gniwecki, Head of Product at Singularity Compute. 📱 LinkedIn livestream: https://www.linkedin.com/feed/update/urn:li:activity:7537911439022444544 📱 Live on X: https://x.com/SingularityNET/status/2132899830288506892 —— Stay Up to Date With the Latest SingularityNET News and Updates: X l LinkedIn l Discord l Facebook l Instagram l Linktree",
    "url": "https://t.me/snetann/1709",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "SingularityNET lance Omega Hive Alpha, une plateforme open-source pour collaborer avec des équipes d'IA.",
+    "en": "SingularityNET launches Omega Hive Alpha, an open-source platform for collaborating with AI teams."
+   }
   },
   {
    "channel": "snetann",
@@ -42,7 +46,11 @@
    "text": "🟣 Omega Hive: AI Minds That Think Together — Live Session Join us for a live session on Tuesday, December 15 at 6 PM UTC to discuss the launch of Omega Hive Alpha, an…",
    "body": "🟣 Omega Hive: AI Minds That Think Together — Live Session Join us for a live session on Tuesday, December 15 at 6 PM UTC to discuss the launch of Omega Hive Alpha, an open-source platform where people can work with teams of AI minds, inspect and correct their knowledge, and direct how they operate. We will be joined by Kabir Veitas, Omega Product Tech Lead at SingularityNET, and Luke Gniwecki, Head of Product at Singularity Compute, to explore: - How people can work with teams of AI minds in Omega Hive, with practical examples of the projects, workflows and apps available in the Alpha. - How minds remember past work, revise their understanding and share knowledge, and how users can examine…",
    "url": "https://t.me/snetann/1708",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "Session en direct le 15 décembre pour discuter du lancement d'Omega Hive Alpha et de ses fonctionnalités.",
+    "en": "Live session on December 15 to discuss the launch of Omega Hive Alpha and its features."
+   }
   },
   {
    "channel": "snetann",
@@ -52,7 +60,11 @@
    "text": "🟣 SingularityNET Works with Penn State Behrend Students to Advance Predictive Coding SingularityNET is working with students at Penn State Behrend’s School of…",
    "body": "🟣 SingularityNET Works with Penn State Behrend Students to Advance Predictive Coding SingularityNET is working with students at Penn State Behrend’s School of Engineering on two senior design projects involving FabricPC, an open-source library for training neural networks with predictive coding. The collaboration is underway for the 2026–2027 academic year, and is facilitated by Assistant Professor Pulin Agrawal, whose research focuses on brain-inspired learning systems. Eight students in two teams of four are mentored by FabricPC project lead Dr. Matthew Behrend and SingularityNET AI researcher Charlie Derr. This gives students hands-on experience with an emerging approach to AI and…",
    "url": "https://t.me/snetann/1707",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "SingularityNET collabore avec l'Université Penn State Behrend sur des projets utilisant la bibliothèque FabricPC.",
+    "en": "SingularityNET partners with Penn State Behrend University on projects using the FabricPC library."
+   }
   },
   {
    "channel": "snetann",
@@ -62,7 +74,11 @@
    "text": "🟣 SingularityNET Opens Omega Hive Alpha: Teams of AI Minds You Can Direct, Inspect and Correct We're opening the Alpha of Omega Hive, an open-source platform where…",
    "body": "🟣 SingularityNET Opens Omega Hive Alpha: Teams of AI Minds You Can Direct, Inspect and Correct We're opening the Alpha of Omega Hive, an open-source platform where people can work with teams of AI minds, inspect and correct their knowledge, and direct how they operate. With Omega Hive, you can create minds with their own identities and memories, assign them roles and bring them into shared rooms to work alongside you and your colleagues. You can also use Create, the Hive’s building space, to describe an application you need and work with a team of minds to plan, code and test it. The first group of users now has access to the Alpha. You can join the waitlist now, with new invitations going…",
    "url": "https://t.me/snetann/1706",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "Ouverture de l'Alpha d'Omega Hive : créez des IA, inspectez leurs connaissances et dirigez leur travail.",
+    "en": "Omega Hive Alpha opens: create AIs, inspect their knowledge, and direct their work."
+   }
   },
   {
    "channel": "snetann",
@@ -72,7 +88,11 @@
    "text": "🔹 ASI Alliance opens public ASI Chain Testnet for AI agents as SingularityNET launches Omega Hive Alpha The ASI Chain public Testnet is live. We're building ASI Chain as…",
    "body": "🔹 ASI Alliance opens public ASI Chain Testnet for AI agents as SingularityNET launches Omega Hive Alpha The ASI Chain public Testnet is live. We're building ASI Chain as the core infrastructure for a decentralized AI agent economy, with persistent agent identities, programmable payments and a shared, verifiable record of agents' transactions and contributions. ASI Chain is a Layer 1 blockDAG that supports concurrent block production and smart contract execution. The network uses CBC Casper proof-of-stake consensus, with key consensus rules formally verified and the underlying mathematical models and proofs publicly available. Developers can now write and deploy smart contracts in Rholang…",
    "url": "https://t.me/snetann/1705",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "L'Alliance ASI ouvre le Testnet public de la chaîne ASI pour les agents IA, parallèlement au lancement d'Omega Hive.",
+    "en": "ASI Alliance opens the ASI Chain public Testnet for AI agents, alongside the Omega Hive launch."
+   }
   },
   {
    "channel": "snetann",
@@ -82,7 +102,11 @@
    "text": "🟣 SingularityNET's Omega Hive Is Almost Here, Alongside the ASI Chain Public Testnet SingularityNET is about to welcome the first users to Omega Hive, its open-source…",
    "body": "🟣 SingularityNET's Omega Hive Is Almost Here, Alongside the ASI Chain Public Testnet SingularityNET is about to welcome the first users to Omega Hive, its open-source home for AI minds, as the platform enters an invitation-only Alpha, an early, limited release. Alongside it, ASI Chain, the ASI Alliance's Layer 1 blockDAG designed for AI agents, is set to go live as a public Testnet, a trial run of the network. Together, the two launches will give Alpha users a place to work with Omega minds, and developers a public network to start building on. For years, the SingularityNET community has backed a single aim: Artificial General Intelligence that is decentralized and beneficial. We build that…",
    "url": "https://t.me/snetann/1704",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "Arrivée imminente d'Omega Hive en version Alpha et mise en ligne du Testnet public de la chaîne ASI.",
+    "en": "Upcoming arrival of Omega Hive in Alpha version and live public Testnet of the ASI chain."
+   }
   },
   {
    "channel": "snetann",
