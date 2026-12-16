@@ -161,7 +161,19 @@ def build_answer(question: str, d: dict) -> str:
         out += ["", T["ask"]]
     out += ["", "🔗 %s" % SITE, "_%s_" % T["foot"]]
     # ASI:One lit les « $ » comme des formules mathématiques : on les échappe pour qu'ils s'affichent tels quels.
-    return "\n".join(x for x in out if x is not None).replace("$", "\\$")
+    return md_join(out).replace("$", "\\$")
+
+
+def md_join(lines) -> str:
+    """Une ligne vide entre les paragraphes (sinon ASI:One les colle), les puces d'une liste restent groupées."""
+    res = []
+    for x in lines:
+        if x is None:
+            continue
+        if res and x != "" and res[-1] != "" and not (x.startswith("- ") and res[-1].startswith("- ")):
+            res.append("")
+        res.append(x)
+    return "\n".join(res)
 
 
 def fetch_data() -> dict:
