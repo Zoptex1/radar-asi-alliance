@@ -14,6 +14,7 @@ import re
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -365,19 +366,32 @@ SYS_RULES = ("Tu écris pour un tableau de bord communautaire sur l'ASI Alliance
 def ai_chat(system, user, max_tokens=1200):
     tries = []
     if os.environ.get("ASI_API_KEY"):
-        tries.append(("https://inference.asicloud.cudos.org/v1/chat/completions", os.environ["ASI_API_KEY"], "asi1-mini", "ASI:One (asi1-mini)"))
-    if os.environ.get("GITHUB_TOKEN"):
-        tries += [("https://models.github.ai/inference/chat/completions", os.environ["GITHUB_TOKEN"], m, m.split("/")[-1]) for m in GH_MODELS]
-    for url, key, model, label in tries:
+        tries.append(("https://inference.asicloud.cudos.org/v1/chat/completions", os.environ["ASI_API_KEY"], "asi1-mini", "ASI:One (asi1-mini)", {}))
+    tok = os.environ.get("GITHUB_TOKEN")
+    if tok:
+        gh = {"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
+        tries += [("https://models.github.ai/inference/chat/completions", tok, m, m.split("/")[-1], gh) for m in GH_MODELS]
+        tries.append(("https://models.inference.ai.azure.com/chat/completions", tok, "gpt-4o-mini", "gpt-4o-mini (azure)", {}))
+    for url, key, model, label, extra in tries:
         try:
             body = json.dumps({"model": model, "temperature": 0.2, "max_tokens": max_tokens,
                                "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}).encode()
-            hdr = dict(UA); hdr.update({"Authorization": "Bearer " + key, "Content-Type": "application/json"})
-            with urllib.request.urlopen(urllib.request.Request(url, data=body, headers=hdr), timeout=90) as r:
-                j = json.loads(r.read())
+            hdr = dict(UA); hdr.update({"Authorization": "Bearer " + key, "Content-Type": "application/json"}); hdr.update(extra)
+            with urllib.request.urlopen(urllib.request.Request(url, data=body, headers=hdr, method="POST"), timeout=90) as r:
+                raw, code, ctype, final = r.read(), r.status, r.headers.get("Content-Type", ""), r.geturl()
+            try:
+                j = json.loads(raw)
+            except Exception:
+                print("IA %s : réponse non JSON (HTTP %s, %s, %s) %r" % (label, code, ctype, final, raw[:160])); continue
             AI_USED["model"] = label
             print("IA : %s a répondu" % label)
             return j["choices"][0]["message"]["content"]
+        except urllib.error.HTTPError as e:
+            try:
+                msg = e.read()[:240]
+            except Exception:
+                msg = b""
+            print("IA %s : HTTP %s %r" % (label, e.code, msg))
         except Exception as e:
             print("IA %s : %s" % (label, str(e)[:160]))
     return None
