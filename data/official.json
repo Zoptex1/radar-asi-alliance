@@ -1,15 +1,70 @@
 {
- "generated_at": "2026-12-16T16:37:02Z",
+ "generated_at": "2026-12-16T16:56:26Z",
  "sources": [
   {
    "key": "snet-blog",
    "name": "SingularityNET (blogue)",
    "url": "https://singularitynet.io/blog/",
-   "checked_at": "2026-12-16T16:37:02Z",
+   "checked_at": "2026-12-16T16:56:26Z",
    "last_post": "2026-12-10"
+  },
+  {
+   "key": "asi-blog",
+   "name": "ASI Alliance (blogue)",
+   "url": "https://superintelligence.io/blog/",
+   "checked_at": "2026-12-16T16:56:26Z",
+   "last_post": null
+  },
+  {
+   "key": "yt-asi",
+   "name": "ASI Alliance (YouTube)",
+   "url": "https://www.youtube.com/channel/UC4Ifwf-4s7OHl4ycAUtuxrQ",
+   "checked_at": "2026-12-16T16:56:26Z",
+   "last_post": "2026-10-20"
+  },
+  {
+   "key": "yt-snet",
+   "name": "SingularityNET (YouTube)",
+   "url": "https://www.youtube.com/channel/UCbTE8vfz5zuEK5uRnc2yjrw",
+   "checked_at": "2026-12-16T16:56:26Z",
+   "last_post": "2026-12-15"
+  },
+  {
+   "key": "yt-fetch",
+   "name": "Fetch.ai (YouTube)",
+   "url": "https://www.youtube.com/channel/UCrEQK_X2Vm1kCtftlRoodXA",
+   "checked_at": "2026-12-16T16:56:26Z",
+   "last_post": "2025-05-06"
+  },
+  {
+   "key": "yt-cudos",
+   "name": "ASI:Cloud (YouTube)",
+   "url": "https://www.youtube.com/channel/UCbS48Q09D5xMDCVX0T_OeCw",
+   "checked_at": "2026-12-16T16:56:26Z",
+   "last_post": "2026-01-23"
   }
  ],
  "items": [
+  {
+   "who": "snet",
+   "platform": "youtube",
+   "source": "SingularityNET (YouTube)",
+   "time": "2026-12-15T11:50:18Z",
+   "title": "Who Will Raise AGI? #AI #AGI #DecentralizedAGI",
+   "url": "https://www.youtube.com/watch?v=y9Royyf2rBI",
+   "added": "2026-12-16T16:56:26Z",
+   "title_fr": "Qui développera l'IA générale ? #IA #AGI #AGIDécentralisé"
+  },
+  {
+   "who": "snet",
+   "platform": "youtube",
+   "source": "SingularityNET (YouTube)",
+   "time": "2026-12-12T16:14:54Z",
+   "title": "Who Should Control AGI? #AGI #AI #DecentralizedAI",
+   "url": "https://www.youtube.com/watch?v=JRYjkCX8EdI",
+   "added": "2026-12-16T16:56:26Z",
+   "title_fr": "Qui devrait contrôler l'IA générale ? #AGI #IA #AIDécentralisée"
+  },
   {
    "who": "snet",
    "platform": "blog",
@@ -32,6 +87,44 @@
   },
   {
    "who": "snet",
+   "platform": "youtube",
+   "source": "SingularityNET (YouTube)",
+   "time": "2026-11-24T18:42:40Z",
+   "title": "Accelerating Biomedical Research and Drug Discovery with Hyperon",
+   "url": "https://www.youtube.com/watch?v=VZHNXoVvTDY",
+   "added": "2026-12-16T16:56:26Z",
+   "title_fr": "Accélérer la recherche biomédicale et la découverte de médicaments avec Hyperon"
+  },
+  {
+   "who": "asi",
+   "platform": "youtube",
+   "source": "ASI Alliance (YouTube)",
+   "time": "2026-10-20T15:16:57Z",
+   "title": "Predictive Coding AGI Research at SingularityNET",
+   "url": "https://www.youtube.com/watch?v=Qj3zNzKejiw",
+   "added": "2026-12-16T16:56:26Z",
+   "title_fr": "Recherche sur l'IA générale par codage prédictif chez SingularityNET"
+  },
+  {
+   "who": "asi",
+   "platform": "youtube",
+   "source": "ASI Alliance (YouTube)",
+   "time": "2026-10-06T17:51:09Z",
+   "title": "ASI:Chain: The Decentralized Infrastructure for AGI and Superintelligence",
+   "url": "https://www.youtube.com/watch?v=dt_8NxrABOA",
+   "added": "2026-12-16T16:56:26Z"
+  },
+  {
+   "who": "asi",
+   "platform": "youtube",
+   "source": "ASI Alliance (YouTube)",
+   "time": "2026-09-17T10:43:45Z",
+   "title": "Omega: Beyond the Claw",
+   "url": "https://www.youtube.com/watch?v=5VrAZhZ83Qo",
+   "added": "2026-12-16T16:56:26Z"
+  },
+  {
+   "who": "snet",
    "platform": "blog",
    "source": "SingularityNET (blogue)",
    "time": "2026-09-09T22:25:30Z",
@@ -39,6 +132,42 @@
    "url": "https://singularitynet.io/omegaclaw-becomes-omega/",
    "added": "2026-12-16T05:11:30Z",
    "title_fr": "OmegaClaw devient Omega."
+  },
+  {
+   "who": "asi",
+   "platform": "youtube",
+   "source": "ASI Alliance (YouTube)",
+   "time": "2026-09-08T15:16:36Z",
+   "title": "AGI Supercomputer: Scaling Compute Infrastructure for Superintelligence",
+   "url": "https://www.youtube.com/watch?v=4H-KHRMg2cA",
+   "added": "2026-12-16T16:56:26Z"
+  },
+  {
+   "who": "asi",
+   "platform": "youtube",
+   "source": "ASI Alliance (YouTube)",
+   "time": "2026-08-18T14:39:15Z",
+   "title": "AGI-26, Hyperon, and the Future of the AGI Society | Technical Tuesdays",
+   "url": "https://www.youtube.com/watch?v=pxcL4j5kTg4",
+   "added": "2026-12-16T16:56:26Z"
+  },
+  {
+   "who": "snet",
+   "platform": "youtube",
+   "source": "SingularityNET (YouTube)",
+   "time": "2026-07-31T03:00:11Z",
+   "title": "AGI Leaders Day | AGI-26 Conference",
+   "url": "https://www.youtube.com/watch?v=wPwresMk5dg",
+   "added": "2026-12-16T16:56:26Z"
+  },
+  {
+   "who": "snet",
+   "platform": "youtube",
+   "source": "SingularityNET (YouTube)",
+   "time": "2026-07-30T01:01:48Z",
+   "title": "AGI-26 Conference | Day 2 | Keynotes and Paper Presentations",
+   "url": "https://www.youtube.com/watch?v=kQBwtgkHnC4",
+   "added": "2026-12-16T16:56:26Z"
   },
   {
    "who": "snet",
@@ -81,6 +210,33 @@
    "title_fr": "Votre invitation à AGI-26 : La 19e Conférence annuelle sur l'IA générale"
   },
   {
+   "who": "cudos",
+   "platform": "youtube",
+   "source": "ASI:Cloud (YouTube)",
+   "time": "2026-01-23T21:02:22Z",
+   "title": "Build your own AI with ASI:Cloud using one OpenAI compatible API",
+   "url": "https://www.youtube.com/watch?v=C0Pi6km3h1g",
+   "added": "2026-12-16T16:56:26Z"
+  },
+  {
+   "who": "cudos",
+   "platform": "youtube",
+   "source": "ASI:Cloud (YouTube)",
+   "time": "2026-01-21T21:23:56Z",
+   "title": "From GPUs to AI Apps: Understanding the AI Compute Stack",
+   "url": "https://www.youtube.com/watch?v=JmqLnhIZTac",
+   "added": "2026-12-16T16:56:26Z"
+  },
+  {
+   "who": "cudos",
+   "platform": "youtube",
+   "source": "ASI:Cloud (YouTube)",
+   "time": "2026-01-20T20:47:41Z",
+   "title": "Own Your AI Stack. Power the Future with ASI:Cloud",
+   "url": "https://www.youtube.com/watch?v=ouvPb8PvG80",
+   "added": "2026-12-16T16:56:26Z"
+  },
+  {
    "who": "snet",
    "platform": "blog",
    "source": "SingularityNET (blogue)",
@@ -89,6 +245,15 @@
    "url": "https://singularitynet.io/hyperon-progress-from-prototypes-to-scalable-intelligence/",
    "added": "2026-12-16T05:11:30Z",
    "title_fr": "Progrès d'Hyperon : Des prototypes à l'intelligence évolutive"
+  },
+  {
+   "who": "cudos",
+   "platform": "youtube",
+   "source": "ASI:Cloud (YouTube)",
+   "time": "2025-11-28T04:54:16Z",
+   "title": "Building the AI Backbone for Web3",
+   "url": "https://www.youtube.com/watch?v=NQ2OAf8yQXY",
+   "added": "2026-12-16T16:56:26Z"
   },
   {
    "who": "snet",
@@ -101,6 +266,15 @@
    "title_fr": "SingularityNET lance ASI:Chain DevNet et le cadre Hyperon AGI"
   },
   {
+   "who": "cudos",
+   "platform": "youtube",
+   "source": "ASI:Cloud (YouTube)",
+   "time": "2025-10-11T03:01:09Z",
+   "title": "Walkthrough - Inside ASI:Cloud Live",
+   "url": "https://www.youtube.com/watch?v=3cNojlxOdzs",
+   "added": "2026-12-16T16:56:26Z"
+  },
+  {
    "who": "snet",
    "platform": "blog",
    "source": "SingularityNET (blogue)",
@@ -109,6 +283,51 @@
    "url": "https://singularitynet.io/dr-ben-goertzels-conversation-with-dr-gary-marcus-at-the-world-ai-summit-2025/",
    "added": "2026-12-16T05:11:30Z",
    "title_fr": "Conversation du Dr Ben Goertzel avec le Dr Gary Marcus au Sommet mondial de l'IA 2025"
+  },
+  {
+   "who": "fetch",
+   "platform": "youtube",
+   "source": "Fetch.ai (YouTube)",
+   "time": "2025-05-06T08:04:19Z",
+   "title": "Back-and-Forth Agent Communication in ASI:One",
+   "url": "https://www.youtube.com/watch?v=aqsqH0HJjXI",
+   "added": "2026-12-16T16:56:26Z"
+  },
+  {
+   "who": "fetch",
+   "platform": "youtube",
+   "source": "Fetch.ai (YouTube)",
+   "time": "2025-03-25T11:17:33Z",
+   "title": "uAgents Installation | Blockchain AI | Fetch.ai",
+   "url": "https://www.youtube.com/watch?v=UrFAJVtCwHk",
+   "added": "2026-12-16T16:56:26Z"
+  },
+  {
+   "who": "fetch",
+   "platform": "youtube",
+   "source": "Fetch.ai (YouTube)",
+   "time": "2025-03-25T11:15:50Z",
+   "title": "On Event | Blockchain AI | Fetch.ai",
+   "url": "https://www.youtube.com/watch?v=6dSXzKmTzz4",
+   "added": "2026-12-16T16:56:26Z"
+  },
+  {
+   "who": "fetch",
+   "platform": "youtube",
+   "source": "Fetch.ai (YouTube)",
+   "time": "2025-03-25T11:15:19Z",
+   "title": "Seed Phrase | Blockchain AI | Fetch.ai",
+   "url": "https://www.youtube.com/watch?v=fjIoO9yn_ds",
+   "added": "2026-12-16T16:56:26Z"
+  },
+  {
+   "who": "fetch",
+   "platform": "youtube",
+   "source": "Fetch.ai (YouTube)",
+   "time": "2025-03-25T11:14:51Z",
+   "title": "First Agent | Blockchain AI | Fetch.ai",
+   "url": "https://www.youtube.com/watch?v=vGzIA-XDKl4",
+   "added": "2026-12-16T16:56:26Z"
   }
  ]
 }

@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-16T16:37:05Z",
+ "generated_at": "2026-12-16T16:56:31Z",
  "venues": [
   {
    "name": "MEXC",
-   "funding": 1.8e-05,
-   "oi_fet": 57001630,
-   "oi_usd": 4486028,
-   "asof": "2026-12-16T16:37:03Z",
+   "funding": 2e-06,
+   "oi_fet": 59015040,
+   "oi_usd": 4668090,
+   "asof": "2026-12-16T16:56:28Z",
    "url": "https://futures.mexc.com/exchange/FET_USDT"
   },
   {
    "name": "KuCoin",
    "funding": 0.0001,
-   "oi_fet": 29655360,
-   "oi_usd": 2333877,
-   "asof": "2026-12-16T16:37:05Z",
+   "oi_fet": 29836900,
+   "oi_usd": 2366066,
+   "asof": "2026-12-16T16:56:31Z",
    "url": "https://www.kucoin.com/futures/trade/FETUSDTM"
   },
   {
@@ -23,7 +23,7 @@
    "oi_usd": 1273796,
    "asof": "2026-12-16T16:00:00Z",
    "url": "https://www.gate.com/futures/USDT/FET_USDT",
-   "funding": -5.59e-05
+   "funding": 2.6e-06
   }
  ],
  "gate": {
