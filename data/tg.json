@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-16T09:18:37Z",
+ "generated_at": "2026-12-16T10:11:37Z",
  "channels": [
   {
    "handle": "snetann",
    "name": "SingularityNET Announcements",
    "last_id": 1709,
    "last_post": "2026-12-15",
-   "checked_at": "2026-12-16T09:18:37Z"
+   "checked_at": "2026-12-16T10:11:37Z"
   },
   {
    "handle": "Fetch_AI_Announcements",
    "name": "Fetch.ai Announcements",
    "last_id": 1648,
    "last_post": "2026-09-20",
-   "checked_at": "2026-12-16T09:18:37Z"
+   "checked_at": "2026-12-16T10:11:37Z"
   },
   {
    "handle": "CUDOSAnnouncement",
    "name": "ASI:Cloud (CUDOS) Announcements",
    "last_id": 1161,
    "last_post": "2026-10-27",
-   "checked_at": "2026-12-16T09:18:37Z"
+   "checked_at": "2026-12-16T10:11:37Z"
   }
  ],
  "items": [
@@ -536,7 +536,11 @@
    "text": "𝗪𝗲’𝘃𝗲 𝗹𝗮𝘂𝗻𝗰𝗵𝗲𝗱 𝘁𝘄𝗼 𝗮𝗴𝗲𝗻𝘁𝗶𝗰-𝗿𝗲𝗮𝗱𝘆, 𝗼𝗽𝗲𝗻-𝘄𝗲𝗶𝗴𝗵𝘁 𝗠𝗶𝘅𝘁𝘂𝗿𝗲-𝗼𝗳-𝗘𝘅𝗽𝗲𝗿𝘁𝘀 𝗺𝗼𝗱𝗲𝗹𝘀 𝗼𝗻 🙌 𝗔𝗦𝗜:𝗖𝗹𝗼𝘂𝗱 They’re efficient. Permissionless. And live now. 🧠 𝗴𝗽𝘁-𝗼𝘀𝘀-𝟭𝟮𝟬𝗯 A flagship…",
    "body": "𝗪𝗲’𝘃𝗲 𝗹𝗮𝘂𝗻𝗰𝗵𝗲𝗱 𝘁𝘄𝗼 𝗮𝗴𝗲𝗻𝘁𝗶𝗰-𝗿𝗲𝗮𝗱𝘆, 𝗼𝗽𝗲𝗻-𝘄𝗲𝗶𝗴𝗵𝘁 𝗠𝗶𝘅𝘁𝘂𝗿𝗲-𝗼𝗳-𝗘𝘅𝗽𝗲𝗿𝘁𝘀 𝗺𝗼𝗱𝗲𝗹𝘀 𝗼𝗻 🙌 𝗔𝗦𝗜:𝗖𝗹𝗼𝘂𝗱 They’re efficient. Permissionless. And live now. 🧠 𝗴𝗽𝘁-𝗼𝘀𝘀-𝟭𝟮𝟬𝗯 A flagship open-weight model from OpenAI’s ecosystem: ~117B total parameters, 5.1B active per token, with ≈130K context. Apache-2.0 licensed, ideal for tool-using assistants, structured outputs, and full chain-of-thought workflows. 🧠 𝗠𝗶𝗻𝗶𝗠𝗮𝘅 𝗠𝟮 A 230B MoE model tuned for coding, planning, and orchestration: 10B active per token, with support for 128K-196K token contexts. Built for multi-step agents, IDE copilots, and code-rich automation systems. Run them on 🙌 ASI:Cloud: • No KYC • Wallet-based access • Pay-per-token APIs • Instant…",
    "url": "https://t.me/CUDOSAnnouncement/1149",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "sum": {
+    "fr": "ASI:Cloud lance deux modèles open-weight Mixture-of-Experts, gpt-oss-120b et MiniMax M2, pour agents autonomes.",
+    "en": "ASI:Cloud launches two open-weight MoE models, gpt-oss-120b and MiniMax M2, for autonomous agents."
+   }
   },
   {
    "channel": "Fetch_AI_Announcements",
@@ -546,7 +550,11 @@
    "text": "⚡️ World’s First AI-to-AI Payment Goes Live via Fetch.ai Fetch.ai has completed the first-ever AI agent-to-agent payment, enabling Personal AIs to autonomously…",
    "body": "⚡️ World’s First AI-to-AI Payment Goes Live via Fetch.ai Fetch.ai has completed the first-ever AI agent-to-agent payment, enabling Personal AIs to autonomously coordinate, book, and pay on behalf of users even while they’re offline using ASI:One. In the live demo, two Personal AIs identified a shared dinner plan, made a reservation via OpenTable, and completed payment using Visa and USDC, all without user intervention. 🔹 Why This Matters? AI agents can now transact directly, marking a shift from assistance to full execution bringing us closer to an AI-first economy where trusted agents handle real-world tasks. ✨ Key Benefits ✅ AI-to-AI payments with Visa, USDC, and FET ✅ Offline execution…",
    "url": "https://t.me/Fetch_AI_Announcements/1643",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "Fetch.ai réalise le premier paiement IA-à-IA autonome via ASI:One avec Visa et USDC sans intervention humaine.",
+    "en": "Fetch.ai completes the first autonomous AI-to-AI payment via ASI:One using Visa and USDC without human intervention."
+   }
   },
   {
    "channel": "CUDOSAnnouncement",
@@ -556,7 +564,11 @@
    "text": "🎓 Two weekends ago at Imperial College, we joined Fetch.ai & SingularityNET to launch an Artificial Superintelligence Alliance Hackathon and showcase the 🙌ASI:Cloud…",
    "body": "🎓 Two weekends ago at Imperial College, we joined Fetch.ai & SingularityNET to launch an Artificial Superintelligence Alliance Hackathon and showcase the 🙌ASI:Cloud platform with: • Wallet-first access • Scalable inference • ASI-backed credits + prizes Thanks Imperial AI Society & Imperial Blockchain Group! 🙌 Launch ASI:Cloud | Docs 💙 Follow CUDOS: 𝕏 | LinkedIn | Website | Discord",
    "url": "https://t.me/CUDOSAnnouncement/1145",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "sum": {
+    "fr": "Lancement d'un hackathon ASI Alliance et de la plateforme ASI:Cloud à l'Imperial College avec des crédits et prix.",
+    "en": "Launch of an ASI Alliance hackathon and ASI:Cloud platform at Imperial College with credits and prizes."
+   }
   },
   {
    "channel": "CUDOSAnnouncement",
@@ -566,7 +578,11 @@
    "text": "𝗛𝗲𝗿𝗺𝗲𝘀-𝟰-𝟳𝟬𝗕 𝗶𝘀 𝗻𝗼𝘄 𝗹𝗶𝘃𝗲 𝗼𝗻 🙌𝗔𝗦𝗜:𝗖𝗹𝗼𝘂𝗱 A new hybrid-reasoning model developed by Nous Research and fine-tuned on Llama 3.1–70B is now available on ASI:Cloud’s…",
    "body": "𝗛𝗲𝗿𝗺𝗲𝘀-𝟰-𝟳𝟬𝗕 𝗶𝘀 𝗻𝗼𝘄 𝗹𝗶𝘃𝗲 𝗼𝗻 🙌𝗔𝗦𝗜:𝗖𝗹𝗼𝘂𝗱 A new hybrid-reasoning model developed by Nous Research and fine-tuned on Llama 3.1–70B is now available on ASI:Cloud’s permissionless inference platform. Built for advanced assistant and agent use cases, Hermes-4-70B introduces structured reasoning segments when needed, while still supporting fast, lightweight responses. Hermes-4-70B is optimized for: • High-quality assistant and agentic use cases • Long-context, structured outputs when needed • Fast responses with hybrid reasoning • Math, logic, coding, and creative writing • OpenAI-compatible, wallet-based API with no KYC 🚀 Deploy it now on 🙌ASI:Cloud: https://asicloud.cudos.org/",
    "url": "https://t.me/CUDOSAnnouncement/1144",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "sum": {
+    "fr": "Le modèle hybride Hermes-4-70B de Nous Research est maintenant disponible sur la plateforme d'inférence permissionless d'ASI:Cloud.",
+    "en": "Nous Research's hybrid model Hermes-4-70B is now available on ASI:Cloud's permissionless inference platform."
+   }
   }
  ]
 }
