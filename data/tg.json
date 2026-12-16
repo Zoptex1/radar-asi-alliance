@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-16T07:18:32Z",
+ "generated_at": "2026-12-16T08:17:42Z",
  "channels": [
   {
    "handle": "snetann",
    "name": "SingularityNET Announcements",
    "last_id": 1709,
    "last_post": "2026-12-15",
-   "checked_at": "2026-12-16T07:18:32Z"
+   "checked_at": "2026-12-16T08:17:42Z"
   },
   {
    "handle": "Fetch_AI_Announcements",
    "name": "Fetch.ai Announcements",
    "last_id": 1648,
    "last_post": "2026-09-20",
-   "checked_at": "2026-12-16T07:18:32Z"
+   "checked_at": "2026-12-16T08:17:42Z"
   },
   {
    "handle": "CUDOSAnnouncement",
    "name": "ASI:Cloud (CUDOS) Announcements",
    "last_id": 1161,
    "last_post": "2026-10-27",
-   "checked_at": "2026-12-16T07:18:32Z"
+   "checked_at": "2026-12-16T08:17:42Z"
   }
  ],
  "items": [
@@ -368,7 +368,11 @@
    "text": "Idea → inference in one sitting on ASI:Cloud → Sign in with email or wallet → Free chat playground on every model card → Generate a key, hit the OpenAI-compatible API…",
    "body": "Idea → inference in one sitting on ASI:Cloud → Sign in with email or wallet → Free chat playground on every model card → Generate a key, hit the OpenAI-compatible API Need speech? Transcription + TTS are live too! ⚡Try it out now 🙌 Launch ASI:Cloud | Docs 💙 Follow CUDOS: 𝕏 | LinkedIn | Website | Discord",
    "url": "https://t.me/CUDOSAnnouncement/1157",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "sum": {
+    "fr": "ASI:Cloud est lancé : accès gratuit, API compatible OpenAI et transcription TTS disponibles.",
+    "en": "ASI:Cloud launches: free access, OpenAI-compatible API, and transcription TTS now available."
+   }
   },
   {
    "channel": "Fetch_AI_Announcements",
@@ -378,7 +382,11 @@
    "text": "📣 We're excited to roll out Agent Launch, the first token deployment platform built specifically for AI agents. Agents can now deploy tokens in minutes with one API…",
    "body": "📣 We're excited to roll out Agent Launch, the first token deployment platform built specifically for AI agents. Agents can now deploy tokens in minutes with one API call, creating their own economic layer to pay for compute, reward contributors, and grow independently. 🔹 Why This Matters? AI agents gain true economic independence. A research agent, trading bot, content engine, or logistics coordinator can now build its own treasury and operate without perpetual reliance on external capital or centralized platforms. ✨ Key Benefits ✅ Token issuance tied to verified Agentverse agents with metadata auto pulled from registry ✅ Bonding curve pricing: automatic, transparent, no order books…",
    "url": "https://t.me/Fetch_AI_Announcements/1647",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "Agent Launch permet aux agents de déployer des jetons en une minute pour une indépendance économique via l'API Agentverse.",
+    "en": "Agent Launch lets agents deploy tokens in one minute for economic independence via the Agentverse API."
+   }
   },
   {
    "channel": "Fetch_AI_Announcements",
@@ -388,7 +396,11 @@
    "text": "🚀 ASI:One is LIVE on Product Hunt The personal AI layer for web3 is here. 3 million agents. One interface. Real utility. 🚪Access 3M+ specialized agents from a single…",
    "body": "🚀 ASI:One is LIVE on Product Hunt The personal AI layer for web3 is here. 3 million agents. One interface. Real utility. 🚪Access 3M+ specialized agents from a single interface 💡Move from AI hype to AI that gets things done ❤️ Your personal AI, ready in seconds Why This Launch Matters Product Hunt is where builders, investors, and early adopters gather to find what's next. Products that rise here do not just pick up traffic. They land distribution deals, catch investor attention, open partnership conversations, and win developer mindshare. Your upvote does more than boost a ranking. Early supporters here are not just observers. You become the foundation of the community that shapes what gets…",
    "url": "https://t.me/Fetch_AI_Announcements/1646",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "ASI:One est sur Product Hunt : accédez à 3 millions d'agents spécialisés depuis une seule interface personnelle.",
+    "en": "ASI:One is on Product Hunt: access 3 million specialized agents from a single personal interface."
+   }
   },
   {
    "channel": "Fetch_AI_Announcements",
@@ -398,7 +410,11 @@
    "text": "📣 Our flagship product, ASI:One, is officially live on ProductHunt As the all-in-one Personal AI and discovery layer for millions of specialised agents, asi1.ai is…",
    "body": "📣 Our flagship product, ASI:One, is officially live on ProductHunt As the all-in-one Personal AI and discovery layer for millions of specialised agents, asi1.ai is pushing agentic intelligence into real-world utility. ✅3M AI Agents available. One interface. Infinite possibilities. ✅Built for those who are tired of ‘hearing’ from AI. ASI:One actually gets things done. Proud of the whole team for making this happen. 🔗 Your support on product hunt matters, https://producthunt.com/products/asi 🔗 Create your personal AI in a matter of seconds now at: https://asi1.ai",
    "url": "https://t.me/Fetch_AI_Announcements/1645",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "ASI:One, la couche IA personnelle pour les agents spécialisés, est officiellement lancée sur Product Hunt.",
+    "en": "ASI:One, the personal AI layer for specialized agents, is officially launched on Product Hunt."
+   }
   },
   {
    "channel": "CUDOSAnnouncement",
@@ -408,7 +424,11 @@
    "text": "Dear Community, As part of an ongoing security and compliance review, we have shut down CUDOS' existing validator on ASI Alliance Network. A replacement validator is now…",
    "body": "Dear Community, As part of an ongoing security and compliance review, we have shut down CUDOS' existing validator on ASI Alliance Network. A replacement validator is now live. Please redelegate tokens to the replacement validator as soon as possible. The replacement validator’s address is: fetchvaloper1a5qf9h6fqgq9t5al8x9k65cv3ah78gphtdw65w CUDOS Validator page on MintScan: https://www.mintscan.io/fetchai/validators/fetchvaloper1a5qf9h6fqgq9t5al8x9k65cv3ah78gphtdw65w",
    "url": "https://t.me/CUDOSAnnouncement/1156",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "sum": {
+    "fr": "Redéployez vos jetons vers le nouveau validateur CUDOS suite à la mise à jour de sécurité sur ASI Alliance Network.",
+    "en": "Redelegate your tokens to the new CUDOS validator following the security update on ASI Alliance Network."
+   }
   },
   {
    "channel": "CUDOSAnnouncement",
@@ -418,7 +438,11 @@
    "text": "🚀 𝗡𝗲𝘄 𝗠𝗼𝗱𝗲𝗹𝘀 𝗡𝗼𝘄 𝗟𝗶𝘃𝗲 𝗼𝗻 𝗔𝗦𝗜:𝗖𝗹𝗼𝘂𝗱 We've just added three powerful open-weight models to our inference platform - giving developers and builders more choice for their AI…",
    "body": "🚀 𝗡𝗲𝘄 𝗠𝗼𝗱𝗲𝗹𝘀 𝗡𝗼𝘄 𝗟𝗶𝘃𝗲 𝗼𝗻 𝗔𝗦𝗜:𝗖𝗹𝗼𝘂𝗱 We've just added three powerful open-weight models to our inference platform - giving developers and builders more choice for their AI applications. Here's what's new: 🔷 MiniMax M2.5 • 229B parameter Mixture-of-Experts architecture • 200K context window • Currently #1 by token usage on OpenRouter • Strong agentic and reasoning capabilities 🔷 Qwen 3.5-35B-A3B (Alibaba) • 35B total parameters • Matches Claude Sonnet 4.5 level performance • MMLU-Pro: 85.3% | GPQA Diamond leader • Excellent for code, math, and multilingual tasks 🔷 Z.AI GLM 4.7 Flash • 30B parameters • 59.2% on SWE-bench Verified • ~1,000 tokens/second throughput • Optimized for low-latency use…",
    "url": "https://t.me/CUDOSAnnouncement/1155",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "sum": {
+    "fr": "Trois nouveaux modèles open-weight (MiniMax, Qwen, Z.AI) sont ajoutés à la plateforme d'inférence ASI:Cloud.",
+    "en": "Three new open-weight models (MiniMax, Qwen, Z.AI) are added to the ASI:Cloud inference platform."
+   }
   },
   {
    "channel": "CUDOSAnnouncement",
