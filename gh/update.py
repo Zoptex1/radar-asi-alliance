@@ -196,7 +196,8 @@ def whales():
 
 
 # ---------- chaînes Telegram officielles ----------
-TG = [("snetann", "SingularityNET Announcements", "snet"), ("Fetch_AI_Announcements", "Fetch.ai Announcements", "fetch")]
+TG = [("snetann", "SingularityNET Announcements", "snet"), ("Fetch_AI_Announcements", "Fetch.ai Announcements", "fetch"),
+      ("CUDOSAnnouncement", "ASI:Cloud (CUDOS) Announcements", "cudos")]
 
 
 def clean(s):
@@ -250,6 +251,59 @@ def telegram():
     print("telegram : %d publications gardées" % len(lst))
 
 
+# ---------- blogues officiels et Substack ----------
+OFFICIAL_FEEDS = [("snet-blog", "SingularityNET (blogue)", "snet", "https://singularitynet.io/feed/", "https://singularitynet.io/blog/")]
+
+
+def official():
+    old = load("data/official.json", {}) or {}
+    items = {i["url"]: i for i in old.get("items", [])}
+    srcs = {s["key"]: s for s in old.get("sources", [])}
+    now = datetime.now(timezone.utc)
+
+    def add(key, name, who, platform, title, link, dt, first_run):
+        was = items.get(link, {})
+        items[link] = {"who": who, "platform": platform, "source": name, "time": dt.strftime("%Y-%m-%dT%H:%M:%SZ"), "title": title[:220],
+                       "url": link, "added": was.get("added") or ISO_NOW}
+        if not was and not first_run and now - dt < timedelta(hours=6):
+            ALERTS.append({"level": "medium", "kind": "news", "title": {"fr": "Nouvelle publication officielle : %s" % name,
+                           "en": "New official post: %s" % name}, "detail": {"fr": title[:300], "en": title[:300]}, "url": link})
+
+    for key, name, who, feed, home in OFFICIAL_FEEDS:
+        try:
+            root = ET.fromstring(get(feed, raw=True, timeout=40))
+            first_run, last = key not in srcs, srcs.get(key, {}).get("last_post")
+            for it in list(root.iter("item"))[:10]:
+                title, link = clean(it.findtext("title") or ""), (it.findtext("link") or "").strip()
+                dt = parsedate_to_datetime(it.findtext("pubDate")).astimezone(timezone.utc)
+                if not title or not link.startswith("https://") or dt > now + timedelta(hours=1):
+                    continue
+                add(key, name, who, "blog", title, link, dt, first_run)
+                if not last or dt.strftime("%Y-%m-%d") > last:
+                    last = dt.strftime("%Y-%m-%d")
+            srcs[key] = {"key": key, "name": name, "url": home, "checked_at": ISO_NOW, "last_post": last}
+        except Exception as e:
+            print("blogue %s : %s" % (key, e))
+    try:
+        arr = get("https://bengoertzel.substack.com/api/v1/archive?sort=new&limit=5")
+        first_run, last = "substack" not in srcs, srcs.get("substack", {}).get("last_post")
+        for p in arr:
+            link, title = p.get("canonical_url") or "", clean(p.get("title") or "")
+            dt = datetime.fromisoformat(str(p.get("post_date")).replace("Z", "+00:00")).astimezone(timezone.utc)
+            if not title or not link.startswith("https://") or dt > now + timedelta(hours=1):
+                continue
+            add("substack", "Substack de Ben Goertzel", "ben", "substack", title, link, dt, first_run)
+            if not last or dt.strftime("%Y-%m-%d") > last:
+                last = dt.strftime("%Y-%m-%d")
+        srcs["substack"] = {"key": "substack", "name": "Substack de Ben Goertzel", "url": "https://bengoertzel.substack.com", "checked_at": ISO_NOW,
+                            "last_post": last}
+    except Exception as e:
+        print("Substack : %s" % e)
+    lst = sorted(items.values(), key=lambda i: i["time"], reverse=True)[:40]
+    save("data/official.json", {"generated_at": ISO_NOW, "sources": list(srcs.values()), "items": lst})
+    print("blogues : %d publications gardées" % len(lst))
+
+
 # ---------- titres de presse (Google Actualités) ----------
 QUERY = '"ASI Alliance" OR "Fetch.ai" OR SingularityNET OR "FET token" OR "ASI:One" OR "ASI Chain" OR Agentverse OR "Ben Goertzel" OR "Humayun Sheikh"'
 SKIP = re.compile(r"price prediction|prédiction|could (reach|hit|soar|explode)|will (reach|hit|soar|explode)|to the moon|100x|1000x|"
@@ -297,12 +351,12 @@ def headlines():
 
 # ---------- alertes ----------
 def alerts():
-    save("in/alerts.json", ALERTS[:3])
+    save("in/alerts.json", ALERTS[:5])
     tool("alerts", "in/alerts.json")
 
 
 if __name__ == "__main__":
     for name, fn in (("prix", price), ("historique", history), ("carnet", book), ("marché", market), ("levier", derivs),
-                     ("comparaison", peers), ("baleines", whales), ("telegram", telegram), ("titres", headlines), ("alertes", alerts)):
+                     ("comparaison", peers), ("baleines", whales), ("telegram", telegram), ("blogues", official), ("titres", headlines), ("alertes", alerts)):
         step(name, fn)
     subprocess.run([sys.executable, "robot/tools.py", "validate"])

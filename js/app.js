@@ -132,7 +132,7 @@ function bget(path){return jget(BINH[0]+path).catch(function(){return jget(BINH[
 function tagKey(x){if(!x)return "misc";x=String(x).toLowerCase();if(R.TAGS[x])return x;var m={"sécurité":"sec","security":"sec","marché":"mkt","market":"mkt","réseau":"net","network":"net","agents":"agents","alliance":"alliance","jeton":"token","token":"token"};return m[x]||"misc"}
 
 /* ============================ ÉTAT ============================ */
-var D={market:null,history:null,news:null,brief:null,voices:null,whales:null,book:null,events:null,derivs:null,peers:null,alerts:null,sources:null,tg:null,headlines:null};
+var D={market:null,history:null,news:null,brief:null,voices:null,whales:null,book:null,events:null,derivs:null,peers:null,alerts:null,sources:null,tg:null,headlines:null,official:null};
 var GH=/\.github\.io$/i.test(location.hostname);
 if(GH){try{[["manifest","manifest.webmanifest"],["apple-touch-icon","icon-192.png"]].forEach(function(x){var l=document.createElement("link");l.rel=x[0];l.href=x[1];document.head.appendChild(l)})}catch(e){}}
 var SEEN=(function(){try{var v=+localStorage.getItem("radar_seen");return v>0?v:0}catch(e){return 0}})();
@@ -285,6 +285,7 @@ function allNews(){
   var seen={};out=out.filter(function(n){var k=n.t.toLowerCase().replace(/[^a-z0-9à-ÿ]+/g," ").trim().slice(0,70);if(seen[k])return false;seen[k]=1;return true});
   var su={};voices().forEach(function(v){if(su[v.url]&&/\/status\/|t\.me\/|\/p\//.test(v.url))return;su[v.url]=1;
     out.push({ts:dayTs(v.date),when:fmtDate(v.date),type:v.platform==="x"?"x":(v.platform==="telegram"?"tg":"web"),voice:true,who:v.who,plat:v.platform,t:R.WHO[v.who]||R.WHO.other,s:L(v.text),url:v.url,added:v.added})});
+  ((D.official&&D.official.items)||[]).forEach(function(x){if(!x||!x.url||su[x.url]||!x.title)return;su[x.url]=1;out.push({ts:ts(x.time),when:fmtDate(x.time),type:"web",voice:true,who:x.who,plat:x.platform||"blog",t:R.WHO[x.who]||x.source||R.WHO.other,s:x.title,url:x.url,added:x.added,lang:"en"})});
   ((D.tg&&D.tg.items)||[]).forEach(function(x){if(!x||!x.url||su[x.url]||!x.text)return;su[x.url]=1;out.push({ts:ts(x.time),when:fmtDate(x.time),type:"tg",voice:true,who:x.who,plat:"telegram",t:R.WHO[x.who]||R.WHO.other,s:x.text,url:x.url,added:x.added,lang:"en"})});
   out.sort(function(a,b){return (b.ts-a.ts)||((ts(b.added)||0)-(ts(a.added)||0))});return out;
 }
@@ -322,6 +323,7 @@ function renderSources(){
   var el=$("srcs");if(!el)return;var S2=D.sources||{},tg={},wb={};
   (S2.telegram||[]).forEach(function(x){tg[x.handle]=x});(S2.web||[]).forEach(function(x){wb[x.key]=x});
   ((D.tg&&D.tg.channels)||[]).forEach(function(x){var o=tg[x.handle];if(!o||ts(x.checked_at)>ts(o.checked_at))tg[x.handle]=x});
+  ((D.official&&D.official.sources)||[]).forEach(function(x){var o=wb[x.key];if(!o||ts(x.checked_at)>ts(o.checked_at))wb[x.key]=x});
   function chk(at){return at?t("srcs_checked",{t:ago(at)}):t("srcs_never")}
   var h='<h3 class="srch">'+t("srcs_tg")+'</h3><div class="srcl">'+R.TG_CHANNELS.map(function(c){var x=tg[c[0]]||{};return '<a href="https://t.me/'+esc(c[0])+'" target="_blank" rel="noopener"><b>'+esc(c[1])+'</b><small>t.me/'+esc(c[0])+'</small><small>'+(x.last_post?esc(t("srcs_last",{d:fmtDate(x.last_post)}))+' · ':'')+esc(chk(x.checked_at))+'</small></a>'}).join("")+'</div>';
   h+='<h3 class="srch">'+t("srcs_x")+' <span class="faint mono">· '+esc(chk(S2.x_checked_at))+'</span></h3><div class="srcl">'+R.X_ACCOUNTS.map(function(a){return '<a href="https://x.com/'+esc(a[0])+'" target="_blank" rel="noopener"><b>'+esc(a[1])+'</b><small>@'+esc(a[0])+'</small></a>'}).join("")+'</div>';
@@ -589,9 +591,9 @@ function applyMarket(m){
 }
 function loadJson(name){return jget("data/"+name+".json?ts="+Date.now(),7000).catch(function(){return null})}
 function refreshData(first){
-  return Promise.all(["market","history","news","brief","voices","whales","book","events","derivs","peers","alerts","sources","tg","headlines"].map(loadJson)).then(function(r){
+  return Promise.all(["market","history","news","brief","voices","whales","book","events","derivs","peers","alerts","sources","tg","headlines","official"].map(loadJson)).then(function(r){
     if(r[0])applyMarket(r[0]);if(r[1]&&r[1].daily)D.history=r[1];D.news=r[2]||D.news;D.brief=r[3]||D.brief;D.voices=r[4]||D.voices;D.whales=r[5]||D.whales;D.book=r[6]||D.book;D.events=r[7]||D.events;
-    D.derivs=r[8]||D.derivs;D.peers=r[9]||D.peers;D.alerts=r[10]||D.alerts;D.sources=r[11]||D.sources;D.tg=r[12]||D.tg;D.headlines=r[13]||D.headlines;
+    D.derivs=r[8]||D.derivs;D.peers=r[9]||D.peers;D.alerts=r[10]||D.alerts;D.sources=r[11]||D.sources;D.tg=r[12]||D.tg;D.headlines=r[13]||D.headlines;D.official=r[14]||D.official;
     renderAllDynamic();if(first||!st.live)loadSeries(rangeDays);
   });
 }

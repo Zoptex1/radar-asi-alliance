@@ -224,12 +224,12 @@ R.ACCOUNTS = [
  ["asi","ASI Alliance","https://x.com/ASI_Alliance"],["fetch","Fetch.ai","https://x.com/Fetch_ai"],["snet","SingularityNET","https://x.com/SingularityNET"],
  ["trueagi","TrueAGI","https://x.com/true_agi"],["sophia","SophiaVerse","https://x.com/SophiaVerse_AI"],["sfi","Singularity Finance","https://x.com/Singularity_Fi"],
  ["cudos","ASI:Cloud (CUDOS)","https://x.com/CUDOS_"],["asione","ASI:One","https://x.com/asi1_official"],["agentverse","Agentverse","https://x.com/Agentverse_ai"],
- ["tgsnet","SingularityNET Announcements (Telegram)","https://t.me/snetann"],["tgfetch","Fetch.ai Announcements (Telegram)","https://t.me/Fetch_AI_Announcements"],["tg","ASI Alliance (Telegram)","https://t.me/ASI_Alliance"]
+ ["tgsnet","SingularityNET Announcements (Telegram)","https://t.me/snetann"],["tgfetch","Fetch.ai Announcements (Telegram)","https://t.me/Fetch_AI_Announcements"],["tgcudos","ASI:Cloud Announcements (Telegram)","https://t.me/CUDOSAnnouncement"],["tg","ASI Alliance (Telegram)","https://t.me/ASI_Alliance"]
 ];
 /* Sources suivies par le robot (affichées dans Nouvelles) */
-R.TG_CHANNELS = [["snetann","SingularityNET Announcements"],["Fetch_AI_Announcements","Fetch.ai Announcements"]];
+R.TG_CHANNELS = [["snetann","SingularityNET Announcements"],["Fetch_AI_Announcements","Fetch.ai Announcements"],["CUDOSAnnouncement","ASI:Cloud (CUDOS) Announcements"]];
 R.X_ACCOUNTS = [["ASI_Alliance","ASI Alliance"],["SingularityNET","SingularityNET"],["Fetch_ai","Fetch.ai"],["CUDOS_","ASI:Cloud (CUDOS)"],["asi1_official","ASI:One"],["Agentverse_ai","Agentverse"],["bengoertzel","Ben Goertzel"],["HMsheikh4","Humayun Sheikh"],["true_agi","TrueAGI"],["Singularity_Fi","Singularity Finance"],["SophiaVerse_AI","SophiaVerse"]];
-R.WEB_SOURCES = [["asi-blog",{fr:"Blogue de l'ASI Alliance",en:"ASI Alliance blog"},"https://superintelligence.io/blog/"],["substack",{fr:"Substack de Ben Goertzel",en:"Ben Goertzel's Substack"},"https://bengoertzel.substack.com"]];
+R.WEB_SOURCES = [["asi-blog",{fr:"Blogue de l'ASI Alliance",en:"ASI Alliance blog"},"https://superintelligence.io/blog/"],["snet-blog",{fr:"Blogue de SingularityNET",en:"SingularityNET blog"},"https://singularitynet.io/blog/"],["substack",{fr:"Substack de Ben Goertzel",en:"Ben Goertzel's Substack"},"https://bengoertzel.substack.com"]];
 R.WHO = {ben:"Ben Goertzel",humayun:"Humayun Sheikh",janet:"Janet Adams",matt:"Matt Hawkins",asi:"ASI Alliance",fetch:"Fetch.ai",snet:"SingularityNET",cudos:"CUDOS",trueagi:"TrueAGI",other:"—"};
 
 /* ---------- Jeton ---------- */
