@@ -1,8 +1,52 @@
 {
- "generated_at": "2026-12-16T10:11:43Z",
+ "generated_at": "2026-12-16T11:02:30Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-16T10:57:11Z",
+   "fet": 149996,
+   "usd": 12240,
+   "from": "0x8ad4fd31718eddb77c0477bd536648000f05a432",
+   "from_label": null,
+   "to": "0x844701e4d6fb9f5f41495f7d3868cfd7380cde4d",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0x7e6d97025edb35000ad243aa02360ade53b318b8b9a591e013d9f5fd680f6f8f"
+  },
+  {
+   "time": "2026-12-16T10:54:35Z",
+   "fet": 149996,
+   "usd": 12240,
+   "from": "0x9284a07ce031cf8a23f3acd2fac3759b350282e8",
+   "from_label": null,
+   "to": "0x8ad4fd31718eddb77c0477bd536648000f05a432",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0xe62f5acf4884e95eca4630119fbbe46b204719c13302fb543215a3ea220d1ef0"
+  },
+  {
+   "time": "2026-12-16T10:53:35Z",
+   "fet": 388555,
+   "usd": 31706,
+   "from": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
+   "from_label": null,
+   "to": "0x38fedfbfbf5bf478539223d5139b604715b72c5d",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0x4fbbade27fea1bb7b18301ee662eb125b64dc2d4433d425ccfdc1782f7297138"
+  },
+  {
+   "time": "2026-12-16T10:42:35Z",
+   "fet": 149996,
+   "usd": 12240,
+   "from": "0x037741ef196087b26abfb173b64d05df23fadc72",
+   "from_label": null,
+   "to": "0x9284a07ce031cf8a23f3acd2fac3759b350282e8",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0x00f826938a412bc94b3e267882f59bda13991704f86b73730645208eb13b09cb"
+  },
   {
    "time": "2026-12-16T09:16:35Z",
    "fet": 265927,
