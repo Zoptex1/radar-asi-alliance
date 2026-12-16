@@ -39,6 +39,10 @@ This dashboard informs; it does not advise buying or selling. Crypto is volatile
 Check every piece of information at its source. Independent community project, not affiliated with the ASI Alliance,
 Fetch.ai, SingularityNET, CUDOS or ASI:One. QR code library `js/qrcode.js` by Kazuhiko Arase (MIT licence).
 
+## License
+The code is under the MIT license (see `LICENSE`): you can reuse it freely, keeping the copyright notice. News items
+and quotes belong to their original sources, always linked.
+
 ---
 
 ## Français
@@ -65,6 +69,9 @@ de langue en tout temps.
   et `data/feed.xml`, tous les fichiers du dossier `data/`, et un agent Agentverse prêt à héberger dans `agent/`, qui répond
   dans ASI:One avec ces données. Merci de mettre un lien vers le Radar.
   S'il s'arrête un jour, tout le reste continue, et ASI:One écrit le point du jour à sa place.
+
+**Licence.** Le code est sous licence MIT (fichier `LICENSE`) : on peut le réutiliser librement en gardant la mention
+de l'auteur. Les nouvelles et citations appartiennent à leurs sources, toujours en lien.
 
 **Avertissement.** Ce tableau de bord informe, il ne conseille pas d'acheter ou de vendre. Les cryptomonnaies sont
 volatiles et tu peux perdre tout ton capital. Projet indépendant, non affilié à l'ASI Alliance, à Fetch.ai, à
