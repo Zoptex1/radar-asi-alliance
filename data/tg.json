@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-16T06:12:28Z",
+ "generated_at": "2026-12-16T06:26:12Z",
  "channels": [
   {
    "handle": "snetann",
    "name": "SingularityNET Announcements",
    "last_id": 1709,
    "last_post": "2026-12-15",
-   "checked_at": "2026-12-16T06:12:28Z"
+   "checked_at": "2026-12-16T06:26:12Z"
   },
   {
    "handle": "Fetch_AI_Announcements",
    "name": "Fetch.ai Announcements",
    "last_id": 1648,
    "last_post": "2026-09-20",
-   "checked_at": "2026-12-16T06:12:28Z"
+   "checked_at": "2026-12-16T06:26:12Z"
   },
   {
    "handle": "CUDOSAnnouncement",
    "name": "ASI:Cloud (CUDOS) Announcements",
    "last_id": 1161,
    "last_post": "2026-10-27",
-   "checked_at": "2026-12-16T06:12:28Z"
+   "checked_at": "2026-12-16T06:26:12Z"
   }
  ],
  "items": [
@@ -200,7 +200,11 @@
    "text": "✅️ Reminder for Legacy AGIX Token Holders Following our previous update on the retirement of the legacy AGIX token, we are launching a portal where holders can check…",
    "body": "✅️ Reminder for Legacy AGIX Token Holders Following our previous update on the retirement of the legacy AGIX token, we are launching a portal where holders can check their addresses and recorded balances before the claim process opens. This review is for holders who held AGIX on Ethereum, Cardano, Polygon or Arbitrum at the snapshot cutoff of 20 September 2026 at 03:13:23 UTC, before the unauthorized AGIX tokens were created. The portal lists the snapshot block number for each blockchain. Only AGIX holdings recorded at the snapshot cutoff are eligible for the claim. Check your address and balance here: https://snapshot.singularitynet.io/agix-hardfork-2026/ The initial review period begins…",
    "url": "https://t.me/snetann/1697",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "Rappel pour les détenteurs du jeton AGIX héritage : vérifiez vos soldes avant la période de réclamation.",
+    "en": "Reminder for legacy AGIX token holders: check your balances before the claim period opens."
+   }
   },
   {
    "channel": "CUDOSAnnouncement",
@@ -210,7 +214,11 @@
    "text": "Pay $0 for Singularity Compute's Super Decider via the ASI:Cloud API. The #1 decision model on JevBench, with free inference while supplies last! Get started ➡️…",
    "body": "Pay $0 for Singularity Compute's Super Decider via the ASI:Cloud API. The #1 decision model on JevBench, with free inference while supplies last! Get started ➡️ https://asicloud.cudos.org 🙌 Launch ASI:Cloud | Docs 💙 Follow CUDOS: 𝕏 | LinkedIn | Website | Discord",
    "url": "https://t.me/CUDOSAnnouncement/1161",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "sum": {
+    "fr": "Accédez à Super Decider via l'API ASI:Cloud gratuitement, le modèle décisionnel n°1 sur JevBench.",
+    "en": "Access Super Decider via the ASI:Cloud API for free, the #1 decision model on JevBench."
+   }
   },
   {
    "channel": "snetann",
@@ -220,7 +228,11 @@
    "text": "✅️ Update for Legacy AGIX Token Holders Following our previous update on the retirement of the legacy AGIX token, we are launching a portal where holders can check their…",
    "body": "✅️ Update for Legacy AGIX Token Holders Following our previous update on the retirement of the legacy AGIX token, we are launching a portal where holders can check their addresses and recorded balances before the claim process opens. This review is for holders who held AGIX on Ethereum, Cardano, Polygon or Arbitrum at the snapshot cutoff of 20 September 2026 at 03:13:23 UTC, before the unauthorized AGIX tokens were created. The portal lists the snapshot block number for each blockchain. Only AGIX holdings recorded at the snapshot cutoff are eligible for the claim. Check your address and balance here: https://snapshot.singularitynet.io/agix-hardfork-2026/ The initial review period begins…",
    "url": "https://t.me/snetann/1695",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "Mise à jour pour les détenteurs du jeton AGIX héritage : vérifiez vos soldes avant la réclamation.",
+    "en": "Update for legacy AGIX token holders: check your balances before the claim process opens."
+   }
   },
   {
    "channel": "snetann",
@@ -230,7 +242,11 @@
    "text": "✅️ MeTTa Coders Biweekly Session Join the next MeTTa Coders session on Friday, October 16, at 2 PM UTC. This biweekly technical series brings together Hyperon…",
    "body": "✅️ MeTTa Coders Biweekly Session Join the next MeTTa Coders session on Friday, October 16, at 2 PM UTC. This biweekly technical series brings together Hyperon researchers and developers to discuss current MeTTa work, including recent developments, implementation, research directions, use cases, and technical questions across the ecosystem. Add the series to your calendar: https://shorturl.at/R6cgQ —— Stay Up to Date With the Latest SingularityNET News and Updates: X l LinkedIn l Discord l Facebook l Instagram l Linktree",
    "url": "https://t.me/snetann/1694",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "Rejoignez la session bihebdomadaire MeTTa Coders le vendredi 16 octobre à 14 h UTC pour discuter des recherches.",
+    "en": "Join the biweekly MeTTa Coders session on Friday, October 16 at 2 PM UTC to discuss research."
+   }
   },
   {
    "channel": "snetann",
@@ -240,7 +256,11 @@
    "text": "🔹 Technical Tuesdays — How We Are Learning About Learning: Predictive Coding Research at SingularityNET Join us in less than an hour from now (17:00 UTC) for a new…",
    "body": "🔹 Technical Tuesdays — How We Are Learning About Learning: Predictive Coding Research at SingularityNET Join us in less than an hour from now (17:00 UTC) for a new Technical Tuesdays session featuring Matt Iklé, Matthew Behrend, and Guilherme Lamacie to discuss: • The scientific motivations behind our predictive coding research, the approaches under investigation, and their potential contribution to AGI. • The relationship between predictive coding and backpropagation, and how different learning mechanisms could support neural-symbolic architectures. • Open research questions, priorities for further experimentation, and opportunities to contribute through FabricPC. 📱 LinkedIn live…",
    "url": "https://t.me/snetann/1693",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "Technical Tuesdays : découvrez la recherche sur le codage prédictif et son rôle dans l'AGI chez SingularityNET.",
+    "en": "Technical Tuesdays: explore predictive coding research and its role in AGI at SingularityNET."
+   }
   },
   {
    "channel": "snetann",
@@ -250,7 +270,11 @@
    "text": "🔹 Technical Tuesdays — How We Are Learning About Learning: Predictive Coding Research at SingularityNET Most modern neural networks are trained using backpropagation…",
    "body": "🔹 Technical Tuesdays — How We Are Learning About Learning: Predictive Coding Research at SingularityNET Most modern neural networks are trained using backpropagation, but it is not the only way they can learn. Within our AGI research program, we are investigating how predictive coding's architectural flexibility and local learning rules could help mitigate catastrophic forgetting, support decentralized training, and enable more energy-efficient computation. On Tuesday, October 13, at 5 PM UTC, our host, Haley Lowy, will be joined by Matt Iklé, Matthew Behrend, and Guilherme Lamacie to discuss: • The scientific motivations behind our predictive coding research, the approaches under…",
    "url": "https://t.me/snetann/1692",
-   "added": "2026-12-16T04:45:46Z"
+   "added": "2026-12-16T04:45:46Z",
+   "sum": {
+    "fr": "Technical Tuesdays : comment le codage prédictif pourrait résoudre l'oubli catastrophique et soutenir l'entraînement décentralisé.",
+    "en": "Technical Tuesdays: how predictive coding could solve catastrophic forgetting and support decentralized training."
+   }
   },
   {
    "channel": "snetann",

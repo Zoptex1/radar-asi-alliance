@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T06:12:28Z",
+ "generated_at": "2026-12-16T06:26:12Z",
  "sources": [
   {
    "key": "snet-blog",
    "name": "SingularityNET (blogue)",
    "url": "https://singularitynet.io/blog/",
-   "checked_at": "2026-12-16T06:12:28Z",
+   "checked_at": "2026-12-16T06:26:12Z",
    "last_post": "2026-12-10"
   }
  ],
@@ -97,7 +97,8 @@
    "time": "2025-11-14T14:06:58Z",
    "title": "SingularityNET launches ASI:Chain DevNet and Hyperon AGI framework",
    "url": "https://singularitynet.io/singularitynet-launches-asichain-devnet-and-hyperon-agi-framework/",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "title_fr": "SingularityNET lance ASI:Chain DevNet et le cadre Hyperon AGI"
   },
   {
    "who": "snet",
@@ -106,7 +107,8 @@
    "time": "2025-09-04T13:00:09Z",
    "title": "Dr. Ben Goertzel’s Conversation with Dr. Gary Marcus at the World AI Summit 2025",
    "url": "https://singularitynet.io/dr-ben-goertzels-conversation-with-dr-gary-marcus-at-the-world-ai-summit-2025/",
-   "added": "2026-12-16T05:11:30Z"
+   "added": "2026-12-16T05:11:30Z",
+   "title_fr": "Conversation du Dr Ben Goertzel avec le Dr Gary Marcus au Sommet mondial de l'IA 2025"
   }
  ]
 }
