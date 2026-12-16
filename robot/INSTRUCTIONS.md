@@ -68,7 +68,7 @@ puis relance `validate`.
 ## 5. Enregistrer sur GitHub (le site public se met à jour tout seul après)
 ```
 git add data/voices.json data/news.json data/brief.json data/events.json data/sources.json
-git commit -q -m "Robot Claude $(date -u +'%Y-%m-%d %H:%M') UTC"
+git -c user.name="Robot Claude" -c user.email=Zoptex1@users.noreply.github.com commit -q -m "Robot Claude $(date -u +'%Y-%m-%d %H:%M') UTC"
 git -c push.negotiate=true push -q origin HEAD:main
 ```
 Poussée refusée : `git pull -q --rebase origin main` puis une seule autre poussée. N'ajoute aucun autre fichier.
