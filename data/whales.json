@@ -1,8 +1,41 @@
 {
- "generated_at": "2026-12-16T15:17:03Z",
+ "generated_at": "2026-12-16T15:57:56Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-16T15:49:11Z",
+   "fet": 199996,
+   "usd": 15860,
+   "from": "0x9642b23ed1e01df1092b92641051881a322f5d4e",
+   "from_label": "MEXC 21",
+   "to": "0xd7266b7ae59ab827d9529f37c14978c080871499",
+   "to_label": "Bybit: Deposit Address",
+   "kind": "exchange_to_exchange",
+   "hash": "0xbe3a4e8265a2723181c0e9ac202dc6f8905d79105e4d54181cc8ddb176dcf62d"
+  },
+  {
+   "time": "2026-12-16T15:44:47Z",
+   "fet": 120856,
+   "usd": 9584,
+   "from": "0x29109b6c63d32cd603e3032447c889ca8b7928ea",
+   "from_label": null,
+   "to": "0x187c9fbf5bd0f266883c03f320260c407c7b4100",
+   "to_label": "Bybit: Wallet 26",
+   "kind": "to_exchange",
+   "hash": "0x355372c47b4ae4ffba2091d5462f089af113e7a743f44c11739d0fc9fa7466d3"
+  },
+  {
+   "time": "2026-12-16T15:25:47Z",
+   "fet": 120856,
+   "usd": 9584,
+   "from": "0xf6405e76db13f76527effd3915fc006a738ddcac",
+   "from_label": null,
+   "to": "0x29109b6c63d32cd603e3032447c889ca8b7928ea",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0x74d3f22e079a3b316218676484dfda885288ba8e4cd7513db54d732f00b28f09"
+  },
   {
    "time": "2026-12-16T14:55:35Z",
    "fet": 128925,

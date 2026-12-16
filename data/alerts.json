@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:17:11Z",
+ "generated_at": "2026-12-16T15:58:01Z",
  "items": [
   {
    "id": "whale-0xcbac13966ab4e80fd2",
@@ -51,7 +51,7 @@
   }
  ],
  "state": {
-  "last_price": 0.08,
-  "last_check": "2026-12-16T15:17:11Z"
+  "last_price": 0.0793,
+  "last_check": "2026-12-16T15:58:01Z"
  }
 }
