@@ -12,7 +12,7 @@ The page opens in English, or in French if your phone or browser is set to Frenc
 
 ## How it works
 - **Live, in your browser:** price, order book and large trades (Binance, CoinGecko).
-- **About every 15 minutes, on its own (GitHub Actions):** price and history, leverage (Gate, KuCoin, MEXC),
+- **About every hour, on its own (GitHub Actions):** price and history, leverage (Gate, KuCoin, MEXC),
   comparison (Binance), on-chain transfers (Blockscout), official Telegram announcements, press headlines
   (Google News) and automatic alerts. Script: `gh/update.py`, checks: `robot/tools.py`.
 - **About every 4 hours:** an AI robot (Claude) also reads the official X accounts and blogs, then writes the
@@ -35,7 +35,7 @@ La page s'ouvre en français si ton téléphone ou ton navigateur est en frança
 de langue en tout temps.
 
 - **En direct :** le prix, le carnet d'ordres et les gros ordres.
-- **Environ toutes les 15 minutes, tout seul :** chiffres, levier, gros transferts, annonces Telegram officielles,
+- **Environ chaque heure, tout seul :** chiffres, levier, gros transferts, annonces Telegram officielles,
   titres de presse et alertes.
 - **Environ toutes les 4 heures :** un robot IA (Claude) lit aussi les comptes X officiels et les blogues, puis écrit
   les résumés en français et en anglais et le point du jour.

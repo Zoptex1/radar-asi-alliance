@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Mise à jour automatique du Radar ASI Alliance (GitHub Actions, environ toutes les 15 minutes).
+"""Mise à jour automatique du Radar ASI Alliance (GitHub Actions, environ chaque heure).
 
 Bibliothèque standard seulement. Chaque bloc est indépendant : si une source échoue, l'ancien
 fichier est gardé (la page affiche son âge). Les contrôles de fraîcheur et de cohérence sont
