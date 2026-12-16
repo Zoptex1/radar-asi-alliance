@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-16T17:29:20Z",
+ "generated_at": "2026-12-16T17:39:55Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-16T17:33:35Z",
+   "fet": 337285,
+   "usd": 26477,
+   "from": "0xf8191d98ae98d2f7abdfb63a9b0b812b93c873aa",
+   "from_label": "Wintermute 4",
+   "to": "0x8afd8542540a2c5ce26d01ac3ae6cc1e9c32568f",
+   "to_label": "KuCoin Deposit",
+   "kind": "to_exchange",
+   "hash": "0x4ad4ce3a84e5c92b6bdc32d0453c8078ae24c759ad9c6fb278376d76eb8bb946"
+  },
   {
    "time": "2026-12-16T17:28:23Z",
    "fet": 4999950,
@@ -501,9 +512,9 @@
  ],
  "flows": {
   "2026-12-16": {
-   "dep": 5446624,
+   "dep": 5783909,
    "wd": 739906,
-   "dep_usd": 428417,
+   "dep_usd": 454894,
    "wd_usd": 58304
   }
  },

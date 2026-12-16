@@ -1,46 +1,46 @@
 {
- "generated_at": "2026-12-16T17:29:13Z",
+ "generated_at": "2026-12-16T17:39:45Z",
  "sources": [
   {
    "key": "snet-blog",
    "name": "SingularityNET (blogue)",
    "url": "https://singularitynet.io/blog/",
-   "checked_at": "2026-12-16T17:29:13Z",
+   "checked_at": "2026-12-16T17:39:45Z",
    "last_post": "2026-12-10"
   },
   {
    "key": "asi-blog",
    "name": "ASI Alliance (blogue)",
    "url": "https://superintelligence.io/blog/",
-   "checked_at": "2026-12-16T17:29:13Z",
+   "checked_at": "2026-12-16T17:39:45Z",
    "last_post": "2026-12-11"
   },
   {
    "key": "yt-asi",
    "name": "ASI Alliance (YouTube)",
    "url": "https://www.youtube.com/channel/UC4Ifwf-4s7OHl4ycAUtuxrQ",
-   "checked_at": "2026-12-16T17:29:13Z",
+   "checked_at": "2026-12-16T17:39:45Z",
    "last_post": "2026-10-20"
   },
   {
    "key": "yt-snet",
    "name": "SingularityNET (YouTube)",
    "url": "https://www.youtube.com/channel/UCbTE8vfz5zuEK5uRnc2yjrw",
-   "checked_at": "2026-12-16T17:29:13Z",
+   "checked_at": "2026-12-16T17:39:45Z",
    "last_post": "2026-12-15"
   },
   {
    "key": "yt-fetch",
    "name": "Fetch.ai (YouTube)",
    "url": "https://www.youtube.com/channel/UCrEQK_X2Vm1kCtftlRoodXA",
-   "checked_at": "2026-12-16T17:29:13Z",
+   "checked_at": "2026-12-16T17:39:45Z",
    "last_post": "2025-05-06"
   },
   {
    "key": "yt-cudos",
    "name": "ASI:Cloud (YouTube)",
    "url": "https://www.youtube.com/channel/UCbS48Q09D5xMDCVX0T_OeCw",
-   "checked_at": "2026-12-16T17:29:13Z",
+   "checked_at": "2026-12-16T17:39:45Z",
    "last_post": "2026-01-23"
   }
  ],
@@ -342,7 +342,8 @@
    "time": "2025-11-03T15:54:28Z",
    "title": "Getting Started with the ASI:Chain DevNet",
    "url": "https://superintelligence.io/getting-started-with-the-asichain-devnet/",
-   "added": "2026-12-16T17:00:45Z"
+   "added": "2026-12-16T17:00:45Z",
+   "title_fr": "Bienvenue sur l'ASI:Chain DevNet : Guide de démarrage pour les développeurs."
   },
   {
    "who": "cudos",
@@ -351,7 +352,8 @@
    "time": "2025-10-11T03:01:09Z",
    "title": "Walkthrough - Inside ASI:Cloud Live",
    "url": "https://www.youtube.com/watch?v=3cNojlxOdzs",
-   "added": "2026-12-16T16:56:26Z"
+   "added": "2026-12-16T16:56:26Z",
+   "title_fr": "Visite guidée : Découvrez en détail le lancement d'ASI:Cloud Live."
   },
   {
    "who": "asi",
@@ -360,7 +362,8 @@
    "time": "2025-09-23T10:00:23Z",
    "title": "ASI:Cloud Launches to Deliver Permissionless AI Infrastructure for Developers, Enterprises, and Web3 Builders",
    "url": "https://superintelligence.io/asicloud-launch/",
-   "added": "2026-12-16T17:00:45Z"
+   "added": "2026-12-16T17:00:45Z",
+   "title_fr": "Lancement d'ASI:Cloud : Une infrastructure IA sans permission pour développeurs et Web3."
   },
   {
    "who": "asi",
@@ -369,7 +372,8 @@
    "time": "2025-09-19T16:16:04Z",
    "title": "Tokenized Intelligence: Data, Models, and Marketplace Design on ASI Chain",
    "url": "https://superintelligence.io/tokenized-intelligence-data-models-and-marketplace-design-on-asi-chain/",
-   "added": "2026-12-16T17:00:45Z"
+   "added": "2026-12-16T17:00:45Z",
+   "title_fr": "Intelligence tokenisée : Données, modèles et conception du marché sur la chaîne ASI."
   },
   {
    "who": "snet",
