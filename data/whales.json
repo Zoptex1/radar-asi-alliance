@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-17T06:52:48Z",
+ "generated_at": "2026-12-17T06:54:10Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-17T06:52:59Z",
+   "fet": 153119,
+   "usd": 12969,
+   "from": "0x86a067030a9668c13ff2a8c4d5415afc776d4c63",
+   "from_label": "Binance Deposit",
+   "to": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
+   "to_label": null,
+   "kind": "from_exchange",
+   "hash": "0x25ddfead96d7a3138e0c2bc57fbae1cd8d1497834b6ea96944b15dc4b0188d5e"
+  },
   {
    "time": "2026-12-17T06:49:47Z",
    "fet": 153119,
@@ -1003,9 +1014,9 @@
   },
   "2026-12-17": {
    "dep": 585119,
-   "wd": 783385,
+   "wd": 936504,
    "dep_usd": 49619,
-   "wd_usd": 65540
+   "wd_usd": 78509
   }
  },
  "flows_since": "2026-12-16T16:56:35Z"
