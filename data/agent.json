@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-17T16:52:35Z",
+ "generated_at": "2026-12-17T17:20:30Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0921,
-  "chg24_pct": 16.435,
-  "chg7_pct": 2.676,
-  "chg30_pct": -31.1,
-  "btc_chg7_pct": -3.942,
+  "usd": 0.0917,
+  "chg24_pct": 15.637,
+  "chg7_pct": 3.15,
+  "chg30_pct": -31.4,
+  "btc_chg7_pct": -3.132,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin, comme les autres jetons d'IA (FET +2,7 %, Bitcoin −3,9 %, jetons d'IA +0,1 % en moyenne) : c'est tout le secteur de l'IA qui tient mieux.",
-   "en": "Over 7 days, FET is beating Bitcoin, like the other AI tokens (FET +2.7%, Bitcoin −3.9%, AI tokens +0.1% on average): the whole AI sector is holding up better."
+   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin et que les autres jetons d'IA (FET +3,1 %, Bitcoin −3,1 %, jetons d'IA +0,1 % en moyenne) : il résiste mieux que le marché.",
+   "en": "Over 7 days, FET is doing better than Bitcoin and the other AI tokens (FET +3.1%, Bitcoin −3.1%, AI tokens +0.1% on average): it is holding up better than the market."
   },
   "market_mood": {
    "value": 8,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-17T16:52:37Z"
+  "asof": "2026-12-17T17:20:32Z"
  },
  "brief": {
   "date": "2026-12-17",
@@ -83,6 +83,21 @@
   "generated_at": "2026-12-17T10:57:36Z"
  },
  "alerts": [
+  {
+   "id": "oi-20261217",
+   "time": "2026-12-17T17:21:09Z",
+   "level": "medium",
+   "kind": "derivs",
+   "title": {
+    "fr": "Levier : positions ouvertes +26,4 % en 24 h",
+    "en": "Leverage: open interest +26.4% in 24h"
+   },
+   "detail": {
+    "fr": "Financement neutre (+0,010 % par 8 h) : pas d'excès de levier d'un côté ou de l'autre. Les positions ouvertes grimpent vite (+26,4 % en 24 h) : le levier s'accumule. Sur Gate, 62 % des comptes parient à la hausse.",
+    "en": "Neutral funding (+0.010% per 8h): no excess leverage on either side. Open interest is climbing fast (+26.4% in 24h): leverage is building up. On Gate, 62% of accounts are betting on a rise."
+   },
+   "url": "https://www.coinglass.com/currencies/FET"
+  },
   {
    "id": "day-20261217-up",
    "time": "2026-12-17T16:40:35Z",
@@ -157,21 +172,6 @@
     "en": "A withdrawal often signals holding (personal wallet, staking)."
    },
    "url": "https://etherscan.io/tx/0x2d9ea0c94cc950282494a9e4ae2eea8a39598e78222b6eaf2762f6a798ea4e1e"
-  },
-  {
-   "id": "ev-2026-12-17-athena asi one s deep work mod",
-   "time": "2026-12-16T12:30:03Z",
-   "level": "medium",
-   "kind": "event",
-   "title": {
-    "fr": "Demain : Athena, le mode travail approfondi d'ASI:One, se lance sur Product Hunt.",
-    "en": "Tomorrow: Athena, ASI:One's deep-work mode, launches on Product Hunt."
-   },
-   "detail": {
-    "fr": "Rappel du calendrier du Radar.",
-    "en": "Reminder from the Radar's calendar."
-   },
-   "url": "https://x.com/Fetch_ai"
   }
  ],
  "news": [
@@ -391,12 +391,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559349799,
+  "bonded_fet": 559350963,
   "apr_est": 9.33,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-17T16:52:35Z",
+  "asof": "2026-12-17T17:20:30Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [

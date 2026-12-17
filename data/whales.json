@@ -1,8 +1,30 @@
 {
- "generated_at": "2026-12-17T16:52:43Z",
+ "generated_at": "2026-12-17T17:20:44Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-17T17:19:35Z",
+   "fet": 152358,
+   "usd": 13971,
+   "from": "0xfb6b84c9c248b00f0dfd364859ab4e994a07c296",
+   "from_label": null,
+   "to": "0x4a4aaa0155237881fbd5c34bfae16e985a7b068d",
+   "to_label": "OKX 154",
+   "kind": "to_exchange",
+   "hash": "0xa1242445e9e79c5f024062c7692fda641f18b2b7f270d90907850bda21bb26df"
+  },
+  {
+   "time": "2026-12-17T17:18:11Z",
+   "fet": 152358,
+   "usd": 13971,
+   "from": "0xe92e65049b3c2ca12806e9567b08895118c5a03f",
+   "from_label": null,
+   "to": "0xfb6b84c9c248b00f0dfd364859ab4e994a07c296",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0x142242fc37ed6972cecef9551b86d1e580c7b15dcd37cc6c00ec9383875ae2e0"
+  },
   {
    "time": "2026-12-17T16:28:47Z",
    "fet": 111480,
@@ -1959,9 +1981,9 @@
    "wd_usd": 472043
   },
   "2026-12-17": {
-   "dep": 3898760,
+   "dep": 4051118,
    "wd": 6289166,
-   "dep_usd": 338371,
+   "dep_usd": 352342,
    "wd_usd": 547741
   }
  },

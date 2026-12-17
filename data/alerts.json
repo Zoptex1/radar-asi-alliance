@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-17T16:52:59Z",
+ "generated_at": "2026-12-17T17:21:09Z",
  "items": [
+  {
+   "id": "oi-20261217",
+   "time": "2026-12-17T17:21:09Z",
+   "level": "medium",
+   "kind": "derivs",
+   "title": {
+    "fr": "Levier : positions ouvertes +26,4 % en 24 h",
+    "en": "Leverage: open interest +26.4% in 24h"
+   },
+   "detail": {
+    "fr": "Financement neutre (+0,010 % par 8 h) : pas d'excès de levier d'un côté ou de l'autre. Les positions ouvertes grimpent vite (+26,4 % en 24 h) : le levier s'accumule. Sur Gate, 62 % des comptes parient à la hausse.",
+    "en": "Neutral funding (+0.010% per 8h): no excess leverage on either side. Open interest is climbing fast (+26.4% in 24h): leverage is building up. On Gate, 62% of accounts are betting on a rise."
+   },
+   "url": "https://www.coinglass.com/currencies/FET",
+   "pushed": false
+  },
   {
    "id": "day-20261217-up",
    "time": "2026-12-17T16:40:35Z",
@@ -99,7 +115,7 @@
   }
  ],
  "state": {
-  "last_price": 0.0921,
-  "last_check": "2026-12-17T16:52:59Z"
+  "last_price": 0.0917,
+  "last_check": "2026-12-17T17:21:09Z"
  }
 }
