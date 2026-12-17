@@ -1,8 +1,30 @@
 {
- "generated_at": "2026-12-17T21:21:19Z",
+ "generated_at": "2026-12-17T22:06:35Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-17T21:32:11Z",
+   "fet": 123420,
+   "usd": 11342,
+   "from": "0xe30e7386d56c8b2261e9f8a492037d659774434b",
+   "from_label": null,
+   "to": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "to_label": "Coinbase Exchange: Hot Wallet",
+   "kind": "to_exchange",
+   "hash": "0xfc1dacf3f6b3f256a4498fca2eff368619c5d98dc509ac654b44e2d4cd59c111"
+  },
+  {
+   "time": "2026-12-17T21:26:23Z",
+   "fet": 123420,
+   "usd": 11342,
+   "from": "0xc6fe7b7fbc7ef114284896a6631251cf54a8c304",
+   "from_label": null,
+   "to": "0xe30e7386d56c8b2261e9f8a492037d659774434b",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0x0adbf6b43e54af1904a22326687c09cd29d28433c5833b2461d52df402c3c517"
+  },
   {
    "time": "2026-12-17T21:10:35Z",
    "fet": 110746,
@@ -2180,28 +2202,6 @@
    "to_label": null,
    "kind": "from_exchange",
    "hash": "0x7cba9f0dcd4f04a11a77121d2b5e6b64888e870de3474ec85700b6ec6b562444"
-  },
-  {
-   "time": "2026-12-16T10:57:11Z",
-   "fet": 149996,
-   "usd": 12240,
-   "from": "0x8ad4fd31718eddb77c0477bd536648000f05a432",
-   "from_label": null,
-   "to": "0x844701e4d6fb9f5f41495f7d3868cfd7380cde4d",
-   "to_label": null,
-   "kind": "wallet_to_wallet",
-   "hash": "0x7e6d97025edb35000ad243aa02360ade53b318b8b9a591e013d9f5fd680f6f8f"
-  },
-  {
-   "time": "2026-12-16T10:54:35Z",
-   "fet": 149996,
-   "usd": 12240,
-   "from": "0x9284a07ce031cf8a23f3acd2fac3759b350282e8",
-   "from_label": null,
-   "to": "0x8ad4fd31718eddb77c0477bd536648000f05a432",
-   "to_label": null,
-   "kind": "wallet_to_wallet",
-   "hash": "0xe62f5acf4884e95eca4630119fbbe46b204719c13302fb543215a3ea220d1ef0"
   }
  ],
  "flows": {
@@ -2212,9 +2212,9 @@
    "wd_usd": 472043
   },
   "2026-12-17": {
-   "dep": 7801358,
+   "dep": 7924778,
    "wd": 9109033,
-   "dep_usd": 700693,
+   "dep_usd": 712035,
    "wd_usd": 808976
   }
  },
