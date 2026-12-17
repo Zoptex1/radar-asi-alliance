@@ -1,77 +1,77 @@
 {
- "generated_at": "2026-12-17T10:57:56Z",
- "asof": "2026-12-17T10:57:56Z",
+ "generated_at": "2026-12-17T11:14:15Z",
+ "asof": "2026-12-17T11:14:15Z",
  "source": "Binance (fenêtres glissantes de 24 h et 7 jours)",
  "items": [
   {
    "sym": "FET",
    "name": "ASI Alliance",
    "group": "fet",
-   "price": 0.0859,
-   "chg24": 4.884,
-   "chg7": -2.275
+   "price": 0.0861,
+   "chg24": 5.257,
+   "chg7": -2.822
   },
   {
    "sym": "BTC",
    "name": "Bitcoin",
    "group": "ref",
-   "price": 45447.81,
-   "chg24": 3.915,
-   "chg7": -5.029
+   "price": 45814.98,
+   "chg24": 4.548,
+   "chg7": -5.061
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
    "group": "ref",
-   "price": 1424.15,
-   "chg24": 4.103,
-   "chg7": -2.894
+   "price": 1438.08,
+   "chg24": 4.826,
+   "chg7": -2.471
   },
   {
    "sym": "TAO",
    "name": "Bittensor",
    "group": "ai",
-   "price": 161.3,
-   "chg24": 5.697,
-   "chg7": 7.462
+   "price": 162.6,
+   "chg24": 6.483,
+   "chg7": 7.611
   },
   {
    "sym": "NEAR",
    "name": "NEAR Protocol",
    "group": "ai",
-   "price": 2.321,
-   "chg24": 2.112,
-   "chg7": -15.539
+   "price": 2.329,
+   "chg24": 2.734,
+   "chg7": -16.313
   },
   {
    "sym": "RENDER",
    "name": "Render",
    "group": "ai",
-   "price": 1.022,
-   "chg24": 4.821,
-   "chg7": -7.595
+   "price": 1.024,
+   "chg24": 5.026,
+   "chg7": -7.665
   },
   {
    "sym": "WLD",
    "name": "Worldcoin",
    "group": "ai",
-   "price": 0.204,
-   "chg24": 8.28,
-   "chg7": -0.536
+   "price": 0.2036,
+   "chg24": 7.786,
+   "chg7": -0.973
   },
   {
    "sym": "ICP",
    "name": "Internet Computer",
    "group": "ai",
-   "price": 1.425,
-   "chg24": 1.786,
-   "chg7": -10.151
+   "price": 1.427,
+   "chg24": 2.662,
+   "chg7": -10.252
   }
  ],
- "ai_avg7": -5.272,
- "ai_avg24": 4.539,
+ "ai_avg7": -5.518,
+ "ai_avg24": 4.938,
  "verdict": {
-  "fr": "Sur 7 jours, le FET suit à peu près le marché (FET −2,3 %, Bitcoin −5,0 %, jetons d'IA −5,3 % en moyenne) : ses variations viennent surtout du marché dans son ensemble.",
-  "en": "Over 7 days, FET roughly tracks the market (FET −2.3%, Bitcoin −5.0%, AI tokens −5.3% on average): its moves come mostly from the market as a whole."
+  "fr": "Sur 7 jours, le FET suit à peu près le marché (FET −2,8 %, Bitcoin −5,1 %, jetons d'IA −5,5 % en moyenne) : ses variations viennent surtout du marché dans son ensemble.",
+  "en": "Over 7 days, FET roughly tracks the market (FET −2.8%, Bitcoin −5.1%, AI tokens −5.5% on average): its moves come mostly from the market as a whole."
  }
 }
