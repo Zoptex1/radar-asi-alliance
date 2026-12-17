@@ -1,8 +1,52 @@
 {
- "generated_at": "2026-12-17T02:16:26Z",
+ "generated_at": "2026-12-17T02:52:38Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-17T02:43:47Z",
+   "fet": 106540,
+   "usd": 8779,
+   "from": "0x91d40e4818f4d4c57b4578d9eca6afc92ac8debe",
+   "from_label": "OKX 193",
+   "to": "0x611f7bf868a6212f871e89f7e44684045ddfb09d",
+   "to_label": "OKX: Cold Wallet",
+   "kind": "exchange_internal",
+   "hash": "0xfe071512b60a835440ca008cc58751c40d71add7db651e70dfa1202915df7b3a"
+  },
+  {
+   "time": "2026-12-17T02:42:59Z",
+   "fet": 116297,
+   "usd": 9583,
+   "from": "0xaf6e08926da465fb3c59c2ad5dad47f6dca252ab",
+   "from_label": null,
+   "to": "0xbd89043e8a74345c54b8593ace5786fdd6878496",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0x45cb8f987c81a0ccbf909f74ed2a94315113ab4c4ba947f087f951f3b5d9a232"
+  },
+  {
+   "time": "2026-12-17T02:41:59Z",
+   "fet": 2392754,
+   "usd": 197163,
+   "from": "0x4a4aaa0155237881fbd5c34bfae16e985a7b068d",
+   "from_label": "OKX 154",
+   "to": "0xb0a27099582833c0cb8c7a0565759ff145113d64",
+   "to_label": "OKX 153",
+   "kind": "exchange_internal",
+   "hash": "0x64f3870b89a56c91b534c9f378cacd0e53e9baf615e953919785b70ffaf4f5ea"
+  },
+  {
+   "time": "2026-12-17T02:40:47Z",
+   "fet": 150062,
+   "usd": 12365,
+   "from": "0xbf90664017218ac7d9db5ae0c84873628e9ae1ae",
+   "from_label": null,
+   "to": "0x92ea7496eba5f001d620005f88f3e8e686e3d4ea",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0x0860fb3353edf8972ac1455427c73c583aafd2680200cf9260edc0c859609b69"
+  },
   {
    "time": "2026-12-17T02:09:47Z",
    "fet": 124371,
