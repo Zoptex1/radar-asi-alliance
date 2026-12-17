@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-17T18:46:44Z",
+ "generated_at": "2026-12-17T18:52:39Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0926,
-  "chg24_pct": 18.112,
-  "chg7_pct": 3.118,
-  "chg30_pct": -30.7,
-  "btc_chg7_pct": -2.829,
+  "usd": 0.0929,
+  "chg24_pct": 18.495,
+  "chg7_pct": 4.022,
+  "chg30_pct": -30.5,
+  "btc_chg7_pct": -2.636,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin, comme les autres jetons d'IA (FET +3,1 %, Bitcoin −2,8 %, jetons d'IA +0,5 % en moyenne) : c'est tout le secteur de l'IA qui tient mieux.",
-   "en": "Over 7 days, FET is beating Bitcoin, like the other AI tokens (FET +3.1%, Bitcoin −2.8%, AI tokens +0.5% on average): the whole AI sector is holding up better."
+   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin et que les autres jetons d'IA (FET +4,0 %, Bitcoin −2,6 %, jetons d'IA +0,2 % en moyenne) : il résiste mieux que le marché.",
+   "en": "Over 7 days, FET is doing better than Bitcoin and the other AI tokens (FET +4.0%, Bitcoin −2.6%, AI tokens +0.2% on average): it is holding up better than the market."
   },
   "market_mood": {
    "value": 8,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-17T18:46:46Z"
+  "asof": "2026-12-17T18:52:41Z"
  },
  "brief": {
   "date": "2026-12-17",
@@ -83,6 +83,21 @@
   "generated_at": "2026-12-17T10:57:36Z"
  },
  "alerts": [
+  {
+   "id": "m-da72b15d717d3c",
+   "time": "2026-12-17T18:53:05Z",
+   "level": "medium",
+   "kind": "news",
+   "title": {
+    "fr": "Nouvelle annonce officielle : SingularityNET Announcements",
+    "en": "New official announcement: SingularityNET Announcements"
+   },
+   "detail": {
+    "fr": "🟣 Introducing Hive Notes Introducing Hive Notes, a weekly recap of the latest developments, improvements and fixes in Omega Hive. What’s new Your AI Minds can now reference saved plans, making it easier to pick up where you left off. You can also start building apps without setting up your own API…",
+    "en": "🟣 Introducing Hive Notes Introducing Hive Notes, a weekly recap of the latest developments, improvements and fixes in Omega Hive. What’s new Your AI Minds can now reference saved plans, making it easier to pick up where you left off. You can also start building apps without setting up your own API…"
+   },
+   "url": "https://t.me/snetann/1711"
+  },
   {
    "id": "oi-20261217",
    "time": "2026-12-17T17:21:09Z",
@@ -157,24 +172,19 @@
     "en": "Tokens deposited on an exchange are ready to be sold. Possible pressure, not certain."
    },
    "url": "https://etherscan.io/tx/0xcbac13966ab4e80fd20d91a642f966597d8d732075e13b1da376ead15e01184c"
-  },
-  {
-   "id": "whale-0x2d9ea0c94cc9502824",
-   "time": "2026-12-16T12:30:03Z",
-   "level": "medium",
-   "kind": "whale",
-   "title": {
-    "fr": "Gros retrait de 10,0 M FET (≈ 808 k$) de Coinbase Exchange: Hot Wallet",
-    "en": "Large withdrawal of 10.0M FET (≈ $808k) from Coinbase Exchange: Hot Wallet"
-   },
-   "detail": {
-    "fr": "Un retrait signale souvent une mise de côté (portefeuille personnel, staking).",
-    "en": "A withdrawal often signals holding (personal wallet, staking)."
-   },
-   "url": "https://etherscan.io/tx/0x2d9ea0c94cc950282494a9e4ae2eea8a39598e78222b6eaf2762f6a798ea4e1e"
   }
  ],
  "news": [
+  {
+   "time": "2026-12-17T18:47:24Z",
+   "kind": "telegram",
+   "source": "SingularityNET",
+   "title": {
+    "en": "Hive Notes presents a weekly Omega Hive recap: AIs can use saved plans, create apps without API keys, and receive fixes.",
+    "fr": "Hive Notes présente un résumé hebdomadaire d'Omega Hive : les IA peuvent utiliser des plans sauvegardés, créer des apps sans clé API et bénéficient de corrections."
+   },
+   "url": "https://t.me/snetann/1711"
+  },
   {
    "time": "2026-12-17T11:49:45Z",
    "kind": "release",
@@ -314,16 +324,6 @@
     "fr": "Qui devrait contrôler l'IA générale ? #AGI #IA #AIDécentralisée"
    },
    "url": "https://www.youtube.com/watch?v=JRYjkCX8EdI"
-  },
-  {
-   "time": "2026-12-11T12:00:00Z",
-   "kind": "news",
-   "source": "cryptonews.net",
-   "title": {
-    "en": "ASI Chain: quantum safety planned before mainnet",
-    "fr": "ASI Chain : la protection quantique est prévue avant le réseau principal"
-   },
-   "url": "https://cryptonews.net/news/blockchain/33884740/"
   }
  ],
  "videos": [
@@ -396,7 +396,7 @@
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-17T18:46:44Z",
+  "asof": "2026-12-17T18:52:39Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
@@ -553,16 +553,16 @@
    "kw": [
     "singularity ?net"
    ],
-   "n30": 18,
+   "n30": 19,
    "last": {
-    "time": "2026-12-16T18:48:11Z",
+    "time": "2026-12-17T18:47:24Z",
     "kind": "telegram",
     "source": "SingularityNET",
     "title": {
-     "en": "On Dec 18 at 3 PM UTC, Omega Builders celebrates year-end by showcasing community projects and planning for 2027.",
-     "fr": "Le 18 décembre à 15h UTC, Omega Builders célèbre sa fin d'année en présentant les projets de la communauté et en planifiant 2027."
+     "en": "Hive Notes presents a weekly Omega Hive recap: AIs can use saved plans, create apps without API keys, and receive fixes.",
+     "fr": "Hive Notes présente un résumé hebdomadaire d'Omega Hive : les IA peuvent utiliser des plans sauvegardés, créer des apps sans clé API et bénéficient de corrections."
     },
-    "url": "https://t.me/snetann/1710"
+    "url": "https://t.me/snetann/1711"
    }
   },
   {
@@ -1300,16 +1300,16 @@
    "kw": [
     "omega ?hive"
    ],
-   "n30": 8,
+   "n30": 9,
    "last": {
-    "time": "2026-12-15T18:07:45Z",
+    "time": "2026-12-17T18:47:24Z",
     "kind": "telegram",
     "source": "SingularityNET",
     "title": {
-     "en": "SingularityNET launches Omega Hive Alpha, an open-source platform for collaborating with AI teams.",
-     "fr": "SingularityNET lance Omega Hive Alpha, une plateforme open-source pour collaborer avec des équipes d'IA."
+     "en": "Hive Notes presents a weekly Omega Hive recap: AIs can use saved plans, create apps without API keys, and receive fixes.",
+     "fr": "Hive Notes présente un résumé hebdomadaire d'Omega Hive : les IA peuvent utiliser des plans sauvegardés, créer des apps sans clé API et bénéficient de corrections."
     },
-    "url": "https://t.me/snetann/1709"
+    "url": "https://t.me/snetann/1711"
    }
   },
   {

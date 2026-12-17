@@ -1,29 +1,43 @@
 {
- "generated_at": "2026-12-17T18:46:44Z",
+ "generated_at": "2026-12-17T18:52:39Z",
  "channels": [
   {
    "handle": "snetann",
    "name": "SingularityNET Announcements",
-   "last_id": 1710,
-   "last_post": "2026-12-16",
-   "checked_at": "2026-12-17T18:46:44Z"
+   "last_id": 1711,
+   "last_post": "2026-12-17",
+   "checked_at": "2026-12-17T18:52:39Z"
   },
   {
    "handle": "Fetch_AI_Announcements",
    "name": "Fetch.ai Announcements",
    "last_id": 1649,
    "last_post": "2026-12-17",
-   "checked_at": "2026-12-17T18:46:44Z"
+   "checked_at": "2026-12-17T18:52:39Z"
   },
   {
    "handle": "CUDOSAnnouncement",
    "name": "ASI:Cloud (CUDOS) Announcements",
    "last_id": 1161,
    "last_post": "2026-10-27",
-   "checked_at": "2026-12-17T18:46:44Z"
+   "checked_at": "2026-12-17T18:52:39Z"
   }
  ],
  "items": [
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1711,
+   "time": "2026-12-17T18:47:24Z",
+   "text": "🟣 Introducing Hive Notes Introducing Hive Notes, a weekly recap of the latest developments, improvements and fixes in Omega Hive. What’s new Your AI Minds can now…",
+   "body": "🟣 Introducing Hive Notes Introducing Hive Notes, a weekly recap of the latest developments, improvements and fixes in Omega Hive. What’s new Your AI Minds can now reference saved plans, making it easier to pick up where you left off. You can also start building apps without setting up your own API key and get clearer feedback when something goes wrong during app creation. What’s improved We’ve improved cost tracking for AI conversations, clarified sign-in error messages and fixed issues with workspace preferences, typing indicators and feedback button visibility. Explore the full release notes: https://omega-flagship.github.io/omegahive-releases/ Omega Hive is currently in alpha, and we're…",
+   "url": "https://t.me/snetann/1711",
+   "added": "2026-12-17T18:52:39Z",
+   "sum": {
+    "fr": "Hive Notes présente un résumé hebdomadaire d'Omega Hive : les IA peuvent utiliser des plans sauvegardés, créer des apps sans clé API et bénéficient de corrections.",
+    "en": "Hive Notes presents a weekly Omega Hive recap: AIs can use saved plans, create apps without API keys, and receive fixes."
+   }
+  },
   {
    "channel": "Fetch_AI_Announcements",
    "who": "fetch",
@@ -568,20 +582,6 @@
    "sum": {
     "fr": "ASI:Cloud lance deux modèles open-weight Mixture-of-Experts, gpt-oss-120b et MiniMax M2, pour agents autonomes.",
     "en": "ASI:Cloud launches two open-weight MoE models, gpt-oss-120b and MiniMax M2, for autonomous agents."
-   }
-  },
-  {
-   "channel": "Fetch_AI_Announcements",
-   "who": "fetch",
-   "id": 1643,
-   "time": "2025-12-18T14:12:46Z",
-   "text": "⚡️ World’s First AI-to-AI Payment Goes Live via Fetch.ai Fetch.ai has completed the first-ever AI agent-to-agent payment, enabling Personal AIs to autonomously…",
-   "body": "⚡️ World’s First AI-to-AI Payment Goes Live via Fetch.ai Fetch.ai has completed the first-ever AI agent-to-agent payment, enabling Personal AIs to autonomously coordinate, book, and pay on behalf of users even while they’re offline using ASI:One. In the live demo, two Personal AIs identified a shared dinner plan, made a reservation via OpenTable, and completed payment using Visa and USDC, all without user intervention. 🔹 Why This Matters? AI agents can now transact directly, marking a shift from assistance to full execution bringing us closer to an AI-first economy where trusted agents handle real-world tasks. ✨ Key Benefits ✅ AI-to-AI payments with Visa, USDC, and FET ✅ Offline execution…",
-   "url": "https://t.me/Fetch_AI_Announcements/1643",
-   "added": "2026-12-16T04:45:46Z",
-   "sum": {
-    "fr": "Fetch.ai réalise le premier paiement IA-à-IA autonome via ASI:One avec Visa et USDC sans intervention humaine.",
-    "en": "Fetch.ai completes the first autonomous AI-to-AI payment via ASI:One using Visa and USDC without human intervention."
    }
   }
  ]

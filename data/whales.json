@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-17T18:46:57Z",
+ "generated_at": "2026-12-17T18:52:47Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-17T18:47:59Z",
+   "fet": 720563,
+   "usd": 66940,
+   "from": "0x4a4aaa0155237881fbd5c34bfae16e985a7b068d",
+   "from_label": "OKX 154",
+   "to": "0xf8191d98ae98d2f7abdfb63a9b0b812b93c873aa",
+   "to_label": "Wintermute 4",
+   "kind": "from_exchange",
+   "hash": "0x004a0124372fe335d461ae3dd5d55eaac8c79d5af2a46f9eb789b220b662b048"
+  },
   {
    "time": "2026-12-17T18:46:35Z",
    "fet": 291745,
@@ -2103,9 +2114,9 @@
   },
   "2026-12-17": {
    "dep": 4900080,
-   "wd": 6864161,
+   "wd": 7584724,
    "dep_usd": 430979,
-   "wd_usd": 600986
+   "wd_usd": 667926
   }
  },
  "flows_since": "2026-12-16T16:56:35Z"

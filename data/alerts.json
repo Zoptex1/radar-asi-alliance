@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-17T18:47:08Z",
+ "generated_at": "2026-12-17T18:53:05Z",
  "items": [
+  {
+   "id": "m-da72b15d717d3c",
+   "time": "2026-12-17T18:53:05Z",
+   "level": "medium",
+   "kind": "news",
+   "title": {
+    "fr": "Nouvelle annonce officielle : SingularityNET Announcements",
+    "en": "New official announcement: SingularityNET Announcements"
+   },
+   "detail": {
+    "fr": "🟣 Introducing Hive Notes Introducing Hive Notes, a weekly recap of the latest developments, improvements and fixes in Omega Hive. What’s new Your AI Minds can now reference saved plans, making it easier to pick up where you left off. You can also start building apps without setting up your own API…",
+    "en": "🟣 Introducing Hive Notes Introducing Hive Notes, a weekly recap of the latest developments, improvements and fixes in Omega Hive. What’s new Your AI Minds can now reference saved plans, making it easier to pick up where you left off. You can also start building apps without setting up your own API…"
+   },
+   "url": "https://t.me/snetann/1711",
+   "pushed": false
+  },
   {
    "id": "oi-20261217",
    "time": "2026-12-17T17:21:09Z",
@@ -115,7 +131,7 @@
   }
  ],
  "state": {
-  "last_price": 0.0926,
-  "last_check": "2026-12-17T18:47:08Z"
+  "last_price": 0.0929,
+  "last_check": "2026-12-17T18:53:05Z"
  }
 }

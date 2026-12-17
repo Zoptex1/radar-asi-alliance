@@ -1,8 +1,24 @@
 {
- "generated_at": "2026-12-17T18:46:44Z",
- "count": 119,
+ "generated_at": "2026-12-17T18:52:39Z",
+ "count": 120,
  "since": "2025-03-10T07:49:36Z",
  "items": [
+  {
+   "time": "2026-12-17T18:47:24Z",
+   "kind": "telegram",
+   "source": "SingularityNET",
+   "title": {
+    "en": "Hive Notes presents a weekly Omega Hive recap: AIs can use saved plans, create apps without API keys, and receive fixes.",
+    "fr": "Hive Notes présente un résumé hebdomadaire d'Omega Hive : les IA peuvent utiliser des plans sauvegardés, créer des apps sans clé API et bénéficient de corrections."
+   },
+   "url": "https://t.me/snetann/1711",
+   "added": "2026-12-17T18:52:39Z",
+   "x": "🟣 Introducing Hive Notes Introducing Hive Notes, a weekly recap of the latest developments, improvements and fixes in Omega Hive. What’s new Your AI Minds can now reference saved plans, making it easier to pick up where you left off. You can also start building apps without setting up your own API key and get clearer feedback when something goes wrong during app creation. What’s improved We’ve improved cost tracking for AI conversations, clarified sign-in error messages and fixed issues with workspace preferences, typing indicators and feedback button visibility. Explore the full release notes",
+   "p": [
+    "snet",
+    "omega-hive"
+   ]
+  },
   {
    "time": "2026-12-17T11:49:45Z",
    "kind": "release",

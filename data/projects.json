@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:46:44Z",
+ "generated_at": "2026-12-17T18:52:39Z",
  "count": 47,
  "orgs": {
   "asi": 6,
@@ -9,7 +9,7 @@
   "past": 1,
   "eco": 11
  },
- "archive_count": 119,
+ "archive_count": 120,
  "archive_since": "2025-03-10T07:49:36Z",
  "projects": [
   {
@@ -204,10 +204,20 @@
      "https://singularitynet.io/blog/"
     ]
    ],
-   "n_all": 47,
-   "n30": 18,
-   "last": "2026-12-16T18:48:11Z",
+   "n_all": 48,
+   "n30": 19,
+   "last": "2026-12-17T18:47:24Z",
    "mentions": [
+    {
+     "time": "2026-12-17T18:47:24Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Hive Notes presents a weekly Omega Hive recap: AIs can use saved plans, create apps without API keys, and receive fixes.",
+      "fr": "Hive Notes présente un résumé hebdomadaire d'Omega Hive : les IA peuvent utiliser des plans sauvegardés, créer des apps sans clé API et bénéficient de corrections."
+     },
+     "url": "https://t.me/snetann/1711"
+    },
     {
      "time": "2026-12-16T18:48:11Z",
      "kind": "telegram",
@@ -257,16 +267,6 @@
       "fr": "Session en direct le 15 décembre pour discuter du lancement d'Omega Hive Alpha et de ses fonctionnalités."
      },
      "url": "https://t.me/snetann/1708"
-    },
-    {
-     "time": "2026-12-12T16:14:54Z",
-     "kind": "video",
-     "source": "SingularityNET (YouTube)",
-     "title": {
-      "en": "Who Should Control AGI? #AGI #AI #DecentralizedAI",
-      "fr": "Qui devrait contrôler l'IA générale ? #AGI #IA #AIDécentralisée"
-     },
-     "url": "https://www.youtube.com/watch?v=JRYjkCX8EdI"
     }
    ]
   },
@@ -1356,10 +1356,20 @@
      "https://superintelligence.io/asi-alliance-opens-public-asi-chain-testnet-for-ai-agents-as-singularitynet-launches-omega-hive-alpha/"
     ]
    ],
-   "n_all": 8,
-   "n30": 8,
-   "last": "2026-12-15T18:07:45Z",
+   "n_all": 9,
+   "n30": 9,
+   "last": "2026-12-17T18:47:24Z",
    "mentions": [
+    {
+     "time": "2026-12-17T18:47:24Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "Hive Notes presents a weekly Omega Hive recap: AIs can use saved plans, create apps without API keys, and receive fixes.",
+      "fr": "Hive Notes présente un résumé hebdomadaire d'Omega Hive : les IA peuvent utiliser des plans sauvegardés, créer des apps sans clé API et bénéficient de corrections."
+     },
+     "url": "https://t.me/snetann/1711"
+    },
     {
      "time": "2026-12-15T18:07:45Z",
      "kind": "telegram",
@@ -1409,16 +1419,6 @@
       "fr": "L'Alliance ASI ouvre le testnet public de la chaîne ASI alors que SingularityNET lance Omega Hive Alpha"
      },
      "url": "https://superintelligence.io/asi-alliance-opens-public-asi-chain-testnet-for-ai-agents-as-singularitynet-launches-omega-hive-alpha/"
-    },
-    {
-     "time": "2026-12-08T15:33:18Z",
-     "kind": "telegram",
-     "source": "SingularityNET",
-     "title": {
-      "en": "ASI Alliance opens the ASI Chain public Testnet for AI agents, alongside the Omega Hive launch.",
-      "fr": "L'Alliance ASI ouvre le Testnet public de la chaîne ASI pour les agents IA, parallèlement au lancement d'Omega Hive."
-     },
-     "url": "https://t.me/snetann/1705"
     }
    ]
   },
