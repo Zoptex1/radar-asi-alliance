@@ -1,8 +1,30 @@
 {
- "generated_at": "2026-12-16T23:35:21Z",
+ "generated_at": "2026-12-17T00:16:34Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-17T00:03:59Z",
+   "fet": 162060,
+   "usd": 13208,
+   "from": "0x4dfdb9c9027d902efc8e52c02bacd1e04b7f70b0",
+   "from_label": null,
+   "to": "0xb334a61a6209f14b5fa5f1684a4ed7621f66e1ef",
+   "to_label": "BtcTurk 17",
+   "kind": "wallet_to_wallet",
+   "hash": "0x98c543e9a1f6718800a143d4f37de33fc1c0805ac8326e043e6caf6f01850869"
+  },
+  {
+   "time": "2026-12-17T00:01:47Z",
+   "fet": 162060,
+   "usd": 13208,
+   "from": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
+   "from_label": null,
+   "to": "0x4dfdb9c9027d902efc8e52c02bacd1e04b7f70b0",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0x23ab70f6baed244b9661227ade1402b974a042619449f602a4eaa726d639cd8b"
+  },
   {
    "time": "2026-12-16T22:49:59Z",
    "fet": 103242,
