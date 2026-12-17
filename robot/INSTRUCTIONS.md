@@ -20,12 +20,20 @@ doit rester léger.
    `mkdir -p in`.
 
 ## 1. Publications X (à chaque passage)
-- WebSearch avec `allowed_domains: ["x.com"]`, toutes ensemble : `ASI_Alliance`, `SingularityNET`, `Fetch_ai`,
-  `CUDOS_ ASI:Cloud`, `asi1_official`, `Agentverse_ai`, `bengoertzel`, `HMsheikh4`. Au GRAND passage seulement, ajoute
-  `true_agi`, `Singularity_Fi`, `SophiaVerse_AI`.
-- Garde seulement les publications **de ces comptes**, des 3 derniers jours, avec une date sûre (page d'une publication
-  « · Dec 3, 2026 » ou liste « Dec 10 »). Ignore les « 6h » sans date, les réponses, les reposts et ce qui est déjà dans
-  `data/voices.json` (même lien, ou même sujet le même jour).
+Le but : en trouver le plus possible, sans rien inventer. Fais PLUSIEURS recherches par compte, toutes ensemble
+(WebSearch avec `allowed_domains: ["x.com"]`), car une seule en rate souvent :
+- pour chacun de ces comptes : `ASI_Alliance`, `SingularityNET`, `Fetch_ai`, `CUDOS_`, `asi1_official`, `Agentverse_ai`,
+  `bengoertzel`, `HMsheikh4` (au GRAND passage, ajoute `true_agi`, `Singularity_Fi`, `SophiaVerse_AI`), lance 3 requêtes :
+  `x.com/<compte>/status`, `<compte> latest post <mois en cours> 2026`, et `<compte> <sujet récent>` où le sujet vient des
+  titres récents de `data/news.json` ou `data/official.json` (ex. Omega Hive, ASI Chain, Agentverse, FET, ASI:Cloud) ;
+- une fois un lien trouvé, ouvre la page de la publication avec WebFetch (`https://x.com/<compte>/status/<numéro>`) s'il
+  s'ouvre ; sinon travaille avec ce que la recherche affiche.
+- **La date se calcule avec le numéro de la publication** (fiable, même sans date affichée) :
+  `python3 -c "import datetime,sys;i=int(sys.argv[1]);print(datetime.datetime.fromtimestamp(((i>>22)+1288834974657)/1000,datetime.timezone.utc).date())" <numéro>`.
+  Garde les publications des 3 derniers jours, **de ces comptes seulement** (le nom dans le lien doit être le bon).
+  Ignore les réponses, les reposts et ce qui est déjà dans `data/voices.json` (même lien, ou même sujet le même jour).
+  Si tu connais seulement le sujet d'une publication, mais pas son texte, écris une phrase prudente qui reste dans ce que
+  tu as lu (jamais de détail inventé).
 - Une entrée par publication : `{"who":"asi|snet|fetch|cudos|ben|humayun|trueagi","platform":"x","date":"AAAA-MM-JJ",
   "text":{"fr":"…","en":"…"},"url":"https://x.com/<compte>/status/<numéro> (sinon le profil)"}`.
   `who` : ASI_Alliance → asi ; SingularityNET, Singularity_Fi, SophiaVerse_AI → snet ; true_agi → trueagi ;
