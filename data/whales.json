@@ -1,8 +1,30 @@
 {
- "generated_at": "2026-12-17T14:52:52Z",
+ "generated_at": "2026-12-17T15:18:39Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-17T15:17:47Z",
+   "fet": 223902,
+   "usd": 19994,
+   "from": "0xf8191d98ae98d2f7abdfb63a9b0b812b93c873aa",
+   "from_label": "Wintermute 4",
+   "to": "0x57483d84305357f22e293a55bb7ddc2798352d40",
+   "to_label": "ByBit Deposit",
+   "kind": "to_exchange",
+   "hash": "0x2bfa47ccfe7b4565fa41516240baa6b74177f96c12947c3191cbe4782d6ad068"
+  },
+  {
+   "time": "2026-12-17T15:04:11Z",
+   "fet": 452665,
+   "usd": 40423,
+   "from": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "from_label": "Coinbase Exchange: Hot Wallet",
+   "to": "0xdf3288f9e54809c97edabdeb8f0c3c26ce0f5192",
+   "to_label": null,
+   "kind": "from_exchange",
+   "hash": "0x720d311b6ce91ab33a510d9ed4deb0ce3fa464e2c987587c47f5eff79d8c5abb"
+  },
   {
    "time": "2026-12-17T14:42:11Z",
    "fet": 275705,
@@ -1816,10 +1838,10 @@
    "wd_usd": 472043
   },
   "2026-12-17": {
-   "dep": 3122189,
-   "wd": 5430435,
-   "dep_usd": 267808,
-   "wd_usd": 470164
+   "dep": 3346091,
+   "wd": 5883100,
+   "dep_usd": 287802,
+   "wd_usd": 510587
   }
  },
  "flows_since": "2026-12-16T16:56:35Z"
