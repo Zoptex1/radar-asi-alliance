@@ -1,1 +1,18 @@
-{"generated_at": "2026-12-16T02:50:00Z", "items": []}
+{
+ "generated_at": "2026-12-17T22:57:44Z",
+ "items": [
+  {
+   "date": "2026-12-18",
+   "title": {
+    "fr": "Omega Builders : séance spéciale de fin d'année",
+    "en": "Omega Builders: special year-end session"
+   },
+   "note": {
+    "fr": "À 15 h UTC (10 h à Toronto), démonstrations de projets de la communauté et discussion sur 2027.",
+    "en": "At 3 PM UTC: community project demos and a discussion about 2027."
+   },
+   "firm": true,
+   "url": "https://t.me/snetann/1710"
+  }
+ ]
+}

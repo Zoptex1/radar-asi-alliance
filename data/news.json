@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T10:57:36Z",
+ "generated_at": "2026-12-17T22:57:44Z",
  "items": [
   {
    "date": "2026-12-17",
@@ -17,6 +17,23 @@
    "url": "https://t.me/Fetch_AI_Announcements/1649",
    "id": "e4b78a11968e",
    "added": "2026-12-17T10:57:36Z"
+  },
+  {
+   "date": "2026-12-17",
+   "tag": "agents",
+   "impact": "neu",
+   "title": {
+    "fr": "Omega Hive lance Hive Notes, un résumé hebdomadaire des changements",
+    "en": "Omega Hive launches Hive Notes, a weekly recap of changes"
+   },
+   "summary": {
+    "fr": "Selon SingularityNET, les IA d'Omega Hive peuvent maintenant consulter des plans sauvegardés, et on peut commencer à créer des applications sans fournir sa propre clé API. La plateforme est toujours en version alpha.",
+    "en": "SingularityNET says Omega Hive minds can now reference saved plans, and users can start building apps without their own API key. The platform is still in alpha."
+   },
+   "source_name": "SingularityNET (Telegram)",
+   "url": "https://t.me/snetann/1711",
+   "id": "da72b15d717d",
+   "added": "2026-12-17T22:57:44Z"
   },
   {
    "date": "2026-12-11",
