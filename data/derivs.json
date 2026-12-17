@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-17T00:16:26Z",
+ "generated_at": "2026-12-17T00:48:23Z",
  "venues": [
   {
    "name": "MEXC",
-   "funding": -9.1e-05,
-   "oi_fet": 60280920,
-   "oi_usd": 4906867,
-   "asof": "2026-12-17T00:16:25Z",
+   "funding": -4.9e-05,
+   "oi_fet": 62583780,
+   "oi_usd": 5056769,
+   "asof": "2026-12-17T00:48:22Z",
    "url": "https://futures.mexc.com/exchange/FET_USDT"
   },
   {
    "name": "KuCoin",
    "funding": 0.0001,
-   "oi_fet": 30948480,
-   "oi_usd": 2519206,
-   "asof": "2026-12-17T00:16:26Z",
+   "oi_fet": 30325920,
+   "oi_usd": 2453367,
+   "asof": "2026-12-17T00:48:23Z",
    "url": "https://www.kucoin.com/futures/trade/FETUSDTM"
   },
   {
@@ -23,7 +23,7 @@
    "oi_usd": 1320611,
    "asof": "2026-12-17T00:00:00Z",
    "url": "https://www.gate.com/futures/USDT/FET_USDT",
-   "funding": -3.6e-06
+   "funding": 0.0001
   }
  ],
  "gate": {
@@ -138,10 +138,10 @@
   ]
  },
  "agg": null,
- "funding_avg": -2.28e-05,
+ "funding_avg": 1.47e-05,
  "level": "calm",
  "verdict": {
-  "fr": "Financement neutre (−0,002 % par 8 h) : pas d'excès de levier d'un côté ou de l'autre. Positions ouvertes assez stables sur 24 h (−0,8 %). Sur Gate, 69 % des comptes parient à la hausse.",
-  "en": "Neutral funding (−0.002% per 8h): no excess leverage on either side. Open interest fairly stable over 24h (−0.8%). On Gate, 69% of accounts are betting on a rise."
+  "fr": "Financement neutre (+0,001 % par 8 h) : pas d'excès de levier d'un côté ou de l'autre. Positions ouvertes assez stables sur 24 h (−0,8 %). Sur Gate, 69 % des comptes parient à la hausse.",
+  "en": "Neutral funding (+0.001% per 8h): no excess leverage on either side. Open interest fairly stable over 24h (−0.8%). On Gate, 69% of accounts are betting on a rise."
  }
 }
