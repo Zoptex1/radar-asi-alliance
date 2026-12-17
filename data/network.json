@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-17T11:14:09Z",
+ "generated_at": "2026-12-17T11:53:49Z",
  "staking": {
-  "bonded_fet": 559451314,
+  "bonded_fet": 559455049,
   "apr_est": 9.33,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-17T11:14:09Z",
+  "asof": "2026-12-17T11:53:49Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "proposals": [
@@ -132,6 +132,34 @@
   }
  ],
  "releases": [
+  {
+   "repo": "fetchai/uAgents",
+   "label": {
+    "fr": "uAgents (agents de Fetch.ai)",
+    "en": "uAgents (Fetch.ai agents)"
+   },
+   "who": "fetch",
+   "tag": "v0.27.0",
+   "name": "v0.27.0",
+   "date": "2026-12-17T11:49:45Z",
+   "pre": false,
+   "url": "https://github.com/fetchai/uAgents/releases/tag/v0.27.0",
+   "added": "2026-12-17T11:53:49Z"
+  },
+  {
+   "repo": "fetchai/uAgents",
+   "label": {
+    "fr": "uAgents (agents de Fetch.ai)",
+    "en": "uAgents (Fetch.ai agents)"
+   },
+   "who": "fetch",
+   "tag": "core@0.4.13",
+   "name": "core@0.4.13",
+   "date": "2026-12-17T11:43:39Z",
+   "pre": false,
+   "url": "https://github.com/fetchai/uAgents/releases/tag/core%400.4.13",
+   "added": "2026-12-17T11:53:49Z"
+  },
   {
    "repo": "fetchai/fetchd",
    "label": {
@@ -372,8 +400,8 @@
   }
  ],
  "checked": {
-  "staking": "2026-12-17T11:14:09Z",
-  "gov": "2026-12-17T11:14:09Z",
-  "dev": "2026-12-17T11:14:09Z"
+  "staking": "2026-12-17T11:53:49Z",
+  "gov": "2026-12-17T11:53:49Z",
+  "dev": "2026-12-17T11:53:49Z"
  }
 }

@@ -1,8 +1,38 @@
 {
- "generated_at": "2026-12-17T11:14:09Z",
- "count": 117,
+ "generated_at": "2026-12-17T11:53:49Z",
+ "count": 119,
  "since": "2025-03-10T07:49:36Z",
  "items": [
+  {
+   "time": "2026-12-17T11:49:45Z",
+   "kind": "release",
+   "source": "GitHub",
+   "title": {
+    "en": "uAgents (Fetch.ai agents): new version v0.27.0",
+    "fr": "uAgents (agents de Fetch.ai) : nouvelle version v0.27.0"
+   },
+   "url": "https://github.com/fetchai/uAgents/releases/tag/v0.27.0",
+   "added": "2026-12-17T11:53:49Z",
+   "p": [
+    "fetch",
+    "uagents"
+   ]
+  },
+  {
+   "time": "2026-12-17T11:43:39Z",
+   "kind": "release",
+   "source": "GitHub",
+   "title": {
+    "en": "uAgents (Fetch.ai agents): new version core@0.4.13",
+    "fr": "uAgents (agents de Fetch.ai) : nouvelle version core@0.4.13"
+   },
+   "url": "https://github.com/fetchai/uAgents/releases/tag/core%400.4.13",
+   "added": "2026-12-17T11:53:49Z",
+   "p": [
+    "fetch",
+    "uagents"
+   ]
+  },
   {
    "time": "2026-12-17T08:18:56Z",
    "kind": "telegram",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:14:09Z",
+ "generated_at": "2026-12-17T11:53:49Z",
  "count": 47,
  "orgs": {
   "asi": 6,
@@ -9,7 +9,7 @@
   "past": 1,
   "eco": 11
  },
- "archive_count": 117,
+ "archive_count": 119,
  "archive_since": "2025-03-10T07:49:36Z",
  "projects": [
   {
@@ -118,10 +118,30 @@
      "https://fetch.ai/blog"
     ]
    ],
-   "n_all": 21,
-   "n30": 8,
-   "last": "2026-12-17T08:18:56Z",
+   "n_all": 23,
+   "n30": 10,
+   "last": "2026-12-17T11:49:45Z",
    "mentions": [
+    {
+     "time": "2026-12-17T11:49:45Z",
+     "kind": "release",
+     "source": "GitHub",
+     "title": {
+      "en": "uAgents (Fetch.ai agents): new version v0.27.0",
+      "fr": "uAgents (agents de Fetch.ai) : nouvelle version v0.27.0"
+     },
+     "url": "https://github.com/fetchai/uAgents/releases/tag/v0.27.0"
+    },
+    {
+     "time": "2026-12-17T11:43:39Z",
+     "kind": "release",
+     "source": "GitHub",
+     "title": {
+      "en": "uAgents (Fetch.ai agents): new version core@0.4.13",
+      "fr": "uAgents (agents de Fetch.ai) : nouvelle version core@0.4.13"
+     },
+     "url": "https://github.com/fetchai/uAgents/releases/tag/core%400.4.13"
+    },
     {
      "time": "2026-12-17T08:18:56Z",
      "kind": "telegram",
@@ -161,26 +181,6 @@
       "fr": "Indicateurs Fetch.ai"
      },
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKQ0x1RFcwemFpSW5qdEtYalRNdktfMG1JbUduT3VlS1haUWxFTEIwdEdnZWp3QmRVR0Q0d1M4Z24zMU5IMEc5MDZIV3ZqQlFOeVRlcW02dUUwZHNNQXUtSk5mVlk?oc=5"
-    },
-    {
-     "time": "2026-12-14T08:15:19Z",
-     "kind": "release",
-     "source": "GitHub",
-     "title": {
-      "en": "Fetch.ai network (node software): new version v0.15.2",
-      "fr": "Réseau Fetch.ai (logiciel des nœuds) : nouvelle version v0.15.2"
-     },
-     "url": "https://github.com/fetchai/fetchd/releases/tag/v0.15.2"
-    },
-    {
-     "time": "2026-12-08T21:55:16Z",
-     "kind": "vote",
-     "source": "Fetch.ai network",
-     "title": {
-      "en": "Vote #44: Recover expired ibc client on Injective (passed)",
-      "fr": "Vote #44 : Recover expired ibc client on Injective (adoptée)"
-     },
-     "url": "https://www.mintscan.io/fetchai/proposals/44"
     }
    ]
   },
@@ -874,10 +874,30 @@
      "https://github.com/fetchai/uAgents"
     ]
    ],
-   "n_all": 1,
-   "n30": 0,
-   "last": "2025-03-25T11:17:33Z",
+   "n_all": 3,
+   "n30": 2,
+   "last": "2026-12-17T11:49:45Z",
    "mentions": [
+    {
+     "time": "2026-12-17T11:49:45Z",
+     "kind": "release",
+     "source": "GitHub",
+     "title": {
+      "en": "uAgents (Fetch.ai agents): new version v0.27.0",
+      "fr": "uAgents (agents de Fetch.ai) : nouvelle version v0.27.0"
+     },
+     "url": "https://github.com/fetchai/uAgents/releases/tag/v0.27.0"
+    },
+    {
+     "time": "2026-12-17T11:43:39Z",
+     "kind": "release",
+     "source": "GitHub",
+     "title": {
+      "en": "uAgents (Fetch.ai agents): new version core@0.4.13",
+      "fr": "uAgents (agents de Fetch.ai) : nouvelle version core@0.4.13"
+     },
+     "url": "https://github.com/fetchai/uAgents/releases/tag/core%400.4.13"
+    },
     {
      "time": "2025-03-25T11:17:33Z",
      "kind": "video",

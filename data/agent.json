@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-17T11:14:09Z",
+ "generated_at": "2026-12-17T11:53:49Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0861,
-  "chg24_pct": 5.644,
-  "chg7_pct": -2.822,
-  "chg30_pct": -35.6,
-  "btc_chg7_pct": -5.061,
+  "usd": 0.0865,
+  "chg24_pct": 6.135,
+  "chg7_pct": -3.991,
+  "chg30_pct": -35.3,
+  "btc_chg7_pct": -5.045,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET suit à peu près le marché (FET −2,8 %, Bitcoin −5,1 %, jetons d'IA −5,5 % en moyenne) : ses variations viennent surtout du marché dans son ensemble.",
-   "en": "Over 7 days, FET roughly tracks the market (FET −2.8%, Bitcoin −5.1%, AI tokens −5.5% on average): its moves come mostly from the market as a whole."
+   "fr": "Sur 7 jours, le FET suit à peu près le marché (FET −4,0 %, Bitcoin −5,0 %, jetons d'IA −5,1 % en moyenne) : ses variations viennent surtout du marché dans son ensemble.",
+   "en": "Over 7 days, FET roughly tracks the market (FET −4.0%, Bitcoin −5.0%, AI tokens −5.1% on average): its moves come mostly from the market as a whole."
   },
   "market_mood": {
    "value": 8,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-17T11:14:12Z"
+  "asof": "2026-12-17T11:53:51Z"
  },
  "brief": {
   "date": "2026-12-17",
@@ -161,6 +161,26 @@
  ],
  "news": [
   {
+   "time": "2026-12-17T11:49:45Z",
+   "kind": "release",
+   "source": "GitHub",
+   "title": {
+    "en": "uAgents (Fetch.ai agents): new version v0.27.0",
+    "fr": "uAgents (agents de Fetch.ai) : nouvelle version v0.27.0"
+   },
+   "url": "https://github.com/fetchai/uAgents/releases/tag/v0.27.0"
+  },
+  {
+   "time": "2026-12-17T11:43:39Z",
+   "kind": "release",
+   "source": "GitHub",
+   "title": {
+    "en": "uAgents (Fetch.ai agents): new version core@0.4.13",
+    "fr": "uAgents (agents de Fetch.ai) : nouvelle version core@0.4.13"
+   },
+   "url": "https://github.com/fetchai/uAgents/releases/tag/core%400.4.13"
+  },
+  {
    "time": "2026-12-17T08:18:56Z",
    "kind": "telegram",
    "source": "Fetch.ai",
@@ -289,26 +309,6 @@
     "fr": "ASI Chain : la protection quantique est prévue avant le réseau principal"
    },
    "url": "https://cryptonews.net/news/blockchain/33884740/"
-  },
-  {
-   "time": "2026-12-11T11:31:31Z",
-   "kind": "blog",
-   "source": "ASI Alliance (blogue)",
-   "title": {
-    "en": "ASI Product & Development Updates — Edition 21",
-    "fr": "Mises à jour produits et développement ASI — Édition 21"
-   },
-   "url": "https://superintelligence.io/asi-product-development-updates-edition-21/"
-  },
-  {
-   "time": "2026-12-10T17:05:26Z",
-   "kind": "telegram",
-   "source": "SingularityNET",
-   "title": {
-    "en": "SingularityNET partners with Penn State Behrend University on projects using the FabricPC library.",
-    "fr": "SingularityNET collabore avec l'Université Penn State Behrend sur des projets utilisant la bibliothèque FabricPC."
-   },
-   "url": "https://t.me/snetann/1707"
   }
  ],
  "videos": [
@@ -376,15 +376,43 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559451314,
+  "bonded_fet": 559455049,
   "apr_est": 9.33,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-17T11:14:09Z",
+  "asof": "2026-12-17T11:53:49Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
+  {
+   "repo": "fetchai/uAgents",
+   "label": {
+    "fr": "uAgents (agents de Fetch.ai)",
+    "en": "uAgents (Fetch.ai agents)"
+   },
+   "who": "fetch",
+   "tag": "v0.27.0",
+   "name": "v0.27.0",
+   "date": "2026-12-17T11:49:45Z",
+   "pre": false,
+   "url": "https://github.com/fetchai/uAgents/releases/tag/v0.27.0",
+   "added": "2026-12-17T11:53:49Z"
+  },
+  {
+   "repo": "fetchai/uAgents",
+   "label": {
+    "fr": "uAgents (agents de Fetch.ai)",
+    "en": "uAgents (Fetch.ai agents)"
+   },
+   "who": "fetch",
+   "tag": "core@0.4.13",
+   "name": "core@0.4.13",
+   "date": "2026-12-17T11:43:39Z",
+   "pre": false,
+   "url": "https://github.com/fetchai/uAgents/releases/tag/core%400.4.13",
+   "added": "2026-12-17T11:53:49Z"
+  },
   {
    "repo": "fetchai/fetchd",
    "label": {
@@ -397,34 +425,6 @@
    "date": "2026-12-14T08:15:19Z",
    "pre": true,
    "url": "https://github.com/fetchai/fetchd/releases/tag/v0.15.2",
-   "added": "2026-12-16T16:56:26Z"
-  },
-  {
-   "repo": "asi-alliance/OmegaClaw-Core",
-   "label": {
-    "fr": "Omega / OmegaClaw (SingularityNET)",
-    "en": "Omega / OmegaClaw (SingularityNET)"
-   },
-   "who": "snet",
-   "tag": "v0.2.1",
-   "name": "v0.2.1",
-   "date": "2026-12-08T09:46:12Z",
-   "pre": true,
-   "url": "https://github.com/BGI-Foundry/Omega/releases/tag/v0.2.1",
-   "added": "2026-12-16T22:56:40Z"
-  },
-  {
-   "repo": "fetchai/fetchd",
-   "label": {
-    "fr": "Réseau Fetch.ai (logiciel des nœuds)",
-    "en": "Fetch.ai network (node software)"
-   },
-   "who": "fetch",
-   "tag": "v0.15.2-rc0",
-   "name": "sec-update-dec-1-2026: Private vuln. fixes from Cosmos",
-   "date": "2026-12-04T19:06:24Z",
-   "pre": false,
-   "url": "https://github.com/fetchai/fetchd/releases/tag/v0.15.2-rc0",
    "added": "2026-12-16T16:56:26Z"
   }
  ],
@@ -503,16 +503,16 @@
    "kw": [
     "fetch[. ]?ai"
    ],
-   "n30": 8,
+   "n30": 10,
    "last": {
-    "time": "2026-12-17T08:18:56Z",
-    "kind": "telegram",
-    "source": "Fetch.ai",
+    "time": "2026-12-17T11:49:45Z",
+    "kind": "release",
+    "source": "GitHub",
     "title": {
-     "en": "Athena, ASI:One's deep work mode, is now live on Product Hunt. Vote to boost its visibility and access its advanced research and analysis capabilities.",
-     "fr": "Athena, le mode travail profond d'ASI:One, est maintenant en ligne sur Product Hunt. Votez pour augmenter sa visibilité et accéder à ses capacités de recherche et d'analyse avancées."
+     "en": "uAgents (Fetch.ai agents): new version v0.27.0",
+     "fr": "uAgents (agents de Fetch.ai) : nouvelle version v0.27.0"
     },
-    "url": "https://t.me/Fetch_AI_Announcements/1649"
+    "url": "https://github.com/fetchai/uAgents/releases/tag/v0.27.0"
    }
   },
   {
@@ -941,16 +941,16 @@
    "kw": [
     "\\buagents?\\b"
    ],
-   "n30": 0,
+   "n30": 2,
    "last": {
-    "time": "2025-03-25T11:17:33Z",
-    "kind": "video",
-    "source": "Fetch.ai (YouTube)",
+    "time": "2026-12-17T11:49:45Z",
+    "kind": "release",
+    "source": "GitHub",
     "title": {
-     "en": "uAgents Installation | Blockchain AI | Fetch.ai",
-     "fr": "Installation d'uAgents | IA Blockchain | Fetch.ai"
+     "en": "uAgents (Fetch.ai agents): new version v0.27.0",
+     "fr": "uAgents (agents de Fetch.ai) : nouvelle version v0.27.0"
     },
-    "url": "https://www.youtube.com/watch?v=UrFAJVtCwHk"
+    "url": "https://github.com/fetchai/uAgents/releases/tag/v0.27.0"
    }
   },
   {
