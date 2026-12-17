@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-17T22:48:41Z",
+ "generated_at": "2026-12-17T22:58:09Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-17T22:50:23Z",
+   "fet": 222765,
+   "usd": 20183,
+   "from": "0xf8191d98ae98d2f7abdfb63a9b0b812b93c873aa",
+   "from_label": "Wintermute 4",
+   "to": "0x6455327f820edd69c4cd665b995e0fec679d7f9e",
+   "to_label": "Gate.io Deposit",
+   "kind": "to_exchange",
+   "hash": "0xff377dc75b77aeae2c2d79cf40e533cd04ae1b309b3c5147a45a12e6e11380bb"
+  },
   {
    "time": "2026-12-17T22:38:59Z",
    "fet": 196231,
@@ -2191,17 +2202,6 @@
    "to_label": null,
    "kind": "from_exchange",
    "hash": "0x3c1b809928d6cf7506f681204412cf8c7bca03ac098cf0af81a15d632ddb64a5"
-  },
-  {
-   "time": "2026-12-16T13:02:11Z",
-   "fet": 9795892,
-   "usd": 788569,
-   "from": "0xe35d9a2f30cfbec951e85f2535328e7b1e191aa9",
-   "from_label": null,
-   "to": "0x36439971b65ab55daa5a5b45917afe9e1d9886a9",
-   "to_label": null,
-   "kind": "wallet_to_wallet",
-   "hash": "0xf681a41d874725667e3c1eb07235b8cddef23f73cc0b93424d5dbbb6f2a091da"
   }
  ],
  "flows": {
@@ -2212,9 +2212,9 @@
    "wd_usd": 472043
   },
   "2026-12-17": {
-   "dep": 8471281,
+   "dep": 8694046,
    "wd": 9707350,
-   "dep_usd": 761385,
+   "dep_usd": 781568,
    "wd_usd": 863004
   }
  },

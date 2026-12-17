@@ -1,30 +1,61 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-17T22:48:23Z",
+ "generated_at": "2026-12-17T22:58:00Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0903,
-  "chg24_pct": 14.015,
-  "chg7_pct": 3.318,
-  "chg30_pct": -32.5,
-  "btc_chg7_pct": -2.559,
+  "usd": 0.0906,
+  "chg24_pct": 14.394,
+  "chg7_pct": 3.661,
+  "chg30_pct": -32.2,
+  "btc_chg7_pct": -2.733,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin, comme les autres jetons d'IA (FET +3,3 %, Bitcoin −2,6 %, jetons d'IA +1,6 % en moyenne) : c'est tout le secteur de l'IA qui tient mieux.",
-   "en": "Over 7 days, FET is beating Bitcoin, like the other AI tokens (FET +3.3%, Bitcoin −2.6%, AI tokens +1.6% on average): the whole AI sector is holding up better."
+   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin, comme les autres jetons d'IA (FET +3,7 %, Bitcoin −2,7 %, jetons d'IA +1,5 % en moyenne) : c'est tout le secteur de l'IA qui tient mieux.",
+   "en": "Over 7 days, FET is beating Bitcoin, like the other AI tokens (FET +3.7%, Bitcoin −2.7%, AI tokens +1.5% on average): the whole AI sector is holding up better."
   },
   "market_mood": {
    "value": 8,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-17T22:48:25Z"
+  "asof": "2026-12-17T22:58:02Z"
  },
  "brief": {
   "date": "2026-12-17",
-  "by": "ASI:One (asi1-mini)",
+  "fr": {
+   "headline": "Le FET rebondit d'environ 14 % en 24 heures dans un marché qui reste en peur extrême.",
+   "points": [
+    "Le FET s'échange autour de 0,090 $ US : environ +14 % sur 24 heures et +3 % sur 7 jours, mais encore −33 % sur 30 jours.",
+    "Sur 7 jours, il fait mieux que le Bitcoin (environ −3 %); les jetons d'IA tiennent aussi mieux (+2 % en moyenne).",
+    "L'indice de peur et d'avidité est à 8 sur 100.",
+    "Le financement est neutre, mais les positions ouvertes ont monté d'environ 24 % en 24 heures; sur Gate, 63 % des comptes sont à la hausse.",
+    "Gros transferts sur Ethereum : environ 0,76 M$ vers les bourses et 0,86 M$ sorties des bourses.",
+    "Athena (ASI:One) est lancé sur Product Hunt, et Omega Hive inaugure ses résumés hebdomadaires."
+   ],
+   "watch": [
+    "La montée rapide des positions à effet de levier.",
+    "La séance Omega Builders du 18 décembre.",
+    "Les retraits de FET de Bithumb, possibles jusqu'au 7 janvier 2027."
+   ]
+  },
+  "en": {
+   "headline": "FET bounces about 14% in 24 hours while the market stays in extreme fear.",
+   "points": [
+    "FET trades around $0.090: about +14% over 24 hours and +3% over 7 days, but still −33% over 30 days.",
+    "Over 7 days it is doing better than Bitcoin (about −3%); AI tokens are also holding up better (+2% on average).",
+    "The Fear and Greed Index stands at 8 out of 100.",
+    "Funding is neutral, but open interest rose about 24% in 24 hours; on Gate, 63% of accounts are long.",
+    "Large Ethereum transfers: about $0.76M into exchanges and $0.86M out of them.",
+    "Athena (ASI:One) is live on Product Hunt, and Omega Hive has started a weekly recap."
+   ],
+   "watch": [
+    "The quick build-up of leveraged positions.",
+    "The Omega Builders session on December 18.",
+    "FET withdrawals from Bithumb, open until January 7, 2027."
+   ]
+  },
   "sources": [
    [
     "Binance",
@@ -37,41 +68,38 @@
    [
     "Gate",
     "https://www.gate.com/futures/USDT/FET_USDT"
+   ],
+   [
+    "Blockscout",
+    "https://eth.blockscout.com/"
+   ],
+   [
+    "Fetch.ai (Telegram)",
+    "https://t.me/Fetch_AI_Announcements/1649"
+   ],
+   [
+    "SingularityNET (Telegram)",
+    "https://t.me/snetann/1711"
    ]
   ],
-  "fr": {
-   "headline": "Le FET progresse de 16 % sur 24 heures malgré une peur extrême et des sorties nettes des bourses.",
-   "points": [
-    "Le jeton FET s'échange à environ 0,092 $ US, marquant une hausse de 16,04 % en 24 heures et de 3,26 % sur la semaine.",
-    "Sur sept jours, le FET surpasse le Bitcoin (-3,2 %) et la moyenne du secteur IA (+1,1 %), démontrant une meilleure résistance globale.",
-    "L'indice de peur et d'avidité affiche un niveau de « Peur extrême » (8/100) depuis le 17 décembre 2026.",
-    "Les flux nets des bourses sont négatifs pour -151 809 $ sur 24 heures, avec des retraits dépassant les dépôts, incluant des transferts importants sur Ethereum.",
-    "Le taux de financement est neutre (+0,010 %), mais les positions ouvertes ont augmenté de 24 %, avec 63 % des comptes sur Gate pariant à la hausse."
-   ],
-   "watch": [
-    "La persistance de la peur extrême dans l'indice de sentiment de marché.",
-    "L'accélération des sorties nettes de capitaux des plateformes d'échange.",
-    "L'accumulation rapide des positions levées (+24 %) malgré un taux de financement neutre."
-   ]
-  },
-  "en": {
-   "headline": "FET rises 16% in 24 hours despite extreme fear and net outflows from exchanges.",
-   "points": [
-    "The FET token trades at approximately $0.092 USD, marking a 16.04% increase in 24 hours and a 3.26% gain over the week.",
-    "Over seven days, FET outperforms Bitcoin (-3.2%) and the average AI sector (+1.1%), showing better overall resilience.",
-    "The Fear and Greed Index shows an 'Extreme Fear' level (8/100) since December 17, 2026.",
-    "Net exchange flows are negative at -$151,809 over 24 hours, with withdrawals exceeding deposits, including large transfers on Ethereum.",
-    "The funding rate is neutral (+0.010%), but open interest has surged by 24%, with 63% of accounts on Gate betting long."
-   ],
-   "watch": [
-    "Persistence of extreme fear in the market sentiment index.",
-    "Acceleration of net capital outflows from exchange platforms.",
-    "Rapid accumulation of leveraged positions (+24%) despite a neutral funding rate."
-   ]
-  },
-  "generated_at": "2026-12-17T22:06:47Z"
+  "generated_at": "2026-12-17T22:57:44Z"
  },
  "alerts": [
+  {
+   "id": "ev-2026-12-18-omega builders special year en",
+   "time": "2026-12-17T22:58:19Z",
+   "level": "medium",
+   "kind": "event",
+   "title": {
+    "fr": "Demain : Omega Builders : séance spéciale de fin d'année",
+    "en": "Tomorrow: Omega Builders: special year-end session"
+   },
+   "detail": {
+    "fr": "Rappel du calendrier du Radar.",
+    "en": "Reminder from the Radar's calendar."
+   },
+   "url": "https://t.me/snetann/1710"
+  },
   {
    "id": "m-da72b15d717d3c",
    "time": "2026-12-17T18:53:05Z",
@@ -146,21 +174,6 @@
     "en": "🟣 Omega Builders: Special Year-End Edition This year, we brought together developers, researchers, and mentors to explore research questions, build applications, and help others get started with the Omega ecosystem. On Friday, December 18, at 3 PM UTC, we will host \"What We Built Together in 2026,\"…"
    },
    "url": "https://t.me/snetann/1710"
-  },
-  {
-   "id": "whale-0xcbac13966ab4e80fd2",
-   "time": "2026-12-16T12:30:03Z",
-   "level": "medium",
-   "kind": "whale",
-   "title": {
-    "fr": "Gros dépôt de 13,2 M FET (≈ 1,1 M$) vers Coinbase Exchange: Hot Wallet",
-    "en": "Large deposit of 13.2M FET (≈ $1.1M) into Coinbase Exchange: Hot Wallet"
-   },
-   "detail": {
-    "fr": "Des jetons déposés sur une bourse sont prêts à être vendus. Pression possible, pas certaine.",
-    "en": "Tokens deposited on an exchange are ready to be sold. Possible pressure, not certain."
-   },
-   "url": "https://etherscan.io/tx/0xcbac13966ab4e80fd20d91a642f966597d8d732075e13b1da376ead15e01184c"
   }
  ],
  "news": [
@@ -380,12 +393,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559516567,
+  "bonded_fet": 559516568,
   "apr_est": 9.33,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-17T22:48:23Z",
+  "asof": "2026-12-17T22:58:00Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
@@ -438,6 +451,12 @@
    "fr": "Athena, le mode travail approfondi d'ASI:One, se lance sur Product Hunt.",
    "en": "Athena, ASI:One's deep-work mode, launches on Product Hunt.",
    "url": "https://x.com/Fetch_ai"
+  },
+  {
+   "date": "2026-12-18",
+   "fr": "Omega Builders : séance spéciale de fin d'année",
+   "en": "Omega Builders: special year-end session",
+   "url": "https://t.me/snetann/1710"
   },
   {
    "date": "2027-01-07",

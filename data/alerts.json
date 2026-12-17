@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-17T22:48:53Z",
+ "generated_at": "2026-12-17T22:58:19Z",
  "items": [
+  {
+   "id": "ev-2026-12-18-omega builders special year en",
+   "time": "2026-12-17T22:58:19Z",
+   "level": "medium",
+   "kind": "event",
+   "title": {
+    "fr": "Demain : Omega Builders : séance spéciale de fin d'année",
+    "en": "Tomorrow: Omega Builders: special year-end session"
+   },
+   "detail": {
+    "fr": "Rappel du calendrier du Radar.",
+    "en": "Reminder from the Radar's calendar."
+   },
+   "url": "https://t.me/snetann/1710",
+   "pushed": false
+  },
   {
    "id": "m-da72b15d717d3c",
    "time": "2026-12-17T18:53:05Z",
@@ -131,7 +147,7 @@
   }
  ],
  "state": {
-  "last_price": 0.0903,
-  "last_check": "2026-12-17T22:48:53Z"
+  "last_price": 0.0906,
+  "last_check": "2026-12-17T22:58:19Z"
  }
 }
