@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-17T15:59:14Z",
+ "generated_at": "2026-12-17T16:40:35Z",
  "items": [
+  {
+   "id": "day-20261217-up",
+   "time": "2026-12-17T16:40:35Z",
+   "level": "high",
+   "kind": "price",
+   "title": {
+    "fr": "Le FET bouge de +15,7 % sur 24 h",
+    "en": "FET is moving +15.7% over 24h"
+   },
+   "detail": {
+    "fr": "Prix actuel : 0,0915 $.",
+    "en": "Current price: $0.0915."
+   },
+   "url": "https://www.tradingview.com/chart/?symbol=BINANCE%3AFETUSDT",
+   "pushed": false
+  },
   {
    "id": "m-e4b78a11968e7a",
    "time": "2026-12-17T08:49:58Z",
@@ -83,7 +99,7 @@
   }
  ],
  "state": {
-  "last_price": 0.0885,
-  "last_check": "2026-12-17T15:59:14Z"
+  "last_price": 0.0915,
+  "last_check": "2026-12-17T16:40:35Z"
  }
 }
