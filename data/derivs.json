@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-17T05:17:41Z",
+ "generated_at": "2026-12-17T05:58:58Z",
  "venues": [
   {
    "name": "MEXC",
-   "funding": 9.5e-05,
-   "oi_fet": 65629760,
-   "oi_usd": 5499774,
-   "asof": "2026-12-17T05:17:41Z",
+   "funding": 0.0001,
+   "oi_fet": 72077460,
+   "oi_usd": 6097753,
+   "asof": "2026-12-17T05:58:57Z",
    "url": "https://futures.mexc.com/exchange/FET_USDT"
   },
   {
    "name": "KuCoin",
    "funding": 0.0001,
-   "oi_fet": 30542020,
-   "oi_usd": 2562475,
-   "asof": "2026-12-17T05:17:41Z",
+   "oi_fet": 30418470,
+   "oi_usd": 2573403,
+   "asof": "2026-12-17T05:58:58Z",
    "url": "https://www.kucoin.com/futures/trade/FETUSDTM"
   },
   {
@@ -138,7 +138,7 @@
   ]
  },
  "agg": null,
- "funding_avg": 9.71e-05,
+ "funding_avg": 0.0001,
  "level": "calm",
  "verdict": {
   "fr": "Financement neutre (+0,010 % par 8 h) : pas d'excès de levier d'un côté ou de l'autre. Positions ouvertes assez stables sur 24 h (+0,6 %). Sur Gate, 67 % des comptes parient à la hausse.",
