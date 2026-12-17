@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-17T04:07:37Z",
+ "generated_at": "2026-12-17T04:28:08Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-17T04:23:11Z",
+   "fet": 277145,
+   "usd": 23031,
+   "from": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "from_label": "Coinbase Exchange: Hot Wallet",
+   "to": "0x9b0c45d46d386cedd98873168c36efd0dcba8d46",
+   "to_label": "Revolut 3",
+   "kind": "from_exchange",
+   "hash": "0x142068676cb26b3de2533efa80cdaa5f29a0482399732da3fab65b10023c87e7"
+  },
   {
    "time": "2026-12-17T02:43:47Z",
    "fet": 106540,
@@ -937,9 +948,9 @@
   },
   "2026-12-17": {
    "dep": 0,
-   "wd": 124371,
+   "wd": 401516,
    "dep_usd": 0,
-   "wd_usd": 10211
+   "wd_usd": 33242
   }
  },
  "flows_since": "2026-12-16T16:56:35Z"
