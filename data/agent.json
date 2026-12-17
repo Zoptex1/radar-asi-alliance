@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-17T11:53:49Z",
+ "generated_at": "2026-12-17T12:47:31Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0865,
-  "chg24_pct": 6.135,
-  "chg7_pct": -3.991,
-  "chg30_pct": -35.3,
-  "btc_chg7_pct": -5.045,
+  "usd": 0.0871,
+  "chg24_pct": 8.065,
+  "chg7_pct": -5.634,
+  "chg30_pct": -34.9,
+  "btc_chg7_pct": -5.339,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET suit à peu près le marché (FET −4,0 %, Bitcoin −5,0 %, jetons d'IA −5,1 % en moyenne) : ses variations viennent surtout du marché dans son ensemble.",
-   "en": "Over 7 days, FET roughly tracks the market (FET −4.0%, Bitcoin −5.0%, AI tokens −5.1% on average): its moves come mostly from the market as a whole."
+   "fr": "Sur 7 jours, le FET suit à peu près le marché (FET −5,6 %, Bitcoin −5,3 %, jetons d'IA −4,8 % en moyenne) : ses variations viennent surtout du marché dans son ensemble.",
+   "en": "Over 7 days, FET roughly tracks the market (FET −5.6%, Bitcoin −5.3%, AI tokens −4.8% on average): its moves come mostly from the market as a whole."
   },
   "market_mood": {
    "value": 8,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-17T11:53:51Z"
+  "asof": "2026-12-17T12:47:32Z"
  },
  "brief": {
   "date": "2026-12-17",
@@ -376,12 +376,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559455049,
+  "bonded_fet": 559455110,
   "apr_est": 9.33,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-17T11:53:49Z",
+  "asof": "2026-12-17T12:47:31Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
