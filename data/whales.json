@@ -1,8 +1,30 @@
 {
- "generated_at": "2026-12-17T12:47:38Z",
+ "generated_at": "2026-12-17T12:52:42Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-17T12:52:11Z",
+   "fet": 370832,
+   "usd": 32485,
+   "from": "0xb23360ccdd9ed1b15d45e5d3824bb409c8d7c460",
+   "from_label": "Revolut: Hot Wallet",
+   "to": "0x9b0c45d46d386cedd98873168c36efd0dcba8d46",
+   "to_label": "Revolut 3",
+   "kind": "wallet_to_wallet",
+   "hash": "0x138c10b824f5581964ae79003a6a0505f6167a947e3f25b01b9b1bdcec8ed94b"
+  },
+  {
+   "time": "2026-12-17T12:47:47Z",
+   "fet": 134195,
+   "usd": 11755,
+   "from": "0x14e51143b3a5de4b4ec392680010e170c458ecc8",
+   "from_label": null,
+   "to": "0x9d38093cbcfab5eba3983b54b43292bc14e82e84",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0xe463731b4c097e2471d65384f42e6fd896ef078944e839434d6224ab49bc50ce"
+  },
   {
    "time": "2026-12-17T12:28:47Z",
    "fet": 532988,
