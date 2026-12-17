@@ -1,8 +1,30 @@
 {
- "generated_at": "2026-12-17T20:42:09Z",
+ "generated_at": "2026-12-17T20:52:50Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-17T20:50:35Z",
+   "fet": 444333,
+   "usd": 41412,
+   "from": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
+   "from_label": null,
+   "to": "0xc6fe7b7fbc7ef114284896a6631251cf54a8c304",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0xe5e257804e9ff2c30d660205b4b849bc194ae9baadc93253cc017bffd5debf4b"
+  },
+  {
+   "time": "2026-12-17T20:41:59Z",
+   "fet": 1599520,
+   "usd": 149075,
+   "from": "0x2d880ccc788aaa6dbdeaad3b585f8c533c6be54c",
+   "from_label": null,
+   "to": "0xf60c2ea62edbfe808163751dd0d8693dcb30019c",
+   "to_label": "Binance: Hot Wallet",
+   "kind": "to_exchange",
+   "hash": "0x58087e34dc63db560f6417cd3254c7e2ad4042905a7485de78230fec37362ce1"
+  },
   {
    "time": "2026-12-17T20:39:47Z",
    "fet": 1599596,
@@ -2180,28 +2202,6 @@
    "to_label": "OKX: Cold Wallet",
    "kind": "exchange_internal",
    "hash": "0x543653a0550a5f53f1197046c21cd3ffe5622e5222db28e6d999d42a6f66045d"
-  },
-  {
-   "time": "2026-12-16T08:42:47Z",
-   "fet": 122000,
-   "usd": 9833,
-   "from": "0x851435fc6e06b9006f011ef82abc5fe703dc0cc6",
-   "from_label": null,
-   "to": "0x187c9fbf5bd0f266883c03f320260c407c7b4100",
-   "to_label": "Bybit: Wallet 26",
-   "kind": "to_exchange",
-   "hash": "0xd6c1ba45691833d19bd53e2ed713d7772c0df2b0ae159aa1e987602ba9e5389b"
-  },
-  {
-   "time": "2026-12-16T08:03:11Z",
-   "fet": 180845,
-   "usd": 14902,
-   "from": "0x91d40e4818f4d4c57b4578d9eca6afc92ac8debe",
-   "from_label": "OKX 193",
-   "to": "0x4a4aaa0155237881fbd5c34bfae16e985a7b068d",
-   "to_label": "OKX 154",
-   "kind": "exchange_internal",
-   "hash": "0x6570d05acdb6f2c071a3637400b5550f9374fcfb9395683d868b215fa411ee21"
   }
  ],
  "flows": {
@@ -2212,9 +2212,9 @@
    "wd_usd": 472043
   },
   "2026-12-17": {
-   "dep": 6052190,
+   "dep": 7651710,
    "wd": 8959385,
-   "dep_usd": 537731,
+   "dep_usd": 686806,
    "wd_usd": 795089
   }
  },

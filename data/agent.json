@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-17T20:41:46Z",
+ "generated_at": "2026-12-17T20:52:40Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0922,
-  "chg24_pct": 15.539,
-  "chg7_pct": 3.132,
-  "chg30_pct": -31.0,
-  "btc_chg7_pct": -2.765,
+  "usd": 0.0932,
+  "chg24_pct": 16.792,
+  "chg7_pct": 4.719,
+  "chg30_pct": -30.3,
+  "btc_chg7_pct": -2.452,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin, comme les autres jetons d'IA (FET +3,1 %, Bitcoin −2,8 %, jetons d'IA +0,7 % en moyenne) : c'est tout le secteur de l'IA qui tient mieux.",
-   "en": "Over 7 days, FET is beating Bitcoin, like the other AI tokens (FET +3.1%, Bitcoin −2.8%, AI tokens +0.7% on average): the whole AI sector is holding up better."
+   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin et que les autres jetons d'IA (FET +4,7 %, Bitcoin −2,5 %, jetons d'IA +1,5 % en moyenne) : il résiste mieux que le marché.",
+   "en": "Over 7 days, FET is doing better than Bitcoin and the other AI tokens (FET +4.7%, Bitcoin −2.5%, AI tokens +1.5% on average): it is holding up better than the market."
   },
   "market_mood": {
    "value": 8,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-17T20:41:48Z"
+  "asof": "2026-12-17T20:52:42Z"
  },
  "brief": {
   "date": "2026-12-17",
@@ -186,6 +186,16 @@
    "url": "https://t.me/snetann/1711"
   },
   {
+   "time": "2026-12-17T12:00:00Z",
+   "kind": "x",
+   "source": "Fetch.ai",
+   "title": {
+    "en": "Invites people to try Athena on ASI:One when a task calls for building something, shows a demo of a full business plan, and asks for Product Hunt votes.",
+    "fr": "Invite à essayer Athena sur ASI:One quand la tâche demande de produire quelque chose, avec une démo d'un plan d'affaires complet, et à voter pour Athena sur Product Hunt."
+   },
+   "url": "https://x.com/Fetch_ai/status/2133549562958684631"
+  },
+  {
    "time": "2026-12-17T11:49:45Z",
    "kind": "release",
    "source": "GitHub",
@@ -314,16 +324,6 @@
     "fr": "Session en direct le 15 décembre pour discuter du lancement d'Omega Hive Alpha et de ses fonctionnalités."
    },
    "url": "https://t.me/snetann/1708"
-  },
-  {
-   "time": "2026-12-12T16:14:54Z",
-   "kind": "video",
-   "source": "SingularityNET (YouTube)",
-   "title": {
-    "en": "Who Should Control AGI? #AGI #AI #DecentralizedAI",
-    "fr": "Qui devrait contrôler l'IA générale ? #AGI #IA #AIDécentralisée"
-   },
-   "url": "https://www.youtube.com/watch?v=JRYjkCX8EdI"
   }
  ],
  "videos": [
@@ -391,12 +391,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559505778,
+  "bonded_fet": 559505861,
   "apr_est": 9.33,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-17T20:41:46Z",
+  "asof": "2026-12-17T20:52:40Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
@@ -518,16 +518,16 @@
    "kw": [
     "fetch[. ]?ai"
    ],
-   "n30": 10,
+   "n30": 11,
    "last": {
-    "time": "2026-12-17T11:49:45Z",
-    "kind": "release",
-    "source": "GitHub",
+    "time": "2026-12-17T12:00:00Z",
+    "kind": "x",
+    "source": "Fetch.ai",
     "title": {
-     "en": "uAgents (Fetch.ai agents): new version v0.27.0",
-     "fr": "uAgents (agents de Fetch.ai) : nouvelle version v0.27.0"
+     "en": "Invites people to try Athena on ASI:One when a task calls for building something, shows a demo of a full business plan, and asks for Product Hunt votes.",
+     "fr": "Invite à essayer Athena sur ASI:One quand la tâche demande de produire quelque chose, avec une démo d'un plan d'affaires complet, et à voter pour Athena sur Product Hunt."
     },
-    "url": "https://github.com/fetchai/uAgents/releases/tag/v0.27.0"
+    "url": "https://x.com/Fetch_ai/status/2133549562958684631"
    }
   },
   {
@@ -830,16 +830,16 @@
     "asi[: ]?one",
     "asi1\\.ai"
    ],
-   "n30": 2,
+   "n30": 3,
    "last": {
-    "time": "2026-12-17T08:18:56Z",
-    "kind": "telegram",
+    "time": "2026-12-17T12:00:00Z",
+    "kind": "x",
     "source": "Fetch.ai",
     "title": {
-     "en": "Athena, ASI:One's deep work mode, is now live on Product Hunt. Vote to boost its visibility and access its advanced research and analysis capabilities.",
-     "fr": "Athena, le mode travail profond d'ASI:One, est maintenant en ligne sur Product Hunt. Votez pour augmenter sa visibilité et accéder à ses capacités de recherche et d'analyse avancées."
+     "en": "Invites people to try Athena on ASI:One when a task calls for building something, shows a demo of a full business plan, and asks for Product Hunt votes.",
+     "fr": "Invite à essayer Athena sur ASI:One quand la tâche demande de produire quelque chose, avec une démo d'un plan d'affaires complet, et à voter pour Athena sur Product Hunt."
     },
-    "url": "https://t.me/Fetch_AI_Announcements/1649"
+    "url": "https://x.com/Fetch_ai/status/2133549562958684631"
    }
   },
   {
@@ -861,16 +861,16 @@
    "kw": [
     "\\bathena\\b"
    ],
-   "n30": 2,
+   "n30": 3,
    "last": {
-    "time": "2026-12-17T08:18:56Z",
-    "kind": "telegram",
+    "time": "2026-12-17T12:00:00Z",
+    "kind": "x",
     "source": "Fetch.ai",
     "title": {
-     "en": "Athena, ASI:One's deep work mode, is now live on Product Hunt. Vote to boost its visibility and access its advanced research and analysis capabilities.",
-     "fr": "Athena, le mode travail profond d'ASI:One, est maintenant en ligne sur Product Hunt. Votez pour augmenter sa visibilité et accéder à ses capacités de recherche et d'analyse avancées."
+     "en": "Invites people to try Athena on ASI:One when a task calls for building something, shows a demo of a full business plan, and asks for Product Hunt votes.",
+     "fr": "Invite à essayer Athena sur ASI:One quand la tâche demande de produire quelque chose, avec une démo d'un plan d'affaires complet, et à voter pour Athena sur Product Hunt."
     },
-    "url": "https://t.me/Fetch_AI_Announcements/1649"
+    "url": "https://x.com/Fetch_ai/status/2133549562958684631"
    }
   },
   {

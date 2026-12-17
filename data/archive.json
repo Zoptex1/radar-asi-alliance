@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T20:41:46Z",
- "count": 120,
+ "generated_at": "2026-12-17T20:52:40Z",
+ "count": 121,
  "since": "2025-03-10T07:49:36Z",
  "items": [
   {
@@ -17,6 +17,22 @@
    "p": [
     "snet",
     "omega-hive"
+   ]
+  },
+  {
+   "time": "2026-12-17T12:00:00Z",
+   "kind": "x",
+   "source": "Fetch.ai",
+   "title": {
+    "en": "Invites people to try Athena on ASI:One when a task calls for building something, shows a demo of a full business plan, and asks for Product Hunt votes.",
+    "fr": "Invite à essayer Athena sur ASI:One quand la tâche demande de produire quelque chose, avec une démo d'un plan d'affaires complet, et à voter pour Athena sur Product Hunt."
+   },
+   "url": "https://x.com/Fetch_ai/status/2133549562958684631",
+   "added": "2026-12-17T20:52:40Z",
+   "p": [
+    "fetch",
+    "asi-one",
+    "athena"
    ]
   },
   {
