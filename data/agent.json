@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-17T07:56:40Z",
+ "generated_at": "2026-12-17T08:49:35Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0852,
-  "chg24_pct": 3.902,
-  "chg7_pct": -7.197,
-  "chg30_pct": -36.3,
-  "btc_chg7_pct": -6.505,
+  "usd": 0.0848,
+  "chg24_pct": 2.415,
+  "chg7_pct": -4.826,
+  "chg30_pct": -36.6,
+  "btc_chg7_pct": -5.576,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET suit à peu près le marché (FET −7,2 %, Bitcoin −6,5 %, jetons d'IA −8,8 % en moyenne) : ses variations viennent surtout du marché dans son ensemble.",
-   "en": "Over 7 days, FET roughly tracks the market (FET −7.2%, Bitcoin −6.5%, AI tokens −8.8% on average): its moves come mostly from the market as a whole."
+   "fr": "Sur 7 jours, le FET suit à peu près le marché (FET −4,8 %, Bitcoin −5,6 %, jetons d'IA −7,4 % en moyenne) : ses variations viennent surtout du marché dans son ensemble.",
+   "en": "Over 7 days, FET roughly tracks the market (FET −4.8%, Bitcoin −5.6%, AI tokens −7.4% on average): its moves come mostly from the market as a whole."
   },
   "market_mood": {
    "value": 8,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-17T07:56:42Z"
+  "asof": "2026-12-17T08:49:37Z"
  },
  "brief": {
   "date": "2026-12-16",
@@ -74,6 +74,21 @@
   "generated_at": "2026-12-16T22:57:09Z"
  },
  "alerts": [
+  {
+   "id": "m-e4b78a11968e7a",
+   "time": "2026-12-17T08:49:58Z",
+   "level": "medium",
+   "kind": "news",
+   "title": {
+    "fr": "Nouvelle annonce officielle : Fetch.ai Announcements",
+    "en": "New official announcement: Fetch.ai Announcements"
+   },
+   "detail": {
+    "fr": "🚀Athena is now live on Product Hunt. Cast your vote today! 💡Athena is ASI:One's deep work mode. It exists for projects that exceed what a conversation can deliver. You supply the brief. Athena researches live sources, performs the analysis, and produces a finished deliverable: an Excel model, a…",
+    "en": "🚀Athena is now live on Product Hunt. Cast your vote today! 💡Athena is ASI:One's deep work mode. It exists for projects that exceed what a conversation can deliver. You supply the brief. Athena researches live sources, performs the analysis, and produces a finished deliverable: an Excel model, a…"
+   },
+   "url": "https://t.me/Fetch_AI_Announcements/1649"
+  },
   {
    "id": "m-27284ad642b3df",
    "time": "2026-12-16T18:59:54Z",
@@ -136,6 +151,16 @@
   }
  ],
  "news": [
+  {
+   "time": "2026-12-17T08:18:56Z",
+   "kind": "telegram",
+   "source": "Fetch.ai",
+   "title": {
+    "en": "Athena, ASI:One's deep work mode, is now live on Product Hunt. Vote to boost its visibility and access its advanced research and analysis capabilities.",
+    "fr": "Athena, le mode travail profond d'ASI:One, est maintenant en ligne sur Product Hunt. Votez pour augmenter sa visibilité et accéder à ses capacités de recherche et d'analyse avancées."
+   },
+   "url": "https://t.me/Fetch_AI_Announcements/1649"
+  },
   {
    "time": "2026-12-16T18:48:11Z",
    "kind": "telegram",
@@ -275,16 +300,6 @@
     "fr": "SingularityNET travaille avec les étudiants de Penn State Behrend pour faire avancer le codage prédictif."
    },
    "url": "https://singularitynet.io/singularitynet-works-with-penn-state-behrend-students-to-advance-predictive-coding/"
-  },
-  {
-   "time": "2026-12-10T12:00:00Z",
-   "kind": "x",
-   "source": "SingularityNET",
-   "title": {
-    "en": "Presents the album \"Plight of the Humans\" by Desdemona's Dream: the robot Desdemona on vocals, Ben Goertzel on keyboards.",
-    "fr": "Présente l'album « Plight of the Humans » de Desdemona's Dream : la robot Desdemona au chant, Ben Goertzel au clavier."
-   },
-   "url": "https://x.com/SingularityNET/status/2131100027749904495"
   }
  ],
  "videos": [
@@ -352,12 +367,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559451880,
+  "bonded_fet": 559450473,
   "apr_est": 9.33,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-17T07:56:40Z",
+  "asof": "2026-12-17T08:49:35Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
@@ -479,16 +494,16 @@
    "kw": [
     "fetch[. ]?ai"
    ],
-   "n30": 7,
+   "n30": 8,
    "last": {
-    "time": "2026-12-16T08:02:16Z",
-    "kind": "press",
-    "source": "www.tokenpost.com",
+    "time": "2026-12-17T08:18:56Z",
+    "kind": "telegram",
+    "source": "Fetch.ai",
     "title": {
-     "en": "Fetch.ai Holds Near $0.08 as Binance Taker Selling Outpaces Buying",
-     "fr": "Fetch.ai se maintient près de 0,08 $ alors que les ventes au comptant sur Binance dépassent les achats."
+     "en": "Athena, ASI:One's deep work mode, is now live on Product Hunt. Vote to boost its visibility and access its advanced research and analysis capabilities.",
+     "fr": "Athena, le mode travail profond d'ASI:One, est maintenant en ligne sur Product Hunt. Votez pour augmenter sa visibilité et accéder à ses capacités de recherche et d'analyse avancées."
     },
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LUXhydkVUMEdLdGJuWGNELTdCT2k0QzJsTzdIX3M1RDUtWGdnb196NFVIOGY0OVdQdTVZT1I2a1Zocl9DMWYxVms0Y294aW9TYm0wWU5qRVJnZw?oc=5"
+    "url": "https://t.me/Fetch_AI_Announcements/1649"
    }
   },
   {
@@ -791,16 +806,16 @@
     "asi[: ]?one",
     "asi1\\.ai"
    ],
-   "n30": 1,
+   "n30": 2,
    "last": {
-    "time": "2026-12-15T12:00:00Z",
-    "kind": "x",
+    "time": "2026-12-17T08:18:56Z",
+    "kind": "telegram",
     "source": "Fetch.ai",
     "title": {
-     "en": "Announces the launch of Athena, ASI:One's deep-work mode, on Product Hunt on December 17.",
-     "fr": "Annonce le lancement d'Athena, le mode travail approfondi d'ASI:One, sur Product Hunt le 17 décembre."
+     "en": "Athena, ASI:One's deep work mode, is now live on Product Hunt. Vote to boost its visibility and access its advanced research and analysis capabilities.",
+     "fr": "Athena, le mode travail profond d'ASI:One, est maintenant en ligne sur Product Hunt. Votez pour augmenter sa visibilité et accéder à ses capacités de recherche et d'analyse avancées."
     },
-    "url": "https://x.com/Fetch_ai"
+    "url": "https://t.me/Fetch_AI_Announcements/1649"
    }
   },
   {
@@ -822,16 +837,16 @@
    "kw": [
     "\\bathena\\b"
    ],
-   "n30": 1,
+   "n30": 2,
    "last": {
-    "time": "2026-12-15T12:00:00Z",
-    "kind": "x",
+    "time": "2026-12-17T08:18:56Z",
+    "kind": "telegram",
     "source": "Fetch.ai",
     "title": {
-     "en": "Announces the launch of Athena, ASI:One's deep-work mode, on Product Hunt on December 17.",
-     "fr": "Annonce le lancement d'Athena, le mode travail approfondi d'ASI:One, sur Product Hunt le 17 décembre."
+     "en": "Athena, ASI:One's deep work mode, is now live on Product Hunt. Vote to boost its visibility and access its advanced research and analysis capabilities.",
+     "fr": "Athena, le mode travail profond d'ASI:One, est maintenant en ligne sur Product Hunt. Votez pour augmenter sa visibilité et accéder à ses capacités de recherche et d'analyse avancées."
     },
-    "url": "https://x.com/Fetch_ai"
+    "url": "https://t.me/Fetch_AI_Announcements/1649"
    }
   },
   {

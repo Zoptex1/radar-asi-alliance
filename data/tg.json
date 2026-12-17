@@ -1,29 +1,43 @@
 {
- "generated_at": "2026-12-17T07:56:40Z",
+ "generated_at": "2026-12-17T08:49:35Z",
  "channels": [
   {
    "handle": "snetann",
    "name": "SingularityNET Announcements",
    "last_id": 1710,
    "last_post": "2026-12-16",
-   "checked_at": "2026-12-17T07:56:40Z"
+   "checked_at": "2026-12-17T08:49:35Z"
   },
   {
    "handle": "Fetch_AI_Announcements",
    "name": "Fetch.ai Announcements",
-   "last_id": 1648,
-   "last_post": "2026-09-20",
-   "checked_at": "2026-12-17T07:56:40Z"
+   "last_id": 1649,
+   "last_post": "2026-12-17",
+   "checked_at": "2026-12-17T08:49:35Z"
   },
   {
    "handle": "CUDOSAnnouncement",
    "name": "ASI:Cloud (CUDOS) Announcements",
    "last_id": 1161,
    "last_post": "2026-10-27",
-   "checked_at": "2026-12-17T07:56:40Z"
+   "checked_at": "2026-12-17T08:49:35Z"
   }
  ],
  "items": [
+  {
+   "channel": "Fetch_AI_Announcements",
+   "who": "fetch",
+   "id": 1649,
+   "time": "2026-12-17T08:18:56Z",
+   "text": "🚀Athena is now live on Product Hunt. Cast your vote today! 💡Athena is ASI:One's deep work mode. It exists for projects that exceed what a conversation can deliver. You…",
+   "body": "🚀Athena is now live on Product Hunt. Cast your vote today! 💡Athena is ASI:One's deep work mode. It exists for projects that exceed what a conversation can deliver. You supply the brief. Athena researches live sources, performs the analysis, and produces a finished deliverable: an Excel model, a slide deck, or a complete PDF report. Every step stays visible, so you can inspect the reasoning instead of trusting the output. Accessible to all PRO users. Product Hunt is the discovery channel used by builders, investors, and early adopters. Visibility there produces user adoption, partnership conversations, and developer mindshare. A vote is the most direct way to raise Athena's visibility on…",
+   "url": "https://t.me/Fetch_AI_Announcements/1649",
+   "added": "2026-12-17T08:49:35Z",
+   "sum": {
+    "fr": "Athena, le mode travail profond d'ASI:One, est maintenant en ligne sur Product Hunt. Votez pour augmenter sa visibilité et accéder à ses capacités de recherche et d'analyse avancées.",
+    "en": "Athena, ASI:One's deep work mode, is now live on Product Hunt. Vote to boost its visibility and access its advanced research and analysis capabilities."
+   }
+  },
   {
    "channel": "snetann",
    "who": "snet",
@@ -568,20 +582,6 @@
    "sum": {
     "fr": "Fetch.ai réalise le premier paiement IA-à-IA autonome via ASI:One avec Visa et USDC sans intervention humaine.",
     "en": "Fetch.ai completes the first autonomous AI-to-AI payment via ASI:One using Visa and USDC without human intervention."
-   }
-  },
-  {
-   "channel": "CUDOSAnnouncement",
-   "who": "cudos",
-   "id": 1145,
-   "time": "2025-12-16T18:54:57Z",
-   "text": "🎓 Two weekends ago at Imperial College, we joined Fetch.ai & SingularityNET to launch an Artificial Superintelligence Alliance Hackathon and showcase the 🙌ASI:Cloud…",
-   "body": "🎓 Two weekends ago at Imperial College, we joined Fetch.ai & SingularityNET to launch an Artificial Superintelligence Alliance Hackathon and showcase the 🙌ASI:Cloud platform with: • Wallet-first access • Scalable inference • ASI-backed credits + prizes Thanks Imperial AI Society & Imperial Blockchain Group! 🙌 Launch ASI:Cloud | Docs 💙 Follow CUDOS: 𝕏 | LinkedIn | Website | Discord",
-   "url": "https://t.me/CUDOSAnnouncement/1145",
-   "added": "2026-12-16T05:11:30Z",
-   "sum": {
-    "fr": "Lancement d'un hackathon ASI Alliance et de la plateforme ASI:Cloud à l'Imperial College avec des crédits et prix.",
-    "en": "Launch of an ASI Alliance hackathon and ASI:Cloud platform at Imperial College with credits and prizes."
    }
   }
  ]

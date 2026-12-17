@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-17T07:57:04Z",
+ "generated_at": "2026-12-17T08:49:58Z",
  "items": [
+  {
+   "id": "m-e4b78a11968e7a",
+   "time": "2026-12-17T08:49:58Z",
+   "level": "medium",
+   "kind": "news",
+   "title": {
+    "fr": "Nouvelle annonce officielle : Fetch.ai Announcements",
+    "en": "New official announcement: Fetch.ai Announcements"
+   },
+   "detail": {
+    "fr": "🚀Athena is now live on Product Hunt. Cast your vote today! 💡Athena is ASI:One's deep work mode. It exists for projects that exceed what a conversation can deliver. You supply the brief. Athena researches live sources, performs the analysis, and produces a finished deliverable: an Excel model, a…",
+    "en": "🚀Athena is now live on Product Hunt. Cast your vote today! 💡Athena is ASI:One's deep work mode. It exists for projects that exceed what a conversation can deliver. You supply the brief. Athena researches live sources, performs the analysis, and produces a finished deliverable: an Excel model, a…"
+   },
+   "url": "https://t.me/Fetch_AI_Announcements/1649",
+   "pushed": false
+  },
   {
    "id": "m-27284ad642b3df",
    "time": "2026-12-16T18:59:54Z",
@@ -67,7 +83,7 @@
   }
  ],
  "state": {
-  "last_price": 0.0852,
-  "last_check": "2026-12-17T07:57:04Z"
+  "last_price": 0.0848,
+  "last_check": "2026-12-17T08:49:58Z"
  }
 }

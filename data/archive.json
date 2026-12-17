@@ -1,8 +1,25 @@
 {
- "generated_at": "2026-12-17T07:56:40Z",
- "count": 114,
+ "generated_at": "2026-12-17T08:49:35Z",
+ "count": 115,
  "since": "2025-03-10T07:49:36Z",
  "items": [
+  {
+   "time": "2026-12-17T08:18:56Z",
+   "kind": "telegram",
+   "source": "Fetch.ai",
+   "title": {
+    "en": "Athena, ASI:One's deep work mode, is now live on Product Hunt. Vote to boost its visibility and access its advanced research and analysis capabilities.",
+    "fr": "Athena, le mode travail profond d'ASI:One, est maintenant en ligne sur Product Hunt. Votez pour augmenter sa visibilité et accéder à ses capacités de recherche et d'analyse avancées."
+   },
+   "url": "https://t.me/Fetch_AI_Announcements/1649",
+   "added": "2026-12-17T08:49:35Z",
+   "x": "🚀Athena is now live on Product Hunt. Cast your vote today! 💡Athena is ASI:One's deep work mode. It exists for projects that exceed what a conversation can deliver. You supply the brief. Athena researches live sources, performs the analysis, and produces a finished deliverable: an Excel model, a slide deck, or a complete PDF report. Every step stays visible, so you can inspect the reasoning instead of trusting the output. Accessible to all PRO users. Product Hunt is the discovery channel used by builders, investors, and early adopters. Visibility there produces user adoption, partnership conver",
+   "p": [
+    "fetch",
+    "asi-one",
+    "athena"
+   ]
+  },
   {
    "time": "2026-12-16T18:48:11Z",
    "kind": "telegram",

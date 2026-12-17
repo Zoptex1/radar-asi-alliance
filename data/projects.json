@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T07:56:40Z",
+ "generated_at": "2026-12-17T08:49:35Z",
  "count": 47,
  "orgs": {
   "asi": 6,
@@ -9,7 +9,7 @@
   "past": 1,
   "eco": 11
  },
- "archive_count": 114,
+ "archive_count": 115,
  "archive_since": "2025-03-10T07:49:36Z",
  "projects": [
   {
@@ -118,10 +118,20 @@
      "https://fetch.ai/blog"
     ]
    ],
-   "n_all": 20,
-   "n30": 7,
-   "last": "2026-12-16T08:02:16Z",
+   "n_all": 21,
+   "n30": 8,
+   "last": "2026-12-17T08:18:56Z",
    "mentions": [
+    {
+     "time": "2026-12-17T08:18:56Z",
+     "kind": "telegram",
+     "source": "Fetch.ai",
+     "title": {
+      "en": "Athena, ASI:One's deep work mode, is now live on Product Hunt. Vote to boost its visibility and access its advanced research and analysis capabilities.",
+      "fr": "Athena, le mode travail profond d'ASI:One, est maintenant en ligne sur Product Hunt. Votez pour augmenter sa visibilité et accéder à ses capacités de recherche et d'analyse avancées."
+     },
+     "url": "https://t.me/Fetch_AI_Announcements/1649"
+    },
     {
      "time": "2026-12-16T08:02:16Z",
      "kind": "press",
@@ -171,16 +181,6 @@
       "fr": "Vote #44 : Recover expired ibc client on Injective (adoptée)"
      },
      "url": "https://www.mintscan.io/fetchai/proposals/44"
-    },
-    {
-     "time": "2026-12-08T17:05:38Z",
-     "kind": "vote",
-     "source": "Fetch.ai network",
-     "title": {
-      "en": "Vote #43: Post-Emergency Maintenance Upgrade (v0.15.2) (passed)",
-      "fr": "Vote #43 : Post-Emergency Maintenance Upgrade (v0.15.2) (adoptée)"
-     },
-     "url": "https://www.mintscan.io/fetchai/proposals/43"
     }
    ]
   },
@@ -676,10 +676,20 @@
      "https://asi1.ai"
     ]
    ],
-   "n_all": 5,
-   "n30": 1,
-   "last": "2026-12-15T12:00:00Z",
+   "n_all": 6,
+   "n30": 2,
+   "last": "2026-12-17T08:18:56Z",
    "mentions": [
+    {
+     "time": "2026-12-17T08:18:56Z",
+     "kind": "telegram",
+     "source": "Fetch.ai",
+     "title": {
+      "en": "Athena, ASI:One's deep work mode, is now live on Product Hunt. Vote to boost its visibility and access its advanced research and analysis capabilities.",
+      "fr": "Athena, le mode travail profond d'ASI:One, est maintenant en ligne sur Product Hunt. Votez pour augmenter sa visibilité et accéder à ses capacités de recherche et d'analyse avancées."
+     },
+     "url": "https://t.me/Fetch_AI_Announcements/1649"
+    },
     {
      "time": "2026-12-15T12:00:00Z",
      "kind": "x",
@@ -748,10 +758,20 @@
      "https://asi1.ai"
     ]
    ],
-   "n_all": 1,
-   "n30": 1,
-   "last": "2026-12-15T12:00:00Z",
+   "n_all": 2,
+   "n30": 2,
+   "last": "2026-12-17T08:18:56Z",
    "mentions": [
+    {
+     "time": "2026-12-17T08:18:56Z",
+     "kind": "telegram",
+     "source": "Fetch.ai",
+     "title": {
+      "en": "Athena, ASI:One's deep work mode, is now live on Product Hunt. Vote to boost its visibility and access its advanced research and analysis capabilities.",
+      "fr": "Athena, le mode travail profond d'ASI:One, est maintenant en ligne sur Product Hunt. Votez pour augmenter sa visibilité et accéder à ses capacités de recherche et d'analyse avancées."
+     },
+     "url": "https://t.me/Fetch_AI_Announcements/1649"
+    },
     {
      "time": "2026-12-15T12:00:00Z",
      "kind": "x",
