@@ -1,8 +1,41 @@
 {
- "generated_at": "2026-12-17T15:18:39Z",
+ "generated_at": "2026-12-17T15:59:02Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-17T15:57:47Z",
+   "fet": 154979,
+   "usd": 13716,
+   "from": "0x26b3663abc1e2e478ef60055713b1d5811be085e",
+   "from_label": "Bybit: Deposit Address",
+   "to": "0x187c9fbf5bd0f266883c03f320260c407c7b4100",
+   "to_label": "Bybit: Wallet 26",
+   "kind": "exchange_internal",
+   "hash": "0x6c232880c1dcdd3d5c6cb4813860554ee1fa4def2ea076f67f74d16ad30bc2e9"
+  },
+  {
+   "time": "2026-12-17T15:41:35Z",
+   "fet": 154979,
+   "usd": 13716,
+   "from": "0x91d40e4818f4d4c57b4578d9eca6afc92ac8debe",
+   "from_label": "OKX 193",
+   "to": "0x26b3663abc1e2e478ef60055713b1d5811be085e",
+   "to_label": "Bybit: Deposit Address",
+   "kind": "exchange_to_exchange",
+   "hash": "0x8e85d11cbeabeb5532b8f2530eb86111654782d3610f731496934725c39027fe"
+  },
+  {
+   "time": "2026-12-17T15:38:23Z",
+   "fet": 223902,
+   "usd": 19815,
+   "from": "0x57483d84305357f22e293a55bb7ddc2798352d40",
+   "from_label": "ByBit Deposit",
+   "to": "0x187c9fbf5bd0f266883c03f320260c407c7b4100",
+   "to_label": "Bybit: Wallet 26",
+   "kind": "exchange_internal",
+   "hash": "0x1f338e4fc32c8bbb1d6b1000013cfdc0a1d728af4d5c5fe497ddceb09c6a11e5"
+  },
   {
    "time": "2026-12-17T15:17:47Z",
    "fet": 223902,
