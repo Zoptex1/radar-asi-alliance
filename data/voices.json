@@ -1,6 +1,17 @@
 {
- "generated_at": "2026-12-17T18:52:23Z",
+ "generated_at": "2026-12-17T20:52:28Z",
  "items": [
+  {
+   "who": "fetch",
+   "platform": "x",
+   "date": "2026-12-17",
+   "text": {
+    "fr": "Invite à essayer Athena sur ASI:One quand la tâche demande de produire quelque chose, avec une démo d'un plan d'affaires complet, et à voter pour Athena sur Product Hunt.",
+    "en": "Invites people to try Athena on ASI:One when a task calls for building something, shows a demo of a full business plan, and asks for Product Hunt votes."
+   },
+   "url": "https://x.com/Fetch_ai/status/2133549562958684631",
+   "added": "2026-12-17T20:52:28Z"
+  },
   {
    "who": "fetch",
    "platform": "x",
