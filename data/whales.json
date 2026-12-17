@@ -1,8 +1,63 @@
 {
- "generated_at": "2026-12-17T20:52:50Z",
+ "generated_at": "2026-12-17T21:21:19Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-17T21:10:35Z",
+   "fet": 110746,
+   "usd": 10277,
+   "from": "0xbf90664017218ac7d9db5ae0c84873628e9ae1ae",
+   "from_label": null,
+   "to": "0x92ea7496eba5f001d620005f88f3e8e686e3d4ea",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0xb85e9079b739c45731d597ff8dea6e8b25ffa5e4759b55989c768eb0771c008e"
+  },
+  {
+   "time": "2026-12-17T21:05:23Z",
+   "fet": 299996,
+   "usd": 27840,
+   "from": "0xd7266b7ae59ab827d9529f37c14978c080871499",
+   "from_label": "Bybit: Deposit Address",
+   "to": "0x187c9fbf5bd0f266883c03f320260c407c7b4100",
+   "to_label": "Bybit: Wallet 26",
+   "kind": "exchange_internal",
+   "hash": "0x5b67dbd9d46648aeca9c038aedcca7b301f117de3b15c77294fe57d5e293f00c"
+  },
+  {
+   "time": "2026-12-17T21:00:35Z",
+   "fet": 1419408,
+   "usd": 131721,
+   "from": "0xf60c2ea62edbfe808163751dd0d8693dcb30019c",
+   "from_label": "Binance: Hot Wallet",
+   "to": "0xa74e8ae2f83d2564af25420ad4d6a7fe224b053f",
+   "to_label": "Binance: Deposit Address",
+   "kind": "exchange_internal",
+   "hash": "0xddef5bfab7fb3751f674b540c8f949c3f6e69a94ee690ca52ecf1f28b50d6083"
+  },
+  {
+   "time": "2026-12-17T21:00:11Z",
+   "fet": 149648,
+   "usd": 13887,
+   "from": "0x86a067030a9668c13ff2a8c4d5415afc776d4c63",
+   "from_label": "Binance Deposit",
+   "to": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
+   "to_label": null,
+   "kind": "from_exchange",
+   "hash": "0x3a0dd15f88306968ca07d2174bea023b70732ea3b88949a6e66a44e1aa938eca"
+  },
+  {
+   "time": "2026-12-17T20:54:47Z",
+   "fet": 149648,
+   "usd": 13887,
+   "from": "0xb334a61a6209f14b5fa5f1684a4ed7621f66e1ef",
+   "from_label": "BtcTurk 17",
+   "to": "0x86a067030a9668c13ff2a8c4d5415afc776d4c63",
+   "to_label": "Binance Deposit",
+   "kind": "to_exchange",
+   "hash": "0xd4e822d35023b69c8f9872c63725b525c806e28598d77ccf55200c69e9e774fc"
+  },
   {
    "time": "2026-12-17T20:50:35Z",
    "fet": 444333,
@@ -2147,61 +2202,6 @@
    "to_label": null,
    "kind": "wallet_to_wallet",
    "hash": "0xe62f5acf4884e95eca4630119fbbe46b204719c13302fb543215a3ea220d1ef0"
-  },
-  {
-   "time": "2026-12-16T10:53:35Z",
-   "fet": 388555,
-   "usd": 31706,
-   "from": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
-   "from_label": null,
-   "to": "0x38fedfbfbf5bf478539223d5139b604715b72c5d",
-   "to_label": null,
-   "kind": "wallet_to_wallet",
-   "hash": "0x4fbbade27fea1bb7b18301ee662eb125b64dc2d4433d425ccfdc1782f7297138"
-  },
-  {
-   "time": "2026-12-16T10:42:35Z",
-   "fet": 149996,
-   "usd": 12240,
-   "from": "0x037741ef196087b26abfb173b64d05df23fadc72",
-   "from_label": null,
-   "to": "0x9284a07ce031cf8a23f3acd2fac3759b350282e8",
-   "to_label": null,
-   "kind": "wallet_to_wallet",
-   "hash": "0x00f826938a412bc94b3e267882f59bda13991704f86b73730645208eb13b09cb"
-  },
-  {
-   "time": "2026-12-16T09:16:35Z",
-   "fet": 265927,
-   "usd": 21434,
-   "from": "0x2d3d10773657fb6a11f1a581d156c72edbff7f5a",
-   "from_label": null,
-   "to": "0x14e51143b3a5de4b4ec392680010e170c458ecc8",
-   "to_label": null,
-   "kind": "wallet_to_wallet",
-   "hash": "0x956742f4e87e673990d2f479b15b98162c8c423db56c0cc1e871c5cdee986c64"
-  },
-  {
-   "time": "2026-12-16T09:04:47Z",
-   "fet": 265927,
-   "usd": 21434,
-   "from": "0xab782bc7d4a2b306825de5a7730034f8f63ee1bc",
-   "from_label": "Bitvavo: Hot 3",
-   "to": "0x2d3d10773657fb6a11f1a581d156c72edbff7f5a",
-   "to_label": null,
-   "kind": "from_exchange",
-   "hash": "0x6746b38bd1f3e1d8cafd20a4c44f9af13d115098f8b0c17df73a9d8b7e456e18"
-  },
-  {
-   "time": "2026-12-16T08:43:47Z",
-   "fet": 838541,
-   "usd": 67586,
-   "from": "0x91d40e4818f4d4c57b4578d9eca6afc92ac8debe",
-   "from_label": "OKX 193",
-   "to": "0x611f7bf868a6212f871e89f7e44684045ddfb09d",
-   "to_label": "OKX: Cold Wallet",
-   "kind": "exchange_internal",
-   "hash": "0x543653a0550a5f53f1197046c21cd3ffe5622e5222db28e6d999d42a6f66045d"
   }
  ],
  "flows": {
@@ -2212,10 +2212,10 @@
    "wd_usd": 472043
   },
   "2026-12-17": {
-   "dep": 7651710,
-   "wd": 8959385,
-   "dep_usd": 686806,
-   "wd_usd": 795089
+   "dep": 7801358,
+   "wd": 9109033,
+   "dep_usd": 700693,
+   "wd_usd": 808976
   }
  },
  "flows_since": "2026-12-16T16:56:35Z"
