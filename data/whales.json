@@ -1,8 +1,41 @@
 {
- "generated_at": "2026-12-17T17:20:44Z",
+ "generated_at": "2026-12-17T18:03:56Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-17T18:03:11Z",
+   "fet": 117166,
+   "usd": 10873,
+   "from": "0xe30e7386d56c8b2261e9f8a492037d659774434b",
+   "from_label": null,
+   "to": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "to_label": "Coinbase Exchange: Hot Wallet",
+   "kind": "to_exchange",
+   "hash": "0x47f9ef32ef87b98c69eedc7a951af16ebc00e9cb4bb8b2aca54317e56dfae8fa"
+  },
+  {
+   "time": "2026-12-17T17:57:35Z",
+   "fet": 117166,
+   "usd": 10873,
+   "from": "0xde1c31ef18a36e44125c641063544ed5d44bfe78",
+   "from_label": null,
+   "to": "0xe30e7386d56c8b2261e9f8a492037d659774434b",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0xafd639308f695d87af3eae2a890ef67552c45ad43c6853047024d84e435b1d4c"
+  },
+  {
+   "time": "2026-12-17T17:37:23Z",
+   "fet": 273610,
+   "usd": 25391,
+   "from": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
+   "from_label": null,
+   "to": "0xe92e65049b3c2ca12806e9567b08895118c5a03f",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0x3f53681179c82ef0f20db6468c9f04cfd8af86e9fd19a81e3d75676d4c7fc966"
+  },
   {
    "time": "2026-12-17T17:19:35Z",
    "fet": 152358,
@@ -1981,9 +2014,9 @@
    "wd_usd": 472043
   },
   "2026-12-17": {
-   "dep": 4051118,
+   "dep": 4168284,
    "wd": 6289166,
-   "dep_usd": 352342,
+   "dep_usd": 363215,
    "wd_usd": 547741
   }
  },
