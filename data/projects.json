@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T10:27:04Z",
+ "generated_at": "2026-12-17T10:57:52Z",
  "count": 47,
  "orgs": {
   "asi": 6,
@@ -9,7 +9,7 @@
   "past": 1,
   "eco": 11
  },
- "archive_count": 115,
+ "archive_count": 117,
  "archive_since": "2025-03-10T07:49:36Z",
  "projects": [
   {
@@ -412,10 +412,20 @@
      "https://github.com/asi-alliance/asi-chain"
     ]
    ],
-   "n_all": 12,
-   "n30": 4,
-   "last": "2026-12-08T19:28:23Z",
+   "n_all": 13,
+   "n30": 5,
+   "last": "2026-12-11T12:00:00Z",
    "mentions": [
+    {
+     "time": "2026-12-11T12:00:00Z",
+     "kind": "news",
+     "source": "cryptonews.net",
+     "title": {
+      "en": "ASI Chain: quantum safety planned before mainnet",
+      "fr": "ASI Chain : la protection quantique est prévue avant le réseau principal"
+     },
+     "url": "https://cryptonews.net/news/blockchain/33884740/"
+    },
     {
      "time": "2026-12-08T19:28:23Z",
      "kind": "blog",
@@ -465,16 +475,6 @@
       "fr": "ASI:Chain : L'infrastructure décentralisée pour l'IA générale et la superintelligence"
      },
      "url": "https://www.youtube.com/watch?v=dt_8NxrABOA"
-    },
-    {
-     "time": "2026-09-29T16:00:10Z",
-     "kind": "telegram",
-     "source": "SingularityNET",
-     "title": {
-      "en": "Dr. Ben Goertzel and Greg Meredith discuss ASI:Chain's AGI design during Technical Tuesdays tonight at 5 PM UTC.",
-      "fr": "Dr. Ben Goertzel et Greg Meredith discutent de la conception d'ASI:Chain pour l'AGI lors de Technical Tuesdays ce soir à 17h00 UTC."
-     },
-     "url": "https://t.me/snetann/1689"
     }
    ]
   },
@@ -593,8 +593,8 @@
      "#token"
     ]
    ],
-   "n_all": 4,
-   "n30": 1,
+   "n_all": 5,
+   "n30": 2,
    "last": "2026-12-14T08:00:00Z",
    "mentions": [
     {
@@ -606,6 +606,16 @@
       "fr": "Informations sur la communauté et sentiment du marché #fet | Binance Square"
      },
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0MGZwVTZfUjRJdGZqZ1d1XzFUbVVzQjdOTDBvQUc5ak1wNDBvZVZqYXlzQ3VpT2lFb2FNNUM0eHpMZW5PZV83YnVsT3lTcHVVbmxBdEV0WTA?oc=5"
+    },
+    {
+     "time": "2026-12-07T12:00:00Z",
+     "kind": "news",
+     "source": "COINOTAG",
+     "title": {
+      "en": "Bithumb has ended FET trading",
+      "fr": "Bithumb a mis fin aux échanges de FET"
+     },
+     "url": "https://en.coinotag.com/bithumb-delists-fetch-ai-fet-trading-ends-december-7"
     },
     {
      "time": "2026-09-20T15:38:38Z",

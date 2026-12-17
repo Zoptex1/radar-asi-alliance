@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T10:27:04Z",
- "count": 115,
+ "generated_at": "2026-12-17T10:57:52Z",
+ "count": 117,
  "since": "2025-03-10T07:49:36Z",
  "items": [
   {
@@ -181,6 +181,20 @@
    "added": "2026-12-16T22:56:40Z",
    "p": [
     "snet"
+   ]
+  },
+  {
+   "time": "2026-12-11T12:00:00Z",
+   "kind": "news",
+   "source": "cryptonews.net",
+   "title": {
+    "en": "ASI Chain: quantum safety planned before mainnet",
+    "fr": "ASI Chain : la protection quantique est prévue avant le réseau principal"
+   },
+   "url": "https://cryptonews.net/news/blockchain/33884740/",
+   "added": "2026-12-17T10:57:52Z",
+   "p": [
+    "asi-chain"
    ]
   },
   {
@@ -395,6 +409,20 @@
    "p": [
     "snet",
     "omega"
+   ]
+  },
+  {
+   "time": "2026-12-07T12:00:00Z",
+   "kind": "news",
+   "source": "COINOTAG",
+   "title": {
+    "en": "Bithumb has ended FET trading",
+    "fr": "Bithumb a mis fin aux échanges de FET"
+   },
+   "url": "https://en.coinotag.com/bithumb-delists-fetch-ai-fet-trading-ends-december-7",
+   "added": "2026-12-17T10:57:52Z",
+   "p": [
+    "fet-token"
    ]
   },
   {

@@ -1,30 +1,59 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-17T10:27:04Z",
+ "generated_at": "2026-12-17T10:57:52Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0848,
-  "chg24_pct": 4.821,
-  "chg7_pct": -3.196,
-  "chg30_pct": -36.6,
-  "btc_chg7_pct": -5.494,
+  "usd": 0.0859,
+  "chg24_pct": 6.18,
+  "chg7_pct": -2.275,
+  "chg30_pct": -35.8,
+  "btc_chg7_pct": -5.029,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET suit à peu près le marché (FET −3,2 %, Bitcoin −5,5 %, jetons d'IA −5,2 % en moyenne) : ses variations viennent surtout du marché dans son ensemble.",
-   "en": "Over 7 days, FET roughly tracks the market (FET −3.2%, Bitcoin −5.5%, AI tokens −5.2% on average): its moves come mostly from the market as a whole."
+   "fr": "Sur 7 jours, le FET suit à peu près le marché (FET −2,3 %, Bitcoin −5,0 %, jetons d'IA −5,3 % en moyenne) : ses variations viennent surtout du marché dans son ensemble.",
+   "en": "Over 7 days, FET roughly tracks the market (FET −2.3%, Bitcoin −5.0%, AI tokens −5.3% on average): its moves come mostly from the market as a whole."
   },
   "market_mood": {
    "value": 8,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-17T10:27:06Z"
+  "asof": "2026-12-17T10:57:54Z"
  },
  "brief": {
-  "date": "2026-12-16",
-  "by": "ASI:One (asi1-mini)",
+  "date": "2026-12-17",
+  "fr": {
+   "headline": "Le FET remonte d'environ 5 % en 24 h dans un marché en peur extrême, le jour du lancement d'Athena sur Product Hunt.",
+   "points": [
+    "Prix : environ 0,085 $, +4,8 % en 24 h, −3 % sur 7 jours et −37 % sur 30 jours (Binance).",
+    "Marché : l'humeur est à 8 sur 100, soit une peur extrême.",
+    "Comparaison : sur 7 jours, le Bitcoin recule de 5,5 % et les jetons d'IA de 5,2 % en moyenne; le FET suit à peu près le marché.",
+    "Levier : financement neutre (+0,010 % par 8 h), positions ouvertes assez stables (+5,8 %); sur Gate, 64 % des comptes misent à la hausse.",
+    "Gros transferts sur 24 h : environ 1,9 M$ vers les bourses et 1,5 M$ en sortie (Ethereum).",
+    "Athena, le mode travail approfondi d'ASI:One, est en ligne sur Product Hunt."
+   ],
+   "watch": [
+    "7 janv. 2027 : dernier jour pour retirer ses FET de Bithumb.",
+    "ASI Chain : protection quantique annoncée avant le réseau principal, visé pour la 2e moitié de 2027."
+   ]
+  },
+  "en": {
+   "headline": "FET is up about 5% over 24 h in an extreme-fear market, on the day Athena launches on Product Hunt.",
+   "points": [
+    "Price: about $0.085, +4.8% over 24 h, −3% over 7 days and −37% over 30 days (Binance).",
+    "Market: sentiment is at 8 out of 100, or extreme fear.",
+    "Comparison: over 7 days Bitcoin is down 5.5% and AI tokens 5.2% on average; FET is roughly in line with the market.",
+    "Leverage: funding is neutral (+0.010% per 8 h) and open interest fairly stable (+5.8%); on Gate, 64% of accounts are long.",
+    "Large transfers over 24 h: about $1.9M into exchanges and $1.5M out (Ethereum).",
+    "Athena, ASI:One's deep-work mode, is live on Product Hunt."
+   ],
+   "watch": [
+    "Jan 7, 2027: last day to withdraw FET from Bithumb.",
+    "ASI Chain: quantum safety announced before mainnet, targeted for the second half of 2027."
+   ]
+  },
   "sources": [
    [
     "Binance",
@@ -37,41 +66,21 @@
    [
     "Gate",
     "https://www.gate.com/futures/USDT/FET_USDT"
+   ],
+   [
+    "Blockscout",
+    "https://eth.blockscout.com"
+   ],
+   [
+    "Fetch.ai",
+    "https://t.me/Fetch_AI_Announcements/1649"
+   ],
+   [
+    "cryptonews.net",
+    "https://cryptonews.net/news/blockchain/33884740/"
    ]
   ],
-  "fr": {
-   "headline": "Le FET résiste mieux que le marché malgré une peur extrême et des ventes au comptant sur Binance.",
-   "points": [
-    "Le prix du FET est de 0,08 $, en baisse de 0,4 % sur 24 heures et de 7,3 % sur la semaine.",
-    "L'indice de peur et de cupidité affiche un niveau de « Peur extrême » à 6/100 ce jour.",
-    "Sur sept jours, le FET (-7,3 %) surpasse le Bitcoin (-12,8 %) et la moyenne des jetons d'IA (-10,4 %).",
-    "Les flux nets sur les bourses sont positifs (+450 000 $), avec des transferts importants supérieurs à 100 000 FET sur Ethereum.",
-    "Le taux de financement est neutre (-0,009 %), indiquant l'absence d'excès de levier, tandis que 69 % des comptes sur Gate parient à la hausse.",
-    "La vente au comptant dépasse l'achat sur Binance, selon les dernières analyses de marché."
-   ],
-   "watch": [
-    "La persistance de la peur extrême dans le sentiment global du marché.",
-    "L'évolution des flux nets de dépôt/retrait sur les plateformes d'échange.",
-    "Le développement de la plateforme Omega Hive Alpha et les collaborations universitaires."
-   ]
-  },
-  "en": {
-   "headline": "FET outperforms the market despite extreme fear and spot selling on Binance.",
-   "points": [
-    "The FET price is at $0.08, down 0.4% in 24 hours and 7.3% over the week.",
-    "The Fear and Greed Index shows an 'Extreme Fear' level of 6/100 today.",
-    "Over seven days, FET (-7.3%) outperforms Bitcoin (-12.8%) and the average AI token (-10.4%).",
-    "Net exchange flows are positive (+$450,000), with large transfers exceeding 100,000 FET on Ethereum.",
-    "Funding rates are neutral (-0.009%), indicating no excessive leverage, while 69% of accounts on Gate are betting long.",
-    "Spot selling outweighs buying on Binance, according to recent market analysis."
-   ],
-   "watch": [
-    "Persistence of extreme fear in overall market sentiment.",
-    "Evolution of net deposit/withdrawal flows on exchanges.",
-    "Development of the Omega Hive Alpha platform and university collaborations."
-   ]
-  },
-  "generated_at": "2026-12-16T22:57:09Z"
+  "generated_at": "2026-12-17T10:57:36Z"
  },
  "alerts": [
   {
@@ -272,6 +281,16 @@
    "url": "https://www.youtube.com/watch?v=JRYjkCX8EdI"
   },
   {
+   "time": "2026-12-11T12:00:00Z",
+   "kind": "news",
+   "source": "cryptonews.net",
+   "title": {
+    "en": "ASI Chain: quantum safety planned before mainnet",
+    "fr": "ASI Chain : la protection quantique est prévue avant le réseau principal"
+   },
+   "url": "https://cryptonews.net/news/blockchain/33884740/"
+  },
+  {
    "time": "2026-12-11T11:31:31Z",
    "kind": "blog",
    "source": "ASI Alliance (blogue)",
@@ -290,16 +309,6 @@
     "fr": "SingularityNET collabore avec l'Université Penn State Behrend sur des projets utilisant la bibliothèque FabricPC."
    },
    "url": "https://t.me/snetann/1707"
-  },
-  {
-   "time": "2026-12-10T17:03:59Z",
-   "kind": "blog",
-   "source": "SingularityNET (blogue)",
-   "title": {
-    "en": "SingularityNET Works with Penn State Behrend Students to Advance Predictive Coding",
-    "fr": "SingularityNET travaille avec les étudiants de Penn State Behrend pour faire avancer le codage prédictif."
-   },
-   "url": "https://singularitynet.io/singularitynet-works-with-penn-state-behrend-students-to-advance-predictive-coding/"
   }
  ],
  "videos": [
@@ -367,12 +376,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559451204,
+  "bonded_fet": 559451209,
   "apr_est": 9.33,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-17T10:27:04Z",
+  "asof": "2026-12-17T10:57:52Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
@@ -632,16 +641,16 @@
     "f1r3lang",
     "rholang"
    ],
-   "n30": 4,
+   "n30": 5,
    "last": {
-    "time": "2026-12-08T19:28:23Z",
-    "kind": "blog",
-    "source": "ASI Alliance (blogue)",
+    "time": "2026-12-11T12:00:00Z",
+    "kind": "news",
+    "source": "cryptonews.net",
     "title": {
-     "en": "ASI Alliance opens public ASI Chain Testnet for AI agents as SingularityNET launches Omega Hive Alpha",
-     "fr": "L'Alliance ASI ouvre le testnet public de la chaîne ASI alors que SingularityNET lance Omega Hive Alpha"
+     "en": "ASI Chain: quantum safety planned before mainnet",
+     "fr": "ASI Chain : la protection quantique est prévue avant le réseau principal"
     },
-    "url": "https://superintelligence.io/asi-alliance-opens-public-asi-chain-testnet-for-ai-agents-as-singularitynet-launches-omega-hive-alpha/"
+    "url": "https://cryptonews.net/news/blockchain/33884740/"
    }
   },
   {
@@ -752,7 +761,7 @@
     "buy ?back",
     "rachat"
    ],
-   "n30": 1,
+   "n30": 2,
    "last": {
     "time": "2026-12-14T08:00:00Z",
     "kind": "press",
