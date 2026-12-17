@@ -1,6 +1,23 @@
 {
- "generated_at": "2026-12-16T04:12:00Z",
+ "generated_at": "2026-12-17T10:57:36Z",
  "items": [
+  {
+   "date": "2026-12-17",
+   "tag": "agents",
+   "impact": "watch",
+   "title": {
+    "fr": "Athena, le mode travail approfondi d'ASI:One, est lancé sur Product Hunt",
+    "en": "Athena, ASI:One's deep-work mode, is live on Product Hunt"
+   },
+   "summary": {
+    "fr": "Fetch.ai annonce qu'Athena est en ligne sur Product Hunt et invite sa communauté à voter. Ce mode vise les gros projets qui dépassent une simple conversation.",
+    "en": "Fetch.ai announces that Athena is live on Product Hunt and asks its community to vote. The mode targets large projects that go beyond a simple chat."
+   },
+   "source_name": "Fetch.ai (Telegram)",
+   "url": "https://t.me/Fetch_AI_Announcements/1649",
+   "id": "e4b78a11968e",
+   "added": "2026-12-17T10:57:36Z"
+  },
   {
    "date": "2026-12-11",
    "tag": "net",
@@ -17,6 +34,57 @@
    "url": "https://superintelligence.io/asi-product-development-updates-edition-21/",
    "id": "5e2966983cdf",
    "added": "2026-12-16T04:12:00Z"
+  },
+  {
+   "date": "2026-12-11",
+   "tag": "sec",
+   "impact": "watch",
+   "title": {
+    "fr": "ASI Chain : la protection quantique est prévue avant le réseau principal",
+    "en": "ASI Chain: quantum safety planned before mainnet"
+   },
+   "summary": {
+    "fr": "Selon Ben Goertzel, le réseau d'essai n'est pas encore à l'abri des ordinateurs quantiques; la mise à niveau doit venir avant le réseau principal, visé pour la deuxième moitié de 2027.",
+    "en": "According to Ben Goertzel, the testnet is not yet quantum-safe; the upgrade is due before mainnet, targeted for the second half of 2027."
+   },
+   "source_name": "cryptonews.net",
+   "url": "https://cryptonews.net/news/blockchain/33884740/",
+   "id": "65fff0d3ef13",
+   "added": "2026-12-17T10:57:36Z"
+  },
+  {
+   "date": "2026-12-08",
+   "tag": "agents",
+   "impact": "neu",
+   "title": {
+    "fr": "SingularityNET ouvre l'alpha d'Omega Hive",
+    "en": "SingularityNET opens the Omega Hive alpha"
+   },
+   "summary": {
+    "fr": "La plateforme libre permet de travailler avec des équipes d'agents IA qu'on peut diriger, inspecter et corriger.",
+    "en": "The open-source platform lets people work with teams of AI agents they can direct, inspect and correct."
+   },
+   "source_name": "Blogue SingularityNET",
+   "url": "https://singularitynet.io/singularitynet-opens-omega-hive-alpha-teams-of-ai-minds-you-can-direct-inspect-and-correct/",
+   "id": "d3f2a1fcb7aa",
+   "added": "2026-12-17T10:57:36Z"
+  },
+  {
+   "date": "2026-12-07",
+   "tag": "mkt",
+   "impact": "neg",
+   "title": {
+    "fr": "Bithumb a mis fin aux échanges de FET",
+    "en": "Bithumb has ended FET trading"
+   },
+   "summary": {
+    "fr": "La bourse sud-coréenne a arrêté la négociation du FET le 7 décembre. Les retraits restent possibles jusqu'au 7 janvier 2027.",
+    "en": "The South Korean exchange stopped FET trading on December 7. Withdrawals remain open until January 7, 2027."
+   },
+   "source_name": "COINOTAG",
+   "url": "https://en.coinotag.com/bithumb-delists-fetch-ai-fet-trading-ends-december-7",
+   "id": "98c3716d3582",
+   "added": "2026-12-17T10:57:36Z"
   },
   {
    "date": "2026-11-13",
