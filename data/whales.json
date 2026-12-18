@@ -1,8 +1,96 @@
 {
- "generated_at": "2026-12-18T01:26:02Z",
+ "generated_at": "2026-12-18T02:16:11Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-18T02:09:35Z",
+   "fet": 948142,
+   "usd": 87134,
+   "from": "0x91d40e4818f4d4c57b4578d9eca6afc92ac8debe",
+   "from_label": "OKX 193",
+   "to": "0x4a4aaa0155237881fbd5c34bfae16e985a7b068d",
+   "to_label": "OKX 154",
+   "kind": "exchange_internal",
+   "hash": "0xc0e40612b5af8c527335eac7fe197f520d1173e81cda7c87a70d35b16e729bac"
+  },
+  {
+   "time": "2026-12-18T02:08:47Z",
+   "fet": 145996,
+   "usd": 13417,
+   "from": "0x9008d19f58aabd9ed0d60971565aa8510560ab41",
+   "from_label": "GP V2 Settlement",
+   "to": "0x51c72848c68a965f66fa7a88855f9f7784502a7f",
+   "to_label": "Market Maker: 0x51c7...2a7f",
+   "kind": "wallet_to_wallet",
+   "hash": "0x5e67ef51816e8f7f7927df26e3cbf70820509f62ad7379135a9125c0dd545a91"
+  },
+  {
+   "time": "2026-12-18T02:08:47Z",
+   "fet": 146000,
+   "usd": 13417,
+   "from": "0x7e830f9407521c8cb309a7e25393321b57bdd953",
+   "from_label": null,
+   "to": "0x9008d19f58aabd9ed0d60971565aa8510560ab41",
+   "to_label": "GP V2 Settlement",
+   "kind": "wallet_to_wallet",
+   "hash": "0x5e67ef51816e8f7f7927df26e3cbf70820509f62ad7379135a9125c0dd545a91"
+  },
+  {
+   "time": "2026-12-18T02:07:11Z",
+   "fet": 261095,
+   "usd": 23995,
+   "from": "0x91d40e4818f4d4c57b4578d9eca6afc92ac8debe",
+   "from_label": "OKX 193",
+   "to": "0x3c9df24f248ff949161a5a43bbf6dd69378d7799",
+   "to_label": "OKX 192",
+   "kind": "exchange_internal",
+   "hash": "0x5c8f22e2d53272b87f2e8fa0310332a5f2dc2b2ac2ae99cc2dac73940669476e"
+  },
+  {
+   "time": "2026-12-18T01:44:47Z",
+   "fet": 2107738,
+   "usd": 193701,
+   "from": "0xbf90664017218ac7d9db5ae0c84873628e9ae1ae",
+   "from_label": null,
+   "to": "0x91d40e4818f4d4c57b4578d9eca6afc92ac8debe",
+   "to_label": "OKX 193",
+   "kind": "to_exchange",
+   "hash": "0xb89fc88c6204bdca6582c03254cced301e3fc504db443ce35f3667c9e210f3bc"
+  },
+  {
+   "time": "2026-12-18T01:42:59Z",
+   "fet": 2107738,
+   "usd": 193701,
+   "from": "0x92ea7496eba5f001d620005f88f3e8e686e3d4ea",
+   "from_label": null,
+   "to": "0xbf90664017218ac7d9db5ae0c84873628e9ae1ae",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0xfac95368e9143661ae8f15f8a3c5735692955cfeb14039127a2fb6a4e2743329"
+  },
+  {
+   "time": "2026-12-18T01:42:59Z",
+   "fet": 138103,
+   "usd": 12692,
+   "from": "0x3d2335cac7b31411467ef03168c5869452fb7e86",
+   "from_label": null,
+   "to": "0x7d328f5d5f4640f81b2f93d2903ec0a6c030eed6",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0xc2cfad2bc22857f04c5594dc7f851c422fe92fc4a3730dd67637d73b91ab95f7"
+  },
+  {
+   "time": "2026-12-18T01:27:59Z",
+   "fet": 143668,
+   "usd": 13203,
+   "from": "0xecd3b4b7fd0bc9f52335f29a3e007453de07d2b9",
+   "from_label": "Gate Deposit",
+   "to": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+   "to_label": "Gate.io: Hot Wallet",
+   "kind": "exchange_internal",
+   "hash": "0xe5edb3ab5ab0af5b1b8705b3e029cad927f8c6ee5e169487bfd86f0f7ecfb380"
+  },
   {
    "time": "2026-12-18T00:42:11Z",
    "fet": 100000,
@@ -2114,94 +2202,6 @@
    "to_label": "OKX 154",
    "kind": "to_exchange",
    "hash": "0xab77ffc1e3ce54035b4fd0ff5a3c771c82509f39e2f249509b860d3f1c59a6ac"
-  },
-  {
-   "time": "2026-12-16T18:44:47Z",
-   "fet": 321785,
-   "usd": 25614,
-   "from": "0x187c9fbf5bd0f266883c03f320260c407c7b4100",
-   "from_label": "Bybit: Wallet 26",
-   "to": "0xbc8a0f5e41857292d12ef620e2a5895ce65a5ce0",
-   "to_label": null,
-   "kind": "from_exchange",
-   "hash": "0xc211ccda342fb7911bdabee02ee4660b98741cfd1bf536fcc1f1575c4fb53bbb"
-  },
-  {
-   "time": "2026-12-16T18:26:47Z",
-   "fet": 120973,
-   "usd": 9508,
-   "from": "0x7ce672223ca12c990f179034645bdf8348472442",
-   "from_label": "Robinhood Cumberland Deposit 1",
-   "to": "0x3a61da6d37493e2f248a6832f49b52af0a6f4fbb",
-   "to_label": "WalletSimple",
-   "kind": "from_exchange",
-   "hash": "0x293222aa91fd047f1c36e2679039a4edee7f1cd4c6fee217e9f74f14d2436610"
-  },
-  {
-   "time": "2026-12-16T18:25:23Z",
-   "fet": 120973,
-   "usd": 9508,
-   "from": "0x841ed663f2636863d40be4ee76243377dff13a34",
-   "from_label": "Robinhood 5",
-   "to": "0x7ce672223ca12c990f179034645bdf8348472442",
-   "to_label": "Robinhood Cumberland Deposit 1",
-   "kind": "to_exchange",
-   "hash": "0x71d9500e957ccc6c71ca3f9e2f36e3d9c41e34fe5e6b35842ac48e7d4d7b54d0"
-  },
-  {
-   "time": "2026-12-16T17:56:47Z",
-   "fet": 337285,
-   "usd": 26511,
-   "from": "0x8afd8542540a2c5ce26d01ac3ae6cc1e9c32568f",
-   "from_label": "KuCoin Deposit",
-   "to": "0x58edf78281334335effa23101bbe3371b6a36a51",
-   "to_label": "KuCoin: Hot Wallet",
-   "kind": "exchange_internal",
-   "hash": "0xe59d43e5f5ddc8af0c8536c35500fc9fce997bce2fe986a306d5a12ab410f611"
-  },
-  {
-   "time": "2026-12-16T17:40:23Z",
-   "fet": 119835,
-   "usd": 9419,
-   "from": "0xa7a5c7602bd8a0b156980b9c41efa781e1af208f",
-   "from_label": null,
-   "to": "0xb334a61a6209f14b5fa5f1684a4ed7621f66e1ef",
-   "to_label": "BtcTurk 17",
-   "kind": "wallet_to_wallet",
-   "hash": "0x3ee3138f240506f21513bbdf3e2ac52b20260119d35de299d3c7b877129310d1"
-  },
-  {
-   "time": "2026-12-16T17:33:35Z",
-   "fet": 337285,
-   "usd": 26477,
-   "from": "0xf8191d98ae98d2f7abdfb63a9b0b812b93c873aa",
-   "from_label": "Wintermute 4",
-   "to": "0x8afd8542540a2c5ce26d01ac3ae6cc1e9c32568f",
-   "to_label": "KuCoin Deposit",
-   "kind": "to_exchange",
-   "hash": "0x4ad4ce3a84e5c92b6bdc32d0453c8078ae24c759ad9c6fb278376d76eb8bb946"
-  },
-  {
-   "time": "2026-12-16T17:28:23Z",
-   "fet": 4999950,
-   "usd": 392996,
-   "from": "0x7ae2643b214bca3e217833415f0ce53f34cdc9ec",
-   "from_label": null,
-   "to": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
-   "to_label": "Gate.io: Hot Wallet",
-   "kind": "to_exchange",
-   "hash": "0xb814809e7cac050aaaf14acf85b2e8d2db0fb4129a96fc378702f08df0391404"
-  },
-  {
-   "time": "2026-12-16T17:14:11Z",
-   "fet": 105499,
-   "usd": 8313,
-   "from": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
-   "from_label": "Coinbase Exchange: Hot Wallet",
-   "to": "0x841ed663f2636863d40be4ee76243377dff13a34",
-   "to_label": "Robinhood 5",
-   "kind": "from_exchange",
-   "hash": "0x0aa255a6167800d896d4d8ac9017d8115a63607bbd769dfc9e0722babfed920e"
   }
  ],
  "flows": {
@@ -2218,9 +2218,9 @@
    "wd_usd": 877448
   },
   "2026-12-18": {
-   "dep": 311019,
+   "dep": 2418757,
    "wd": 1343326,
-   "dep_usd": 28321,
+   "dep_usd": 222022,
    "wd_usd": 122054
   }
  },
