@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-18T13:29:59Z",
+ "generated_at": "2026-12-18T14:20:59Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0882,
-  "chg24_pct": 1.263,
-  "chg7_pct": 1.031,
-  "chg30_pct": -31.5,
-  "btc_chg7_pct": -5.833,
+  "usd": 0.0883,
+  "chg24_pct": 0.569,
+  "chg7_pct": 2.433,
+  "chg30_pct": -31.4,
+  "btc_chg7_pct": -5.438,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin, comme les autres jetons d'IA (FET +1,0 %, Bitcoin −5,8 %, jetons d'IA −1,4 % en moyenne) : c'est tout le secteur de l'IA qui tient mieux.",
-   "en": "Over 7 days, FET is beating Bitcoin, like the other AI tokens (FET +1.0%, Bitcoin −5.8%, AI tokens −1.4% on average): the whole AI sector is holding up better."
+   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin, comme les autres jetons d'IA (FET +2,4 %, Bitcoin −5,4 %, jetons d'IA +0,0 % en moyenne) : c'est tout le secteur de l'IA qui tient mieux.",
+   "en": "Over 7 days, FET is beating Bitcoin, like the other AI tokens (FET +2.4%, Bitcoin −5.4%, AI tokens +0.0% on average): the whole AI sector is holding up better."
   },
   "market_mood": {
    "value": 10,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-18T13:30:01Z"
+  "asof": "2026-12-18T14:21:01Z"
  },
  "brief": {
   "date": "2026-12-18",
@@ -75,6 +75,21 @@
   "generated_at": "2026-12-18T10:57:26Z"
  },
  "alerts": [
+  {
+   "id": "m-af20c6f09f7745",
+   "time": "2026-12-18T14:21:23Z",
+   "level": "medium",
+   "kind": "news",
+   "title": {
+    "fr": "Nouvelle annonce officielle : SingularityNET Announcements",
+    "en": "New official announcement: SingularityNET Announcements"
+   },
+   "detail": {
+    "fr": "🟣 Omega Builders: Special Year-End Edition In less than one hour, at 3 PM UTC, we will host \"What We Built Together in 2026\" to celebrate a year of progress with Omega and recognize our community’s contributions. Community members will demonstrate projects they developed independently and during…",
+    "en": "🟣 Omega Builders: Special Year-End Edition In less than one hour, at 3 PM UTC, we will host \"What We Built Together in 2026\" to celebrate a year of progress with Omega and recognize our community’s contributions. Community members will demonstrate projects they developed independently and during…"
+   },
+   "url": "https://t.me/snetann/1712"
+  },
   {
    "id": "oi-20261218",
    "time": "2026-12-18T01:26:15Z",
@@ -149,24 +164,19 @@
     "en": "Neutral funding (+0.010% per 8h): no excess leverage on either side. Open interest is climbing fast (+26.4% in 24h): leverage is building up. On Gate, 62% of accounts are betting on a rise."
    },
    "url": "https://www.coinglass.com/currencies/FET"
-  },
-  {
-   "id": "day-20261217-up",
-   "time": "2026-12-17T16:40:35Z",
-   "level": "high",
-   "kind": "price",
-   "title": {
-    "fr": "Le FET bouge de +15,7 % sur 24 h",
-    "en": "FET is moving +15.7% over 24h"
-   },
-   "detail": {
-    "fr": "Prix actuel : 0,0915 $.",
-    "en": "Current price: $0.0915."
-   },
-   "url": "https://www.tradingview.com/chart/?symbol=BINANCE%3AFETUSDT"
   }
  ],
  "news": [
+  {
+   "time": "2026-12-18T14:05:21Z",
+   "kind": "telegram",
+   "source": "SingularityNET",
+   "title": {
+    "en": "Omega Builders celebrates the year with a live event at 3 PM UTC to showcase community projects and plan for 2027.",
+    "fr": "Omega Builders célèbre l'année avec un événement en direct à 15h UTC pour présenter les projets de la communauté et planifier 2027."
+   },
+   "url": "https://t.me/snetann/1712"
+  },
   {
    "time": "2026-12-18T09:00:00Z",
    "kind": "press",
@@ -306,16 +316,6 @@
     "fr": "Informations sur la communauté et sentiment du marché #fet | Binance Square"
    },
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0MGZwVTZfUjRJdGZqZ1d1XzFUbVVzQjdOTDBvQUc5ak1wNDBvZVZqYXlzQ3VpT2lFb2FNNUM0eHpMZW5PZV83YnVsT3lTcHVVbmxBdEV0WTA?oc=5"
-  },
-  {
-   "time": "2026-12-14T05:38:00Z",
-   "kind": "press",
-   "source": "TradingView",
-   "title": {
-    "en": "SingularityNET to Hold Live Stream on X on December 15",
-    "fr": "SingularityNET tiendra un direct sur X le 15 décembre."
-   },
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRV9lbThlTnpnN2NGYkNtckw2djhCNVBpUEYzU3J4d041OFpNeFhZeDZEMjFKc2lVUk1CZjk2bURRaEdlTmw4TG42TmFCVGUxV2ZTYUdYanAza2kyY1JURlNTbk9ZVnBhZ0RGdXlJWUVYdk5sRHpWY1BaZm5nNzVTbmdSdXlWalF4clo1cHFYbUlNQ1JEUVlHVGo2MldnckpKRWZXZG9YOFJGQ3BsRmVod21n?oc=5"
   }
  ],
  "videos": [
@@ -383,12 +383,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559608536,
+  "bonded_fet": 559608845,
   "apr_est": 9.33,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-18T13:29:59Z",
+  "asof": "2026-12-18T14:20:59Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
@@ -545,16 +545,16 @@
    "kw": [
     "singularity ?net"
    ],
-   "n30": 19,
+   "n30": 20,
    "last": {
-    "time": "2026-12-17T18:47:24Z",
+    "time": "2026-12-18T14:05:21Z",
     "kind": "telegram",
     "source": "SingularityNET",
     "title": {
-     "en": "Hive Notes presents a weekly Omega Hive recap: AIs can use saved plans, create apps without API keys, and receive fixes.",
-     "fr": "Hive Notes présente un résumé hebdomadaire d'Omega Hive : les IA peuvent utiliser des plans sauvegardés, créer des apps sans clé API et bénéficient de corrections."
+     "en": "Omega Builders celebrates the year with a live event at 3 PM UTC to showcase community projects and plan for 2027.",
+     "fr": "Omega Builders célèbre l'année avec un événement en direct à 15h UTC pour présenter les projets de la communauté et planifier 2027."
     },
-    "url": "https://t.me/snetann/1711"
+    "url": "https://t.me/snetann/1712"
    }
   },
   {
@@ -1352,16 +1352,16 @@
    "kw": [
     "omega builders"
    ],
-   "n30": 1,
+   "n30": 2,
    "last": {
-    "time": "2026-12-16T18:48:11Z",
+    "time": "2026-12-18T14:05:21Z",
     "kind": "telegram",
     "source": "SingularityNET",
     "title": {
-     "en": "On Dec 18 at 3 PM UTC, Omega Builders celebrates year-end by showcasing community projects and planning for 2027.",
-     "fr": "Le 18 décembre à 15h UTC, Omega Builders célèbre sa fin d'année en présentant les projets de la communauté et en planifiant 2027."
+     "en": "Omega Builders celebrates the year with a live event at 3 PM UTC to showcase community projects and plan for 2027.",
+     "fr": "Omega Builders célèbre l'année avec un événement en direct à 15h UTC pour présenter les projets de la communauté et planifier 2027."
     },
-    "url": "https://t.me/snetann/1710"
+    "url": "https://t.me/snetann/1712"
    }
   },
   {

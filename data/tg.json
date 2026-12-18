@@ -1,29 +1,43 @@
 {
- "generated_at": "2026-12-18T13:29:59Z",
+ "generated_at": "2026-12-18T14:20:59Z",
  "channels": [
   {
    "handle": "snetann",
    "name": "SingularityNET Announcements",
-   "last_id": 1711,
-   "last_post": "2026-12-17",
-   "checked_at": "2026-12-18T13:29:59Z"
+   "last_id": 1712,
+   "last_post": "2026-12-18",
+   "checked_at": "2026-12-18T14:20:59Z"
   },
   {
    "handle": "Fetch_AI_Announcements",
    "name": "Fetch.ai Announcements",
    "last_id": 1649,
    "last_post": "2026-12-17",
-   "checked_at": "2026-12-18T13:29:59Z"
+   "checked_at": "2026-12-18T14:20:59Z"
   },
   {
    "handle": "CUDOSAnnouncement",
    "name": "ASI:Cloud (CUDOS) Announcements",
    "last_id": 1161,
    "last_post": "2026-10-27",
-   "checked_at": "2026-12-18T13:29:59Z"
+   "checked_at": "2026-12-18T14:20:59Z"
   }
  ],
  "items": [
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1712,
+   "time": "2026-12-18T14:05:21Z",
+   "text": "🟣 Omega Builders: Special Year-End Edition In less than one hour, at 3 PM UTC, we will host \"What We Built Together in 2026\" to celebrate a year of progress with Omega…",
+   "body": "🟣 Omega Builders: Special Year-End Edition In less than one hour, at 3 PM UTC, we will host \"What We Built Together in 2026\" to celebrate a year of progress with Omega and recognize our community’s contributions. Community members will demonstrate projects they developed independently and during this year's build events, sharing their experiences and lessons learned. We will also discuss what you would like to build in 2027 and how we can support your work. Add the event to your calendar and join us: https://shorturl.at/R6cgQ —— Stay Up to Date With the Latest SingularityNET News and Updates: X l LinkedIn l Discord l Facebook l Instagram l Linktree",
+   "url": "https://t.me/snetann/1712",
+   "added": "2026-12-18T14:20:59Z",
+   "sum": {
+    "fr": "Omega Builders célèbre l'année avec un événement en direct à 15h UTC pour présenter les projets de la communauté et planifier 2027.",
+    "en": "Omega Builders celebrates the year with a live event at 3 PM UTC to showcase community projects and plan for 2027."
+   }
+  },
   {
    "channel": "snetann",
    "who": "snet",
@@ -568,20 +582,6 @@
    "sum": {
     "fr": "ASI:Cloud célèbre sa transition vers une infrastructure IA permissionless complète en 2025, avec un accélérateur et une roadmap 2026.",
     "en": "ASI:Cloud celebrates its evolution into full-stack permissionless AI infrastructure in 2025, featuring an accelerator and 2026 roadmap."
-   }
-  },
-  {
-   "channel": "CUDOSAnnouncement",
-   "who": "cudos",
-   "id": 1149,
-   "time": "2025-12-22T17:42:19Z",
-   "text": "𝗪𝗲’𝘃𝗲 𝗹𝗮𝘂𝗻𝗰𝗵𝗲𝗱 𝘁𝘄𝗼 𝗮𝗴𝗲𝗻𝘁𝗶𝗰-𝗿𝗲𝗮𝗱𝘆, 𝗼𝗽𝗲𝗻-𝘄𝗲𝗶𝗴𝗵𝘁 𝗠𝗶𝘅𝘁𝘂𝗿𝗲-𝗼𝗳-𝗘𝘅𝗽𝗲𝗿𝘁𝘀 𝗺𝗼𝗱𝗲𝗹𝘀 𝗼𝗻 🙌 𝗔𝗦𝗜:𝗖𝗹𝗼𝘂𝗱 They’re efficient. Permissionless. And live now. 🧠 𝗴𝗽𝘁-𝗼𝘀𝘀-𝟭𝟮𝟬𝗯 A flagship…",
-   "body": "𝗪𝗲’𝘃𝗲 𝗹𝗮𝘂𝗻𝗰𝗵𝗲𝗱 𝘁𝘄𝗼 𝗮𝗴𝗲𝗻𝘁𝗶𝗰-𝗿𝗲𝗮𝗱𝘆, 𝗼𝗽𝗲𝗻-𝘄𝗲𝗶𝗴𝗵𝘁 𝗠𝗶𝘅𝘁𝘂𝗿𝗲-𝗼𝗳-𝗘𝘅𝗽𝗲𝗿𝘁𝘀 𝗺𝗼𝗱𝗲𝗹𝘀 𝗼𝗻 🙌 𝗔𝗦𝗜:𝗖𝗹𝗼𝘂𝗱 They’re efficient. Permissionless. And live now. 🧠 𝗴𝗽𝘁-𝗼𝘀𝘀-𝟭𝟮𝟬𝗯 A flagship open-weight model from OpenAI’s ecosystem: ~117B total parameters, 5.1B active per token, with ≈130K context. Apache-2.0 licensed, ideal for tool-using assistants, structured outputs, and full chain-of-thought workflows. 🧠 𝗠𝗶𝗻𝗶𝗠𝗮𝘅 𝗠𝟮 A 230B MoE model tuned for coding, planning, and orchestration: 10B active per token, with support for 128K-196K token contexts. Built for multi-step agents, IDE copilots, and code-rich automation systems. Run them on 🙌 ASI:Cloud: • No KYC • Wallet-based access • Pay-per-token APIs • Instant…",
-   "url": "https://t.me/CUDOSAnnouncement/1149",
-   "added": "2026-12-16T05:11:30Z",
-   "sum": {
-    "fr": "ASI:Cloud lance deux modèles open-weight Mixture-of-Experts, gpt-oss-120b et MiniMax M2, pour agents autonomes.",
-    "en": "ASI:Cloud launches two open-weight MoE models, gpt-oss-120b and MiniMax M2, for autonomous agents."
    }
   }
  ]

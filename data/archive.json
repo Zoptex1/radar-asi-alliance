@@ -1,8 +1,24 @@
 {
- "generated_at": "2026-12-18T13:29:59Z",
- "count": 122,
+ "generated_at": "2026-12-18T14:20:59Z",
+ "count": 123,
  "since": "2025-03-10T07:49:36Z",
  "items": [
+  {
+   "time": "2026-12-18T14:05:21Z",
+   "kind": "telegram",
+   "source": "SingularityNET",
+   "title": {
+    "en": "Omega Builders celebrates the year with a live event at 3 PM UTC to showcase community projects and plan for 2027.",
+    "fr": "Omega Builders célèbre l'année avec un événement en direct à 15h UTC pour présenter les projets de la communauté et planifier 2027."
+   },
+   "url": "https://t.me/snetann/1712",
+   "added": "2026-12-18T14:20:59Z",
+   "x": "🟣 Omega Builders: Special Year-End Edition In less than one hour, at 3 PM UTC, we will host \"What We Built Together in 2026\" to celebrate a year of progress with Omega and recognize our community’s contributions. Community members will demonstrate projects they developed independently and during this year's build events, sharing their experiences and lessons learned. We will also discuss what you would like to build in 2027 and how we can support your work. Add the event to your calendar and join us: https://shorturl.at/R6cgQ —— Stay Up to Date With the Latest SingularityNET News and Updates: ",
+   "p": [
+    "snet",
+    "omega-builders"
+   ]
+  },
   {
    "time": "2026-12-18T09:00:00Z",
    "kind": "press",
