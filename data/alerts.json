@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-18T18:00:49Z",
+ "generated_at": "2026-12-18T18:45:37Z",
  "items": [
+  {
+   "id": "m-69ef34741f2eaa",
+   "time": "2026-12-18T18:45:37Z",
+   "level": "medium",
+   "kind": "news",
+   "title": {
+    "fr": "Nouvelle annonce officielle : SingularityNET Announcements",
+    "en": "New official announcement: SingularityNET Announcements"
+   },
+   "detail": {
+    "fr": "🟣 SingularityNET and the ASI Alliance Appoint Jordan Wagner as Chief Marketing Officer We are pleased to announce the appointment of Jordan Wagner as Chief Marketing Officer of SingularityNET and the Artificial Superintelligence (ASI) Alliance. Jordan brings more than a decade of experience in…",
+    "en": "🟣 SingularityNET and the ASI Alliance Appoint Jordan Wagner as Chief Marketing Officer We are pleased to announce the appointment of Jordan Wagner as Chief Marketing Officer of SingularityNET and the Artificial Superintelligence (ASI) Alliance. Jordan brings more than a decade of experience in…"
+   },
+   "url": "https://t.me/snetann/1713",
+   "pushed": false
+  },
   {
    "id": "m-af20c6f09f7745",
    "time": "2026-12-18T14:21:23Z",
@@ -195,7 +211,7 @@
   }
  ],
  "state": {
-  "last_price": 0.0895,
-  "last_check": "2026-12-18T18:00:49Z"
+  "last_price": 0.0905,
+  "last_check": "2026-12-18T18:45:37Z"
  }
 }

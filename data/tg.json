@@ -1,29 +1,43 @@
 {
- "generated_at": "2026-12-18T18:00:24Z",
+ "generated_at": "2026-12-18T18:44:52Z",
  "channels": [
   {
    "handle": "snetann",
    "name": "SingularityNET Announcements",
-   "last_id": 1712,
+   "last_id": 1713,
    "last_post": "2026-12-18",
-   "checked_at": "2026-12-18T18:00:24Z"
+   "checked_at": "2026-12-18T18:44:52Z"
   },
   {
    "handle": "Fetch_AI_Announcements",
    "name": "Fetch.ai Announcements",
    "last_id": 1649,
    "last_post": "2026-12-17",
-   "checked_at": "2026-12-18T18:00:24Z"
+   "checked_at": "2026-12-18T18:44:52Z"
   },
   {
    "handle": "CUDOSAnnouncement",
    "name": "ASI:Cloud (CUDOS) Announcements",
    "last_id": 1161,
    "last_post": "2026-10-27",
-   "checked_at": "2026-12-18T18:00:24Z"
+   "checked_at": "2026-12-18T18:44:52Z"
   }
  ],
  "items": [
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1713,
+   "time": "2026-12-18T18:16:47Z",
+   "text": "🟣 SingularityNET and the ASI Alliance Appoint Jordan Wagner as Chief Marketing Officer We are pleased to announce the appointment of Jordan Wagner as Chief Marketing…",
+   "body": "🟣 SingularityNET and the ASI Alliance Appoint Jordan Wagner as Chief Marketing Officer We are pleased to announce the appointment of Jordan Wagner as Chief Marketing Officer of SingularityNET and the Artificial Superintelligence (ASI) Alliance. Jordan brings more than a decade of experience in go-to-market strategy and operations. She leads global marketing, brand strategy and events across both organizations, including the AGI and BGI conference series. Working with our teams, she shapes each organization’s distinct positioning, leads product launch campaigns and brings our research and technology to developers and wider audiences. Read the full announcement…",
+   "url": "https://t.me/snetann/1713",
+   "added": "2026-12-18T18:44:52Z",
+   "sum": {
+    "fr": "SingularityNET et l'Alliance ASI nomment Jordan Wagner comme directrice du marketing.",
+    "en": "SingularityNET and the ASI Alliance appoint Jordan Wagner as Chief Marketing Officer."
+   }
+  },
   {
    "channel": "snetann",
    "who": "snet",
@@ -568,20 +582,6 @@
    "sum": {
     "fr": "La nouvelle version d'ASI:Cloud intègre WalletConnect, des reçus PDF et une interface utilisateur améliorée pour plus de fluidité.",
     "en": "The new ASI:Cloud version integrates WalletConnect, PDF receipts, and an improved UI for smoother user experience."
-   }
-  },
-  {
-   "channel": "CUDOSAnnouncement",
-   "who": "cudos",
-   "id": 1150,
-   "time": "2025-12-31T20:12:17Z",
-   "text": "🎉 2025 was a foundational year for 🙌 ASI:Cloud — we evolved from early access to a full-stack, permissionless #AI infrastructure layer. Here’s our year in review and…",
-   "body": "🎉 2025 was a foundational year for 🙌 ASI:Cloud — we evolved from early access to a full-stack, permissionless #AI infrastructure layer. Here’s our year in review and what’s coming next 👇 🌐 September 2025 — Early Access Launch • Permissionless compute • Crypto-native design • Instant inference deployments • Powered by CUDOS, co-developed with @S_Compute, built with the @ASI_Alliance 🚀 October 2025 — Public Release • Wallet-based access • OpenAI-compatible APIs • Pay-per-use pricing • No accounts. No contracts. No KYC. 🧠 November 2025 — ASI:Accelerator Launch Supporting: • #AI startups • #Web3 protocols • Research & enterprise pilots 📩 Apply to take part: cudos.org/accelerator 🔮 2026 Roadmap…",
-   "url": "https://t.me/CUDOSAnnouncement/1150",
-   "added": "2026-12-16T05:11:30Z",
-   "sum": {
-    "fr": "ASI:Cloud célèbre sa transition vers une infrastructure IA permissionless complète en 2025, avec un accélérateur et une roadmap 2026.",
-    "en": "ASI:Cloud celebrates its evolution into full-stack permissionless AI infrastructure in 2025, featuring an accelerator and 2026 roadmap."
    }
   }
  ]

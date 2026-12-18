@@ -1,8 +1,25 @@
 {
- "generated_at": "2026-12-18T18:00:24Z",
- "count": 143,
+ "generated_at": "2026-12-18T18:44:52Z",
+ "count": 144,
  "since": "2025-03-10T07:49:36Z",
  "items": [
+  {
+   "time": "2026-12-18T18:16:47Z",
+   "kind": "telegram",
+   "source": "SingularityNET",
+   "title": {
+    "en": "SingularityNET and the ASI Alliance appoint Jordan Wagner as Chief Marketing Officer.",
+    "fr": "SingularityNET et l'Alliance ASI nomment Jordan Wagner comme directrice du marketing."
+   },
+   "url": "https://t.me/snetann/1713",
+   "added": "2026-12-18T18:44:52Z",
+   "x": "🟣 SingularityNET and the ASI Alliance Appoint Jordan Wagner as Chief Marketing Officer We are pleased to announce the appointment of Jordan Wagner as Chief Marketing Officer of SingularityNET and the Artificial Superintelligence (ASI) Alliance. Jordan brings more than a decade of experience in go-to-market strategy and operations. She leads global marketing, brand strategy and events across both organizations, including the AGI and BGI conference series. Working with our teams, she shapes each organization’s distinct positioning, leads product launch campaigns and brings our research and techn",
+   "p": [
+    "asi-alliance",
+    "snet",
+    "bgi"
+   ]
+  },
   {
    "time": "2026-12-18T14:05:21Z",
    "kind": "telegram",
@@ -1161,7 +1178,7 @@
    "source": "ASI Alliance (blogue)",
    "title": {
     "en": "ASI Product & Development Updates — Edition 12",
-    "fr": "ASI Product & Development Updates — Edition 12"
+    "fr": "Mises à jour produits et développement de l'ASI — Édition 12"
    },
    "url": "https://superintelligence.io/asi-product-development-updates-edition-12/",
    "added": "2026-12-18T17:19:19Z",
@@ -1205,7 +1222,7 @@
    "source": "ASI Alliance (blogue)",
    "title": {
     "en": "ASI Product & Development Updates — Edition 11",
-    "fr": "ASI Product & Development Updates — Edition 11"
+    "fr": "Mises à jour produits et développement de l'ASI — Édition 11"
    },
    "url": "https://superintelligence.io/asi-product-development-updates-edition-11/",
    "added": "2026-12-18T17:19:19Z",
@@ -1249,7 +1266,7 @@
    "source": "ASI Alliance (blogue)",
    "title": {
     "en": "ASI Product & Development Updates — Edition 10",
-    "fr": "ASI Product & Development Updates — Edition 10"
+    "fr": "Mises à jour produits et développement de l'ASI — Édition 10"
    },
    "url": "https://superintelligence.io/asi-product-development-updates-edition-10/",
    "added": "2026-12-18T17:19:19Z",
@@ -1263,7 +1280,7 @@
    "source": "ASI Alliance (blogue)",
    "title": {
     "en": "ASI Product & Development Updates — Edition 9",
-    "fr": "ASI Product & Development Updates — Edition 9"
+    "fr": "Mises à jour produits et développement de l'ASI — Édition 9"
    },
    "url": "https://superintelligence.io/asi-product-development-updates-edition-9/",
    "added": "2026-12-18T17:19:19Z",

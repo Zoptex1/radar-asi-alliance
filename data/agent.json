@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-18T18:00:24Z",
+ "generated_at": "2026-12-18T18:44:52Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0895,
-  "chg24_pct": -2.823,
-  "chg7_pct": 1.359,
-  "chg30_pct": -30.5,
-  "btc_chg7_pct": -2.785,
+  "usd": 0.0905,
+  "chg24_pct": -1.737,
+  "chg7_pct": 1.8,
+  "chg30_pct": -29.7,
+  "btc_chg7_pct": -1.878,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin, comme les autres jetons d'IA (FET +1,4 %, Bitcoin −2,8 %, jetons d'IA +2,2 % en moyenne) : c'est tout le secteur de l'IA qui tient mieux.",
-   "en": "Over 7 days, FET is beating Bitcoin, like the other AI tokens (FET +1.4%, Bitcoin −2.8%, AI tokens +2.2% on average): the whole AI sector is holding up better."
+   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin, comme les autres jetons d'IA (FET +1,8 %, Bitcoin −1,9 %, jetons d'IA +3,2 % en moyenne) : c'est tout le secteur de l'IA qui tient mieux.",
+   "en": "Over 7 days, FET is beating Bitcoin, like the other AI tokens (FET +1.8%, Bitcoin −1.9%, AI tokens +3.2% on average): the whole AI sector is holding up better."
   },
   "market_mood": {
    "value": 10,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-18T18:00:26Z"
+  "asof": "2026-12-18T18:44:55Z"
  },
  "brief": {
   "date": "2026-12-18",
@@ -75,6 +75,21 @@
   "generated_at": "2026-12-18T10:57:26Z"
  },
  "alerts": [
+  {
+   "id": "m-69ef34741f2eaa",
+   "time": "2026-12-18T18:45:37Z",
+   "level": "medium",
+   "kind": "news",
+   "title": {
+    "fr": "Nouvelle annonce officielle : SingularityNET Announcements",
+    "en": "New official announcement: SingularityNET Announcements"
+   },
+   "detail": {
+    "fr": "🟣 SingularityNET and the ASI Alliance Appoint Jordan Wagner as Chief Marketing Officer We are pleased to announce the appointment of Jordan Wagner as Chief Marketing Officer of SingularityNET and the Artificial Superintelligence (ASI) Alliance. Jordan brings more than a decade of experience in…",
+    "en": "🟣 SingularityNET and the ASI Alliance Appoint Jordan Wagner as Chief Marketing Officer We are pleased to announce the appointment of Jordan Wagner as Chief Marketing Officer of SingularityNET and the Artificial Superintelligence (ASI) Alliance. Jordan brings more than a decade of experience in…"
+   },
+   "url": "https://t.me/snetann/1713"
+  },
   {
    "id": "m-af20c6f09f7745",
    "time": "2026-12-18T14:21:23Z",
@@ -149,24 +164,19 @@
     "en": "🟣 Introducing Hive Notes Introducing Hive Notes, a weekly recap of the latest developments, improvements and fixes in Omega Hive. What’s new Your AI Minds can now reference saved plans, making it easier to pick up where you left off. You can also start building apps without setting up your own API…"
    },
    "url": "https://t.me/snetann/1711"
-  },
-  {
-   "id": "oi-20261217",
-   "time": "2026-12-17T17:21:09Z",
-   "level": "medium",
-   "kind": "derivs",
-   "title": {
-    "fr": "Levier : positions ouvertes +26,4 % en 24 h",
-    "en": "Leverage: open interest +26.4% in 24h"
-   },
-   "detail": {
-    "fr": "Financement neutre (+0,010 % par 8 h) : pas d'excès de levier d'un côté ou de l'autre. Les positions ouvertes grimpent vite (+26,4 % en 24 h) : le levier s'accumule. Sur Gate, 62 % des comptes parient à la hausse.",
-    "en": "Neutral funding (+0.010% per 8h): no excess leverage on either side. Open interest is climbing fast (+26.4% in 24h): leverage is building up. On Gate, 62% of accounts are betting on a rise."
-   },
-   "url": "https://www.coinglass.com/currencies/FET"
   }
  ],
  "news": [
+  {
+   "time": "2026-12-18T18:16:47Z",
+   "kind": "telegram",
+   "source": "SingularityNET",
+   "title": {
+    "en": "SingularityNET and the ASI Alliance appoint Jordan Wagner as Chief Marketing Officer.",
+    "fr": "SingularityNET et l'Alliance ASI nomment Jordan Wagner comme directrice du marketing."
+   },
+   "url": "https://t.me/snetann/1713"
+  },
   {
    "time": "2026-12-18T14:05:21Z",
    "kind": "telegram",
@@ -306,16 +316,6 @@
     "fr": "Réseau Fetch.ai (logiciel des nœuds) : nouvelle version v0.15.2"
    },
    "url": "https://github.com/fetchai/fetchd/releases/tag/v0.15.2"
-  },
-  {
-   "time": "2026-12-14T08:00:00Z",
-   "kind": "press",
-   "source": "Binance",
-   "title": {
-    "en": "Community Information and Market Sentiment #fet | Binance Square",
-    "fr": "Informations sur la communauté et sentiment du marché #fet | Binance Square"
-   },
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0MGZwVTZfUjRJdGZqZ1d1XzFUbVVzQjdOTDBvQUc5ak1wNDBvZVZqYXlzQ3VpT2lFb2FNNUM0eHpMZW5PZV83YnVsT3lTcHVVbmxBdEV0WTA?oc=5"
   }
  ],
  "videos": [
@@ -383,12 +383,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559609206,
+  "bonded_fet": 559609212,
   "apr_est": 9.33,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-18T18:00:24Z",
+  "asof": "2026-12-18T18:44:52Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
@@ -475,16 +475,16 @@
     "superintelligence alliance",
     "alliance asi"
    ],
-   "n30": 7,
+   "n30": 8,
    "last": {
-    "time": "2026-12-11T11:31:31Z",
-    "kind": "blog",
-    "source": "ASI Alliance (blogue)",
+    "time": "2026-12-18T18:16:47Z",
+    "kind": "telegram",
+    "source": "SingularityNET",
     "title": {
-     "en": "ASI Product & Development Updates — Edition 21",
-     "fr": "Mises à jour produits et développement ASI — Édition 21"
+     "en": "SingularityNET and the ASI Alliance appoint Jordan Wagner as Chief Marketing Officer.",
+     "fr": "SingularityNET et l'Alliance ASI nomment Jordan Wagner comme directrice du marketing."
     },
-    "url": "https://superintelligence.io/asi-product-development-updates-edition-21/"
+    "url": "https://t.me/snetann/1713"
    }
   },
   {
@@ -545,16 +545,16 @@
    "kw": [
     "singularity ?net"
    ],
-   "n30": 20,
+   "n30": 21,
    "last": {
-    "time": "2026-12-18T14:05:21Z",
+    "time": "2026-12-18T18:16:47Z",
     "kind": "telegram",
     "source": "SingularityNET",
     "title": {
-     "en": "Omega Builders celebrates the year with a live event at 3 PM UTC to showcase community projects and plan for 2027.",
-     "fr": "Omega Builders célèbre l'année avec un événement en direct à 15h UTC pour présenter les projets de la communauté et planifier 2027."
+     "en": "SingularityNET and the ASI Alliance appoint Jordan Wagner as Chief Marketing Officer.",
+     "fr": "SingularityNET et l'Alliance ASI nomment Jordan Wagner comme directrice du marketing."
     },
-    "url": "https://t.me/snetann/1712"
+    "url": "https://t.me/snetann/1713"
    }
   },
   {
@@ -1468,8 +1468,17 @@
     "beneficial agi",
     "open build"
    ],
-   "n30": 0,
-   "last": null
+   "n30": 1,
+   "last": {
+    "time": "2026-12-18T18:16:47Z",
+    "kind": "telegram",
+    "source": "SingularityNET",
+    "title": {
+     "en": "SingularityNET and the ASI Alliance appoint Jordan Wagner as Chief Marketing Officer.",
+     "fr": "SingularityNET et l'Alliance ASI nomment Jordan Wagner comme directrice du marketing."
+    },
+    "url": "https://t.me/snetann/1713"
+   }
   },
   {
    "id": "agi-conf",
