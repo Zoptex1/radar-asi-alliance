@@ -1,8 +1,41 @@
 {
- "generated_at": "2026-12-18T05:16:55Z",
+ "generated_at": "2026-12-18T05:58:40Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-18T05:36:11Z",
+   "fet": 147304,
+   "usd": 13331,
+   "from": "0x86a067030a9668c13ff2a8c4d5415afc776d4c63",
+   "from_label": "Binance Deposit",
+   "to": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
+   "to_label": null,
+   "kind": "from_exchange",
+   "hash": "0xf4d1749ca1cc02c11d69da920a11a521acd5d76fc2125e5acb54aff331308124"
+  },
+  {
+   "time": "2026-12-18T05:31:11Z",
+   "fet": 147304,
+   "usd": 13331,
+   "from": "0xb334a61a6209f14b5fa5f1684a4ed7621f66e1ef",
+   "from_label": "BtcTurk 17",
+   "to": "0x86a067030a9668c13ff2a8c4d5415afc776d4c63",
+   "to_label": "Binance Deposit",
+   "kind": "to_exchange",
+   "hash": "0x5110236a355cac16fe65dfb0c5fd316b6c2acec4b3921db764c142e7ccac60ba"
+  },
+  {
+   "time": "2026-12-18T05:27:47Z",
+   "fet": 910979,
+   "usd": 82444,
+   "from": "0x6455327f820edd69c4cd665b995e0fec679d7f9e",
+   "from_label": "Gate.io Deposit",
+   "to": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+   "to_label": "Gate.io: Hot Wallet",
+   "kind": "exchange_internal",
+   "hash": "0x93a093f2fd4f50f69435613a8516e45ddfe3e64bc7c509de69ddbd426f39a84d"
+  },
   {
    "time": "2026-12-18T05:14:47Z",
    "fet": 224018,
@@ -2169,39 +2202,6 @@
    "to_label": null,
    "kind": "from_exchange",
    "hash": "0xc11860bbf146b00cd625a231f882043c63ffe4438c82b6c912d43c6bfc205e39"
-  },
-  {
-   "time": "2026-12-16T21:04:35Z",
-   "fet": 436000,
-   "usd": 34531,
-   "from": "0x66e91288f3b6a2589361bc804e39efebfcf212f5",
-   "from_label": "ByBit Deposit",
-   "to": "0x187c9fbf5bd0f266883c03f320260c407c7b4100",
-   "to_label": "Bybit: Wallet 26",
-   "kind": "exchange_internal",
-   "hash": "0x91f0244bffb3ca719cdc53882ed36939afaa0e9e3cfe9aebf9d671cf4d4bbea0"
-  },
-  {
-   "time": "2026-12-16T20:46:23Z",
-   "fet": 117000,
-   "usd": 9313,
-   "from": "0x56fc565c9c3c176051939f399131adde005933f4",
-   "from_label": "KuCoin Deposit",
-   "to": "0x58edf78281334335effa23101bbe3371b6a36a51",
-   "to_label": "KuCoin: Hot Wallet",
-   "kind": "exchange_internal",
-   "hash": "0x42576c31e761a6acda0ff81f253a1f5bf5e01164eaff423ecb6d562309e8e2b7"
-  },
-  {
-   "time": "2026-12-16T20:45:35Z",
-   "fet": 1000000,
-   "usd": 79600,
-   "from": "0xb009ee5fedcce427a52effcc2e0963a7aed2029a",
-   "from_label": null,
-   "to": "0xa4e0e91ca4966623b6092ca9d1cc89a3988eab48",
-   "to_label": null,
-   "kind": "wallet_to_wallet",
-   "hash": "0x271de8afb0a68a1687b1121d15bc0a70761457ef57f596f98c522bf16ce7f8a7"
   }
  ],
  "flows": {
@@ -2218,10 +2218,10 @@
    "wd_usd": 877448
   },
   "2026-12-18": {
-   "dep": 3410169,
-   "wd": 1343326,
-   "dep_usd": 312025,
-   "wd_usd": 122054
+   "dep": 3557473,
+   "wd": 1490630,
+   "dep_usd": 325356,
+   "wd_usd": 135385
   }
  },
  "flows_since": "2026-12-16T16:56:35Z"
