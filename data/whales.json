@@ -1,8 +1,52 @@
 {
- "generated_at": "2026-12-18T09:30:11Z",
+ "generated_at": "2026-12-18T10:18:03Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-18T10:15:11Z",
+   "fet": 386561,
+   "usd": 34597,
+   "from": "0x317550ce9ed28b6a582c80dd4ba3311a899f7395",
+   "from_label": null,
+   "to": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "to_label": "Coinbase Exchange: Hot Wallet",
+   "kind": "to_exchange",
+   "hash": "0xeee9345de02521f044a743973bfbd7888678f78dcd6614eb966ea94f3eb8b900"
+  },
+  {
+   "time": "2026-12-18T10:12:59Z",
+   "fet": 118351,
+   "usd": 10592,
+   "from": "0xe30e7386d56c8b2261e9f8a492037d659774434b",
+   "from_label": null,
+   "to": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+   "to_label": "Coinbase Exchange: Hot Wallet",
+   "kind": "to_exchange",
+   "hash": "0x0c5b807acf2497af3f4a1d3c2a57136844dd89f11804c9c259b4e9b35d39d0c7"
+  },
+  {
+   "time": "2026-12-18T10:11:11Z",
+   "fet": 386493,
+   "usd": 34591,
+   "from": "0x58edf78281334335effa23101bbe3371b6a36a51",
+   "from_label": "KuCoin: Hot Wallet",
+   "to": "0x317550ce9ed28b6a582c80dd4ba3311a899f7395",
+   "to_label": null,
+   "kind": "from_exchange",
+   "hash": "0x1d1e60b6a62af40834cd6e788ba7d1c65f7c03d7138695a84ddd35eedc5878aa"
+  },
+  {
+   "time": "2026-12-18T10:08:47Z",
+   "fet": 118351,
+   "usd": 10592,
+   "from": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
+   "from_label": null,
+   "to": "0xe30e7386d56c8b2261e9f8a492037d659774434b",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0xdf31f98b75a00159aa777ada58e4af5b2a250b92871372217e10c65f2577e786"
+  },
   {
    "time": "2026-12-18T09:24:11Z",
    "fet": 1113405,
@@ -2158,50 +2202,6 @@
    "to_label": null,
    "kind": "from_exchange",
    "hash": "0x25ddfead96d7a3138e0c2bc57fbae1cd8d1497834b6ea96944b15dc4b0188d5e"
-  },
-  {
-   "time": "2026-12-17T06:49:47Z",
-   "fet": 153119,
-   "usd": 12985,
-   "from": "0xb334a61a6209f14b5fa5f1684a4ed7621f66e1ef",
-   "from_label": "BtcTurk 17",
-   "to": "0x86a067030a9668c13ff2a8c4d5415afc776d4c63",
-   "to_label": "Binance Deposit",
-   "kind": "to_exchange",
-   "hash": "0x60a25cff334a17e46d06eaa1e57a9a4c904fff4a58072e3cb741a7848efc4054"
-  },
-  {
-   "time": "2026-12-17T06:43:47Z",
-   "fet": 332000,
-   "usd": 28154,
-   "from": "0xf8191d98ae98d2f7abdfb63a9b0b812b93c873aa",
-   "from_label": "Wintermute 4",
-   "to": "0x8afd8542540a2c5ce26d01ac3ae6cc1e9c32568f",
-   "to_label": "KuCoin Deposit",
-   "kind": "to_exchange",
-   "hash": "0x00ab0d79cb89818386e09b5f311c73df73b811d71cd2c3b014c470599d20cf63"
-  },
-  {
-   "time": "2026-12-17T06:18:23Z",
-   "fet": 100000,
-   "usd": 8480,
-   "from": "0xd1f6a06e614eb10b880584684fe132caa6d4d95b",
-   "from_label": null,
-   "to": "0x9642b23ed1e01df1092b92641051881a322f5d4e",
-   "to_label": "MEXC 21",
-   "kind": "to_exchange",
-   "hash": "0x1532419ff4d4de0818d5d122d1eb215781fc73d00aefe6a34c741553f1740e25"
-  },
-  {
-   "time": "2026-12-17T06:16:47Z",
-   "fet": 100000,
-   "usd": 8480,
-   "from": "0x187c9fbf5bd0f266883c03f320260c407c7b4100",
-   "from_label": "Bybit: Wallet 26",
-   "to": "0xd1f6a06e614eb10b880584684fe132caa6d4d95b",
-   "to_label": null,
-   "kind": "from_exchange",
-   "hash": "0x843eb7cd41fb427efe5d736aee4c31109073fc774fa5015dbdb2355be5db9ddd"
   }
  ],
  "flows": {
@@ -2218,10 +2218,10 @@
    "wd_usd": 877448
   },
   "2026-12-18": {
-   "dep": 4137382,
-   "wd": 5718194,
-   "dep_usd": 377458,
-   "wd_usd": 516568
+   "dep": 4642294,
+   "wd": 6104687,
+   "dep_usd": 422647,
+   "wd_usd": 551159
   }
  },
  "flows_since": "2026-12-16T16:56:35Z"
