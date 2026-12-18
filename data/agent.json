@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-18T04:52:42Z",
+ "generated_at": "2026-12-18T05:16:46Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0911,
-  "chg24_pct": 10.157,
-  "chg7_pct": 2.59,
-  "chg30_pct": -29.3,
-  "btc_chg7_pct": -4.431,
+  "usd": 0.0906,
+  "chg24_pct": 8.244,
+  "chg7_pct": 3.303,
+  "chg30_pct": -29.7,
+  "btc_chg7_pct": -4.387,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin, comme les autres jetons d'IA (FET +2,6 %, Bitcoin −4,4 %, jetons d'IA +0,6 % en moyenne) : c'est tout le secteur de l'IA qui tient mieux.",
-   "en": "Over 7 days, FET is beating Bitcoin, like the other AI tokens (FET +2.6%, Bitcoin −4.4%, AI tokens +0.6% on average): the whole AI sector is holding up better."
+   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin, comme les autres jetons d'IA (FET +3,3 %, Bitcoin −4,4 %, jetons d'IA +0,4 % en moyenne) : c'est tout le secteur de l'IA qui tient mieux.",
+   "en": "Over 7 days, FET is beating Bitcoin, like the other AI tokens (FET +3.3%, Bitcoin −4.4%, AI tokens +0.4% on average): the whole AI sector is holding up better."
   },
   "market_mood": {
    "value": 8,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-18T04:52:44Z"
+  "asof": "2026-12-18T05:16:47Z"
  },
  "brief": {
   "date": "2026-12-17",
@@ -393,12 +393,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559564840,
+  "bonded_fet": 559564873,
   "apr_est": 9.33,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-18T04:52:42Z",
+  "asof": "2026-12-18T05:16:46Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
@@ -446,12 +446,6 @@
   }
  ],
  "next_dates": [
-  {
-   "date": "2026-12-17",
-   "fr": "Athena, le mode travail approfondi d'ASI:One, se lance sur Product Hunt.",
-   "en": "Athena, ASI:One's deep-work mode, launches on Product Hunt.",
-   "url": "https://x.com/Fetch_ai"
-  },
   {
    "date": "2026-12-18",
    "fr": "Omega Builders : séance spéciale de fin d'année",
