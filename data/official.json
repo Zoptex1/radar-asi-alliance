@@ -1,46 +1,46 @@
 {
- "generated_at": "2026-12-18T02:15:53Z",
+ "generated_at": "2026-12-18T02:52:44Z",
  "sources": [
   {
    "key": "snet-blog",
    "name": "SingularityNET (blogue)",
    "url": "https://singularitynet.io/blog/",
-   "checked_at": "2026-12-18T02:15:53Z",
+   "checked_at": "2026-12-18T02:52:44Z",
    "last_post": "2026-12-10"
   },
   {
    "key": "asi-blog",
    "name": "ASI Alliance (blogue)",
    "url": "https://superintelligence.io/blog/",
-   "checked_at": "2026-12-18T02:15:53Z",
+   "checked_at": "2026-12-18T02:52:44Z",
    "last_post": "2026-12-11"
   },
   {
    "key": "yt-asi",
    "name": "ASI Alliance (YouTube)",
    "url": "https://www.youtube.com/channel/UC4Ifwf-4s7OHl4ycAUtuxrQ",
-   "checked_at": "2026-12-18T02:15:53Z",
+   "checked_at": "2026-12-18T02:52:44Z",
    "last_post": "2026-10-20"
   },
   {
    "key": "yt-snet",
    "name": "SingularityNET (YouTube)",
    "url": "https://www.youtube.com/channel/UCbTE8vfz5zuEK5uRnc2yjrw",
-   "checked_at": "2026-12-18T02:15:53Z",
+   "checked_at": "2026-12-18T02:52:44Z",
    "last_post": "2026-12-15"
   },
   {
    "key": "yt-fetch",
    "name": "Fetch.ai (YouTube)",
    "url": "https://www.youtube.com/channel/UCrEQK_X2Vm1kCtftlRoodXA",
-   "checked_at": "2026-12-18T02:15:53Z",
+   "checked_at": "2026-12-18T02:52:44Z",
    "last_post": "2025-05-06"
   },
   {
    "key": "yt-cudos",
    "name": "ASI:Cloud (YouTube)",
    "url": "https://www.youtube.com/channel/UCbS48Q09D5xMDCVX0T_OeCw",
-   "checked_at": "2026-12-18T02:15:53Z",
+   "checked_at": "2026-12-18T02:52:44Z",
    "last_post": "2026-01-23"
   }
  ],
