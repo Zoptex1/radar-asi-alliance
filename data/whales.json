@@ -1,8 +1,41 @@
 {
- "generated_at": "2026-12-18T00:18:02Z",
+ "generated_at": "2026-12-18T00:52:41Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-18T00:42:11Z",
+   "fet": 100000,
+   "usd": 9160,
+   "from": "0x319a9f479dd4df32e0bc88e2c3394cd8ec641f44",
+   "from_label": "Binance Deposit",
+   "to": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
+   "to_label": null,
+   "kind": "from_exchange",
+   "hash": "0x988617c2e196a18358bcc61e0b877c3536656ab912b982d57fcb6ee89161af9c"
+  },
+  {
+   "time": "2026-12-18T00:41:47Z",
+   "fet": 100000,
+   "usd": 9160,
+   "from": "0x442cfb5dcb07e1ec92ece8344bf701a3206308d9",
+   "from_label": null,
+   "to": "0x319a9f479dd4df32e0bc88e2c3394cd8ec641f44",
+   "to_label": "Binance Deposit",
+   "kind": "to_exchange",
+   "hash": "0x2af60e63e27ea3ebca51751c7f3e19a09a5d52cfa036d4834dd8cca65e32aa11"
+  },
+  {
+   "time": "2026-12-18T00:27:59Z",
+   "fet": 709228,
+   "usd": 64965,
+   "from": "0x6455327f820edd69c4cd665b995e0fec679d7f9e",
+   "from_label": "Gate.io Deposit",
+   "to": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+   "to_label": "Gate.io: Hot Wallet",
+   "kind": "exchange_internal",
+   "hash": "0x9f1a678498f816dc473caf9b8f20f0d15ac902f8d348d09b6662fdffb8e14242"
+  },
   {
    "time": "2026-12-18T00:12:59Z",
    "fet": 1243326,
@@ -2169,39 +2202,6 @@
    "to_label": "Robinhood 5",
    "kind": "from_exchange",
    "hash": "0x0aa255a6167800d896d4d8ac9017d8115a63607bbd769dfc9e0722babfed920e"
-  },
-  {
-   "time": "2026-12-16T17:04:59Z",
-   "fet": 634407,
-   "usd": 49991,
-   "from": "0x58edf78281334335effa23101bbe3371b6a36a51",
-   "from_label": "KuCoin: Hot Wallet",
-   "to": "0xf8191d98ae98d2f7abdfb63a9b0b812b93c873aa",
-   "to_label": "Wintermute 4",
-   "kind": "from_exchange",
-   "hash": "0xa95e2b601ba43d572108e7f48cbb6ffa1e727c4594811ea08298da089469dd54"
-  },
-  {
-   "time": "2026-12-16T16:44:35Z",
-   "fet": 446674,
-   "usd": 35421,
-   "from": "0xdc2692379ef39a8a115ccdf56080645d35d1eb20",
-   "from_label": null,
-   "to": "0xab782bc7d4a2b306825de5a7730034f8f63ee1bc",
-   "to_label": "Bitvavo: Hot 3",
-   "kind": "to_exchange",
-   "hash": "0xdfe411e6a570338f6d62d607607941bfb7aba42bb17812491ebd202727d32468"
-  },
-  {
-   "time": "2026-12-16T16:35:11Z",
-   "fet": 800000,
-   "usd": 62960,
-   "from": "0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23",
-   "from_label": "KuCoin: Hot Wallet",
-   "to": "0x58edf78281334335effa23101bbe3371b6a36a51",
-   "to_label": "KuCoin: Hot Wallet",
-   "kind": "exchange_internal",
-   "hash": "0xdc78d5e0a2a70ffd2a9083dc3c9031f0b63d11d79d00ee069bf01cfecd66d3dd"
   }
  ],
  "flows": {
@@ -2218,10 +2218,10 @@
    "wd_usd": 877448
   },
   "2026-12-18": {
-   "dep": 211019,
-   "wd": 1243326,
-   "dep_usd": 19161,
-   "wd_usd": 112894
+   "dep": 311019,
+   "wd": 1343326,
+   "dep_usd": 28321,
+   "wd_usd": 122054
   }
  },
  "flows_since": "2026-12-16T16:56:35Z"
