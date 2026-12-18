@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:52:40Z",
+ "generated_at": "2026-12-18T17:19:19Z",
  "count": 47,
  "orgs": {
   "asi": 6,
@@ -9,7 +9,7 @@
   "past": 1,
   "eco": 11
  },
- "archive_count": 123,
+ "archive_count": 143,
  "archive_since": "2025-03-10T07:49:36Z",
  "projects": [
   {
@@ -32,8 +32,8 @@
      "https://superintelligence.io/blog/"
     ]
    ],
-   "n_all": 32,
-   "n30": 6,
+   "n_all": 52,
+   "n30": 7,
    "last": "2026-12-11T11:31:31Z",
    "mentions": [
     {
