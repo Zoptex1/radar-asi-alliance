@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-17T23:48:27Z",
+ "generated_at": "2026-12-18T00:17:55Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0889,
-  "chg24_pct": 10.435,
-  "chg7_pct": 2.89,
-  "chg30_pct": -33.5,
-  "btc_chg7_pct": -4.869,
+  "usd": 0.0908,
+  "chg24_pct": 12.376,
+  "chg7_pct": 4.488,
+  "chg30_pct": -29.5,
+  "btc_chg7_pct": -3.329,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin et que les autres jetons d'IA (FET +2,9 %, Bitcoin −4,9 %, jetons d'IA −0,8 % en moyenne) : il résiste mieux que le marché.",
-   "en": "Over 7 days, FET is doing better than Bitcoin and the other AI tokens (FET +2.9%, Bitcoin −4.9%, AI tokens −0.8% on average): it is holding up better than the market."
+   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin et que les autres jetons d'IA (FET +4,5 %, Bitcoin −3,3 %, jetons d'IA +0,8 % en moyenne) : il résiste mieux que le marché.",
+   "en": "Over 7 days, FET is doing better than Bitcoin and the other AI tokens (FET +4.5%, Bitcoin −3.3%, AI tokens +0.8% on average): it is holding up better than the market."
   },
   "market_mood": {
    "value": 8,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-17T23:48:29Z"
+  "asof": "2026-12-18T00:17:57Z"
  },
  "brief": {
   "date": "2026-12-17",
@@ -85,6 +85,21 @@
   "generated_at": "2026-12-17T22:57:44Z"
  },
  "alerts": [
+  {
+   "id": "day-20261218-up",
+   "time": "2026-12-18T00:18:16Z",
+   "level": "high",
+   "kind": "price",
+   "title": {
+    "fr": "Le FET bouge de +12,4 % sur 24 h",
+    "en": "FET is moving +12.4% over 24h"
+   },
+   "detail": {
+    "fr": "Prix actuel : 0,0908 $.",
+    "en": "Current price: $0.0908."
+   },
+   "url": "https://www.tradingview.com/chart/?symbol=BINANCE%3AFETUSDT"
+  },
   {
    "id": "ev-2026-12-18-omega builders special year en",
    "time": "2026-12-17T22:58:19Z",
@@ -159,21 +174,6 @@
     "en": "🚀Athena is now live on Product Hunt. Cast your vote today! 💡Athena is ASI:One's deep work mode. It exists for projects that exceed what a conversation can deliver. You supply the brief. Athena researches live sources, performs the analysis, and produces a finished deliverable: an Excel model, a…"
    },
    "url": "https://t.me/Fetch_AI_Announcements/1649"
-  },
-  {
-   "id": "m-27284ad642b3df",
-   "time": "2026-12-16T18:59:54Z",
-   "level": "medium",
-   "kind": "news",
-   "title": {
-    "fr": "Nouvelle annonce officielle : SingularityNET Announcements",
-    "en": "New official announcement: SingularityNET Announcements"
-   },
-   "detail": {
-    "fr": "🟣 Omega Builders: Special Year-End Edition This year, we brought together developers, researchers, and mentors to explore research questions, build applications, and help others get started with the Omega ecosystem. On Friday, December 18, at 3 PM UTC, we will host \"What We Built Together in 2026,\"…",
-    "en": "🟣 Omega Builders: Special Year-End Edition This year, we brought together developers, researchers, and mentors to explore research questions, build applications, and help others get started with the Omega ecosystem. On Friday, December 18, at 3 PM UTC, we will host \"What We Built Together in 2026,\"…"
-   },
-   "url": "https://t.me/snetann/1710"
   }
  ],
  "news": [
@@ -393,12 +393,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559516617,
+  "bonded_fet": 559517198,
   "apr_est": 9.33,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-17T23:48:27Z",
+  "asof": "2026-12-18T00:17:55Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [

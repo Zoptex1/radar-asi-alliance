@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-17T23:48:43Z",
+ "generated_at": "2026-12-18T00:18:16Z",
  "items": [
+  {
+   "id": "day-20261218-up",
+   "time": "2026-12-18T00:18:16Z",
+   "level": "high",
+   "kind": "price",
+   "title": {
+    "fr": "Le FET bouge de +12,4 % sur 24 h",
+    "en": "FET is moving +12.4% over 24h"
+   },
+   "detail": {
+    "fr": "Prix actuel : 0,0908 $.",
+    "en": "Current price: $0.0908."
+   },
+   "url": "https://www.tradingview.com/chart/?symbol=BINANCE%3AFETUSDT",
+   "pushed": false
+  },
   {
    "id": "ev-2026-12-18-omega builders special year en",
    "time": "2026-12-17T22:58:19Z",
@@ -147,7 +163,7 @@
   }
  ],
  "state": {
-  "last_price": 0.0889,
-  "last_check": "2026-12-17T23:48:43Z"
+  "last_price": 0.0908,
+  "last_check": "2026-12-18T00:18:16Z"
  }
 }
