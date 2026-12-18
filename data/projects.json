@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T08:52:36Z",
+ "generated_at": "2026-12-18T09:29:47Z",
  "count": 47,
  "orgs": {
   "asi": 6,
@@ -9,7 +9,7 @@
   "past": 1,
   "eco": 11
  },
- "archive_count": 121,
+ "archive_count": 122,
  "archive_since": "2025-03-10T07:49:36Z",
  "projects": [
   {
@@ -286,10 +286,20 @@
      "https://cudos.org"
     ]
    ],
-   "n_all": 14,
-   "n30": 0,
-   "last": "2026-10-27T18:59:14Z",
+   "n_all": 15,
+   "n30": 1,
+   "last": "2026-12-18T09:00:00Z",
    "mentions": [
+    {
+     "time": "2026-12-18T09:00:00Z",
+     "kind": "press",
+     "source": "ici.fr",
+     "title": {
+      "en": "The class of Little Wizards at the Private Saint-Clément College in Cudos",
+      "fr": "La classe des Petits sorciers du Collège Privé SAINT-CLÉMENT à Cudos"
+     },
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNc2J4Qm8zNExyNFdINlhxYmw5RHJtTWF1bFNtY1ZxZUt3T0hjN1VEVFhlYmVUbC1HMlkzMmsybzF2c1NOVGpCUnBUTmVDd2N0OTkzNm1DYzk5Nmd6NkVuT2lwd2EzejAtU2lnN0RFQXE1MF9HbW11ZUwzWjI1dWlWNXJsd0d1LXZiVVIzbHpELVc5bENPTU1qMGd5V2hERU9SYkR2eUdKa1ZlbWI2UllCZGp0R0JQdjllQlRqa0syZVVoRXRTZzhPT0hFVHQ2cFFyN0VlSG11UkUzdnlnX0xPVlF3?oc=5"
+    },
     {
      "time": "2026-10-27T18:59:14Z",
      "kind": "telegram",
@@ -339,16 +349,6 @@
       "fr": "Redéployez vos jetons vers le nouveau validateur CUDOS suite à la mise à jour de sécurité sur ASI Alliance Network."
      },
      "url": "https://t.me/CUDOSAnnouncement/1156"
-    },
-    {
-     "time": "2026-03-18T18:25:31Z",
-     "kind": "telegram",
-     "source": "ASI:Cloud (CUDOS)",
-     "title": {
-      "en": "Three new open-weight models (MiniMax, Qwen, Z.AI) are added to the ASI:Cloud inference platform.",
-      "fr": "Trois nouveaux modèles open-weight (MiniMax, Qwen, Z.AI) sont ajoutés à la plateforme d'inférence ASI:Cloud."
-     },
-     "url": "https://t.me/CUDOSAnnouncement/1155"
     }
    ]
   },

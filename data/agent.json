@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-18T08:52:36Z",
+ "generated_at": "2026-12-18T09:29:47Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0901,
-  "chg24_pct": 6.0,
-  "chg7_pct": 5.634,
-  "chg30_pct": -30.0,
-  "btc_chg7_pct": -3.909,
+  "usd": 0.0898,
+  "chg24_pct": 5.523,
+  "chg7_pct": 4.907,
+  "chg30_pct": -30.3,
+  "btc_chg7_pct": -4.055,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin et que les autres jetons d'IA (FET +5,6 %, Bitcoin −3,9 %, jetons d'IA +0,7 % en moyenne) : il résiste mieux que le marché.",
-   "en": "Over 7 days, FET is doing better than Bitcoin and the other AI tokens (FET +5.6%, Bitcoin −3.9%, AI tokens +0.7% on average): it is holding up better than the market."
+   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin et que les autres jetons d'IA (FET +4,9 %, Bitcoin −4,1 %, jetons d'IA +0,1 % en moyenne) : il résiste mieux que le marché.",
+   "en": "Over 7 days, FET is doing better than Bitcoin and the other AI tokens (FET +4.9%, Bitcoin −4.1%, AI tokens +0.1% on average): it is holding up better than the market."
   },
   "market_mood": {
    "value": 10,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-18T08:52:38Z"
+  "asof": "2026-12-18T09:29:49Z"
  },
  "brief": {
   "date": "2026-12-17",
@@ -178,6 +178,16 @@
  ],
  "news": [
   {
+   "time": "2026-12-18T09:00:00Z",
+   "kind": "press",
+   "source": "ici.fr",
+   "title": {
+    "en": "The class of Little Wizards at the Private Saint-Clément College in Cudos",
+    "fr": "La classe des Petits sorciers du Collège Privé SAINT-CLÉMENT à Cudos"
+   },
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNc2J4Qm8zNExyNFdINlhxYmw5RHJtTWF1bFNtY1ZxZUt3T0hjN1VEVFhlYmVUbC1HMlkzMmsybzF2c1NOVGpCUnBUTmVDd2N0OTkzNm1DYzk5Nmd6NkVuT2lwd2EzejAtU2lnN0RFQXE1MF9HbW11ZUwzWjI1dWlWNXJsd0d1LXZiVVIzbHpELVc5bENPTU1qMGd5V2hERU9SYkR2eUdKa1ZlbWI2UllCZGp0R0JQdjllQlRqa0syZVVoRXRTZzhPT0hFVHQ2cFFyN0VlSG11UkUzdnlnX0xPVlF3?oc=5"
+  },
+  {
    "time": "2026-12-17T18:47:24Z",
    "kind": "telegram",
    "source": "SingularityNET",
@@ -316,16 +326,6 @@
     "fr": "SingularityNET tiendra un direct sur X le 15 décembre."
    },
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRV9lbThlTnpnN2NGYkNtckw2djhCNVBpUEYzU3J4d041OFpNeFhZeDZEMjFKc2lVUk1CZjk2bURRaEdlTmw4TG42TmFCVGUxV2ZTYUdYanAza2kyY1JURlNTbk9ZVnBhZ0RGdXlJWUVYdk5sRHpWY1BaZm5nNzVTbmdSdXlWalF4clo1cHFYbUlNQ1JEUVlHVGo2MldnckpKRWZXZG9YOFJGQ3BsRmVod21n?oc=5"
-  },
-  {
-   "time": "2026-12-13T16:12:24Z",
-   "kind": "telegram",
-   "source": "SingularityNET",
-   "title": {
-    "en": "Live session on December 15 to discuss the launch of Omega Hive Alpha and its features.",
-    "fr": "Session en direct le 15 décembre pour discuter du lancement d'Omega Hive Alpha et de ses fonctionnalités."
-   },
-   "url": "https://t.me/snetann/1708"
   }
  ],
  "videos": [
@@ -393,12 +393,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559603661,
+  "bonded_fet": 559606026,
   "apr_est": 9.33,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-18T08:52:36Z",
+  "asof": "2026-12-18T09:29:47Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
@@ -586,16 +586,16 @@
    "kw": [
     "\\bcudos\\b"
    ],
-   "n30": 0,
+   "n30": 1,
    "last": {
-    "time": "2026-10-27T18:59:14Z",
-    "kind": "telegram",
-    "source": "ASI:Cloud (CUDOS)",
+    "time": "2026-12-18T09:00:00Z",
+    "kind": "press",
+    "source": "ici.fr",
     "title": {
-     "en": "Access Super Decider via the ASI:Cloud API for free, the #1 decision model on JevBench.",
-     "fr": "Accédez à Super Decider via l'API ASI:Cloud gratuitement, le modèle décisionnel n°1 sur JevBench."
+     "en": "The class of Little Wizards at the Private Saint-Clément College in Cudos",
+     "fr": "La classe des Petits sorciers du Collège Privé SAINT-CLÉMENT à Cudos"
     },
-    "url": "https://t.me/CUDOSAnnouncement/1161"
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNc2J4Qm8zNExyNFdINlhxYmw5RHJtTWF1bFNtY1ZxZUt3T0hjN1VEVFhlYmVUbC1HMlkzMmsybzF2c1NOVGpCUnBUTmVDd2N0OTkzNm1DYzk5Nmd6NkVuT2lwd2EzejAtU2lnN0RFQXE1MF9HbW11ZUwzWjI1dWlWNXJsd0d1LXZiVVIzbHpELVc5bENPTU1qMGd5V2hERU9SYkR2eUdKa1ZlbWI2UllCZGp0R0JQdjllQlRqa0syZVVoRXRTZzhPT0hFVHQ2cFFyN0VlSG11UkUzdnlnX0xPVlF3?oc=5"
    }
   },
   {

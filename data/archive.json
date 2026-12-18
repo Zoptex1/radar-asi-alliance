@@ -1,8 +1,22 @@
 {
- "generated_at": "2026-12-18T08:52:36Z",
- "count": 121,
+ "generated_at": "2026-12-18T09:29:47Z",
+ "count": 122,
  "since": "2025-03-10T07:49:36Z",
  "items": [
+  {
+   "time": "2026-12-18T09:00:00Z",
+   "kind": "press",
+   "source": "ici.fr",
+   "title": {
+    "en": "The class of Little Wizards at the Private Saint-Clément College in Cudos",
+    "fr": "La classe des Petits sorciers du Collège Privé SAINT-CLÉMENT à Cudos"
+   },
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNc2J4Qm8zNExyNFdINlhxYmw5RHJtTWF1bFNtY1ZxZUt3T0hjN1VEVFhlYmVUbC1HMlkzMmsybzF2c1NOVGpCUnBUTmVDd2N0OTkzNm1DYzk5Nmd6NkVuT2lwd2EzejAtU2lnN0RFQXE1MF9HbW11ZUwzWjI1dWlWNXJsd0d1LXZiVVIzbHpELVc5bENPTU1qMGd5V2hERU9SYkR2eUdKa1ZlbWI2UllCZGp0R0JQdjllQlRqa0syZVVoRXRTZzhPT0hFVHQ2cFFyN0VlSG11UkUzdnlnX0xPVlF3?oc=5",
+   "added": "2026-12-18T09:29:47Z",
+   "p": [
+    "cudos"
+   ]
+  },
   {
    "time": "2026-12-17T18:47:24Z",
    "kind": "telegram",
