@@ -1,88 +1,78 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-18T10:17:35Z",
+ "generated_at": "2026-12-18T10:57:45Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0895,
-  "chg24_pct": 5.667,
-  "chg7_pct": 3.23,
-  "chg30_pct": -30.5,
-  "btc_chg7_pct": -5.521,
+  "usd": 0.0898,
+  "chg24_pct": 6.021,
+  "chg7_pct": 3.456,
+  "chg30_pct": -30.3,
+  "btc_chg7_pct": -4.868,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin et que les autres jetons d'IA (FET +3,2 %, Bitcoin −5,5 %, jetons d'IA −1,3 % en moyenne) : il résiste mieux que le marché.",
-   "en": "Over 7 days, FET is doing better than Bitcoin and the other AI tokens (FET +3.2%, Bitcoin −5.5%, AI tokens −1.3% on average): it is holding up better than the market."
+   "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin et que les autres jetons d'IA (FET +3,5 %, Bitcoin −4,9 %, jetons d'IA −1,0 % en moyenne) : il résiste mieux que le marché.",
+   "en": "Over 7 days, FET is doing better than Bitcoin and the other AI tokens (FET +3.5%, Bitcoin −4.9%, AI tokens −1.0% on average): it is holding up better than the market."
   },
   "market_mood": {
    "value": 10,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-18T10:17:36Z"
+  "asof": "2026-12-18T10:57:47Z"
  },
  "brief": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "fr": {
-   "headline": "Le FET rebondit d'environ 14 % en 24 heures dans un marché qui reste en peur extrême.",
+   "headline": "Le FET rebondit de 5,7 % en 24 h, mais reste bien sous son niveau d'il y a un mois.",
    "points": [
-    "Le FET s'échange autour de 0,090 $ US : environ +14 % sur 24 heures et +3 % sur 7 jours, mais encore −33 % sur 30 jours.",
-    "Sur 7 jours, il fait mieux que le Bitcoin (environ −3 %); les jetons d'IA tiennent aussi mieux (+2 % en moyenne).",
-    "L'indice de peur et d'avidité est à 8 sur 100.",
-    "Le financement est neutre, mais les positions ouvertes ont monté d'environ 24 % en 24 heures; sur Gate, 63 % des comptes sont à la hausse.",
-    "Gros transferts sur Ethereum : environ 0,76 M$ vers les bourses et 0,86 M$ sorties des bourses.",
-    "Athena (ASI:One) est lancé sur Product Hunt, et Omega Hive inaugure ses résumés hebdomadaires."
+    "Le FET se négocie autour de 0,09 $, en hausse d'environ 5,7 % sur 24 h et de 3,2 % sur 7 jours.",
+    "Sur 30 jours, le recul reste d'environ 30 %.",
+    "Sur 7 jours, il fait mieux que le Bitcoin (−5,5 %) et que la moyenne des jetons d'IA (−1,3 %).",
+    "Le financement des contrats à terme est neutre : pas d'excès de levier visible.",
+    "Les gros transferts vers et depuis les bourses sont comparables, autour de 1,1 à 1,3 M$ sur 24 h.",
+    "Fetch.ai a publié uAgents v0.27.0 le 17 décembre."
    ],
    "watch": [
-    "La montée rapide des positions à effet de levier.",
-    "La séance Omega Builders du 18 décembre.",
-    "Les retraits de FET de Bithumb, possibles jusqu'au 7 janvier 2027."
+    "Séance spéciale Omega Builders aujourd'hui",
+    "Fin des retraits de FET sur Bithumb le 7 janvier 2027"
    ]
   },
   "en": {
-   "headline": "FET bounces about 14% in 24 hours while the market stays in extreme fear.",
+   "headline": "FET is up 5.7% over 24h but remains well below its level a month ago.",
    "points": [
-    "FET trades around $0.090: about +14% over 24 hours and +3% over 7 days, but still −33% over 30 days.",
-    "Over 7 days it is doing better than Bitcoin (about −3%); AI tokens are also holding up better (+2% on average).",
-    "The Fear and Greed Index stands at 8 out of 100.",
-    "Funding is neutral, but open interest rose about 24% in 24 hours; on Gate, 63% of accounts are long.",
-    "Large Ethereum transfers: about $0.76M into exchanges and $0.86M out of them.",
-    "Athena (ASI:One) is live on Product Hunt, and Omega Hive has started a weekly recap."
+    "FET trades around $0.09, up about 5.7% over 24h and 3.2% over 7 days.",
+    "Over 30 days it is still down roughly 30%.",
+    "Over 7 days it outperforms Bitcoin (−5.5%) and the average AI token (−1.3%).",
+    "Futures funding is neutral: no visible leverage excess.",
+    "Large transfers to and from exchanges are similar, about $1.1–1.3M over 24h.",
+    "Fetch.ai released uAgents v0.27.0 on December 17."
    ],
    "watch": [
-    "The quick build-up of leveraged positions.",
-    "The Omega Builders session on December 18.",
-    "FET withdrawals from Bithumb, open until January 7, 2027."
+    "Omega Builders special session today",
+    "Bithumb FET withdrawals end on January 7, 2027"
    ]
   },
   "sources": [
    [
     "Binance",
-    "https://www.binance.com/en/trade/FET_USDT"
-   ],
-   [
-    "alternative.me",
-    "https://alternative.me/crypto/fear-and-greed-index/"
-   ],
-   [
-    "Gate",
-    "https://www.gate.com/futures/USDT/FET_USDT"
+    "https://www.binance.com"
    ],
    [
     "Blockscout",
-    "https://eth.blockscout.com/"
+    "https://eth.blockscout.com"
    ],
    [
-    "Fetch.ai (Telegram)",
-    "https://t.me/Fetch_AI_Announcements/1649"
+    "Mintscan",
+    "https://www.mintscan.io/fetchai"
    ],
    [
-    "SingularityNET (Telegram)",
-    "https://t.me/snetann/1711"
+    "uAgents",
+    "https://github.com/fetchai/uAgents/releases/tag/v0.27.0"
    ]
   ],
-  "generated_at": "2026-12-17T22:57:44Z"
+  "generated_at": "2026-12-18T10:57:26Z"
  },
  "alerts": [
   {
@@ -398,7 +388,7 @@
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-18T10:17:35Z",
+  "asof": "2026-12-18T10:57:45Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
