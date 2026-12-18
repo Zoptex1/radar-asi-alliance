@@ -1,46 +1,46 @@
 {
- "generated_at": "2026-12-18T18:52:44Z",
+ "generated_at": "2026-12-18T19:28:48Z",
  "sources": [
   {
    "key": "snet-blog",
    "name": "SingularityNET (blogue)",
    "url": "https://singularitynet.io/blog/",
-   "checked_at": "2026-12-18T18:52:44Z",
+   "checked_at": "2026-12-18T19:28:48Z",
    "last_post": "2026-12-10"
   },
   {
    "key": "asi-blog",
    "name": "ASI Alliance (blogue)",
    "url": "https://superintelligence.io/blog/",
-   "checked_at": "2026-12-18T18:52:44Z",
+   "checked_at": "2026-12-18T19:28:48Z",
    "last_post": "2026-12-11"
   },
   {
    "key": "yt-asi",
    "name": "ASI Alliance (YouTube)",
    "url": "https://www.youtube.com/channel/UC4Ifwf-4s7OHl4ycAUtuxrQ",
-   "checked_at": "2026-12-18T18:52:44Z",
+   "checked_at": "2026-12-18T19:28:48Z",
    "last_post": "2026-10-20"
   },
   {
    "key": "yt-snet",
    "name": "SingularityNET (YouTube)",
    "url": "https://www.youtube.com/channel/UCbTE8vfz5zuEK5uRnc2yjrw",
-   "checked_at": "2026-12-18T18:52:44Z",
+   "checked_at": "2026-12-18T19:28:48Z",
    "last_post": "2026-12-15"
   },
   {
    "key": "yt-fetch",
    "name": "Fetch.ai (YouTube)",
    "url": "https://www.youtube.com/channel/UCrEQK_X2Vm1kCtftlRoodXA",
-   "checked_at": "2026-12-18T18:52:44Z",
+   "checked_at": "2026-12-18T19:28:48Z",
    "last_post": "2025-05-06"
   },
   {
    "key": "yt-cudos",
    "name": "ASI:Cloud (YouTube)",
    "url": "https://www.youtube.com/channel/UCbS48Q09D5xMDCVX0T_OeCw",
-   "checked_at": "2026-12-18T18:52:44Z",
+   "checked_at": "2026-12-18T19:28:48Z",
    "last_post": "2026-01-23"
   }
  ],
@@ -392,7 +392,8 @@
    "time": "2026-04-17T19:58:24Z",
    "title": "ASI Product & Development Updates — Edition 4",
    "url": "https://superintelligence.io/asi-product-development-updates-edition-4/",
-   "added": "2026-12-18T17:19:19Z"
+   "added": "2026-12-18T17:19:19Z",
+   "title_fr": "Mises à jour produits et développement ASI — Édition 4"
   },
   {
    "who": "asi",
@@ -401,7 +402,8 @@
    "time": "2026-04-01T19:59:33Z",
    "title": "ASI Product & Development Updates — Edition 3",
    "url": "https://superintelligence.io/asi-product-development-updates-edition-3/",
-   "added": "2026-12-18T17:19:19Z"
+   "added": "2026-12-18T17:19:19Z",
+   "title_fr": "Mises à jour produits et développement ASI — Édition 3"
   },
   {
    "who": "asi",
@@ -410,7 +412,8 @@
    "time": "2026-03-20T20:00:56Z",
    "title": "ASI Product & Development Updates — Edition 2",
    "url": "https://superintelligence.io/asi-product-development-updates-edition-2/",
-   "added": "2026-12-18T17:19:19Z"
+   "added": "2026-12-18T17:19:19Z",
+   "title_fr": "Mises à jour produits et développement ASI — Édition 2"
   },
   {
    "who": "snet",
@@ -449,7 +452,8 @@
    "time": "2026-01-30T20:01:58Z",
    "title": "ASI Product & Development Updates — Edition 1",
    "url": "https://superintelligence.io/asi-product-development-updates-edition-1/",
-   "added": "2026-12-18T17:19:19Z"
+   "added": "2026-12-18T17:19:19Z",
+   "title_fr": "Mises à jour produits et développement ASI — Édition 1"
   },
   {
    "who": "cudos",
