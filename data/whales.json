@@ -1,8 +1,52 @@
 {
- "generated_at": "2026-12-18T05:58:40Z",
+ "generated_at": "2026-12-18T06:52:53Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-18T06:50:23Z",
+   "fet": 200000,
+   "usd": 18080,
+   "from": "0x58edf78281334335effa23101bbe3371b6a36a51",
+   "from_label": "KuCoin: Hot Wallet",
+   "to": "0xd91efec7e42f80156d1d9f660a69847188950747",
+   "to_label": "KuCoin: ERC-20 Batch Transfer",
+   "kind": "exchange_internal",
+   "hash": "0x4afaaae19e191e38c46e4b5e694dca5cb963776538151a635c4b6f701fdc3ca4"
+  },
+  {
+   "time": "2026-12-18T06:40:11Z",
+   "fet": 279397,
+   "usd": 25257,
+   "from": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
+   "from_label": null,
+   "to": "0xe92e65049b3c2ca12806e9567b08895118c5a03f",
+   "to_label": null,
+   "kind": "wallet_to_wallet",
+   "hash": "0x457f97c96d7bf2514e82cb57ade7d1ed09af5d12efcbc328ab67c646601595f5"
+  },
+  {
+   "time": "2026-12-18T06:23:11Z",
+   "fet": 2541540,
+   "usd": 229755,
+   "from": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
+   "from_label": "Binance: Hot Wallet",
+   "to": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
+   "to_label": null,
+   "kind": "from_exchange",
+   "hash": "0xc65f9163893b865263c68a922176bb36383ac0adfc274f164e6a0c7d661aa2bc"
+  },
+  {
+   "time": "2026-12-18T06:01:11Z",
+   "fet": 481779,
+   "usd": 43553,
+   "from": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
+   "from_label": null,
+   "to": "0xd367e507282cd1b461891bd86051f4cb6d10069b",
+   "to_label": "Fake_Phishing5939391",
+   "kind": "wallet_to_wallet",
+   "hash": "0x6b1e242303e37c85ec2014ca3d3f6152afae9509fe63d04b73bacbe0cbc1afd8"
+  },
   {
    "time": "2026-12-18T05:36:11Z",
    "fet": 147304,
@@ -2158,50 +2202,6 @@
    "to_label": null,
    "kind": "wallet_to_wallet",
    "hash": "0xbcb0c178c1133a255b562d9c60b09f21fe20e9215a89942502bc5b425f6c901a"
-  },
-  {
-   "time": "2026-12-16T22:32:59Z",
-   "fet": 681586,
-   "usd": 54868,
-   "from": "0xab782bc7d4a2b306825de5a7730034f8f63ee1bc",
-   "from_label": "Bitvavo: Hot 3",
-   "to": "0xf8191d98ae98d2f7abdfb63a9b0b812b93c873aa",
-   "to_label": "Wintermute 4",
-   "kind": "from_exchange",
-   "hash": "0x7672630a42d8c8acef6d890325f7225a1069572e4750397d8ac95edff1bacdfc"
-  },
-  {
-   "time": "2026-12-16T21:17:23Z",
-   "fet": 204394,
-   "usd": 16188,
-   "from": "0x3a61da6d37493e2f248a6832f49b52af0a6f4fbb",
-   "from_label": "WalletSimple",
-   "to": "0x040d6d590f4deb5013cdfdd7cd0df46ec9fe0f3f",
-   "to_label": null,
-   "kind": "wallet_to_wallet",
-   "hash": "0xfd84d2c2cba4b4d82532c4d3d7bafda0c4e222984e227fe02de80024906daff9"
-  },
-  {
-   "time": "2026-12-16T21:10:35Z",
-   "fet": 830425,
-   "usd": 65770,
-   "from": "0x4a4aaa0155237881fbd5c34bfae16e985a7b068d",
-   "from_label": "OKX 154",
-   "to": "0xb0a27099582833c0cb8c7a0565759ff145113d64",
-   "to_label": "OKX 153",
-   "kind": "exchange_internal",
-   "hash": "0x546d1b67aa0f1db011609e23c5da2c9ed7703f9e5a5801fa15ab83b10848919f"
-  },
-  {
-   "time": "2026-12-16T21:09:59Z",
-   "fet": 193185,
-   "usd": 15300,
-   "from": "0x4a4aaa0155237881fbd5c34bfae16e985a7b068d",
-   "from_label": "OKX 154",
-   "to": "0xd6451047ab0f297d81baf531b55d90108f3d14e9",
-   "to_label": null,
-   "kind": "from_exchange",
-   "hash": "0xc11860bbf146b00cd625a231f882043c63ffe4438c82b6c912d43c6bfc205e39"
   }
  ],
  "flows": {
@@ -2219,9 +2219,9 @@
   },
   "2026-12-18": {
    "dep": 3557473,
-   "wd": 1490630,
+   "wd": 4032170,
    "dep_usd": 325356,
-   "wd_usd": 135385
+   "wd_usd": 365140
   }
  },
  "flows_since": "2026-12-16T16:56:35Z"

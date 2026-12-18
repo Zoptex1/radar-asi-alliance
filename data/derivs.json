@@ -1,44 +1,40 @@
 {
- "generated_at": "2026-12-18T05:58:33Z",
+ "generated_at": "2026-12-18T06:52:43Z",
  "venues": [
   {
    "name": "MEXC",
    "funding": 0.0001,
-   "oi_fet": 56831810,
-   "oi_usd": 5143279,
-   "asof": "2026-12-18T05:58:31Z",
+   "oi_fet": 54414640,
+   "oi_usd": 4919083,
+   "asof": "2026-12-18T06:52:39Z",
    "url": "https://futures.mexc.com/exchange/FET_USDT"
   },
   {
    "name": "KuCoin",
    "funding": 0.0001,
-   "oi_fet": 29893920,
-   "oi_usd": 2702410,
-   "asof": "2026-12-18T05:58:33Z",
+   "oi_fet": 30025350,
+   "oi_usd": 2711289,
+   "asof": "2026-12-18T06:52:43Z",
    "url": "https://www.kucoin.com/futures/trade/FETUSDTM"
   },
   {
    "name": "Gate",
-   "oi_fet": 17947092,
-   "oi_usd": 1631391,
-   "asof": "2026-12-18T05:00:00Z",
+   "oi_fet": 17817542,
+   "oi_usd": 1612488,
+   "asof": "2026-12-18T06:00:00Z",
    "url": "https://www.gate.com/futures/USDT/FET_USDT",
-   "funding": 0.0001
+   "funding": 9.83e-05
   }
  ],
  "gate": {
-  "asof": "2026-12-18T05:00:00Z",
-  "oi_usd": 1631391,
-  "oi_fet": 17947092,
-  "oi_chg24": 17.47,
-  "lsr_account": 1.559,
+  "asof": "2026-12-18T06:00:00Z",
+  "oi_usd": 1612488,
+  "oi_fet": 17817542,
+  "oi_chg24": 16.46,
+  "lsr_account": 1.593,
   "liq_long_24h": 930,
   "liq_short_24h": 1286,
   "series": [
-   [
-    1797483600000,
-    1388823
-   ],
    [
     1797487200000,
     1384536
@@ -133,15 +129,19 @@
    ],
    [
     1797570000000,
-    1631391
+    1611795
+   ],
+   [
+    1797573600000,
+    1612488
    ]
   ]
  },
  "agg": null,
- "funding_avg": 0.0001,
+ "funding_avg": 9.97e-05,
  "level": "calm",
  "verdict": {
-  "fr": "Financement neutre (+0,010 % par 8 h) : pas d'excès de levier d'un côté ou de l'autre. Positions ouvertes assez stables sur 24 h (+17,5 %). Sur Gate, 61 % des comptes parient à la hausse.",
-  "en": "Neutral funding (+0.010% per 8h): no excess leverage on either side. Open interest fairly stable over 24h (+17.5%). On Gate, 61% of accounts are betting on a rise."
+  "fr": "Financement neutre (+0,010 % par 8 h) : pas d'excès de levier d'un côté ou de l'autre. Positions ouvertes assez stables sur 24 h (+16,5 %). Sur Gate, 61 % des comptes parient à la hausse.",
+  "en": "Neutral funding (+0.010% per 8h): no excess leverage on either side. Open interest fairly stable over 24h (+16.5%). On Gate, 61% of accounts are betting on a rise."
  }
 }
