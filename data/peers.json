@@ -1,77 +1,77 @@
 {
- "generated_at": "2026-12-18T15:16:02Z",
- "asof": "2026-12-18T15:16:02Z",
+ "generated_at": "2026-12-18T15:55:17Z",
+ "asof": "2026-12-18T15:55:16Z",
  "source": "Binance (fenêtres glissantes de 24 h et 7 jours)",
  "items": [
   {
    "sym": "FET",
    "name": "ASI Alliance",
    "group": "fet",
-   "price": 0.0885,
-   "chg24": -1.338,
-   "chg7": 3.388
+   "price": 0.0886,
+   "chg24": 0.34,
+   "chg7": 1.722
   },
   {
    "sym": "BTC",
    "name": "Bitcoin",
    "group": "ref",
-   "price": 44866.85,
-   "chg24": -1.918,
-   "chg7": -2.187
+   "price": 45040.13,
+   "chg24": -1.013,
+   "chg7": -3.905
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
    "group": "ref",
-   "price": 1467.59,
-   "chg24": -0.583,
-   "chg7": 3.494
+   "price": 1482.39,
+   "chg24": 1.095,
+   "chg7": 2.689
   },
   {
    "sym": "TAO",
    "name": "Bittensor",
    "group": "ai",
-   "price": 159.4,
-   "chg24": -0.993,
-   "chg7": 12.81
+   "price": 160.7,
+   "chg24": 0.816,
+   "chg7": 11.83
   },
   {
    "sym": "NEAR",
    "name": "NEAR Protocol",
    "group": "ai",
-   "price": 2.288,
-   "chg24": -2.097,
-   "chg7": -9.992
+   "price": 2.289,
+   "chg24": -0.909,
+   "chg7": -10.864
   },
   {
    "sym": "RENDER",
    "name": "Render",
    "group": "ai",
-   "price": 1.04,
-   "chg24": -1.141,
-   "chg7": -0.192
+   "price": 1.045,
+   "chg24": 0.674,
+   "chg7": -0.665
   },
   {
    "sym": "WLD",
    "name": "Worldcoin",
    "group": "ai",
-   "price": 0.2216,
-   "chg24": -2.722,
-   "chg7": 12.259
+   "price": 0.2208,
+   "chg24": -2.128,
+   "chg7": 10.345
   },
   {
    "sym": "ICP",
    "name": "Internet Computer",
    "group": "ai",
-   "price": 1.462,
-   "chg24": -0.747,
-   "chg7": -2.273
+   "price": 1.466,
+   "chg24": 0.687,
+   "chg7": -2.914
   }
  ],
- "ai_avg7": 2.522,
- "ai_avg24": -1.54,
+ "ai_avg7": 1.546,
+ "ai_avg24": -0.172,
  "verdict": {
-  "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin, comme les autres jetons d'IA (FET +3,4 %, Bitcoin −2,2 %, jetons d'IA +2,5 % en moyenne) : c'est tout le secteur de l'IA qui tient mieux.",
-  "en": "Over 7 days, FET is beating Bitcoin, like the other AI tokens (FET +3.4%, Bitcoin −2.2%, AI tokens +2.5% on average): the whole AI sector is holding up better."
+  "fr": "Sur 7 jours, le FET fait mieux que le Bitcoin, comme les autres jetons d'IA (FET +1,7 %, Bitcoin −3,9 %, jetons d'IA +1,5 % en moyenne) : c'est tout le secteur de l'IA qui tient mieux.",
+  "en": "Over 7 days, FET is beating Bitcoin, like the other AI tokens (FET +1.7%, Bitcoin −3.9%, AI tokens +1.5% on average): the whole AI sector is holding up better."
  }
 }
