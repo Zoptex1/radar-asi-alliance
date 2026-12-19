@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-19T19:59:22Z",
+ "generated_at": "2026-12-19T20:30:44Z",
  "channels": [
   {
    "handle": "snetann",
    "name": "SingularityNET Announcements",
    "last_id": 1713,
    "last_post": "2026-12-18",
-   "checked_at": "2026-12-19T19:59:22Z"
+   "checked_at": "2026-12-19T20:30:44Z"
   },
   {
    "handle": "Fetch_AI_Announcements",
    "name": "Fetch.ai Announcements",
    "last_id": 1649,
    "last_post": "2026-12-17",
-   "checked_at": "2026-12-19T19:59:22Z"
+   "checked_at": "2026-12-19T20:30:44Z"
   },
   {
    "handle": "CUDOSAnnouncement",
    "name": "ASI:Cloud (CUDOS) Announcements",
    "last_id": 1161,
    "last_post": "2026-10-27",
-   "checked_at": "2026-12-19T19:59:22Z"
+   "checked_at": "2026-12-19T20:30:44Z"
   }
  ],
  "items": [
