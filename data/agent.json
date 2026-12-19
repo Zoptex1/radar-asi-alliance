@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-19T18:35:38Z",
+ "generated_at": "2026-12-19T19:23:00Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0897,
-  "chg24_pct": 0.223,
-  "chg7_pct": 5.282,
-  "chg30_pct": -28.5,
-  "btc_chg7_pct": -1.999,
+  "usd": 0.0892,
+  "chg24_pct": -1.218,
+  "chg7_pct": 4.835,
+  "chg30_pct": -28.9,
+  "btc_chg7_pct": -1.441,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET +5,3 %, Bitcoin −2,0 %, jetons d'IA +10,0 % en moyenne).",
-   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET +5.3%, Bitcoin −2.0%, AI tokens +10.0% on average)."
+   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET +4,8 %, Bitcoin −1,4 %, jetons d'IA +10,1 % en moyenne).",
+   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET +4.8%, Bitcoin −1.4%, AI tokens +10.1% on average)."
   },
   "market_mood": {
    "value": 12,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-19T18:35:40Z"
+  "asof": "2026-12-19T19:23:03Z"
  },
  "brief": {
   "date": "2026-12-19",
@@ -146,21 +146,6 @@
     "en": "Reminder from the Radar's calendar."
    },
    "url": "https://t.me/snetann/1710"
-  },
-  {
-   "id": "m-da72b15d717d3c",
-   "time": "2026-12-17T18:53:05Z",
-   "level": "medium",
-   "kind": "news",
-   "title": {
-    "fr": "Nouvelle annonce officielle : SingularityNET Announcements",
-    "en": "New official announcement: SingularityNET Announcements"
-   },
-   "detail": {
-    "fr": "🟣 Introducing Hive Notes Introducing Hive Notes, a weekly recap of the latest developments, improvements and fixes in Omega Hive. What’s new Your AI Minds can now reference saved plans, making it easier to pick up where you left off. You can also start building apps without setting up your own API…",
-    "en": "🟣 Introducing Hive Notes Introducing Hive Notes, a weekly recap of the latest developments, improvements and fixes in Omega Hive. What’s new Your AI Minds can now reference saved plans, making it easier to pick up where you left off. You can also start building apps without setting up your own API…"
-   },
-   "url": "https://t.me/snetann/1711"
   }
  ],
  "news": [
@@ -380,12 +365,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559637085,
+  "bonded_fet": 559625772,
   "apr_est": 9.33,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-19T18:35:38Z",
+  "asof": "2026-12-19T19:23:00Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
