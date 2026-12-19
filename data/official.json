@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-19T06:07:58Z",
+ "generated_at": "2026-12-19T06:52:54Z",
  "sources": [
   {
    "key": "snet-blog",
    "name": "SingularityNET (blogue)",
    "url": "https://singularitynet.io/blog/",
-   "checked_at": "2026-12-19T06:07:58Z",
+   "checked_at": "2026-12-19T06:52:54Z",
    "last_post": "2026-12-10"
   },
   {
    "key": "asi-blog",
    "name": "ASI Alliance (blogue)",
    "url": "https://superintelligence.io/blog/",
-   "checked_at": "2026-12-19T06:07:58Z",
+   "checked_at": "2026-12-19T06:52:54Z",
    "last_post": "2026-12-11"
   },
   {
@@ -26,7 +26,7 @@
    "key": "yt-snet",
    "name": "SingularityNET (YouTube)",
    "url": "https://www.youtube.com/channel/UCbTE8vfz5zuEK5uRnc2yjrw",
-   "checked_at": "2026-12-19T06:07:58Z",
+   "checked_at": "2026-12-19T06:52:54Z",
    "last_post": "2026-12-15"
   },
   {
