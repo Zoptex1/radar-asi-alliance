@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-19T22:58:02Z",
+ "generated_at": "2026-12-19T23:25:55Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0912,
-  "chg24_pct": 2.703,
-  "chg7_pct": 6.682,
-  "chg30_pct": -27.3,
-  "btc_chg7_pct": -1.915,
+  "usd": 0.0901,
+  "chg24_pct": 3.922,
+  "chg7_pct": 6.25,
+  "chg30_pct": -28.1,
+  "btc_chg7_pct": -0.961,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET +6,7 %, Bitcoin −1,9 %, jetons d'IA +11,5 % en moyenne).",
-   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET +6.7%, Bitcoin −1.9%, AI tokens +11.5% on average)."
+   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET +6,2 %, Bitcoin −1,0 %, jetons d'IA +12,2 % en moyenne).",
+   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET +6.2%, Bitcoin −1.0%, AI tokens +12.2% on average)."
   },
   "market_mood": {
    "value": 12,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-19T22:58:04Z"
+  "asof": "2026-12-19T23:25:57Z"
  },
  "brief": {
   "date": "2026-12-19",
@@ -131,21 +131,6 @@
     "en": "Current price: $0.0908."
    },
    "url": "https://www.tradingview.com/chart/?symbol=BINANCE%3AFETUSDT"
-  },
-  {
-   "id": "ev-2026-12-18-omega builders special year en",
-   "time": "2026-12-17T22:58:19Z",
-   "level": "medium",
-   "kind": "event",
-   "title": {
-    "fr": "Demain : Omega Builders : séance spéciale de fin d'année",
-    "en": "Tomorrow: Omega Builders: special year-end session"
-   },
-   "detail": {
-    "fr": "Rappel du calendrier du Radar.",
-    "en": "Reminder from the Radar's calendar."
-   },
-   "url": "https://t.me/snetann/1710"
   }
  ],
  "news": [
@@ -365,12 +350,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559670292,
+  "bonded_fet": 559670309,
   "apr_est": 9.33,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-19T22:58:02Z",
+  "asof": "2026-12-19T23:25:55Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
