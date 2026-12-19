@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-18T22:08:49Z",
+ "generated_at": "2026-12-19T11:00:58Z",
  "current": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "by": "ASI:One (asi1-mini)",
   "sources": [
    [
@@ -18,37 +18,70 @@
    ]
   ],
   "fr": {
-   "headline": "Le FET recule de 3,4 % à 0,089 $ dans un climat de peur extrême, mais résiste mieux que le Bitcoin sur la semaine.",
+   "headline": "Le FET stagne à 0,09 $ dans un climat de peur extrême malgré une hausse hebdomadaire.",
    "points": [
-    "Le prix du FET s'établit à 0,089 $, en baisse de 3,4 % sur 24 heures, avec une humeur de marché marquée par la peur extrême (indice 10).",
-    "Sur sept jours, le jeton gagne 2,4 %, surpassant le Bitcoin (-1,2 %) et suivant la tendance positive moyenne des tokens IA (+4,6 %).",
-    "Les flux nets sur les bourses sont négatifs pour -155 606 $ sur 24 heures, avec des transferts importants de plus de 100 000 FET sur Ethereum.",
-    "Le taux de financement est neutre (+0,007 %), indiquant l'absence d'excès de levier, bien que 61 % des comptes sur Gate misent à la hausse.",
-    "SingularityNET nomme Jordan Wagner comme directeur marketing et lance Athena sur Product Hunt, tandis qu'Omega Builders célèbre sa progression annuelle."
+    "Le jeton FET se négocie autour de 0,09 $ USD, enregistrant une légère hausse de 0,9 % sur 24 heures et de 6,7 % sur la semaine.",
+    "L'indice de peur et d'euphorie indique une « Peur extrême » (valeur 12) au 19 décembre 2026.",
+    "Sur sept jours, le FET (+6,7 %) sous-performe par rapport à la moyenne des jetons d'IA (+10,0 %) et suit approximativement le Bitcoin (-1,2 %).",
+    "Les flux nets sur les bourses sont négatifs (-85 827 USD) avec des retraits supérieurs aux dépôts, incluant des transferts importants de plus de 100 000 FET sur Ethereum.",
+    "Le taux de financement est neutre (+0,010 %), indiquant l'absence d'excès de levier, bien que 67 % des comptes sur Gate parient à la hausse."
    ],
    "watch": [
-    "La pression vendeuse au comptant sur Binance qui dépasse les achats.",
-    "L'impact des gros transferts sortants sur Ethereum sur la liquidité.",
-    "Le maintien de la performance relative face au Bitcoin sur le court terme."
+    "La persistance de la peur extrême sur le marché et son impact potentiel sur la volatilité.",
+    "Les mouvements de grands volumes hors des échanges (retraits nets positifs pour les détenteurs).",
+    "L'évolution du ratio entre les ventes et les achats spot sur Binance face à la pression vendeuse."
    ]
   },
   "en": {
-   "headline": "FET drops 3.4% to $0.089 amid extreme fear, yet outperforms Bitcoin over the week.",
+   "headline": "FET holds near $0.09 amid extreme fear despite a weekly gain.",
    "points": [
-    "FET is trading at $0.089, down 3.4% in 24 hours, with market sentiment showing extreme fear (index 10).",
-    "Over seven days, the token gains 2.4%, outperforming Bitcoin (-1.2%) and following the average positive trend of AI tokens (+4.6%).",
-    "Net exchange flows are negative at -$155,606 over 24 hours, with significant transfers of over 100,000 FET on Ethereum.",
-    "Funding rates are neutral (+0.007%), indicating no excessive leverage, although 61% of accounts on Gate are betting long.",
-    "SingularityNET appoints Jordan Wagner as CMO and launches Athena on Product Hunt, while Omega Builders celebrates its annual progress."
+    "The FET token trades around $0.09 USD, showing a slight 0.9% increase over 24 hours and a 6.7% rise over the week.",
+    "The Fear and Greed Index reflects 'Extreme Fear' (value 12) as of December 19, 2026.",
+    "Over seven days, FET (+6.7%) underperforms compared to the average AI token (+10.0%) and tracks Bitcoin closely (-1.2%).",
+    "Net exchange flows are negative (-$85,827) with withdrawals exceeding deposits, including large transfers of over 100,000 FET on Ethereum.",
+    "Funding rates are neutral (+0.010%), suggesting no excessive leverage, although 67% of accounts on Gate are betting long."
    ],
    "watch": [
-    "Spot selling pressure on Binance outpacing buying.",
-    "The impact of large outflows on Ethereum liquidity.",
-    "Sustained relative performance against Bitcoin in the short term."
+    "Persistent extreme fear in the market and its potential impact on volatility.",
+    "Large volume movements off exchanges (positive net withdrawals for holders).",
+    "The evolution of the spot sell-to-buy ratio on Binance amidst selling pressure."
    ]
   }
  },
  "archive": [
+  {
+   "date": "2026-12-18",
+   "fr": {
+    "headline": "Le FET recule de 3,4 % à 0,089 $ dans un climat de peur extrême, mais résiste mieux que le Bitcoin sur la semaine.",
+    "points": [
+     "Le prix du FET s'établit à 0,089 $, en baisse de 3,4 % sur 24 heures, avec une humeur de marché marquée par la peur extrême (indice 10).",
+     "Sur sept jours, le jeton gagne 2,4 %, surpassant le Bitcoin (-1,2 %) et suivant la tendance positive moyenne des tokens IA (+4,6 %).",
+     "Les flux nets sur les bourses sont négatifs pour -155 606 $ sur 24 heures, avec des transferts importants de plus de 100 000 FET sur Ethereum.",
+     "Le taux de financement est neutre (+0,007 %), indiquant l'absence d'excès de levier, bien que 61 % des comptes sur Gate misent à la hausse.",
+     "SingularityNET nomme Jordan Wagner comme directeur marketing et lance Athena sur Product Hunt, tandis qu'Omega Builders célèbre sa progression annuelle."
+    ],
+    "watch": [
+     "La pression vendeuse au comptant sur Binance qui dépasse les achats.",
+     "L'impact des gros transferts sortants sur Ethereum sur la liquidité.",
+     "Le maintien de la performance relative face au Bitcoin sur le court terme."
+    ]
+   },
+   "en": {
+    "headline": "FET drops 3.4% to $0.089 amid extreme fear, yet outperforms Bitcoin over the week.",
+    "points": [
+     "FET is trading at $0.089, down 3.4% in 24 hours, with market sentiment showing extreme fear (index 10).",
+     "Over seven days, the token gains 2.4%, outperforming Bitcoin (-1.2%) and following the average positive trend of AI tokens (+4.6%).",
+     "Net exchange flows are negative at -$155,606 over 24 hours, with significant transfers of over 100,000 FET on Ethereum.",
+     "Funding rates are neutral (+0.007%), indicating no excessive leverage, although 61% of accounts on Gate are betting long.",
+     "SingularityNET appoints Jordan Wagner as CMO and launches Athena on Product Hunt, while Omega Builders celebrates its annual progress."
+    ],
+    "watch": [
+     "Spot selling pressure on Binance outpacing buying.",
+     "The impact of large outflows on Ethereum liquidity.",
+     "Sustained relative performance against Bitcoin in the short term."
+    ]
+   }
+  },
   {
    "date": "2026-12-17",
    "fr": {
