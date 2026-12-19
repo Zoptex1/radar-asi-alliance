@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-19T21:58:29Z",
+ "generated_at": "2026-12-19T22:28:10Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0911,
-  "chg24_pct": 3.054,
-  "chg7_pct": 6.674,
+  "usd": 0.091,
+  "chg24_pct": 2.477,
+  "chg7_pct": 6.682,
   "chg30_pct": -27.4,
-  "btc_chg7_pct": -1.705,
+  "btc_chg7_pct": -2.086,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET +6,7 %, Bitcoin −1,7 %, jetons d'IA +10,9 % en moyenne).",
-   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET +6.7%, Bitcoin −1.7%, AI tokens +10.9% on average)."
+   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET +6,7 %, Bitcoin −2,1 %, jetons d'IA +11,5 % en moyenne).",
+   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET +6.7%, Bitcoin −2.1%, AI tokens +11.5% on average)."
   },
   "market_mood": {
    "value": 12,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-19T21:58:32Z"
+  "asof": "2026-12-19T22:28:12Z"
  },
  "brief": {
   "date": "2026-12-19",
@@ -40,36 +40,36 @@
    ]
   ],
   "fr": {
-   "headline": "Le FET stagne à 0,09 $ dans un climat de peur extrême malgré une hausse hebdomadaire.",
+   "headline": "Le FET progresse de 2,5 % à 0,09 $ malgré une peur extrême des investisseurs.",
    "points": [
-    "Le jeton FET se négocie autour de 0,09 $ USD, enregistrant une légère hausse de 0,9 % sur 24 heures et de 6,7 % sur la semaine.",
-    "L'indice de peur et d'euphorie indique une « Peur extrême » (valeur 12) au 19 décembre 2026.",
-    "Sur sept jours, le FET (+6,7 %) sous-performe par rapport à la moyenne des jetons d'IA (+10,0 %) et suit approximativement le Bitcoin (-1,2 %).",
-    "Les flux nets sur les bourses sont négatifs (-85 827 USD) avec des retraits supérieurs aux dépôts, incluant des transferts importants de plus de 100 000 FET sur Ethereum.",
-    "Le taux de financement est neutre (+0,010 %), indiquant l'absence d'excès de levier, bien que 67 % des comptes sur Gate parient à la hausse."
+    "Le prix du jeton FET s'établit à 0,09 USD, marquant une hausse de 2,48 % sur les dernières 24 heures.",
+    "Sur une semaine, le FET gagne 6,68 %, ce qui reste inférieur à la moyenne des autres jetons d'IA (+11,5 %) mais supérieur au Bitcoin (-2,1 %).",
+    "L'indice de peur et de cupidité affiche un niveau de « Peur extrême » (12/100) depuis le 19 décembre 2026.",
+    "Les flux nets sur les bourses sont nuls sur 24 heures, bien que des transferts importants de plus de 100 000 FET aient été observés sur Ethereum.",
+    "Le taux de financement est neutre (+0,010 %), indiquant l'absence d'excès de levier, tandis que 66 % des comptes sur Gate parient à la hausse."
    ],
    "watch": [
-    "La persistance de la peur extrême sur le marché et son impact potentiel sur la volatilité.",
-    "Les mouvements de grands volumes hors des échanges (retraits nets positifs pour les détenteurs).",
-    "L'évolution du ratio entre les ventes et les achats spot sur Binance face à la pression vendeuse."
+    "La performance relative du FET face aux autres actifs IA qui surperforment actuellement.",
+    "L'impact des nominations récentes, comme celle de Jordan Wagner comme directeur marketing chez SingularityNET.",
+    "Le lancement d'Athena sur Product Hunt et les mises à jour du projet Omega Hive."
    ]
   },
   "en": {
-   "headline": "FET holds near $0.09 amid extreme fear despite a weekly gain.",
+   "headline": "FET rises 2.5% to $0.09 despite extreme investor fear.",
    "points": [
-    "The FET token trades around $0.09 USD, showing a slight 0.9% increase over 24 hours and a 6.7% rise over the week.",
-    "The Fear and Greed Index reflects 'Extreme Fear' (value 12) as of December 19, 2026.",
-    "Over seven days, FET (+6.7%) underperforms compared to the average AI token (+10.0%) and tracks Bitcoin closely (-1.2%).",
-    "Net exchange flows are negative (-$85,827) with withdrawals exceeding deposits, including large transfers of over 100,000 FET on Ethereum.",
-    "Funding rates are neutral (+0.010%), suggesting no excessive leverage, although 67% of accounts on Gate are betting long."
+    "The FET token price is at $0.09 USD, showing a 2.48% increase over the last 24 hours.",
+    "Over the past week, FET gained 6.68%, lagging behind the average of other AI tokens (+11.5%) but outperforming Bitcoin (-2.1%).",
+    "The Fear and Greed Index shows an 'Extreme Fear' level (12/100) as of December 19, 2026.",
+    "Net exchange flows are zero over 24 hours, although large transfers of over 100,000 FET were observed on Ethereum.",
+    "The funding rate is neutral (+0.010%), indicating no leverage excess, with 66% of accounts on Gate betting on a rise."
    ],
    "watch": [
-    "Persistent extreme fear in the market and its potential impact on volatility.",
-    "Large volume movements off exchanges (positive net withdrawals for holders).",
-    "The evolution of the spot sell-to-buy ratio on Binance amidst selling pressure."
+    "FET's relative performance against other AI assets that are currently outperforming.",
+    "The impact of recent appointments, such as Jordan Wagner as Chief Marketing Officer at SingularityNET.",
+    "The launch of Athena on Product Hunt and updates regarding the Omega Hive project."
    ]
   },
-  "generated_at": "2026-12-19T11:00:58Z"
+  "generated_at": "2026-12-19T22:28:34Z"
  },
  "alerts": [
   {
@@ -370,7 +370,7 @@
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-19T21:58:29Z",
+  "asof": "2026-12-19T22:28:10Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
