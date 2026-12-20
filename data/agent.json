@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-20T13:33:53Z",
+ "generated_at": "2026-12-20T14:27:27Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.086,
-  "chg24_pct": -5.391,
-  "chg7_pct": 1.176,
-  "chg30_pct": -24.8,
-  "btc_chg7_pct": -1.063,
+  "usd": 0.0849,
+  "chg24_pct": -5.876,
+  "chg7_pct": -0.235,
+  "chg30_pct": -25.7,
+  "btc_chg7_pct": -2.987,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET +1,2 %, Bitcoin −1,1 %, jetons d'IA +8,5 % en moyenne).",
-   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET +1.2%, Bitcoin −1.1%, AI tokens +8.5% on average)."
+   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET −0,2 %, Bitcoin −3,0 %, jetons d'IA +6,5 % en moyenne).",
+   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET −0.2%, Bitcoin −3.0%, AI tokens +6.5% on average)."
   },
   "market_mood": {
    "value": 13,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-20T13:33:55Z"
+  "asof": "2026-12-20T14:27:29Z"
  },
  "brief": {
   "date": "2026-12-20",
@@ -86,21 +86,6 @@
     "en": "🟣 SingularityNET and the ASI Alliance Appoint Jordan Wagner as Chief Marketing Officer We are pleased to announce the appointment of Jordan Wagner as Chief Marketing Officer of SingularityNET and the Artificial Superintelligence (ASI) Alliance. Jordan brings more than a decade of experience in…"
    },
    "url": "https://t.me/snetann/1713"
-  },
-  {
-   "id": "m-af20c6f09f7745",
-   "time": "2026-12-18T14:21:23Z",
-   "level": "medium",
-   "kind": "news",
-   "title": {
-    "fr": "Nouvelle annonce officielle : SingularityNET Announcements",
-    "en": "New official announcement: SingularityNET Announcements"
-   },
-   "detail": {
-    "fr": "🟣 Omega Builders: Special Year-End Edition In less than one hour, at 3 PM UTC, we will host \"What We Built Together in 2026\" to celebrate a year of progress with Omega and recognize our community’s contributions. Community members will demonstrate projects they developed independently and during…",
-    "en": "🟣 Omega Builders: Special Year-End Edition In less than one hour, at 3 PM UTC, we will host \"What We Built Together in 2026\" to celebrate a year of progress with Omega and recognize our community’s contributions. Community members will demonstrate projects they developed independently and during…"
-   },
-   "url": "https://t.me/snetann/1712"
   }
  ],
  "news": [
@@ -320,12 +305,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559762651,
+  "bonded_fet": 559762699,
   "apr_est": 9.32,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-20T13:33:53Z",
+  "asof": "2026-12-20T14:27:27Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
