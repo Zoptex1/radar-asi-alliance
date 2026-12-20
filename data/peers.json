@@ -1,77 +1,77 @@
 {
- "generated_at": "2026-12-20T23:15:20Z",
- "asof": "2026-12-20T23:15:20Z",
+ "generated_at": "2026-12-20T23:55:14Z",
+ "asof": "2026-12-20T23:55:14Z",
  "source": "Binance (fenêtres glissantes de 24 h et 7 jours)",
  "items": [
   {
    "sym": "FET",
    "name": "ASI Alliance",
    "group": "fet",
-   "price": 0.0801,
-   "chg24": -11.394,
-   "chg7": -7.292
+   "price": 0.0804,
+   "chg24": -10.963,
+   "chg7": -6.62
   },
   {
    "sym": "BTC",
    "name": "Bitcoin",
    "group": "ref",
-   "price": 46217.43,
-   "chg24": -1.914,
-   "chg7": -3.279
+   "price": 46445.0,
+   "chg24": -1.409,
+   "chg7": -2.553
   },
   {
    "sym": "ETH",
    "name": "Ethereum",
    "group": "ref",
-   "price": 1534.92,
-   "chg24": -1.72,
-   "chg7": 4.029
+   "price": 1540.66,
+   "chg24": -1.653,
+   "chg7": 4.736
   },
   {
    "sym": "TAO",
    "name": "Bittensor",
    "group": "ai",
-   "price": 169.0,
-   "chg24": -5.425,
-   "chg7": 13.881
+   "price": 169.5,
+   "chg24": -5.201,
+   "chg7": 14.218
   },
   {
    "sym": "NEAR",
    "name": "NEAR Protocol",
    "group": "ai",
-   "price": 2.3,
-   "chg24": -5.969,
-   "chg7": -8.367
+   "price": 2.317,
+   "chg24": -4.65,
+   "chg7": -7.763
   },
   {
    "sym": "RENDER",
    "name": "Render",
    "group": "ai",
-   "price": 1.05,
-   "chg24": -4.632,
-   "chg7": -0.662
+   "price": 1.056,
+   "chg24": -4.348,
+   "chg7": -0.189
   },
   {
    "sym": "WLD",
    "name": "Worldcoin",
    "group": "ai",
-   "price": 0.2434,
-   "chg24": -6.993,
-   "chg7": 16.739
+   "price": 0.2443,
+   "chg24": -6.791,
+   "chg7": 18.248
   },
   {
    "sym": "ICP",
    "name": "Internet Computer",
    "group": "ai",
    "price": 1.492,
-   "chg24": -5.149,
-   "chg7": 0.539
+   "chg24": -4.42,
+   "chg7": 0.269
   }
  ],
- "ai_avg7": 4.426,
- "ai_avg24": -5.634,
+ "ai_avg7": 4.957,
+ "ai_avg24": -5.082,
  "verdict": {
-  "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −7,3 %, Bitcoin −3,3 %, jetons d'IA +4,4 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
-  "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −7.3%, Bitcoin −3.3%, AI tokens +4.4% on average): the weakness comes mostly from FET itself."
+  "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −6,6 %, Bitcoin −2,6 %, jetons d'IA +5,0 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
+  "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −6.6%, Bitcoin −2.6%, AI tokens +5.0% on average): the weakness comes mostly from FET itself."
  }
 }
