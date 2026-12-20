@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-19T23:54:20Z",
+ "generated_at": "2026-12-20T00:47:40Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0902,
-  "chg24_pct": 4.037,
-  "chg7_pct": 5.875,
-  "chg30_pct": -28.1,
-  "btc_chg7_pct": -1.153,
+  "usd": 0.0901,
+  "chg24_pct": 3.563,
+  "chg7_pct": 4.403,
+  "chg30_pct": -21.2,
+  "btc_chg7_pct": -1.621,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET +5,9 %, Bitcoin −1,2 %, jetons d'IA +11,9 % en moyenne).",
-   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET +5.9%, Bitcoin −1.2%, AI tokens +11.9% on average)."
+   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET +4,4 %, Bitcoin −1,6 %, jetons d'IA +11,0 % en moyenne).",
+   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET +4.4%, Bitcoin −1.6%, AI tokens +11.0% on average)."
   },
   "market_mood": {
-   "value": 12,
+   "value": 13,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-19T23:54:22Z"
+  "asof": "2026-12-20T00:47:42Z"
  },
  "brief": {
   "date": "2026-12-19",
@@ -116,21 +116,6 @@
     "en": "Neutral funding (+0.010% per 8h): no excess leverage on either side. Open interest is climbing fast (+25.9% in 24h): leverage is building up. On Gate, 62% of accounts are betting on a rise."
    },
    "url": "https://www.coinglass.com/currencies/FET"
-  },
-  {
-   "id": "day-20261218-up",
-   "time": "2026-12-18T00:18:16Z",
-   "level": "high",
-   "kind": "price",
-   "title": {
-    "fr": "Le FET bouge de +12,4 % sur 24 h",
-    "en": "FET is moving +12.4% over 24h"
-   },
-   "detail": {
-    "fr": "Prix actuel : 0,0908 $.",
-    "en": "Current price: $0.0908."
-   },
-   "url": "https://www.tradingview.com/chart/?symbol=BINANCE%3AFETUSDT"
   }
  ],
  "news": [
@@ -350,12 +335,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559670396,
+  "bonded_fet": 559666219,
   "apr_est": 9.33,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-19T23:54:20Z",
+  "asof": "2026-12-20T00:47:40Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
