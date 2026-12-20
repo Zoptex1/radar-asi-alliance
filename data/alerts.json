@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:01:26Z",
+ "generated_at": "2026-12-20T20:54:14Z",
  "items": [
   {
    "id": "m-69ef34741f2eaa",
@@ -211,7 +211,7 @@
   }
  ],
  "state": {
-  "last_price": 0.0833,
-  "last_check": "2026-12-20T20:01:26Z"
+  "last_price": 0.0825,
+  "last_check": "2026-12-20T20:54:14Z"
  }
 }
