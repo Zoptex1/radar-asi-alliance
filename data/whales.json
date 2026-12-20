@@ -1,8 +1,41 @@
 {
- "generated_at": "2026-12-20T03:55:58Z",
+ "generated_at": "2026-12-20T04:38:23Z",
  "source": "Blockscout (Ethereum), étiquettes publiques",
  "min_fet": 100000,
  "items": [
+  {
+   "time": "2026-12-20T04:36:47Z",
+   "fet": 205195,
+   "usd": 17421,
+   "from": "0x55e909162d7f19bb68b2bbfbe0ae22beb7601f19",
+   "from_label": null,
+   "to": "0x91d40e4818f4d4c57b4578d9eca6afc92ac8debe",
+   "to_label": "OKX 193",
+   "kind": "to_exchange",
+   "hash": "0x3bda60d79437828881e444f660c9ccbda297c8346e87affbd69e492c01ebd0cf"
+  },
+  {
+   "time": "2026-12-20T04:36:35Z",
+   "fet": 205195,
+   "usd": 17421,
+   "from": "0x187c9fbf5bd0f266883c03f320260c407c7b4100",
+   "from_label": "Bybit: Wallet 26",
+   "to": "0x55e909162d7f19bb68b2bbfbe0ae22beb7601f19",
+   "to_label": null,
+   "kind": "from_exchange",
+   "hash": "0xaf970416e5ca7a795442c484051067ba25a678b4fc62fea40132a99d964c1337"
+  },
+  {
+   "time": "2026-12-20T04:04:11Z",
+   "fet": 241142,
+   "usd": 20473,
+   "from": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+   "from_label": "Gate.io: Hot Wallet",
+   "to": "0xf8191d98ae98d2f7abdfb63a9b0b812b93c873aa",
+   "to_label": "Wintermute 4",
+   "kind": "from_exchange",
+   "hash": "0xd3010701c436136ed3353b0307925e7219e169bff2f29fd3c80a5680f2a6720a"
+  },
   {
    "time": "2026-12-20T03:54:47Z",
    "fet": 591882,
@@ -2169,39 +2202,6 @@
    "to_label": "Binance: Hot Wallet",
    "kind": "to_exchange",
    "hash": "0x58087e34dc63db560f6417cd3254c7e2ad4042905a7485de78230fec37362ce1"
-  },
-  {
-   "time": "2026-12-17T20:39:47Z",
-   "fet": 1599596,
-   "usd": 147483,
-   "from": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
-   "from_label": null,
-   "to": "0x2d880ccc788aaa6dbdeaad3b585f8c533c6be54c",
-   "to_label": null,
-   "kind": "wallet_to_wallet",
-   "hash": "0x81f38f37303b9cf1ab3e64cef82a33803bda3089e9d8b6ee6c3a5ef3ee20f72b"
-  },
-  {
-   "time": "2026-12-17T20:33:11Z",
-   "fet": 117217,
-   "usd": 10807,
-   "from": "0xe30e7386d56c8b2261e9f8a492037d659774434b",
-   "from_label": null,
-   "to": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
-   "to_label": "Coinbase Exchange: Hot Wallet",
-   "kind": "to_exchange",
-   "hash": "0x6b7bd02b1aca7fdf68b7e0f518c42c872889da40e52dbad15375a24997e54fad"
-  },
-  {
-   "time": "2026-12-17T20:31:11Z",
-   "fet": 299996,
-   "usd": 27660,
-   "from": "0x9642b23ed1e01df1092b92641051881a322f5d4e",
-   "from_label": "MEXC 21",
-   "to": "0xd7266b7ae59ab827d9529f37c14978c080871499",
-   "to_label": "Bybit: Deposit Address",
-   "kind": "exchange_to_exchange",
-   "hash": "0x8bab89e05f419ff6e9dd2d6d6337228b68989a6dd2c5051083b73d597c3e3d65"
   }
  ],
  "flows": {
@@ -2230,10 +2230,10 @@
    "wd_usd": 185093
   },
   "2026-12-20": {
-   "dep": 3350235,
-   "wd": 5444801,
-   "dep_usd": 287485,
-   "wd_usd": 467121
+   "dep": 3555430,
+   "wd": 5891138,
+   "dep_usd": 304906,
+   "wd_usd": 505015
   }
  },
  "flows_since": "2026-12-16T16:56:35Z"
