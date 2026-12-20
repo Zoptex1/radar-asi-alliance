@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-20T18:44:58Z",
+ "generated_at": "2026-12-20T19:26:36Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0836,
-  "chg24_pct": -6.173,
-  "chg7_pct": -2.222,
+  "usd": 0.0835,
+  "chg24_pct": -5.968,
+  "chg7_pct": -2.11,
   "chg30_pct": -26.9,
-  "btc_chg7_pct": -2.745,
+  "btc_chg7_pct": -2.246,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET −2,2 %, Bitcoin −2,7 %, jetons d'IA +5,5 % en moyenne).",
-   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET −2.2%, Bitcoin −2.7%, AI tokens +5.5% on average)."
+   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET −2,1 %, Bitcoin −2,2 %, jetons d'IA +6,4 % en moyenne).",
+   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET −2.1%, Bitcoin −2.2%, AI tokens +6.4% on average)."
   },
   "market_mood": {
    "value": 13,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-20T18:45:00Z"
+  "asof": "2026-12-20T19:26:38Z"
  },
  "brief": {
   "date": "2026-12-20",
@@ -71,23 +71,7 @@
   },
   "generated_at": "2026-12-20T11:00:48Z"
  },
- "alerts": [
-  {
-   "id": "m-69ef34741f2eaa",
-   "time": "2026-12-18T18:45:37Z",
-   "level": "medium",
-   "kind": "news",
-   "title": {
-    "fr": "Nouvelle annonce officielle : SingularityNET Announcements",
-    "en": "New official announcement: SingularityNET Announcements"
-   },
-   "detail": {
-    "fr": "🟣 SingularityNET and the ASI Alliance Appoint Jordan Wagner as Chief Marketing Officer We are pleased to announce the appointment of Jordan Wagner as Chief Marketing Officer of SingularityNET and the Artificial Superintelligence (ASI) Alliance. Jordan brings more than a decade of experience in…",
-    "en": "🟣 SingularityNET and the ASI Alliance Appoint Jordan Wagner as Chief Marketing Officer We are pleased to announce the appointment of Jordan Wagner as Chief Marketing Officer of SingularityNET and the Artificial Superintelligence (ASI) Alliance. Jordan brings more than a decade of experience in…"
-   },
-   "url": "https://t.me/snetann/1713"
-  }
- ],
+ "alerts": [],
  "news": [
   {
    "time": "2026-12-20T14:54:38Z",
@@ -305,12 +289,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559784042,
+  "bonded_fet": 559786103,
   "apr_est": 9.32,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-20T18:44:58Z",
+  "asof": "2026-12-20T19:26:36Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
