@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-20T21:45:13Z",
+ "generated_at": "2026-12-20T22:24:14Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0817,
-  "chg24_pct": -8.099,
-  "chg7_pct": -6.092,
-  "chg30_pct": -28.5,
-  "btc_chg7_pct": -3.339,
+  "usd": 0.0818,
+  "chg24_pct": -10.405,
+  "chg7_pct": -5.11,
+  "chg30_pct": -28.4,
+  "btc_chg7_pct": -2.586,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET −6,1 %, Bitcoin −3,3 %, jetons d'IA +4,7 % en moyenne).",
-   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET −6.1%, Bitcoin −3.3%, AI tokens +4.7% on average)."
+   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET −5,1 %, Bitcoin −2,6 %, jetons d'IA +5,5 % en moyenne).",
+   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET −5.1%, Bitcoin −2.6%, AI tokens +5.5% on average)."
   },
   "market_mood": {
    "value": 13,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-20T21:45:16Z"
+  "asof": "2026-12-20T22:24:16Z"
  },
  "brief": {
   "date": "2026-12-20",
@@ -40,36 +40,36 @@
    ]
   ],
   "fr": {
-   "headline": "Le FET recule de 8,2 % sur 24 heures dans un climat de peur extrême.",
+   "headline": "Le FET recule de 10 % en 24 heures dans un climat de peur extrême.",
    "points": [
-    "Le prix du jeton FET s'établit à environ 0,083 $ US, marquant une baisse de 8,17 % au cours des dernières 24 heures.",
-    "Sur une semaine, le FET perd 3,03 %, sous-performant la moyenne des autres jetons d'IA qui gagnent 6,0 %, bien qu'il suive globalement la tendance du Bitcoin (-2,8 %).",
-    "L'indice de peur et de cupidité affiche un niveau de 13, indiquant une « peur extrême » sur le marché.",
-    "Les flux nets sur les bourses sont négatifs pour -258 420 $ US en 24 heures, avec des retraits supérieurs aux dépôts.",
-    "Le taux de financement est neutre (+0,010 %), suggérant l'absence d'excès de levier, tandis que 60 % des comptes sur Gate parient à la hausse.",
-    "Actualités récentes : nomination de Jordan Wagner comme directeur marketing chez SingularityNET et lancement d'Athena sur Product Hunt."
+    "Le jeton FET est coté à 0,08 $ le 20 décembre 2026, marquant une baisse de 10,4 % sur la journée et de 5,1 % sur sept jours.",
+    "L'indice de peur et d'euphorie affiche un niveau de 13, indiquant une peur extrême sur le marché.",
+    "Les flux nets des bourses sont négatifs (-178 397 $) avec des retraits supérieurs aux dépôts, signalant des transferts importants vers les portefeuilles privés.",
+    "Sur sept jours, le FET sous-performe par rapport à la moyenne des jetons d'IA (+5,5 %) et au Bitcoin (-2,6 %).",
+    "Le taux de financement reste neutre (0,006 %), suggérant l'absence d'excès de levier directionnel."
    ],
    "watch": [
-    "La persistance de la peur extrême (valeur 13) et son impact sur la volatilité.",
-    "La performance relative du FET face aux autres actifs IA (+6,0 %) sur 7 jours."
+    "La poursuite du mouvement baissier face à la performance supérieure des autres actifs IA.",
+    "L'évolution des flux de trésorerie des échanges et les grands transferts sortants.",
+    "Les annonces récentes concernant le recrutement de Jordan Wagner comme directeur marketing et le lancement d'Athena sur Product Hunt."
    ]
   },
   "en": {
-   "headline": "FET drops 8.2% in 24 hours amid extreme fear sentiment.",
+   "headline": "FET drops 10% in 24 hours amid extreme market fear.",
    "points": [
-    "The FET token price stands at approximately $0.0832 USD, reflecting an 8.17% decline over the last 24 hours.",
-    "Over the past week, FET fell by 3.03%, underperforming the average of other AI tokens which gained 6.0%, though it roughly tracked Bitcoin's -2.8% movement.",
-    "The Fear and Greed Index is at 13, signaling 'Extreme Fear' in the market.",
-    "Net exchange flows are negative at -$258,420 USD in the last 24 hours, with withdrawals exceeding deposits.",
-    "Funding rates are neutral (+0.010%), indicating no excessive leverage bias, while 60% of accounts on Gate are betting long.",
-    "Recent news includes the appointment of Jordan Wagner as CMO at SingularityNET and the launch of Athena on Product Hunt."
+    "The FET token is trading at $0.08 on December 20, 2026, down 10.4% in the last day and 5.1% over seven days.",
+    "The Fear and Greed Index stands at 13, reflecting extreme fear in the market.",
+    "Net exchange flows are negative (-$178,397), with withdrawals exceeding deposits, indicating significant transfers to private wallets.",
+    "Over the past week, FET underperforms compared to the average AI token (+5.5%) and Bitcoin (-2.6%).",
+    "Funding rates remain neutral (0.006%), suggesting no excessive directional leverage."
    ],
    "watch": [
-    "Persistence of extreme fear (index value 13) and its effect on volatility.",
-    "FET's relative performance compared to other AI assets (+6.0%) over the 7-day period."
+    "Continued downside pressure relative to stronger performance by other AI tokens.",
+    "Evolution of exchange cash flows and large outbound transfers.",
+    "Recent announcements regarding the hiring of Jordan Wagner as CMO and Athena's launch on Product Hunt."
    ]
   },
-  "generated_at": "2026-12-20T11:00:48Z"
+  "generated_at": "2026-12-20T22:24:32Z"
  },
  "alerts": [],
  "news": [
@@ -289,12 +289,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559791843,
+  "bonded_fet": 559791988,
   "apr_est": 9.32,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-20T21:45:13Z",
+  "asof": "2026-12-20T22:24:14Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
