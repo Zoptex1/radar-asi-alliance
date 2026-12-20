@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-20T14:27:27Z",
+ "generated_at": "2026-12-20T15:13:53Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0849,
-  "chg24_pct": -5.876,
-  "chg7_pct": -0.235,
-  "chg30_pct": -25.7,
-  "btc_chg7_pct": -2.987,
+  "usd": 0.0839,
+  "chg24_pct": -6.362,
+  "chg7_pct": -2.1,
+  "chg30_pct": -26.6,
+  "btc_chg7_pct": -3.815,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET −0,2 %, Bitcoin −3,0 %, jetons d'IA +6,5 % en moyenne).",
-   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET −0.2%, Bitcoin −3.0%, AI tokens +6.5% on average)."
+   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET −2,1 %, Bitcoin −3,8 %, jetons d'IA +5,2 % en moyenne).",
+   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET −2.1%, Bitcoin −3.8%, AI tokens +5.2% on average)."
   },
   "market_mood": {
    "value": 13,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-20T14:27:29Z"
+  "asof": "2026-12-20T15:13:55Z"
  },
  "brief": {
   "date": "2026-12-20",
@@ -89,6 +89,16 @@
   }
  ],
  "news": [
+  {
+   "time": "2026-12-20T14:54:38Z",
+   "kind": "video",
+   "source": "SingularityNET (YouTube)",
+   "title": {
+    "en": "Three Ingredients for AGI #AI #AGI #DecentralizedAGI",
+    "fr": "Trois ingrédients pour l'IA générale artificielle : décentralisation, communauté et innovation ouverte."
+   },
+   "url": "https://www.youtube.com/watch?v=jjqo15rzu54"
+  },
   {
    "time": "2026-12-18T18:16:47Z",
    "kind": "telegram",
@@ -228,19 +238,19 @@
     "fr": "Réseau Fetch.ai (logiciel des nœuds) : nouvelle version v0.15.2"
    },
    "url": "https://github.com/fetchai/fetchd/releases/tag/v0.15.2"
-  },
-  {
-   "time": "2026-12-13T16:12:24Z",
-   "kind": "telegram",
-   "source": "SingularityNET",
-   "title": {
-    "en": "Live session on December 15 to discuss the launch of Omega Hive Alpha and its features.",
-    "fr": "Session en direct le 15 décembre pour discuter du lancement d'Omega Hive Alpha et de ses fonctionnalités."
-   },
-   "url": "https://t.me/snetann/1708"
   }
  ],
  "videos": [
+  {
+   "time": "2026-12-20T14:54:38Z",
+   "kind": "video",
+   "source": "SingularityNET (YouTube)",
+   "title": {
+    "en": "Three Ingredients for AGI #AI #AGI #DecentralizedAGI",
+    "fr": "Trois ingrédients pour l'IA générale artificielle : décentralisation, communauté et innovation ouverte."
+   },
+   "url": "https://www.youtube.com/watch?v=jjqo15rzu54"
+  },
   {
    "time": "2026-12-15T11:50:18Z",
    "kind": "video",
@@ -260,16 +270,6 @@
     "fr": "Qui devrait contrôler l'IA générale ? #AGI #IA #AIDécentralisée"
    },
    "url": "https://www.youtube.com/watch?v=JRYjkCX8EdI"
-  },
-  {
-   "time": "2026-11-24T18:42:40Z",
-   "kind": "video",
-   "source": "SingularityNET (YouTube)",
-   "title": {
-    "en": "Accelerating Biomedical Research and Drug Discovery with Hyperon",
-    "fr": "Accélérer la recherche biomédicale et la découverte de médicaments avec Hyperon"
-   },
-   "url": "https://www.youtube.com/watch?v=VZHNXoVvTDY"
   }
  ],
  "votes": [
@@ -305,12 +305,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559762699,
+  "bonded_fet": 559763672,
   "apr_est": 9.32,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-20T14:27:27Z",
+  "asof": "2026-12-20T15:13:53Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
@@ -461,16 +461,16 @@
    "kw": [
     "singularity ?net"
    ],
-   "n30": 21,
+   "n30": 22,
    "last": {
-    "time": "2026-12-18T18:16:47Z",
-    "kind": "telegram",
-    "source": "SingularityNET",
+    "time": "2026-12-20T14:54:38Z",
+    "kind": "video",
+    "source": "SingularityNET (YouTube)",
     "title": {
-     "en": "SingularityNET and the ASI Alliance appoint Jordan Wagner as Chief Marketing Officer.",
-     "fr": "SingularityNET et l'Alliance ASI nomment Jordan Wagner comme directrice du marketing."
+     "en": "Three Ingredients for AGI #AI #AGI #DecentralizedAGI",
+     "fr": "Trois ingrédients pour l'IA générale artificielle : décentralisation, communauté et innovation ouverte."
     },
-    "url": "https://t.me/snetann/1713"
+    "url": "https://www.youtube.com/watch?v=jjqo15rzu54"
    }
   },
   {

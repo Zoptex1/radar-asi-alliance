@@ -1,50 +1,60 @@
 {
- "generated_at": "2026-12-20T14:27:27Z",
+ "generated_at": "2026-12-20T15:13:53Z",
  "sources": [
   {
    "key": "snet-blog",
    "name": "SingularityNET (blogue)",
    "url": "https://singularitynet.io/blog/",
-   "checked_at": "2026-12-20T14:27:27Z",
+   "checked_at": "2026-12-20T15:13:53Z",
    "last_post": "2026-12-10"
   },
   {
    "key": "asi-blog",
    "name": "ASI Alliance (blogue)",
    "url": "https://superintelligence.io/blog/",
-   "checked_at": "2026-12-20T14:27:27Z",
+   "checked_at": "2026-12-20T15:13:53Z",
    "last_post": "2026-12-11"
   },
   {
    "key": "yt-asi",
    "name": "ASI Alliance (YouTube)",
    "url": "https://www.youtube.com/channel/UC4Ifwf-4s7OHl4ycAUtuxrQ",
-   "checked_at": "2026-12-20T14:27:27Z",
+   "checked_at": "2026-12-20T15:13:53Z",
    "last_post": "2026-10-20"
   },
   {
    "key": "yt-snet",
    "name": "SingularityNET (YouTube)",
    "url": "https://www.youtube.com/channel/UCbTE8vfz5zuEK5uRnc2yjrw",
-   "checked_at": "2026-12-20T14:27:27Z",
-   "last_post": "2026-12-15"
+   "checked_at": "2026-12-20T15:13:53Z",
+   "last_post": "2026-12-20"
   },
   {
    "key": "yt-fetch",
    "name": "Fetch.ai (YouTube)",
    "url": "https://www.youtube.com/channel/UCrEQK_X2Vm1kCtftlRoodXA",
-   "checked_at": "2026-12-20T14:27:27Z",
+   "checked_at": "2026-12-20T15:13:53Z",
    "last_post": "2025-05-06"
   },
   {
    "key": "yt-cudos",
    "name": "ASI:Cloud (YouTube)",
    "url": "https://www.youtube.com/channel/UCbS48Q09D5xMDCVX0T_OeCw",
-   "checked_at": "2026-12-20T14:27:27Z",
+   "checked_at": "2026-12-20T15:13:53Z",
    "last_post": "2026-01-23"
   }
  ],
  "items": [
+  {
+   "who": "snet",
+   "platform": "youtube",
+   "source": "SingularityNET (YouTube)",
+   "time": "2026-12-20T14:54:38Z",
+   "title": "Three Ingredients for AGI #AI #AGI #DecentralizedAGI",
+   "url": "https://www.youtube.com/watch?v=jjqo15rzu54",
+   "added": "2026-12-20T15:13:53Z",
+   "title_fr": "Trois ingrédients pour l'IA générale artificielle : décentralisation, communauté et innovation ouverte."
+  },
   {
    "who": "snet",
    "platform": "youtube",
@@ -734,16 +744,6 @@
    "url": "https://www.youtube.com/watch?v=vGzIA-XDKl4",
    "added": "2026-12-16T16:56:26Z",
    "title_fr": "Premier agent | Blockchain IA | Fetch.ai"
-  },
-  {
-   "who": "asi",
-   "platform": "blog",
-   "source": "ASI Alliance (blogue)",
-   "time": "2025-03-10T07:49:36Z",
-   "title": "Functionland Integrates ASI-1 Mini with to Enable an Autonomous AI Ecosystem",
-   "url": "https://superintelligence.io/functionland-integrates-asi-1-mini-with-to-enable-an-autonomous-ai-ecosystem/",
-   "added": "2026-12-16T17:00:45Z",
-   "title_fr": "Functionland intègre ASI-1 Mini pour permettre un écosystème d'IA autonome"
   }
  ]
 }

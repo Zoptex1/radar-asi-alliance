@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T14:27:27Z",
+ "generated_at": "2026-12-20T15:13:53Z",
  "count": 47,
  "orgs": {
   "asi": 6,
@@ -9,7 +9,7 @@
   "past": 1,
   "eco": 11
  },
- "archive_count": 144,
+ "archive_count": 145,
  "archive_since": "2025-03-10T07:49:36Z",
  "projects": [
   {
@@ -204,10 +204,20 @@
      "https://singularitynet.io/blog/"
     ]
    ],
-   "n_all": 50,
-   "n30": 21,
-   "last": "2026-12-18T18:16:47Z",
+   "n_all": 51,
+   "n30": 22,
+   "last": "2026-12-20T14:54:38Z",
    "mentions": [
+    {
+     "time": "2026-12-20T14:54:38Z",
+     "kind": "video",
+     "source": "SingularityNET (YouTube)",
+     "title": {
+      "en": "Three Ingredients for AGI #AI #AGI #DecentralizedAGI",
+      "fr": "Trois ingrédients pour l'IA générale artificielle : décentralisation, communauté et innovation ouverte."
+     },
+     "url": "https://www.youtube.com/watch?v=jjqo15rzu54"
+    },
     {
      "time": "2026-12-18T18:16:47Z",
      "kind": "telegram",
@@ -257,16 +267,6 @@
       "fr": "SingularityNET lance Omega Hive Alpha, une plateforme open-source pour collaborer avec des équipes d'IA."
      },
      "url": "https://t.me/snetann/1709"
-    },
-    {
-     "time": "2026-12-15T11:50:18Z",
-     "kind": "video",
-     "source": "SingularityNET (YouTube)",
-     "title": {
-      "en": "Who Will Raise AGI? #AI #AGI #DecentralizedAGI",
-      "fr": "Qui développera l'IA générale ? #IA #AGI #AGIDécentralisé"
-     },
-     "url": "https://www.youtube.com/watch?v=y9Royyf2rBI"
     }
    ]
   },
