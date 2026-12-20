@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:34:34Z",
+ "generated_at": "2026-12-20T02:20:36Z",
  "source": "Binance FET/USDT (bougies journalières, UTC)",
  "daily": [
   [
@@ -454,8 +454,8 @@
    1797724800000,
    0.0902,
    0.0912,
-   0.0889,
-   0.0891
+   0.0875,
+   0.0877
   ]
  ]
 }
