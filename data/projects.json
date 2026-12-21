@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:52:32Z",
+ "generated_at": "2026-12-21T19:29:51Z",
  "count": 47,
  "orgs": {
   "asi": 6,
@@ -9,7 +9,7 @@
   "past": 1,
   "eco": 11
  },
- "archive_count": 149,
+ "archive_count": 150,
  "archive_since": "2025-03-10T07:49:36Z",
  "projects": [
   {
@@ -32,8 +32,8 @@
      "https://superintelligence.io/blog/"
     ]
    ],
-   "n_all": 55,
-   "n30": 10,
+   "n_all": 56,
+   "n30": 11,
    "last": "2026-12-18T18:16:47Z",
    "mentions": [
     {
@@ -67,6 +67,16 @@
      "url": "https://singularitynet.io/singularitynet-and-the-asi-alliance-appoint-go-to-market-leader-jordan-wagner-as-chief-marketing-officer/"
     },
     {
+     "time": "2026-12-11T18:42:09Z",
+     "kind": "blog",
+     "source": "ASI Alliance (blogue)",
+     "title": {
+      "en": "Quantum-safe by design: how ASI Chain will launch with post-quantum security",
+      "fr": "Sûreté quantique dès la conception : comment l'ASI Chain lancera avec une sécurité post-quantique"
+     },
+     "url": "https://superintelligence.io/quantum-safe-by-design-how-asi-chain-will-launch-with-post-quantum-security/"
+    },
+    {
      "time": "2026-12-11T11:31:31Z",
      "kind": "blog",
      "source": "ASI Alliance (blogue)",
@@ -85,16 +95,6 @@
       "fr": "L'Alliance ASI ouvre le testnet public de la chaîne ASI alors que SingularityNET lance Omega Hive Alpha"
      },
      "url": "https://superintelligence.io/asi-alliance-opens-public-asi-chain-testnet-for-ai-agents-as-singularitynet-launches-omega-hive-alpha/"
-    },
-    {
-     "time": "2026-12-08T15:33:18Z",
-     "kind": "telegram",
-     "source": "SingularityNET",
-     "title": {
-      "en": "ASI Alliance opens the ASI Chain public Testnet for AI agents, alongside the Omega Hive launch.",
-      "fr": "L'Alliance ASI ouvre le Testnet public de la chaîne ASI pour les agents IA, parallèlement au lancement d'Omega Hive."
-     },
-     "url": "https://t.me/snetann/1705"
     }
    ]
   },
@@ -412,10 +412,20 @@
      "https://github.com/asi-alliance/asi-chain"
     ]
    ],
-   "n_all": 13,
-   "n30": 5,
-   "last": "2026-12-11T12:00:00Z",
+   "n_all": 14,
+   "n30": 6,
+   "last": "2026-12-11T18:42:09Z",
    "mentions": [
+    {
+     "time": "2026-12-11T18:42:09Z",
+     "kind": "blog",
+     "source": "ASI Alliance (blogue)",
+     "title": {
+      "en": "Quantum-safe by design: how ASI Chain will launch with post-quantum security",
+      "fr": "Sûreté quantique dès la conception : comment l'ASI Chain lancera avec une sécurité post-quantique"
+     },
+     "url": "https://superintelligence.io/quantum-safe-by-design-how-asi-chain-will-launch-with-post-quantum-security/"
+    },
     {
      "time": "2026-12-11T12:00:00Z",
      "kind": "news",
@@ -465,16 +475,6 @@
       "fr": "Arrivée imminente d'Omega Hive en version Alpha et mise en ligne du Testnet public de la chaîne ASI."
      },
      "url": "https://t.me/snetann/1704"
-    },
-    {
-     "time": "2026-10-06T17:51:09Z",
-     "kind": "video",
-     "source": "ASI Alliance (YouTube)",
-     "title": {
-      "en": "ASI:Chain: The Decentralized Infrastructure for AGI and Superintelligence",
-      "fr": "ASI:Chain : L'infrastructure décentralisée pour l'IA générale et la superintelligence"
-     },
-     "url": "https://www.youtube.com/watch?v=dt_8NxrABOA"
     }
    ]
   },

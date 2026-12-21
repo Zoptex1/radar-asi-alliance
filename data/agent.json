@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-21T18:52:32Z",
+ "generated_at": "2026-12-21T19:29:51Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0789,
-  "chg24_pct": -6.295,
-  "chg7_pct": -5.622,
-  "chg30_pct": -27.6,
-  "btc_chg7_pct": -3.98,
+  "usd": 0.0777,
+  "chg24_pct": -7.279,
+  "chg7_pct": -7.5,
+  "chg30_pct": -28.7,
+  "btc_chg7_pct": -4.179,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET −5,6 %, Bitcoin −4,0 %, jetons d'IA +3,1 % en moyenne).",
-   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET −5.6%, Bitcoin −4.0%, AI tokens +3.1% on average)."
+   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −7,5 %, Bitcoin −4,2 %, jetons d'IA +2,9 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
+   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −7.5%, Bitcoin −4.2%, AI tokens +2.9% on average): the weakness comes mostly from FET itself."
   },
   "market_mood": {
    "value": 14,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-21T18:52:34Z"
+  "asof": "2026-12-21T19:29:53Z"
  },
  "brief": {
   "date": "2026-12-21",
@@ -327,7 +327,7 @@
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-21T18:52:32Z",
+  "asof": "2026-12-21T19:29:51Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
@@ -408,7 +408,7 @@
     "superintelligence alliance",
     "alliance asi"
    ],
-   "n30": 10,
+   "n30": 11,
    "last": {
     "time": "2026-12-18T18:16:47Z",
     "kind": "telegram",
@@ -581,16 +581,16 @@
     "f1r3lang",
     "rholang"
    ],
-   "n30": 5,
+   "n30": 6,
    "last": {
-    "time": "2026-12-11T12:00:00Z",
-    "kind": "news",
-    "source": "cryptonews.net",
+    "time": "2026-12-11T18:42:09Z",
+    "kind": "blog",
+    "source": "ASI Alliance (blogue)",
     "title": {
-     "en": "ASI Chain: quantum safety planned before mainnet",
-     "fr": "ASI Chain : la protection quantique est prévue avant le réseau principal"
+     "en": "Quantum-safe by design: how ASI Chain will launch with post-quantum security",
+     "fr": "Sûreté quantique dès la conception : comment l'ASI Chain lancera avec une sécurité post-quantique"
     },
-    "url": "https://cryptonews.net/news/blockchain/33884740/"
+    "url": "https://superintelligence.io/quantum-safe-by-design-how-asi-chain-will-launch-with-post-quantum-security/"
    }
   },
   {
