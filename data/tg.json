@@ -1,29 +1,43 @@
 {
- "generated_at": "2026-12-21T20:11:32Z",
+ "generated_at": "2026-12-21T20:56:53Z",
  "channels": [
   {
    "handle": "snetann",
    "name": "SingularityNET Announcements",
-   "last_id": 1713,
-   "last_post": "2026-12-18",
-   "checked_at": "2026-12-21T20:11:32Z"
+   "last_id": 1714,
+   "last_post": "2026-12-21",
+   "checked_at": "2026-12-21T20:56:53Z"
   },
   {
    "handle": "Fetch_AI_Announcements",
    "name": "Fetch.ai Announcements",
    "last_id": 1649,
    "last_post": "2026-12-17",
-   "checked_at": "2026-12-21T20:11:32Z"
+   "checked_at": "2026-12-21T20:56:53Z"
   },
   {
    "handle": "CUDOSAnnouncement",
    "name": "ASI:Cloud (CUDOS) Announcements",
    "last_id": 1161,
    "last_post": "2026-10-27",
-   "checked_at": "2026-12-21T20:11:32Z"
+   "checked_at": "2026-12-21T20:56:53Z"
   }
  ],
  "items": [
+  {
+   "channel": "snetann",
+   "who": "snet",
+   "id": 1714,
+   "time": "2026-12-21T20:46:28Z",
+   "text": "🔹 Quantum-Safe by Design: How ASI Chain Will Launch With Post-Quantum Security ASI Chain's mainnet will launch with post-quantum security from its first block. Our new…",
+   "body": "🔹 Quantum-Safe by Design: How ASI Chain Will Launch With Post-Quantum Security ASI Chain's mainnet will launch with post-quantum security from its first block. Our new paper explains the design behind that commitment, covering protection for transactions, blocks and connections between nodes. Building on the foundations laid by F1R3FLY, ASI Chain treats cryptography as a replaceable part of its architecture. This allows the network to adopt new algorithms as standards and security requirements evolve, without redesigning the systems that depend on them. The core post-quantum framework is already implemented in development versions of ASI Chain's node software and is under test. The paper…",
+   "url": "https://t.me/snetann/1714",
+   "added": "2026-12-21T20:56:53Z",
+   "sum": {
+    "fr": "ASI Chain lancera sa chaîne principale avec une sécurité post-quantique dès le premier bloc, protégeant transactions et nœuds grâce à une architecture cryptographique adaptable.",
+    "en": "ASI Chain will launch its mainnet with post-quantum security from the first block, protecting transactions and nodes through an adaptable cryptographic architecture."
+   }
+  },
   {
    "channel": "snetann",
    "who": "snet",
@@ -568,20 +582,6 @@
    "sum": {
     "fr": "Écoutez le 27 janvier à 19h UTC une discussion sur FetchCoder v2 avec le CTO Devon Bleibtrey et Cosmos Labs.",
     "en": "Tune in Jan 27 at 19:00 UTC for a discussion on FetchCoder v2 with CTO Devon Bleibtrey and Cosmos Labs."
-   }
-  },
-  {
-   "channel": "CUDOSAnnouncement",
-   "who": "cudos",
-   "id": 1151,
-   "time": "2026-01-09T20:39:33Z",
-   "text": "The next evolution of ASI:Cloud is live 🚀 • @WalletConnect login + payments • Improved billing visibility with PDF receipts & email notifications • Cleaner, faster UI…",
-   "body": "The next evolution of ASI:Cloud is live 🚀 • @WalletConnect login + payments • Improved billing visibility with PDF receipts & email notifications • Cleaner, faster UI and login flows Fewer steps. Better tracking. Smoother access. Start building now: https://asicloud.cudos.org/?utm_source=twitter&utm_medium=organic&utm_campaign=cudos-community-engagement= 🙌 Launch ASI:Cloud | Docs 💙 Follow CUDOS: 𝕏 | LinkedIn | Website | Discord",
-   "url": "https://t.me/CUDOSAnnouncement/1151",
-   "added": "2026-12-16T05:11:30Z",
-   "sum": {
-    "fr": "La nouvelle version d'ASI:Cloud intègre WalletConnect, des reçus PDF et une interface utilisateur améliorée pour plus de fluidité.",
-    "en": "The new ASI:Cloud version integrates WalletConnect, PDF receipts, and an improved UI for smoother user experience."
    }
   }
  ]

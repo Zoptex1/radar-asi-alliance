@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-21T20:11:32Z",
+ "generated_at": "2026-12-21T20:56:53Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0778,
-  "chg24_pct": -6.378,
-  "chg7_pct": -7.271,
-  "chg30_pct": -28.6,
-  "btc_chg7_pct": -3.994,
+  "usd": 0.0783,
+  "chg24_pct": -5.776,
+  "chg7_pct": -5.206,
+  "chg30_pct": -28.2,
+  "btc_chg7_pct": -3.897,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −7,3 %, Bitcoin −4,0 %, jetons d'IA +3,3 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
-   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −7.3%, Bitcoin −4.0%, AI tokens +3.3% on average): the weakness comes mostly from FET itself."
+   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET −5,2 %, Bitcoin −3,9 %, jetons d'IA +3,9 % en moyenne).",
+   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET −5.2%, Bitcoin −3.9%, AI tokens +3.9% on average)."
   },
   "market_mood": {
    "value": 14,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-21T20:11:34Z"
+  "asof": "2026-12-21T20:56:55Z"
  },
  "brief": {
   "date": "2026-12-21",
@@ -75,6 +75,21 @@
  },
  "alerts": [
   {
+   "id": "m-085ef275db4d24",
+   "time": "2026-12-21T20:57:10Z",
+   "level": "medium",
+   "kind": "news",
+   "title": {
+    "fr": "Nouvelle annonce officielle : SingularityNET Announcements",
+    "en": "New official announcement: SingularityNET Announcements"
+   },
+   "detail": {
+    "fr": "🔹 Quantum-Safe by Design: How ASI Chain Will Launch With Post-Quantum Security ASI Chain's mainnet will launch with post-quantum security from its first block. Our new paper explains the design behind that commitment, covering protection for transactions, blocks and connections between nodes…",
+    "en": "🔹 Quantum-Safe by Design: How ASI Chain Will Launch With Post-Quantum Security ASI Chain's mainnet will launch with post-quantum security from its first block. Our new paper explains the design behind that commitment, covering protection for transactions, blocks and connections between nodes…"
+   },
+   "url": "https://t.me/snetann/1714"
+  },
+  {
    "id": "day-20261221-down",
    "time": "2026-12-21T01:18:53Z",
    "level": "high",
@@ -106,6 +121,16 @@
   }
  ],
  "news": [
+  {
+   "time": "2026-12-21T20:46:28Z",
+   "kind": "telegram",
+   "source": "SingularityNET",
+   "title": {
+    "en": "ASI Chain will launch its mainnet with post-quantum security from the first block, protecting transactions and nodes through an adaptable cryptographic architecture.",
+    "fr": "ASI Chain lancera sa chaîne principale avec une sécurité post-quantique dès le premier bloc, protégeant transactions et nœuds grâce à une architecture cryptographique adaptable."
+   },
+   "url": "https://t.me/snetann/1714"
+  },
   {
    "time": "2026-12-21T18:35:09Z",
    "kind": "blog",
@@ -245,16 +270,6 @@
     "fr": "Athena, le mode travail profond d'ASI:One, est maintenant en ligne sur Product Hunt. Votez pour augmenter sa visibilité et accéder à ses capacités de recherche et d'analyse avancées."
    },
    "url": "https://t.me/Fetch_AI_Announcements/1649"
-  },
-  {
-   "time": "2026-12-16T18:48:11Z",
-   "kind": "telegram",
-   "source": "SingularityNET",
-   "title": {
-    "en": "On Dec 18 at 3 PM UTC, Omega Builders celebrates year-end by showcasing community projects and planning for 2027.",
-    "fr": "Le 18 décembre à 15h UTC, Omega Builders célèbre sa fin d'année en présentant les projets de la communauté et en planifiant 2027."
-   },
-   "url": "https://t.me/snetann/1710"
   }
  ],
  "videos": [
@@ -322,12 +337,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559196981,
+  "bonded_fet": 559197318,
   "apr_est": 9.33,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-21T20:11:32Z",
+  "asof": "2026-12-21T20:56:53Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
@@ -478,16 +493,16 @@
    "kw": [
     "singularity ?net"
    ],
-   "n30": 26,
+   "n30": 27,
    "last": {
-    "time": "2026-12-21T16:49:40Z",
-    "kind": "video",
-    "source": "SingularityNET (YouTube)",
+    "time": "2026-12-21T20:46:28Z",
+    "kind": "telegram",
+    "source": "SingularityNET",
     "title": {
-     "en": "Make Your AI Agents Think as a Team #AI #Agenticai #AIagents",
-     "fr": "Faites en sorte que vos agents IA pensent comme une équipe. #IA #IAagentic #AgentsIA"
+     "en": "ASI Chain will launch its mainnet with post-quantum security from the first block, protecting transactions and nodes through an adaptable cryptographic architecture.",
+     "fr": "ASI Chain lancera sa chaîne principale avec une sécurité post-quantique dès le premier bloc, protégeant transactions et nœuds grâce à une architecture cryptographique adaptable."
     },
-    "url": "https://www.youtube.com/watch?v=RHRzjZoRyK8"
+    "url": "https://t.me/snetann/1714"
    }
   },
   {
@@ -581,16 +596,16 @@
     "f1r3lang",
     "rholang"
    ],
-   "n30": 6,
+   "n30": 7,
    "last": {
-    "time": "2026-12-11T18:42:09Z",
-    "kind": "blog",
-    "source": "ASI Alliance (blogue)",
+    "time": "2026-12-21T20:46:28Z",
+    "kind": "telegram",
+    "source": "SingularityNET",
     "title": {
-     "en": "Quantum-safe by design: how ASI Chain will launch with post-quantum security",
-     "fr": "Sûreté quantique dès la conception : comment l'ASI Chain lancera avec une sécurité post-quantique"
+     "en": "ASI Chain will launch its mainnet with post-quantum security from the first block, protecting transactions and nodes through an adaptable cryptographic architecture.",
+     "fr": "ASI Chain lancera sa chaîne principale avec une sécurité post-quantique dès le premier bloc, protégeant transactions et nœuds grâce à une architecture cryptographique adaptable."
     },
-    "url": "https://superintelligence.io/quantum-safe-by-design-how-asi-chain-will-launch-with-post-quantum-security/"
+    "url": "https://t.me/snetann/1714"
    }
   },
   {
@@ -613,16 +628,16 @@
     "f1r3fly",
     "f1r3lang"
    ],
-   "n30": 0,
+   "n30": 1,
    "last": {
-    "time": "2026-09-29T16:00:10Z",
+    "time": "2026-12-21T20:46:28Z",
     "kind": "telegram",
     "source": "SingularityNET",
     "title": {
-     "en": "Dr. Ben Goertzel and Greg Meredith discuss ASI:Chain's AGI design during Technical Tuesdays tonight at 5 PM UTC.",
-     "fr": "Dr. Ben Goertzel et Greg Meredith discutent de la conception d'ASI:Chain pour l'AGI lors de Technical Tuesdays ce soir à 17h00 UTC."
+     "en": "ASI Chain will launch its mainnet with post-quantum security from the first block, protecting transactions and nodes through an adaptable cryptographic architecture.",
+     "fr": "ASI Chain lancera sa chaîne principale avec une sécurité post-quantique dès le premier bloc, protégeant transactions et nœuds grâce à une architecture cryptographique adaptable."
     },
-    "url": "https://t.me/snetann/1689"
+    "url": "https://t.me/snetann/1714"
    }
   },
   {

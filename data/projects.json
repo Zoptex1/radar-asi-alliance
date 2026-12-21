@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:11:32Z",
+ "generated_at": "2026-12-21T20:56:53Z",
  "count": 47,
  "orgs": {
   "asi": 6,
@@ -9,7 +9,7 @@
   "past": 1,
   "eco": 11
  },
- "archive_count": 150,
+ "archive_count": 151,
  "archive_since": "2025-03-10T07:49:36Z",
  "projects": [
   {
@@ -204,10 +204,20 @@
      "https://singularitynet.io/blog/"
     ]
    ],
-   "n_all": 55,
-   "n30": 26,
-   "last": "2026-12-21T16:49:40Z",
+   "n_all": 56,
+   "n30": 27,
+   "last": "2026-12-21T20:46:28Z",
    "mentions": [
+    {
+     "time": "2026-12-21T20:46:28Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "ASI Chain will launch its mainnet with post-quantum security from the first block, protecting transactions and nodes through an adaptable cryptographic architecture.",
+      "fr": "ASI Chain lancera sa chaîne principale avec une sécurité post-quantique dès le premier bloc, protégeant transactions et nœuds grâce à une architecture cryptographique adaptable."
+     },
+     "url": "https://t.me/snetann/1714"
+    },
     {
      "time": "2026-12-21T16:49:40Z",
      "kind": "video",
@@ -257,16 +267,6 @@
       "fr": "SingularityNET et l'Alliance ASI nomment Jordan Wagner, leader du go-to-market, au poste de directeur du marketing."
      },
      "url": "https://superintelligence.io/singularitynet-and-the-asi-alliance-appoint-go-to-market-leader-jordan-wagner-as-chief-marketing-officer/"
-    },
-    {
-     "time": "2026-12-18T14:52:19Z",
-     "kind": "blog",
-     "source": "SingularityNET (blogue)",
-     "title": {
-      "en": "SingularityNET and the ASI Alliance Appoint Go-to-Market Leader Jordan Wagner as Chief Marketing Officer",
-      "fr": "SingularityNET et l'Alliance ASI nomment Jordan Wagner, leader du marché, comme directeur du marketing."
-     },
-     "url": "https://singularitynet.io/singularitynet-and-the-asi-alliance-appoint-go-to-market-leader-jordan-wagner-as-chief-marketing-officer/"
     }
    ]
   },
@@ -412,10 +412,20 @@
      "https://github.com/asi-alliance/asi-chain"
     ]
    ],
-   "n_all": 14,
-   "n30": 6,
-   "last": "2026-12-11T18:42:09Z",
+   "n_all": 15,
+   "n30": 7,
+   "last": "2026-12-21T20:46:28Z",
    "mentions": [
+    {
+     "time": "2026-12-21T20:46:28Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "ASI Chain will launch its mainnet with post-quantum security from the first block, protecting transactions and nodes through an adaptable cryptographic architecture.",
+      "fr": "ASI Chain lancera sa chaîne principale avec une sécurité post-quantique dès le premier bloc, protégeant transactions et nœuds grâce à une architecture cryptographique adaptable."
+     },
+     "url": "https://t.me/snetann/1714"
+    },
     {
      "time": "2026-12-11T18:42:09Z",
      "kind": "blog",
@@ -465,16 +475,6 @@
       "fr": "Annonce le testnet public d'ASI Chain; Ben Goertzel y voit l'aboutissement de la vision qu'il avait en fondant SingularityNET en 2017."
      },
      "url": "https://x.com/ASI_Alliance/status/2130324170152055232"
-    },
-    {
-     "time": "2026-12-06T12:08:55Z",
-     "kind": "telegram",
-     "source": "SingularityNET",
-     "title": {
-      "en": "Upcoming arrival of Omega Hive in Alpha version and live public Testnet of the ASI chain.",
-      "fr": "Arrivée imminente d'Omega Hive en version Alpha et mise en ligne du Testnet public de la chaîne ASI."
-     },
-     "url": "https://t.me/snetann/1704"
     }
    ]
   },
@@ -494,10 +494,20 @@
      "https://github.com/F1R3FLY-io/f1r3fly"
     ]
    ],
-   "n_all": 1,
-   "n30": 0,
-   "last": "2026-09-29T16:00:10Z",
+   "n_all": 2,
+   "n30": 1,
+   "last": "2026-12-21T20:46:28Z",
    "mentions": [
+    {
+     "time": "2026-12-21T20:46:28Z",
+     "kind": "telegram",
+     "source": "SingularityNET",
+     "title": {
+      "en": "ASI Chain will launch its mainnet with post-quantum security from the first block, protecting transactions and nodes through an adaptable cryptographic architecture.",
+      "fr": "ASI Chain lancera sa chaîne principale avec une sécurité post-quantique dès le premier bloc, protégeant transactions et nœuds grâce à une architecture cryptographique adaptable."
+     },
+     "url": "https://t.me/snetann/1714"
+    },
     {
      "time": "2026-09-29T16:00:10Z",
      "kind": "telegram",

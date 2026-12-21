@@ -1,8 +1,25 @@
 {
- "generated_at": "2026-12-21T20:11:32Z",
- "count": 150,
+ "generated_at": "2026-12-21T20:56:53Z",
+ "count": 151,
  "since": "2025-03-10T07:49:36Z",
  "items": [
+  {
+   "time": "2026-12-21T20:46:28Z",
+   "kind": "telegram",
+   "source": "SingularityNET",
+   "title": {
+    "en": "ASI Chain will launch its mainnet with post-quantum security from the first block, protecting transactions and nodes through an adaptable cryptographic architecture.",
+    "fr": "ASI Chain lancera sa chaîne principale avec une sécurité post-quantique dès le premier bloc, protégeant transactions et nœuds grâce à une architecture cryptographique adaptable."
+   },
+   "url": "https://t.me/snetann/1714",
+   "added": "2026-12-21T20:56:53Z",
+   "x": "🔹 Quantum-Safe by Design: How ASI Chain Will Launch With Post-Quantum Security ASI Chain's mainnet will launch with post-quantum security from its first block. Our new paper explains the design behind that commitment, covering protection for transactions, blocks and connections between nodes. Building on the foundations laid by F1R3FLY, ASI Chain treats cryptography as a replaceable part of its architecture. This allows the network to adopt new algorithms as standards and security requirements evolve, without redesigning the systems that depend on them. The core post-quantum framework is alrea",
+   "p": [
+    "snet",
+    "asi-chain",
+    "f1r3fly"
+   ]
+  },
   {
    "time": "2026-12-21T16:49:40Z",
    "kind": "video",
