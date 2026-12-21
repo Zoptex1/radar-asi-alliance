@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-20T23:55:10Z",
+ "generated_at": "2026-12-21T01:18:34Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0804,
-  "chg24_pct": -11.648,
-  "chg7_pct": -6.62,
-  "chg30_pct": -29.7,
-  "btc_chg7_pct": -2.553,
+  "usd": 0.0786,
+  "chg24_pct": -12.472,
+  "chg7_pct": -8.178,
+  "chg30_pct": -27.9,
+  "btc_chg7_pct": -3.455,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −6,6 %, Bitcoin −2,6 %, jetons d'IA +5,0 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
-   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −6.6%, Bitcoin −2.6%, AI tokens +5.0% on average): the weakness comes mostly from FET itself."
+   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −8,2 %, Bitcoin −3,5 %, jetons d'IA +3,0 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
+   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −8.2%, Bitcoin −3.5%, AI tokens +3.0% on average): the weakness comes mostly from FET itself."
   },
   "market_mood": {
-   "value": 13,
+   "value": 14,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-20T23:55:11Z"
+  "asof": "2026-12-21T01:18:36Z"
  },
  "brief": {
   "date": "2026-12-20",
@@ -71,7 +71,38 @@
   },
   "generated_at": "2026-12-20T22:24:32Z"
  },
- "alerts": [],
+ "alerts": [
+  {
+   "id": "day-20261221-down",
+   "time": "2026-12-21T01:18:53Z",
+   "level": "high",
+   "kind": "price",
+   "title": {
+    "fr": "Le FET bouge de −12,5 % sur 24 h",
+    "en": "FET is moving −12.5% over 24h"
+   },
+   "detail": {
+    "fr": "Prix actuel : 0,0786 $.",
+    "en": "Current price: $0.0786."
+   },
+   "url": "https://www.tradingview.com/chart/?symbol=BINANCE%3AFETUSDT"
+  },
+  {
+   "id": "fund-lo-20261221",
+   "time": "2026-12-21T01:18:53Z",
+   "level": "medium",
+   "kind": "derivs",
+   "title": {
+    "fr": "Levier : financement très négatif (−0,041 % par 8 h)",
+    "en": "Leverage: very negative funding (−0.041% per 8h)"
+   },
+   "detail": {
+    "fr": "Financement très négatif (−0,041 % par 8 h) : beaucoup de paris à la baisse. Un rebond peut forcer ces vendeurs à racheter vite. Positions ouvertes assez stables sur 24 h (−8,6 %). Sur Gate, 62 % des comptes parient à la hausse.",
+    "en": "Very negative funding (−0.041% per 8h): many bets on a drop. A bounce can force those sellers to buy back fast. Open interest fairly stable over 24h (−8.6%). On Gate, 62% of accounts are betting on a rise."
+   },
+   "url": "https://www.coinglass.com/currencies/FET"
+  }
+ ],
  "news": [
   {
    "time": "2026-12-20T14:54:38Z",
@@ -289,12 +320,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559792050,
+  "bonded_fet": 559793594,
   "apr_est": 9.32,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-20T23:55:10Z",
+  "asof": "2026-12-21T01:18:34Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [

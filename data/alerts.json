@@ -1,6 +1,38 @@
 {
- "generated_at": "2026-12-20T23:55:28Z",
+ "generated_at": "2026-12-21T01:18:53Z",
  "items": [
+  {
+   "id": "day-20261221-down",
+   "time": "2026-12-21T01:18:53Z",
+   "level": "high",
+   "kind": "price",
+   "title": {
+    "fr": "Le FET bouge de −12,5 % sur 24 h",
+    "en": "FET is moving −12.5% over 24h"
+   },
+   "detail": {
+    "fr": "Prix actuel : 0,0786 $.",
+    "en": "Current price: $0.0786."
+   },
+   "url": "https://www.tradingview.com/chart/?symbol=BINANCE%3AFETUSDT",
+   "pushed": false
+  },
+  {
+   "id": "fund-lo-20261221",
+   "time": "2026-12-21T01:18:53Z",
+   "level": "medium",
+   "kind": "derivs",
+   "title": {
+    "fr": "Levier : financement très négatif (−0,041 % par 8 h)",
+    "en": "Leverage: very negative funding (−0.041% per 8h)"
+   },
+   "detail": {
+    "fr": "Financement très négatif (−0,041 % par 8 h) : beaucoup de paris à la baisse. Un rebond peut forcer ces vendeurs à racheter vite. Positions ouvertes assez stables sur 24 h (−8,6 %). Sur Gate, 62 % des comptes parient à la hausse.",
+    "en": "Very negative funding (−0.041% per 8h): many bets on a drop. A bounce can force those sellers to buy back fast. Open interest fairly stable over 24h (−8.6%). On Gate, 62% of accounts are betting on a rise."
+   },
+   "url": "https://www.coinglass.com/currencies/FET",
+   "pushed": false
+  },
   {
    "id": "m-69ef34741f2eaa",
    "time": "2026-12-18T18:45:37Z",
@@ -211,7 +243,7 @@
   }
  ],
  "state": {
-  "last_price": 0.0804,
-  "last_check": "2026-12-20T23:55:28Z"
+  "last_price": 0.0786,
+  "last_check": "2026-12-21T01:18:53Z"
  }
 }
