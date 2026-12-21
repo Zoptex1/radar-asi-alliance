@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-21T17:07:26Z",
+ "generated_at": "2026-12-21T17:55:19Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0799,
-  "chg24_pct": -4.54,
-  "chg7_pct": -4.768,
-  "chg30_pct": -26.7,
-  "btc_chg7_pct": -3.321,
+  "usd": 0.0793,
+  "chg24_pct": -5.257,
+  "chg7_pct": -5.483,
+  "chg30_pct": -27.2,
+  "btc_chg7_pct": -3.742,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET −4,8 %, Bitcoin −3,3 %, jetons d'IA +1,8 % en moyenne).",
-   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET −4.8%, Bitcoin −3.3%, AI tokens +1.8% on average)."
+   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET −5,5 %, Bitcoin −3,7 %, jetons d'IA +2,5 % en moyenne).",
+   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET −5.5%, Bitcoin −3.7%, AI tokens +2.5% on average)."
   },
   "market_mood": {
    "value": 14,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-21T17:07:27Z"
+  "asof": "2026-12-21T17:55:21Z"
  },
  "brief": {
   "date": "2026-12-21",
@@ -147,6 +147,16 @@
    "url": "https://t.me/snetann/1713"
   },
   {
+   "time": "2026-12-18T17:15:29Z",
+   "kind": "blog",
+   "source": "ASI Alliance (blogue)",
+   "title": {
+    "en": "SingularityNET and the ASI Alliance Appoint Go-to-Market Leader Jordan Wagner as Chief Marketing Officer",
+    "fr": "SingularityNET et l'Alliance ASI nomment Jordan Wagner, leader du go-to-market, au poste de directeur du marketing."
+   },
+   "url": "https://superintelligence.io/singularitynet-and-the-asi-alliance-appoint-go-to-market-leader-jordan-wagner-as-chief-marketing-officer/"
+  },
+  {
    "time": "2026-12-18T14:52:19Z",
    "kind": "blog",
    "source": "SingularityNET (blogue)",
@@ -245,16 +255,6 @@
     "fr": "SingularityNET lance Omega Hive Alpha, une plateforme open-source pour collaborer avec des équipes d'IA."
    },
    "url": "https://t.me/snetann/1709"
-  },
-  {
-   "time": "2026-12-15T12:00:00Z",
-   "kind": "x",
-   "source": "Fetch.ai",
-   "title": {
-    "en": "Announces the launch of Athena, ASI:One's deep-work mode, on Product Hunt on December 17.",
-    "fr": "Annonce le lancement d'Athena, le mode travail approfondi d'ASI:One, sur Product Hunt le 17 décembre."
-   },
-   "url": "https://x.com/Fetch_ai"
   }
  ],
  "videos": [
@@ -322,12 +322,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559182977,
+  "bonded_fet": 559188024,
   "apr_est": 9.33,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-21T17:07:26Z",
+  "asof": "2026-12-21T17:55:19Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
@@ -408,7 +408,7 @@
     "superintelligence alliance",
     "alliance asi"
    ],
-   "n30": 9,
+   "n30": 10,
    "last": {
     "time": "2026-12-18T18:16:47Z",
     "kind": "telegram",
@@ -478,7 +478,7 @@
    "kw": [
     "singularity ?net"
    ],
-   "n30": 25,
+   "n30": 26,
    "last": {
     "time": "2026-12-21T16:49:40Z",
     "kind": "video",
