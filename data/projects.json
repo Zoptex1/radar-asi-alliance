@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:23:54Z",
+ "generated_at": "2026-12-21T22:57:45Z",
  "count": 47,
  "orgs": {
   "asi": 6,
@@ -9,7 +9,7 @@
   "past": 1,
   "eco": 11
  },
- "archive_count": 151,
+ "archive_count": 152,
  "archive_since": "2025-03-10T07:49:36Z",
  "projects": [
   {
@@ -118,10 +118,20 @@
      "https://fetch.ai/blog"
     ]
    ],
-   "n_all": 24,
-   "n30": 11,
-   "last": "2026-12-17T12:00:00Z",
+   "n_all": 25,
+   "n30": 12,
+   "last": "2026-12-19T12:00:00Z",
    "mentions": [
+    {
+     "time": "2026-12-19T12:00:00Z",
+     "kind": "x",
+     "source": "Fetch.ai",
+     "title": {
+      "en": "Points to agentic commerce going mainstream, citing AI shopping agents from Zalando and Shopify, and notes Fetch.ai agents were already completing real bookings and payments.",
+      "fr": "Souligne que le commerce par agents IA devient courant, avec les agents d'achat de Zalando et Shopify, et rappelle que les agents Fetch.ai faisaient déjà des réservations et des paiements réels."
+     },
+     "url": "https://x.com/Fetch_ai/status/2134248301180379564"
+    },
     {
      "time": "2026-12-17T12:00:00Z",
      "kind": "x",
@@ -171,16 +181,6 @@
       "fr": "Fetch.ai se maintient près de 0,08 $ alors que les ventes au comptant sur Binance dépassent les achats."
      },
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LUXhydkVUMEdLdGJuWGNELTdCT2k0QzJsTzdIX3M1RDUtWGdnb196NFVIOGY0OVdQdTVZT1I2a1Zocl9DMWYxVms0Y294aW9TYm0wWU5qRVJnZw?oc=5"
-    },
-    {
-     "time": "2026-12-15T12:00:00Z",
-     "kind": "x",
-     "source": "Fetch.ai",
-     "title": {
-      "en": "Announces the launch of Athena, ASI:One's deep-work mode, on Product Hunt on December 17.",
-      "fr": "Annonce le lancement d'Athena, le mode travail approfondi d'ASI:One, sur Product Hunt le 17 décembre."
-     },
-     "url": "https://x.com/Fetch_ai"
     }
    ]
   },
