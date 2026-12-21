@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:33:02Z",
+ "generated_at": "2026-12-21T15:23:16Z",
  "count": 47,
  "orgs": {
   "asi": 6,
@@ -9,7 +9,7 @@
   "past": 1,
   "eco": 11
  },
- "archive_count": 146,
+ "archive_count": 147,
  "archive_since": "2025-03-10T07:49:36Z",
  "projects": [
   {
@@ -32,8 +32,8 @@
      "https://superintelligence.io/blog/"
     ]
    ],
-   "n_all": 53,
-   "n30": 8,
+   "n_all": 54,
+   "n30": 9,
    "last": "2026-12-18T18:16:47Z",
    "mentions": [
     {
@@ -45,6 +45,16 @@
       "fr": "SingularityNET et l'Alliance ASI nomment Jordan Wagner comme directrice du marketing."
      },
      "url": "https://t.me/snetann/1713"
+    },
+    {
+     "time": "2026-12-18T14:52:19Z",
+     "kind": "blog",
+     "source": "SingularityNET (blogue)",
+     "title": {
+      "en": "SingularityNET and the ASI Alliance Appoint Go-to-Market Leader Jordan Wagner as Chief Marketing Officer",
+      "fr": "SingularityNET et l'Alliance ASI nomment Jordan Wagner, leader du marché, comme directeur du marketing."
+     },
+     "url": "https://singularitynet.io/singularitynet-and-the-asi-alliance-appoint-go-to-market-leader-jordan-wagner-as-chief-marketing-officer/"
     },
     {
      "time": "2026-12-11T11:31:31Z",
@@ -85,16 +95,6 @@
       "fr": "Annonce le testnet public d'ASI Chain; Ben Goertzel y voit l'aboutissement de la vision qu'il avait en fondant SingularityNET en 2017."
      },
      "url": "https://x.com/ASI_Alliance/status/2130324170152055232"
-    },
-    {
-     "time": "2026-12-06T12:08:55Z",
-     "kind": "telegram",
-     "source": "SingularityNET",
-     "title": {
-      "en": "Upcoming arrival of Omega Hive in Alpha version and live public Testnet of the ASI chain.",
-      "fr": "Arrivée imminente d'Omega Hive en version Alpha et mise en ligne du Testnet public de la chaîne ASI."
-     },
-     "url": "https://t.me/snetann/1704"
     }
    ]
   },
@@ -204,8 +204,8 @@
      "https://singularitynet.io/blog/"
     ]
    ],
-   "n_all": 52,
-   "n30": 23,
+   "n_all": 53,
+   "n30": 24,
    "last": "2026-12-21T07:44:55Z",
    "mentions": [
     {
@@ -239,6 +239,16 @@
      "url": "https://t.me/snetann/1713"
     },
     {
+     "time": "2026-12-18T14:52:19Z",
+     "kind": "blog",
+     "source": "SingularityNET (blogue)",
+     "title": {
+      "en": "SingularityNET and the ASI Alliance Appoint Go-to-Market Leader Jordan Wagner as Chief Marketing Officer",
+      "fr": "SingularityNET et l'Alliance ASI nomment Jordan Wagner, leader du marché, comme directeur du marketing."
+     },
+     "url": "https://singularitynet.io/singularitynet-and-the-asi-alliance-appoint-go-to-market-leader-jordan-wagner-as-chief-marketing-officer/"
+    },
+    {
      "time": "2026-12-18T14:05:21Z",
      "kind": "telegram",
      "source": "SingularityNET",
@@ -257,16 +267,6 @@
       "fr": "Hive Notes présente un résumé hebdomadaire d'Omega Hive : les IA peuvent utiliser des plans sauvegardés, créer des apps sans clé API et bénéficient de corrections."
      },
      "url": "https://t.me/snetann/1711"
-    },
-    {
-     "time": "2026-12-16T18:48:11Z",
-     "kind": "telegram",
-     "source": "SingularityNET",
-     "title": {
-      "en": "On Dec 18 at 3 PM UTC, Omega Builders celebrates year-end by showcasing community projects and planning for 2027.",
-      "fr": "Le 18 décembre à 15h UTC, Omega Builders célèbre sa fin d'année en présentant les projets de la communauté et en planifiant 2027."
-     },
-     "url": "https://t.me/snetann/1710"
     }
    ]
   },

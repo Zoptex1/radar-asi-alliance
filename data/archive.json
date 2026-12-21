@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T14:33:02Z",
- "count": 146,
+ "generated_at": "2026-12-21T15:23:16Z",
+ "count": 147,
  "since": "2025-03-10T07:49:36Z",
  "items": [
   {
@@ -47,6 +47,21 @@
     "asi-alliance",
     "snet",
     "bgi"
+   ]
+  },
+  {
+   "time": "2026-12-18T14:52:19Z",
+   "kind": "blog",
+   "source": "SingularityNET (blogue)",
+   "title": {
+    "en": "SingularityNET and the ASI Alliance Appoint Go-to-Market Leader Jordan Wagner as Chief Marketing Officer",
+    "fr": "SingularityNET et l'Alliance ASI nomment Jordan Wagner, leader du marché, comme directeur du marketing."
+   },
+   "url": "https://singularitynet.io/singularitynet-and-the-asi-alliance-appoint-go-to-market-leader-jordan-wagner-as-chief-marketing-officer/",
+   "added": "2026-12-21T15:23:16Z",
+   "p": [
+    "asi-alliance",
+    "snet"
    ]
   },
   {

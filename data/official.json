@@ -1,46 +1,46 @@
 {
- "generated_at": "2026-12-21T14:33:02Z",
+ "generated_at": "2026-12-21T15:23:16Z",
  "sources": [
   {
    "key": "snet-blog",
    "name": "SingularityNET (blogue)",
    "url": "https://singularitynet.io/blog/",
-   "checked_at": "2026-12-21T14:33:02Z",
-   "last_post": "2026-12-10"
+   "checked_at": "2026-12-21T15:23:16Z",
+   "last_post": "2026-12-18"
   },
   {
    "key": "asi-blog",
    "name": "ASI Alliance (blogue)",
    "url": "https://superintelligence.io/blog/",
-   "checked_at": "2026-12-21T14:33:02Z",
+   "checked_at": "2026-12-21T15:23:16Z",
    "last_post": "2026-12-11"
   },
   {
    "key": "yt-asi",
    "name": "ASI Alliance (YouTube)",
    "url": "https://www.youtube.com/channel/UC4Ifwf-4s7OHl4ycAUtuxrQ",
-   "checked_at": "2026-12-21T14:33:02Z",
+   "checked_at": "2026-12-21T15:23:16Z",
    "last_post": "2026-10-20"
   },
   {
    "key": "yt-snet",
    "name": "SingularityNET (YouTube)",
    "url": "https://www.youtube.com/channel/UCbTE8vfz5zuEK5uRnc2yjrw",
-   "checked_at": "2026-12-21T14:33:02Z",
+   "checked_at": "2026-12-21T15:23:16Z",
    "last_post": "2026-12-20"
   },
   {
    "key": "yt-fetch",
    "name": "Fetch.ai (YouTube)",
    "url": "https://www.youtube.com/channel/UCrEQK_X2Vm1kCtftlRoodXA",
-   "checked_at": "2026-12-21T14:33:02Z",
+   "checked_at": "2026-12-21T15:23:16Z",
    "last_post": "2025-05-06"
   },
   {
    "key": "yt-cudos",
    "name": "ASI:Cloud (YouTube)",
    "url": "https://www.youtube.com/channel/UCbS48Q09D5xMDCVX0T_OeCw",
-   "checked_at": "2026-12-21T14:33:02Z",
+   "checked_at": "2026-12-21T15:23:16Z",
    "last_post": "2026-01-23"
   }
  ],
@@ -54,6 +54,16 @@
    "url": "https://www.youtube.com/watch?v=jjqo15rzu54",
    "added": "2026-12-20T15:13:53Z",
    "title_fr": "Trois ingrédients pour l'IA générale artificielle : décentralisation, communauté et innovation ouverte."
+  },
+  {
+   "who": "snet",
+   "platform": "blog",
+   "source": "SingularityNET (blogue)",
+   "time": "2026-12-18T14:52:19Z",
+   "title": "SingularityNET and the ASI Alliance Appoint Go-to-Market Leader Jordan Wagner as Chief Marketing Officer",
+   "url": "https://singularitynet.io/singularitynet-and-the-asi-alliance-appoint-go-to-market-leader-jordan-wagner-as-chief-marketing-officer/",
+   "added": "2026-12-21T15:23:16Z",
+   "title_fr": "SingularityNET et l'Alliance ASI nomment Jordan Wagner, leader du marché, comme directeur du marketing."
   },
   {
    "who": "snet",
@@ -734,16 +744,6 @@
    "url": "https://www.youtube.com/watch?v=fjIoO9yn_ds",
    "added": "2026-12-16T16:56:26Z",
    "title_fr": "Phrase de récupération | Blockchain IA | Fetch.ai"
-  },
-  {
-   "who": "fetch",
-   "platform": "youtube",
-   "source": "Fetch.ai (YouTube)",
-   "time": "2025-03-25T11:14:51Z",
-   "title": "First Agent | Blockchain AI | Fetch.ai",
-   "url": "https://www.youtube.com/watch?v=vGzIA-XDKl4",
-   "added": "2026-12-16T16:56:26Z",
-   "title_fr": "Premier agent | Blockchain IA | Fetch.ai"
   }
  ]
 }
