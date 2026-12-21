@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-21T16:19:16Z",
+ "generated_at": "2026-12-21T17:07:26Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.079,
-  "chg24_pct": -5.502,
-  "chg7_pct": -7.728,
-  "chg30_pct": -27.5,
-  "btc_chg7_pct": -4.464,
+  "usd": 0.0799,
+  "chg24_pct": -4.54,
+  "chg7_pct": -4.768,
+  "chg30_pct": -26.7,
+  "btc_chg7_pct": -3.321,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −7,7 %, Bitcoin −4,5 %, jetons d'IA +0,3 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
-   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −7.7%, Bitcoin −4.5%, AI tokens +0.3% on average): the weakness comes mostly from FET itself."
+   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET −4,8 %, Bitcoin −3,3 %, jetons d'IA +1,8 % en moyenne).",
+   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET −4.8%, Bitcoin −3.3%, AI tokens +1.8% on average)."
   },
   "market_mood": {
    "value": 14,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-21T16:19:17Z"
+  "asof": "2026-12-21T17:07:27Z"
  },
  "brief": {
   "date": "2026-12-21",
@@ -106,6 +106,16 @@
   }
  ],
  "news": [
+  {
+   "time": "2026-12-21T16:49:40Z",
+   "kind": "video",
+   "source": "SingularityNET (YouTube)",
+   "title": {
+    "en": "Make Your AI Agents Think as a Team #AI #Agenticai #AIagents",
+    "fr": "Faites en sorte que vos agents IA pensent comme une équipe. #IA #IAagentic #AgentsIA"
+   },
+   "url": "https://www.youtube.com/watch?v=RHRzjZoRyK8"
+  },
   {
    "time": "2026-12-21T07:44:55Z",
    "kind": "release",
@@ -245,19 +255,19 @@
     "fr": "Annonce le lancement d'Athena, le mode travail approfondi d'ASI:One, sur Product Hunt le 17 décembre."
    },
    "url": "https://x.com/Fetch_ai"
-  },
-  {
-   "time": "2026-12-15T11:50:18Z",
-   "kind": "video",
-   "source": "SingularityNET (YouTube)",
-   "title": {
-    "en": "Who Will Raise AGI? #AI #AGI #DecentralizedAGI",
-    "fr": "Qui développera l'IA générale ? #IA #AGI #AGIDécentralisé"
-   },
-   "url": "https://www.youtube.com/watch?v=y9Royyf2rBI"
   }
  ],
  "videos": [
+  {
+   "time": "2026-12-21T16:49:40Z",
+   "kind": "video",
+   "source": "SingularityNET (YouTube)",
+   "title": {
+    "en": "Make Your AI Agents Think as a Team #AI #Agenticai #AIagents",
+    "fr": "Faites en sorte que vos agents IA pensent comme une équipe. #IA #IAagentic #AgentsIA"
+   },
+   "url": "https://www.youtube.com/watch?v=RHRzjZoRyK8"
+  },
   {
    "time": "2026-12-20T14:54:38Z",
    "kind": "video",
@@ -277,16 +287,6 @@
     "fr": "Qui développera l'IA générale ? #IA #AGI #AGIDécentralisé"
    },
    "url": "https://www.youtube.com/watch?v=y9Royyf2rBI"
-  },
-  {
-   "time": "2026-12-12T16:14:54Z",
-   "kind": "video",
-   "source": "SingularityNET (YouTube)",
-   "title": {
-    "en": "Who Should Control AGI? #AGI #AI #DecentralizedAI",
-    "fr": "Qui devrait contrôler l'IA générale ? #AGI #IA #AIDécentralisée"
-   },
-   "url": "https://www.youtube.com/watch?v=JRYjkCX8EdI"
   }
  ],
  "votes": [
@@ -322,12 +322,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559182448,
+  "bonded_fet": 559182977,
   "apr_est": 9.33,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-21T16:19:16Z",
+  "asof": "2026-12-21T17:07:26Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
@@ -478,16 +478,16 @@
    "kw": [
     "singularity ?net"
    ],
-   "n30": 24,
+   "n30": 25,
    "last": {
-    "time": "2026-12-21T07:44:55Z",
-    "kind": "release",
-    "source": "GitHub",
+    "time": "2026-12-21T16:49:40Z",
+    "kind": "video",
+    "source": "SingularityNET (YouTube)",
     "title": {
-     "en": "Omega / OmegaClaw (SingularityNET): new version v0.2.2",
-     "fr": "Omega / OmegaClaw (SingularityNET) : nouvelle version v0.2.2"
+     "en": "Make Your AI Agents Think as a Team #AI #Agenticai #AIagents",
+     "fr": "Faites en sorte que vos agents IA pensent comme une équipe. #IA #IAagentic #AgentsIA"
     },
-    "url": "https://github.com/BGI-Foundry/Omega/releases/tag/v0.2.2"
+    "url": "https://www.youtube.com/watch?v=RHRzjZoRyK8"
    }
   },
   {
