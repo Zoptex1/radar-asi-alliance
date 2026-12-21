@@ -1,29 +1,29 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-21T10:50:38Z",
+ "generated_at": "2026-12-21T11:44:56Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0784,
-  "chg24_pct": -7.438,
-  "chg7_pct": -8.741,
-  "chg30_pct": -28.1,
-  "btc_chg7_pct": -3.713,
+  "usd": 0.0783,
+  "chg24_pct": -6.002,
+  "chg7_pct": -8.635,
+  "chg30_pct": -28.2,
+  "btc_chg7_pct": -3.611,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −8,7 %, Bitcoin −3,7 %, jetons d'IA +2,0 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
-   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −8.7%, Bitcoin −3.7%, AI tokens +2.0% on average): the weakness comes mostly from FET itself."
+   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −8,6 %, Bitcoin −3,6 %, jetons d'IA +2,0 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
+   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −8.6%, Bitcoin −3.6%, AI tokens +2.0% on average): the weakness comes mostly from FET itself."
   },
   "market_mood": {
    "value": 14,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-21T10:50:40Z"
+  "asof": "2026-12-21T11:44:58Z"
  },
  "brief": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "by": "ASI:One (asi1-mini)",
   "sources": [
    [
@@ -40,36 +40,38 @@
    ]
   ],
   "fr": {
-   "headline": "Le FET recule de 10 % en 24 heures dans un climat de peur extrême.",
+   "headline": "Le FET recule de 6 % sur 24 heures dans un climat de peur extrême, malgré des annonces structurelles positives.",
    "points": [
-    "Le jeton FET est coté à 0,08 $ le 20 décembre 2026, marquant une baisse de 10,4 % sur la journée et de 5,1 % sur sept jours.",
-    "L'indice de peur et d'euphorie affiche un niveau de 13, indiquant une peur extrême sur le marché.",
-    "Les flux nets des bourses sont négatifs (-178 397 $) avec des retraits supérieurs aux dépôts, signalant des transferts importants vers les portefeuilles privés.",
-    "Sur sept jours, le FET sous-performe par rapport à la moyenne des jetons d'IA (+5,5 %) et au Bitcoin (-2,6 %).",
-    "Le taux de financement reste neutre (0,006 %), suggérant l'absence d'excès de levier directionnel."
+    "Le jeton FET est coté à 0,0783 $, en baisse de 6,0 % sur la journée et de 8,6 % sur une semaine.",
+    "Sur le dernier mois, le FET sous-performe nettement par rapport au Bitcoin (-3,6 %) et à la moyenne des jetons d'IA (+2,0 %).",
+    "L'indice de peur et de cupidité affiche un niveau de « Peur extrême » (14/100) ce jour-ci.",
+    "Les flux nets sur les bourses sont nuls sur 24 heures, bien que des transferts importants de plus de 100 000 FET aient été notés sur Ethereum.",
+    "Le taux de financement reste très négatif (-0,051 %), indiquant une pression vendeuse dominante, tandis que 64 % des comptes sur Gate parient à la hausse.",
+    "L'écosystème ASI Alliance maintient son activité avec la nomination de Jordan Wagner comme directeur du marketing et le lancement d'Athena sur Product Hunt."
    ],
    "watch": [
-    "La poursuite du mouvement baissier face à la performance supérieure des autres actifs IA.",
-    "L'évolution des flux de trésorerie des échanges et les grands transferts sortants.",
-    "Les annonces récentes concernant le recrutement de Jordan Wagner comme directeur marketing et le lancement d'Athena sur Product Hunt."
+    "Un rebond potentiel si les positions courtes doivent être refermées rapidement suite aux taux de financement négatifs.",
+    "La poursuite de la divergence entre la performance du FET et celle des autres actifs IA ou du Bitcoin.",
+    "L'impact des nouvelles annonces produit (Hive Notes, Omega Builders) sur la dynamique du marché à court terme."
    ]
   },
   "en": {
-   "headline": "FET drops 10% in 24 hours amid extreme market fear.",
+   "headline": "FET drops 6% in a day amid extreme fear, despite positive structural announcements.",
    "points": [
-    "The FET token is trading at $0.08 on December 20, 2026, down 10.4% in the last day and 5.1% over seven days.",
-    "The Fear and Greed Index stands at 13, reflecting extreme fear in the market.",
-    "Net exchange flows are negative (-$178,397), with withdrawals exceeding deposits, indicating significant transfers to private wallets.",
-    "Over the past week, FET underperforms compared to the average AI token (+5.5%) and Bitcoin (-2.6%).",
-    "Funding rates remain neutral (0.006%), suggesting no excessive directional leverage."
+    "The FET token is trading at $0.0783, down 6.0% over the last 24 hours and 8.6% over the past week.",
+    "Over the last seven days, FET significantly underperforms Bitcoin (-3.6%) and the average AI token (+2.0%).",
+    "The Fear and Greed Index shows an 'Extreme Fear' level (14/100) today.",
+    "Net exchange flows are zero over 24 hours, although large transfers of over 100,000 FET were noted on Ethereum.",
+    "Funding rates remain highly negative (-0.051%), indicating dominant bearish pressure, while 64% of accounts on Gate are betting long.",
+    "The ASI Alliance ecosystem remains active with the appointment of Jordan Wagner as Chief Marketing Officer and Athena's launch on Product Hunt."
    ],
    "watch": [
-    "Continued downside pressure relative to stronger performance by other AI tokens.",
-    "Evolution of exchange cash flows and large outbound transfers.",
-    "Recent announcements regarding the hiring of Jordan Wagner as CMO and Athena's launch on Product Hunt."
+    "A potential rebound if short positions are forced to close quickly due to negative funding rates.",
+    "Continued divergence between FET's performance and that of other AI assets or Bitcoin.",
+    "The impact of new product announcements (Hive Notes, Omega Builders) on short-term market dynamics."
    ]
   },
-  "generated_at": "2026-12-20T22:24:32Z"
+  "generated_at": "2026-12-21T11:45:18Z"
  },
  "alerts": [
   {
@@ -320,12 +322,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559867804,
+  "bonded_fet": 559867965,
   "apr_est": 9.32,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-21T10:50:38Z",
+  "asof": "2026-12-21T11:44:56Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
