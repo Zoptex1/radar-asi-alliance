@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-21T18:44:49Z",
+ "generated_at": "2026-12-21T18:52:35Z",
  "venues": [
   {
    "name": "MEXC",
-   "funding": -0.001104,
-   "oi_fet": 155335420,
-   "oi_usd": 12302565,
-   "asof": "2026-12-21T18:44:46Z",
+   "funding": -0.00109,
+   "oi_fet": 155118220,
+   "oi_usd": 12269851,
+   "asof": "2026-12-21T18:52:32Z",
    "url": "https://futures.mexc.com/exchange/FET_USDT"
   },
   {
    "name": "KuCoin",
    "funding": 0.0001,
-   "oi_fet": 43607330,
-   "oi_usd": 3466783,
-   "asof": "2026-12-21T18:44:49Z",
+   "oi_fet": 43528130,
+   "oi_usd": 3451781,
+   "asof": "2026-12-21T18:52:35Z",
    "url": "https://www.kucoin.com/futures/trade/FETUSDTM"
   },
   {
@@ -23,7 +23,7 @@
    "oi_usd": 1641849,
    "asof": "2026-12-21T18:00:00Z",
    "url": "https://www.gate.com/futures/USDT/FET_USDT",
-   "funding": -0.001335
+   "funding": -0.0012689
   }
  ],
  "gate": {
@@ -138,10 +138,10 @@
   ]
  },
  "agg": null,
- "funding_avg": -0.0008861,
+ "funding_avg": -0.0008703,
  "level": "hot",
  "verdict": {
-  "fr": "Financement très négatif (−0,089 % par 8 h) : beaucoup de paris à la baisse. Un rebond peut forcer ces vendeurs à racheter vite. Positions ouvertes assez stables sur 24 h (+2,2 %). Sur Gate, 63 % des comptes parient à la hausse.",
-  "en": "Very negative funding (−0.089% per 8h): many bets on a drop. A bounce can force those sellers to buy back fast. Open interest fairly stable over 24h (+2.2%). On Gate, 63% of accounts are betting on a rise."
+  "fr": "Financement très négatif (−0,087 % par 8 h) : beaucoup de paris à la baisse. Un rebond peut forcer ces vendeurs à racheter vite. Positions ouvertes assez stables sur 24 h (+2,2 %). Sur Gate, 63 % des comptes parient à la hausse.",
+  "en": "Very negative funding (−0.087% per 8h): many bets on a drop. A bounce can force those sellers to buy back fast. Open interest fairly stable over 24h (+2.2%). On Gate, 63% of accounts are betting on a rise."
  }
 }
