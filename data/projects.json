@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T06:31:49Z",
+ "generated_at": "2026-12-21T07:56:33Z",
  "count": 47,
  "orgs": {
   "asi": 6,
@@ -9,7 +9,7 @@
   "past": 1,
   "eco": 11
  },
- "archive_count": 145,
+ "archive_count": 146,
  "archive_since": "2025-03-10T07:49:36Z",
  "projects": [
   {
@@ -204,10 +204,20 @@
      "https://singularitynet.io/blog/"
     ]
    ],
-   "n_all": 51,
-   "n30": 22,
-   "last": "2026-12-20T14:54:38Z",
+   "n_all": 52,
+   "n30": 23,
+   "last": "2026-12-21T07:44:55Z",
    "mentions": [
+    {
+     "time": "2026-12-21T07:44:55Z",
+     "kind": "release",
+     "source": "GitHub",
+     "title": {
+      "en": "Omega / OmegaClaw (SingularityNET): new version v0.2.2",
+      "fr": "Omega / OmegaClaw (SingularityNET) : nouvelle version v0.2.2"
+     },
+     "url": "https://github.com/BGI-Foundry/Omega/releases/tag/v0.2.2"
+    },
     {
      "time": "2026-12-20T14:54:38Z",
      "kind": "video",
@@ -257,16 +267,6 @@
       "fr": "Le 18 décembre à 15h UTC, Omega Builders célèbre sa fin d'année en présentant les projets de la communauté et en planifiant 2027."
      },
      "url": "https://t.me/snetann/1710"
-    },
-    {
-     "time": "2026-12-15T18:07:45Z",
-     "kind": "telegram",
-     "source": "SingularityNET",
-     "title": {
-      "en": "SingularityNET launches Omega Hive Alpha, an open-source platform for collaborating with AI teams.",
-      "fr": "SingularityNET lance Omega Hive Alpha, une plateforme open-source pour collaborer avec des équipes d'IA."
-     },
-     "url": "https://t.me/snetann/1709"
     }
    ]
   },
@@ -1452,10 +1452,20 @@
      "https://github.com/asi-alliance/OmegaClaw-Core"
     ]
    ],
-   "n_all": 2,
-   "n30": 1,
-   "last": "2026-12-08T09:46:12Z",
+   "n_all": 3,
+   "n30": 2,
+   "last": "2026-12-21T07:44:55Z",
    "mentions": [
+    {
+     "time": "2026-12-21T07:44:55Z",
+     "kind": "release",
+     "source": "GitHub",
+     "title": {
+      "en": "Omega / OmegaClaw (SingularityNET): new version v0.2.2",
+      "fr": "Omega / OmegaClaw (SingularityNET) : nouvelle version v0.2.2"
+     },
+     "url": "https://github.com/BGI-Foundry/Omega/releases/tag/v0.2.2"
+    },
     {
      "time": "2026-12-08T09:46:12Z",
      "kind": "release",

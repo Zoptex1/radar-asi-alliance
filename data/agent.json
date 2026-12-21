@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-21T06:31:49Z",
+ "generated_at": "2026-12-21T07:56:33Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0797,
-  "chg24_pct": -5.119,
-  "chg7_pct": -7.541,
-  "chg30_pct": -26.9,
-  "btc_chg7_pct": -3.141,
+  "usd": 0.0795,
+  "chg24_pct": -5.244,
+  "chg7_pct": -7.558,
+  "chg30_pct": -27.1,
+  "btc_chg7_pct": -2.931,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −7,5 %, Bitcoin −3,1 %, jetons d'IA +4,0 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
-   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −7.5%, Bitcoin −3.1%, AI tokens +4.0% on average): the weakness comes mostly from FET itself."
+   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −7,6 %, Bitcoin −2,9 %, jetons d'IA +3,6 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
+   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −7.6%, Bitcoin −2.9%, AI tokens +3.6% on average): the weakness comes mostly from FET itself."
   },
   "market_mood": {
    "value": 14,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-21T06:31:51Z"
+  "asof": "2026-12-21T07:56:35Z"
  },
  "brief": {
   "date": "2026-12-20",
@@ -104,6 +104,16 @@
   }
  ],
  "news": [
+  {
+   "time": "2026-12-21T07:44:55Z",
+   "kind": "release",
+   "source": "GitHub",
+   "title": {
+    "en": "Omega / OmegaClaw (SingularityNET): new version v0.2.2",
+    "fr": "Omega / OmegaClaw (SingularityNET) : nouvelle version v0.2.2"
+   },
+   "url": "https://github.com/BGI-Foundry/Omega/releases/tag/v0.2.2"
+  },
   {
    "time": "2026-12-20T14:54:38Z",
    "kind": "video",
@@ -243,16 +253,6 @@
     "fr": "Qui développera l'IA générale ? #IA #AGI #AGIDécentralisé"
    },
    "url": "https://www.youtube.com/watch?v=y9Royyf2rBI"
-  },
-  {
-   "time": "2026-12-14T08:15:19Z",
-   "kind": "release",
-   "source": "GitHub",
-   "title": {
-    "en": "Fetch.ai network (node software): new version v0.15.2",
-    "fr": "Réseau Fetch.ai (logiciel des nœuds) : nouvelle version v0.15.2"
-   },
-   "url": "https://github.com/fetchai/fetchd/releases/tag/v0.15.2"
   }
  ],
  "videos": [
@@ -320,15 +320,29 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559867141,
+  "bonded_fet": 559867280,
   "apr_est": 9.32,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-21T06:31:49Z",
+  "asof": "2026-12-21T07:56:33Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
+  {
+   "repo": "asi-alliance/OmegaClaw-Core",
+   "label": {
+    "fr": "Omega / OmegaClaw (SingularityNET)",
+    "en": "Omega / OmegaClaw (SingularityNET)"
+   },
+   "who": "snet",
+   "tag": "v0.2.2",
+   "name": "v0.2.2",
+   "date": "2026-12-21T07:44:55Z",
+   "pre": true,
+   "url": "https://github.com/BGI-Foundry/Omega/releases/tag/v0.2.2",
+   "added": "2026-12-21T07:56:33Z"
+  },
   {
    "repo": "fetchai/uAgents",
    "label": {
@@ -356,20 +370,6 @@
    "pre": false,
    "url": "https://github.com/fetchai/uAgents/releases/tag/core%400.4.13",
    "added": "2026-12-17T11:53:49Z"
-  },
-  {
-   "repo": "fetchai/fetchd",
-   "label": {
-    "fr": "Réseau Fetch.ai (logiciel des nœuds)",
-    "en": "Fetch.ai network (node software)"
-   },
-   "who": "fetch",
-   "tag": "v0.15.2",
-   "name": "Post-emergency upgrade: Switching to public fetchai/cosmos-sdk v0.20.1",
-   "date": "2026-12-14T08:15:19Z",
-   "pre": true,
-   "url": "https://github.com/fetchai/fetchd/releases/tag/v0.15.2",
-   "added": "2026-12-16T16:56:26Z"
   }
  ],
  "next_dates": [
@@ -476,16 +476,16 @@
    "kw": [
     "singularity ?net"
    ],
-   "n30": 22,
+   "n30": 23,
    "last": {
-    "time": "2026-12-20T14:54:38Z",
-    "kind": "video",
-    "source": "SingularityNET (YouTube)",
+    "time": "2026-12-21T07:44:55Z",
+    "kind": "release",
+    "source": "GitHub",
     "title": {
-     "en": "Three Ingredients for AGI #AI #AGI #DecentralizedAGI",
-     "fr": "Trois ingrédients pour l'IA générale artificielle : décentralisation, communauté et innovation ouverte."
+     "en": "Omega / OmegaClaw (SingularityNET): new version v0.2.2",
+     "fr": "Omega / OmegaClaw (SingularityNET) : nouvelle version v0.2.2"
     },
-    "url": "https://www.youtube.com/watch?v=jjqo15rzu54"
+    "url": "https://github.com/BGI-Foundry/Omega/releases/tag/v0.2.2"
    }
   },
   {
@@ -1257,16 +1257,16 @@
     "omega framework",
     "\\bomega v?0\\.\\d"
    ],
-   "n30": 1,
+   "n30": 2,
    "last": {
-    "time": "2026-12-08T09:46:12Z",
+    "time": "2026-12-21T07:44:55Z",
     "kind": "release",
     "source": "GitHub",
     "title": {
-     "en": "Omega / OmegaClaw (SingularityNET): new version v0.2.1",
-     "fr": "Omega / OmegaClaw (SingularityNET) : nouvelle version v0.2.1"
+     "en": "Omega / OmegaClaw (SingularityNET): new version v0.2.2",
+     "fr": "Omega / OmegaClaw (SingularityNET) : nouvelle version v0.2.2"
     },
-    "url": "https://github.com/BGI-Foundry/Omega/releases/tag/v0.2.1"
+    "url": "https://github.com/BGI-Foundry/Omega/releases/tag/v0.2.2"
    }
   },
   {

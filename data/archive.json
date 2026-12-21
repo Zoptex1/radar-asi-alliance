@@ -1,8 +1,23 @@
 {
- "generated_at": "2026-12-21T06:31:49Z",
- "count": 145,
+ "generated_at": "2026-12-21T07:56:33Z",
+ "count": 146,
  "since": "2025-03-10T07:49:36Z",
  "items": [
+  {
+   "time": "2026-12-21T07:44:55Z",
+   "kind": "release",
+   "source": "GitHub",
+   "title": {
+    "en": "Omega / OmegaClaw (SingularityNET): new version v0.2.2",
+    "fr": "Omega / OmegaClaw (SingularityNET) : nouvelle version v0.2.2"
+   },
+   "url": "https://github.com/BGI-Foundry/Omega/releases/tag/v0.2.2",
+   "added": "2026-12-21T07:56:33Z",
+   "p": [
+    "snet",
+    "omega"
+   ]
+  },
   {
    "time": "2026-12-20T14:54:38Z",
    "kind": "video",
