@@ -1,54 +1,55 @@
 {
- "generated_at": "2026-12-21T11:45:18Z",
+ "generated_at": "2026-12-21T22:57:27Z",
  "current": {
   "date": "2026-12-21",
-  "by": "ASI:One (asi1-mini)",
+  "fr": {
+   "headline": "Le FET recule d'environ 4 % sur 7 jours, plus que le Bitcoin, alors que les jetons d'IA montent.",
+   "points": [
+    "Le FET vaut environ 0,079 $, en baisse de 3,6 % sur 24 h et de 28 % sur 30 jours.",
+    "Sur 7 jours, il perd 4,0 %, contre 2,9 % pour le Bitcoin, tandis que les jetons d'IA gagnent 5,0 % en moyenne.",
+    "L'humeur du marché est très craintive (14 sur 100) et le financement des contrats à terme est très négatif.",
+    "Aucun gros transfert de FET vers ou depuis les bourses n'a été vu en 24 h.",
+    "Le staking du réseau Fetch.ai compte environ 559 millions de FET engagés, pour un rendement estimé à 9,3 %.",
+    "Côté produits, Fetch.ai parle d'agents de commerce et SingularityNET publie Omega v0.2.2."
+   ],
+   "watch": [
+    "Le retrait des FET de Bithumb prend fin le 7 janvier.",
+    "La suite de l'Omega Hive et du testnet public de l'ASI Chain."
+   ]
+  },
+  "en": {
+   "headline": "FET is down about 4% over 7 days, more than Bitcoin, while AI tokens rise.",
+   "points": [
+    "FET trades near $0.079, down 3.6% in 24h and 28% over 30 days.",
+    "Over 7 days it lost 4.0% versus 2.9% for Bitcoin, while AI tokens gained 5.0% on average.",
+    "Market mood is deep in fear (14 out of 100) and futures funding is strongly negative.",
+    "No large FET transfers to or from exchanges were seen in 24h.",
+    "About 559 million FET are staked on the Fetch.ai network, with an estimated yield of 9.3%.",
+    "On products, Fetch.ai is talking up agentic commerce and SingularityNET shipped Omega v0.2.2."
+   ],
+   "watch": [
+    "The Bithumb FET withdrawal window closes on January 7.",
+    "Next steps for Omega Hive and the public ASI Chain testnet."
+   ]
+  },
   "sources": [
    [
     "Binance",
-    "https://www.binance.com/en/trade/FET_USDT"
+    "https://www.binance.com"
    ],
    [
     "alternative.me",
     "https://alternative.me/crypto/fear-and-greed-index/"
    ],
    [
-    "Gate",
-    "https://www.gate.com/futures/USDT/FET_USDT"
-   ]
-  ],
-  "fr": {
-   "headline": "Le FET recule de 6 % sur 24 heures dans un climat de peur extrême, malgré des annonces structurelles positives.",
-   "points": [
-    "Le jeton FET est coté à 0,0783 $, en baisse de 6,0 % sur la journée et de 8,6 % sur une semaine.",
-    "Sur le dernier mois, le FET sous-performe nettement par rapport au Bitcoin (-3,6 %) et à la moyenne des jetons d'IA (+2,0 %).",
-    "L'indice de peur et de cupidité affiche un niveau de « Peur extrême » (14/100) ce jour-ci.",
-    "Les flux nets sur les bourses sont nuls sur 24 heures, bien que des transferts importants de plus de 100 000 FET aient été notés sur Ethereum.",
-    "Le taux de financement reste très négatif (-0,051 %), indiquant une pression vendeuse dominante, tandis que 64 % des comptes sur Gate parient à la hausse.",
-    "L'écosystème ASI Alliance maintient son activité avec la nomination de Jordan Wagner comme directeur du marketing et le lancement d'Athena sur Product Hunt."
+    "Mintscan",
+    "https://www.mintscan.io/fetchai/validators"
    ],
-   "watch": [
-    "Un rebond potentiel si les positions courtes doivent être refermées rapidement suite aux taux de financement négatifs.",
-    "La poursuite de la divergence entre la performance du FET et celle des autres actifs IA ou du Bitcoin.",
-    "L'impact des nouvelles annonces produit (Hive Notes, Omega Builders) sur la dynamique du marché à court terme."
+   [
+    "Omega v0.2.2",
+    "https://github.com/BGI-Foundry/Omega/releases/tag/v0.2.2"
    ]
-  },
-  "en": {
-   "headline": "FET drops 6% in a day amid extreme fear, despite positive structural announcements.",
-   "points": [
-    "The FET token is trading at $0.0783, down 6.0% over the last 24 hours and 8.6% over the past week.",
-    "Over the last seven days, FET significantly underperforms Bitcoin (-3.6%) and the average AI token (+2.0%).",
-    "The Fear and Greed Index shows an 'Extreme Fear' level (14/100) today.",
-    "Net exchange flows are zero over 24 hours, although large transfers of over 100,000 FET were noted on Ethereum.",
-    "Funding rates remain highly negative (-0.051%), indicating dominant bearish pressure, while 64% of accounts on Gate are betting long.",
-    "The ASI Alliance ecosystem remains active with the appointment of Jordan Wagner as Chief Marketing Officer and Athena's launch on Product Hunt."
-   ],
-   "watch": [
-    "A potential rebound if short positions are forced to close quickly due to negative funding rates.",
-    "Continued divergence between FET's performance and that of other AI assets or Bitcoin.",
-    "The impact of new product announcements (Hive Notes, Omega Builders) on short-term market dynamics."
-   ]
-  }
+  ]
  },
  "archive": [
   {
