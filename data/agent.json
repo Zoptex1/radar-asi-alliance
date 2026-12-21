@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-21T19:29:51Z",
+ "generated_at": "2026-12-21T20:11:32Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0777,
-  "chg24_pct": -7.279,
-  "chg7_pct": -7.5,
-  "chg30_pct": -28.7,
-  "btc_chg7_pct": -4.179,
+  "usd": 0.0778,
+  "chg24_pct": -6.378,
+  "chg7_pct": -7.271,
+  "chg30_pct": -28.6,
+  "btc_chg7_pct": -3.994,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −7,5 %, Bitcoin −4,2 %, jetons d'IA +2,9 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
-   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −7.5%, Bitcoin −4.2%, AI tokens +2.9% on average): the weakness comes mostly from FET itself."
+   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −7,3 %, Bitcoin −4,0 %, jetons d'IA +3,3 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
+   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −7.3%, Bitcoin −4.0%, AI tokens +3.3% on average): the weakness comes mostly from FET itself."
   },
   "market_mood": {
    "value": 14,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-21T19:29:53Z"
+  "asof": "2026-12-21T20:11:34Z"
  },
  "brief": {
   "date": "2026-12-21",
@@ -106,6 +106,16 @@
   }
  ],
  "news": [
+  {
+   "time": "2026-12-21T18:35:09Z",
+   "kind": "blog",
+   "source": "ASI Alliance (blogue)",
+   "title": {
+    "en": "Quantum-safe by design: how ASI Chain will launch with post-quantum security",
+    "fr": "Sûreté quantique dès la conception : comment l'ASI Chain lancera avec une sécurité post-quantique"
+   },
+   "url": "https://superintelligence.io/quantum-safe-by-design-how-asi-chain-will-launch-with-post-quantum-security/"
+  },
   {
    "time": "2026-12-21T16:49:40Z",
    "kind": "video",
@@ -245,16 +255,6 @@
     "fr": "Le 18 décembre à 15h UTC, Omega Builders célèbre sa fin d'année en présentant les projets de la communauté et en planifiant 2027."
    },
    "url": "https://t.me/snetann/1710"
-  },
-  {
-   "time": "2026-12-15T18:07:45Z",
-   "kind": "telegram",
-   "source": "SingularityNET",
-   "title": {
-    "en": "SingularityNET launches Omega Hive Alpha, an open-source platform for collaborating with AI teams.",
-    "fr": "SingularityNET lance Omega Hive Alpha, une plateforme open-source pour collaborer avec des équipes d'IA."
-   },
-   "url": "https://t.me/snetann/1709"
   }
  ],
  "videos": [
@@ -322,12 +322,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559194990,
+  "bonded_fet": 559196981,
   "apr_est": 9.33,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-21T19:29:51Z",
+  "asof": "2026-12-21T20:11:32Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
