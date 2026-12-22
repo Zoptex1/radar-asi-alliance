@@ -1,8 +1,23 @@
 {
- "generated_at": "2026-12-22T18:52:52Z",
- "count": 152,
+ "generated_at": "2026-12-22T19:35:55Z",
+ "count": 153,
  "since": "2025-03-10T07:49:36Z",
  "items": [
+  {
+   "time": "2026-12-22T19:19:29Z",
+   "kind": "video",
+   "source": "SingularityNET (YouTube)",
+   "title": {
+    "en": "Omega Hive: AI Minds That Think Together",
+    "fr": "Omega Hive : Des esprits IA qui pensent ensemble"
+   },
+   "url": "https://www.youtube.com/watch?v=IBUIjEj7bs0",
+   "added": "2026-12-22T19:35:55Z",
+   "p": [
+    "snet",
+    "omega-hive"
+   ]
+  },
   {
    "time": "2026-12-21T20:46:28Z",
    "kind": "telegram",

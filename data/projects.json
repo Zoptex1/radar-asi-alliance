@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T18:52:52Z",
+ "generated_at": "2026-12-22T19:35:55Z",
  "count": 47,
  "orgs": {
   "asi": 6,
@@ -9,7 +9,7 @@
   "past": 1,
   "eco": 11
  },
- "archive_count": 152,
+ "archive_count": 153,
  "archive_since": "2025-03-10T07:49:36Z",
  "projects": [
   {
@@ -204,10 +204,20 @@
      "https://singularitynet.io/blog/"
     ]
    ],
-   "n_all": 56,
-   "n30": 27,
-   "last": "2026-12-21T20:46:28Z",
+   "n_all": 57,
+   "n30": 28,
+   "last": "2026-12-22T19:19:29Z",
    "mentions": [
+    {
+     "time": "2026-12-22T19:19:29Z",
+     "kind": "video",
+     "source": "SingularityNET (YouTube)",
+     "title": {
+      "en": "Omega Hive: AI Minds That Think Together",
+      "fr": "Omega Hive : Des esprits IA qui pensent ensemble"
+     },
+     "url": "https://www.youtube.com/watch?v=IBUIjEj7bs0"
+    },
     {
      "time": "2026-12-21T20:46:28Z",
      "kind": "telegram",
@@ -257,16 +267,6 @@
       "fr": "SingularityNET et l'Alliance ASI nomment Jordan Wagner comme directrice du marketing."
      },
      "url": "https://t.me/snetann/1713"
-    },
-    {
-     "time": "2026-12-18T17:15:29Z",
-     "kind": "blog",
-     "source": "ASI Alliance (blogue)",
-     "title": {
-      "en": "SingularityNET and the ASI Alliance Appoint Go-to-Market Leader Jordan Wagner as Chief Marketing Officer",
-      "fr": "SingularityNET et l'Alliance ASI nomment Jordan Wagner, leader du go-to-market, au poste de directeur du marketing."
-     },
-     "url": "https://superintelligence.io/singularitynet-and-the-asi-alliance-appoint-go-to-market-leader-jordan-wagner-as-chief-marketing-officer/"
     }
    ]
   },
@@ -1376,10 +1376,20 @@
      "https://superintelligence.io/asi-alliance-opens-public-asi-chain-testnet-for-ai-agents-as-singularitynet-launches-omega-hive-alpha/"
     ]
    ],
-   "n_all": 9,
-   "n30": 9,
-   "last": "2026-12-17T18:47:24Z",
+   "n_all": 10,
+   "n30": 10,
+   "last": "2026-12-22T19:19:29Z",
    "mentions": [
+    {
+     "time": "2026-12-22T19:19:29Z",
+     "kind": "video",
+     "source": "SingularityNET (YouTube)",
+     "title": {
+      "en": "Omega Hive: AI Minds That Think Together",
+      "fr": "Omega Hive : Des esprits IA qui pensent ensemble"
+     },
+     "url": "https://www.youtube.com/watch?v=IBUIjEj7bs0"
+    },
     {
      "time": "2026-12-17T18:47:24Z",
      "kind": "telegram",
@@ -1429,16 +1439,6 @@
       "fr": "SingularityNET ouvre l'Alpha d'Omega Hive : des équipes d'esprits IA que vous pouvez diriger, inspecter et corriger."
      },
      "url": "https://singularitynet.io/singularitynet-opens-omega-hive-alpha-teams-of-ai-minds-you-can-direct-inspect-and-correct/"
-    },
-    {
-     "time": "2026-12-08T19:28:23Z",
-     "kind": "blog",
-     "source": "ASI Alliance (blogue)",
-     "title": {
-      "en": "ASI Alliance opens public ASI Chain Testnet for AI agents as SingularityNET launches Omega Hive Alpha",
-      "fr": "L'Alliance ASI ouvre le testnet public de la chaîne ASI alors que SingularityNET lance Omega Hive Alpha"
-     },
-     "url": "https://superintelligence.io/asi-alliance-opens-public-asi-chain-testnet-for-ai-agents-as-singularitynet-launches-omega-hive-alpha/"
     }
    ]
   },

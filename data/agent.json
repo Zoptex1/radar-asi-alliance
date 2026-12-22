@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-22T18:52:52Z",
+ "generated_at": "2026-12-22T19:35:55Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0794,
-  "chg24_pct": 0.253,
-  "chg7_pct": -2.934,
-  "chg30_pct": -26.5,
-  "btc_chg7_pct": -0.167,
+  "usd": 0.0791,
+  "chg24_pct": 0.508,
+  "chg7_pct": -3.654,
+  "chg30_pct": -26.8,
+  "btc_chg7_pct": -0.491,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET suit à peu près le Bitcoin mais fait moins bien que les autres jetons d'IA (FET −2,9 %, Bitcoin −0,2 %, jetons d'IA +4,2 % en moyenne).",
-   "en": "Over 7 days, FET roughly tracks Bitcoin but lags the other AI tokens (FET −2.9%, Bitcoin −0.2%, AI tokens +4.2% on average)."
+   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −3,7 %, Bitcoin −0,5 %, jetons d'IA +2,7 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
+   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −3.7%, Bitcoin −0.5%, AI tokens +2.7% on average): the weakness comes mostly from FET itself."
   },
   "market_mood": {
    "value": 12,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-22T18:52:54Z"
+  "asof": "2026-12-22T19:35:57Z"
  },
  "brief": {
   "date": "2026-12-22",
@@ -135,6 +135,16 @@
   }
  ],
  "news": [
+  {
+   "time": "2026-12-22T19:19:29Z",
+   "kind": "video",
+   "source": "SingularityNET (YouTube)",
+   "title": {
+    "en": "Omega Hive: AI Minds That Think Together",
+    "fr": "Omega Hive : Des esprits IA qui pensent ensemble"
+   },
+   "url": "https://www.youtube.com/watch?v=IBUIjEj7bs0"
+  },
   {
    "time": "2026-12-21T20:46:28Z",
    "kind": "telegram",
@@ -274,19 +284,19 @@
     "fr": "uAgents (agents de Fetch.ai) : nouvelle version v0.27.0"
    },
    "url": "https://github.com/fetchai/uAgents/releases/tag/v0.27.0"
-  },
-  {
-   "time": "2026-12-17T11:43:39Z",
-   "kind": "release",
-   "source": "GitHub",
-   "title": {
-    "en": "uAgents (Fetch.ai agents): new version core@0.4.13",
-    "fr": "uAgents (agents de Fetch.ai) : nouvelle version core@0.4.13"
-   },
-   "url": "https://github.com/fetchai/uAgents/releases/tag/core%400.4.13"
   }
  ],
  "videos": [
+  {
+   "time": "2026-12-22T19:19:29Z",
+   "kind": "video",
+   "source": "SingularityNET (YouTube)",
+   "title": {
+    "en": "Omega Hive: AI Minds That Think Together",
+    "fr": "Omega Hive : Des esprits IA qui pensent ensemble"
+   },
+   "url": "https://www.youtube.com/watch?v=IBUIjEj7bs0"
+  },
   {
    "time": "2026-12-21T16:49:40Z",
    "kind": "video",
@@ -306,16 +316,6 @@
     "fr": "Trois ingrédients pour l'IA générale artificielle : décentralisation, communauté et innovation ouverte."
    },
    "url": "https://www.youtube.com/watch?v=jjqo15rzu54"
-  },
-  {
-   "time": "2026-12-15T11:50:18Z",
-   "kind": "video",
-   "source": "SingularityNET (YouTube)",
-   "title": {
-    "en": "Who Will Raise AGI? #AI #AGI #DecentralizedAGI",
-    "fr": "Qui développera l'IA générale ? #IA #AGI #AGIDécentralisé"
-   },
-   "url": "https://www.youtube.com/watch?v=y9Royyf2rBI"
   }
  ],
  "votes": [
@@ -351,12 +351,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 558438033,
+  "bonded_fet": 558438305,
   "apr_est": 9.35,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-22T18:52:52Z",
+  "asof": "2026-12-22T19:35:55Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
@@ -507,16 +507,16 @@
    "kw": [
     "singularity ?net"
    ],
-   "n30": 27,
+   "n30": 28,
    "last": {
-    "time": "2026-12-21T20:46:28Z",
-    "kind": "telegram",
-    "source": "SingularityNET",
+    "time": "2026-12-22T19:19:29Z",
+    "kind": "video",
+    "source": "SingularityNET (YouTube)",
     "title": {
-     "en": "ASI Chain will launch its mainnet with post-quantum security from the first block, protecting transactions and nodes through an adaptable cryptographic architecture.",
-     "fr": "ASI Chain lancera sa chaîne principale avec une sécurité post-quantique dès le premier bloc, protégeant transactions et nœuds grâce à une architecture cryptographique adaptable."
+     "en": "Omega Hive: AI Minds That Think Together",
+     "fr": "Omega Hive : Des esprits IA qui pensent ensemble"
     },
-    "url": "https://t.me/snetann/1714"
+    "url": "https://www.youtube.com/watch?v=IBUIjEj7bs0"
    }
   },
   {
@@ -1254,16 +1254,16 @@
    "kw": [
     "omega ?hive"
    ],
-   "n30": 9,
+   "n30": 10,
    "last": {
-    "time": "2026-12-17T18:47:24Z",
-    "kind": "telegram",
-    "source": "SingularityNET",
+    "time": "2026-12-22T19:19:29Z",
+    "kind": "video",
+    "source": "SingularityNET (YouTube)",
     "title": {
-     "en": "Hive Notes presents a weekly Omega Hive recap: AIs can use saved plans, create apps without API keys, and receive fixes.",
-     "fr": "Hive Notes présente un résumé hebdomadaire d'Omega Hive : les IA peuvent utiliser des plans sauvegardés, créer des apps sans clé API et bénéficient de corrections."
+     "en": "Omega Hive: AI Minds That Think Together",
+     "fr": "Omega Hive : Des esprits IA qui pensent ensemble"
     },
-    "url": "https://t.me/snetann/1711"
+    "url": "https://www.youtube.com/watch?v=IBUIjEj7bs0"
    }
   },
   {
