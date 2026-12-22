@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-22T12:52:28Z",
+ "generated_at": "2026-12-22T13:58:02Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0782,
-  "chg24_pct": -0.382,
-  "chg7_pct": -7.456,
-  "chg30_pct": -27.6,
-  "btc_chg7_pct": -1.124,
+  "usd": 0.0787,
+  "chg24_pct": -0.253,
+  "chg7_pct": -4.952,
+  "chg30_pct": -27.1,
+  "btc_chg7_pct": -1.482,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −7,5 %, Bitcoin −1,1 %, jetons d'IA +4,6 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
-   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −7.5%, Bitcoin −1.1%, AI tokens +4.6% on average): the weakness comes mostly from FET itself."
+   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −5,0 %, Bitcoin −1,5 %, jetons d'IA +4,9 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
+   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −5.0%, Bitcoin −1.5%, AI tokens +4.9% on average): the weakness comes mostly from FET itself."
   },
   "market_mood": {
    "value": 12,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-22T12:52:30Z"
+  "asof": "2026-12-22T13:58:04Z"
  },
  "brief": {
   "date": "2026-12-22",
@@ -351,12 +351,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 558433379,
+  "bonded_fet": 558434487,
   "apr_est": 9.35,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-22T12:52:28Z",
+  "asof": "2026-12-22T13:58:02Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
