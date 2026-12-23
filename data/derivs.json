@@ -1,44 +1,40 @@
 {
- "generated_at": "2026-12-23T00:52:25Z",
+ "generated_at": "2026-12-23T01:25:05Z",
  "venues": [
   {
    "name": "MEXC",
    "funding": 0.0001,
-   "oi_fet": 102530170,
-   "oi_usd": 8274185,
-   "asof": "2026-12-23T00:52:25Z",
+   "oi_fet": 106997250,
+   "oi_usd": 8656078,
+   "asof": "2026-12-23T01:25:03Z",
    "url": "https://futures.mexc.com/exchange/FET_USDT"
   },
   {
    "name": "KuCoin",
-   "funding": 0.000938,
-   "oi_fet": 44785060,
-   "oi_usd": 3627590,
-   "asof": "2026-12-23T00:52:25Z",
+   "funding": 0.000909,
+   "oi_fet": 44808960,
+   "oi_usd": 3634007,
+   "asof": "2026-12-23T01:25:05Z",
    "url": "https://www.kucoin.com/futures/trade/FETUSDTM"
   },
   {
    "name": "Gate",
-   "oi_fet": 19476634,
-   "oi_usd": 1600979,
-   "asof": "2026-12-23T00:00:00Z",
+   "oi_fet": 19643672,
+   "oi_usd": 1587209,
+   "asof": "2026-12-23T01:00:00Z",
    "url": "https://www.gate.com/futures/USDT/FET_USDT",
-   "funding": -4.24e-05
+   "funding": 0.0001
   }
  ],
  "gate": {
-  "asof": "2026-12-23T00:00:00Z",
-  "oi_usd": 1600979,
-  "oi_fet": 19476634,
-  "oi_chg24": -6.47,
-  "lsr_account": 1.769,
-  "liq_long_24h": 2965,
+  "asof": "2026-12-23T01:00:00Z",
+  "oi_usd": 1587209,
+  "oi_fet": 19643672,
+  "oi_chg24": -11.85,
+  "lsr_account": 1.723,
+  "liq_long_24h": 4723,
   "liq_short_24h": 1491,
   "series": [
-   [
-    1797897600000,
-    1711736
-   ],
    [
     1797901200000,
     1800585
@@ -133,15 +129,19 @@
    ],
    [
     1797984000000,
-    1600979
+    1587209
+   ],
+   [
+    1797987600000,
+    1587209
    ]
   ]
  },
  "agg": null,
- "funding_avg": 0.0003082,
+ "funding_avg": 0.0003119,
  "level": "watch",
  "verdict": {
-  "fr": "Financement élevé (+0,031 % par 8 h) : les paris à la hausse dominent. Positions ouvertes assez stables sur 24 h (−6,5 %). Sur Gate, 64 % des comptes parient à la hausse.",
-  "en": "High funding (+0.031% per 8h): bets on a rise dominate. Open interest fairly stable over 24h (−6.5%). On Gate, 64% of accounts are betting on a rise."
+  "fr": "Financement élevé (+0,031 % par 8 h) : les paris à la hausse dominent. Positions ouvertes assez stables sur 24 h (−11,8 %). Sur Gate, 63 % des comptes parient à la hausse.",
+  "en": "High funding (+0.031% per 8h): bets on a rise dominate. Open interest fairly stable over 24h (−11.8%). On Gate, 63% of accounts are betting on a rise."
  }
 }
