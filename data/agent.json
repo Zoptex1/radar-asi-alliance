@@ -1,74 +1,75 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-23T21:20:59Z",
+ "generated_at": "2026-12-23T22:12:18Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0799,
-  "chg24_pct": -2.083,
-  "chg7_pct": 1.396,
-  "chg30_pct": -26.4,
-  "btc_chg7_pct": 7.238,
+  "usd": 0.0802,
+  "chg24_pct": -3.49,
+  "chg7_pct": 0.25,
+  "chg30_pct": -26.2,
+  "btc_chg7_pct": 7.338,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET +1,4 %, Bitcoin +7,2 %, jetons d'IA +12,0 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
-   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET +1.4%, Bitcoin +7.2%, AI tokens +12.0% on average): the weakness comes mostly from FET itself."
+   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET +0,2 %, Bitcoin +7,3 %, jetons d'IA +11,2 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
+   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET +0.2%, Bitcoin +7.3%, AI tokens +11.2% on average): the weakness comes mostly from FET itself."
   },
   "market_mood": {
    "value": 10,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-23T21:21:01Z"
+  "asof": "2026-12-23T22:12:20Z"
  },
  "brief": {
   "date": "2026-12-23",
-  "fr": {
-   "headline": "Le FET recule légèrement à environ 0,080 $ et reste en retrait d'un mois à l'autre.",
-   "points": [
-    "Le FET vaut environ 0,080 $, soit −0,7 % sur 24 h et −2,0 % sur 7 jours.",
-    "Sur 30 jours, il recule d'environ 26 %.",
-    "Sur 7 jours, il fait moins bien que le Bitcoin (+8,3 %) et que les autres jetons d'IA (+8,2 % en moyenne).",
-    "L'humeur du marché reste très prudente (10 sur 100) et le financement des contrats à terme est neutre.",
-    "Aucun gros transfert de 100 000 FET ou plus vers ou depuis les bourses sur 24 h.",
-    "Environ 559 millions de FET sont en staking, pour un rendement estimé à 9,35 % par année."
-   ],
-   "watch": [
-    "Le 7 janvier 2027 est le dernier jour pour retirer ses FET de Bithumb.",
-    "Omega / OmegaClaw v0.2.2 est sorti le 21 décembre."
-   ]
-  },
-  "en": {
-   "headline": "FET slips slightly to about $0.080 and stays down over the month.",
-   "points": [
-    "FET trades near $0.080, down 0.7% over 24h and 2.0% over 7 days.",
-    "Over 30 days it is down about 26%.",
-    "Over 7 days it lags Bitcoin (+8.3%) and other AI tokens (+8.2% on average).",
-    "Market mood remains very cautious (10 out of 100) and futures funding is neutral.",
-    "No large transfers of 100,000 FET or more to or from exchanges in 24h.",
-    "About 559 million FET are staked, with an estimated yield of 9.35% a year."
-   ],
-   "watch": [
-    "January 7, 2027 is the last day to withdraw FET from Bithumb.",
-    "Omega / OmegaClaw v0.2.2 was released on December 21."
-   ]
-  },
+  "by": "ASI:One (asi1-mini)",
   "sources": [
    [
     "Binance",
-    "https://www.binance.com"
+    "https://www.binance.com/en/trade/FET_USDT"
    ],
    [
     "alternative.me",
     "https://alternative.me/crypto/fear-and-greed-index/"
    ],
    [
-    "Mintscan",
-    "https://www.mintscan.io/fetchai/validators"
+    "Gate",
+    "https://www.gate.com/futures/USDT/FET_USDT"
    ]
   ],
-  "generated_at": "2026-12-23T10:57:20Z"
+  "fr": {
+   "headline": "Le FET recule de 3,5 % à 0,08 $ dans un climat de peur extrême.",
+   "points": [
+    "Le prix du FET s'établit à 0,08 $ USD, marquant une baisse de 3,49 % sur 24 heures.",
+    "L'indice de peur et d'avidité affiche un niveau de « Peur extrême » (10/10) au 23 décembre.",
+    "Sur la semaine, le FET progresse légèrement de 0,25 %, sous-performant nettement le Bitcoin (+7,3 %) et la moyenne des jetons IA (+11,2 %).",
+    "Les flux nets sur les bourses sont nuls sur 24 heures, bien que des transferts importants de plus de 100 000 FET aient lieu sur Ethereum.",
+    "Le taux de financement est neutre (-0,008 %), indiquant l'absence d'excès de levier, tandis que 71 % des comptes sur Gate parient à la hausse."
+   ],
+   "watch": [
+    "La faiblesse relative du FET face aux autres actifs IA et au Bitcoin sur 7 jours.",
+    "L'évolution de l'indice de sentiment de marché restant en zone de peur extrême.",
+    "Les annonces récentes : sécurité post-quantique pour ASI Chain et nomination d'un nouveau directeur marketing."
+   ]
+  },
+  "en": {
+   "headline": "FET drops 3.5% to $0.08 amid extreme fear sentiment.",
+   "points": [
+    "The FET price is at $0.08 USD, reflecting a 3.49% decline over the last 24 hours.",
+    "The Fear and Greed Index stands at an 'Extreme Fear' level (10/10) as of December 23.",
+    "Over the week, FET rose slightly by 0.25%, significantly underperforming Bitcoin (+7.3%) and the average AI token (+11.2%).",
+    "Net exchange flows are zero over 24 hours, though large transfers exceeding 100,000 FET occurred on Ethereum.",
+    "Funding rates are neutral (-0.008%), showing no leverage excess, with 71% of accounts on Gate betting long."
+   ],
+   "watch": [
+    "FET's relative weakness compared to other AI assets and Bitcoin over the past 7 days.",
+    "Market sentiment index remaining in the extreme fear zone.",
+    "Recent announcements: post-quantum security for ASI Chain and the appointment of a new Chief Marketing Officer."
+   ]
+  },
+  "generated_at": "2026-12-23T22:12:36Z"
  },
  "alerts": [
   {
@@ -304,12 +305,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 558609678,
+  "bonded_fet": 558610008,
   "apr_est": 9.35,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-23T21:20:59Z",
+  "asof": "2026-12-23T22:12:18Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
