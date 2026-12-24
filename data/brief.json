@@ -1,39 +1,37 @@
 {
- "generated_at": "2026-12-23T22:57:22Z",
+ "generated_at": "2026-12-24T10:57:26Z",
  "current": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "fr": {
-   "headline": "Le FET recule d'environ 3,5 % en 24 h, dans un marché très craintif.",
+   "headline": "Le FET est stable sur 24 h, mais reste en retrait sur 7 et 30 jours.",
    "points": [
-    "Le FET se négocie autour de 0,08 $, en baisse d'environ 3,5 % sur 24 h et de 26 % sur 30 jours.",
-    "Sur 7 jours, il est à peu près stable (+0,2 %), alors que le Bitcoin gagne environ 7 % et les jetons d'IA en moyenne 11 %.",
-    "L'indice de peur et d'avidité est à 10 sur 100, soit une humeur très craintive.",
+    "Le FET se négocie autour de 0,081 $, en hausse d'environ 0,4 % sur 24 h, mais en baisse d'environ 6,6 % sur 7 jours et de 24,5 % sur 30 jours.",
+    "Sur 7 jours, le Bitcoin gagne environ 6 % et les jetons d'IA en moyenne 6,8 % : la faiblesse vient surtout du FET.",
+    "L'indice de peur et d'avidité est à 13 sur 100, soit une humeur très craintive.",
     "Le financement des contrats à terme est neutre : pas d'excès de levier, et aucun gros transfert de 100 000 FET ou plus vers les bourses ou depuis elles en 24 h.",
-    "Environ 559 millions de FET sont en staking (rendement estimé près de 9,4 %), sur 63 validateurs ; aucun vote en cours."
+    "Environ 559 millions de FET sont en staking (rendement estimé près de 9,3 %), sur 63 validateurs ; aucun vote en cours."
    ],
    "watch": [
-    "Bithumb : dernier jour pour retirer ses FET le 7 janvier 2027.",
-    "Omega v0.2.2 (SingularityNET) est sorti le 21 décembre."
+    "Bithumb : dernier jour pour retirer ses FET le 7 janvier 2027."
    ]
   },
   "en": {
-   "headline": "FET is down about 3.5% in 24h amid extreme fear in the market.",
+   "headline": "FET is steady over 24h but still lags over 7 and 30 days.",
    "points": [
-    "FET trades around $0.08, down roughly 3.5% over 24h and 26% over 30 days.",
-    "Over 7 days it is about flat (+0.2%), while Bitcoin gained about 7% and AI tokens averaged about 11%.",
-    "The fear and greed index reads 10 out of 100, an extremely fearful mood.",
-    "Futures funding is neutral: no sign of leverage excess, and no large transfers of 100,000 FET or more to or from exchanges in 24h.",
-    "About 559 million FET are staked (estimated yield near 9.4%) across 63 validators; no vote is open."
+    "FET trades around $0.081, up about 0.4% over 24h, but down about 6.6% over 7 days and 24.5% over 30 days.",
+    "Over 7 days Bitcoin gained about 6% and AI tokens averaged 6.8%: the weakness comes mostly from FET itself.",
+    "The fear and greed index is at 13 out of 100, a very fearful mood.",
+    "Futures funding is neutral: no excess leverage, and no large transfers of 100,000 FET or more to or from exchanges in 24h.",
+    "About 559 million FET are staked (estimated yield near 9.3%) across 63 validators; no vote is open."
    ],
    "watch": [
-    "Bithumb: last day to withdraw FET is January 7, 2027.",
-    "Omega v0.2.2 (SingularityNET) was released on December 21."
+    "Bithumb: last day to withdraw FET is January 7, 2027."
    ]
   },
   "sources": [
    [
     "Binance",
-    "https://www.binance.com"
+    "https://www.binance.com/en/trade/FET_USDT"
    ],
    [
     "alternative.me",
@@ -46,6 +44,37 @@
   ]
  },
  "archive": [
+  {
+   "date": "2026-12-23",
+   "fr": {
+    "headline": "Le FET recule d'environ 3,5 % en 24 h, dans un marché très craintif.",
+    "points": [
+     "Le FET se négocie autour de 0,08 $, en baisse d'environ 3,5 % sur 24 h et de 26 % sur 30 jours.",
+     "Sur 7 jours, il est à peu près stable (+0,2 %), alors que le Bitcoin gagne environ 7 % et les jetons d'IA en moyenne 11 %.",
+     "L'indice de peur et d'avidité est à 10 sur 100, soit une humeur très craintive.",
+     "Le financement des contrats à terme est neutre : pas d'excès de levier, et aucun gros transfert de 100 000 FET ou plus vers les bourses ou depuis elles en 24 h.",
+     "Environ 559 millions de FET sont en staking (rendement estimé près de 9,4 %), sur 63 validateurs ; aucun vote en cours."
+    ],
+    "watch": [
+     "Bithumb : dernier jour pour retirer ses FET le 7 janvier 2027.",
+     "Omega v0.2.2 (SingularityNET) est sorti le 21 décembre."
+    ]
+   },
+   "en": {
+    "headline": "FET is down about 3.5% in 24h amid extreme fear in the market.",
+    "points": [
+     "FET trades around $0.08, down roughly 3.5% over 24h and 26% over 30 days.",
+     "Over 7 days it is about flat (+0.2%), while Bitcoin gained about 7% and AI tokens averaged about 11%.",
+     "The fear and greed index reads 10 out of 100, an extremely fearful mood.",
+     "Futures funding is neutral: no sign of leverage excess, and no large transfers of 100,000 FET or more to or from exchanges in 24h.",
+     "About 559 million FET are staked (estimated yield near 9.4%) across 63 validators; no vote is open."
+    ],
+    "watch": [
+     "Bithumb: last day to withdraw FET is January 7, 2027.",
+     "Omega v0.2.2 (SingularityNET) was released on December 21."
+    ]
+   }
+  },
   {
    "date": "2026-12-22",
    "fr": {
