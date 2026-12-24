@@ -1,55 +1,30 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-24T21:52:13Z",
+ "generated_at": "2026-12-24T22:42:00Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0793,
-  "chg24_pct": -1.368,
-  "chg7_pct": -14.085,
-  "chg30_pct": -25.7,
-  "btc_chg7_pct": 5.6,
+  "usd": 0.0804,
+  "chg24_pct": 1.005,
+  "chg7_pct": -10.963,
+  "chg30_pct": -24.6,
+  "btc_chg7_pct": 7.096,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −14,1 %, Bitcoin +5,6 %, jetons d'IA +1,4 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
-   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −14.1%, Bitcoin +5.6%, AI tokens +1.4% on average): the weakness comes mostly from FET itself."
+   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −11,0 %, Bitcoin +7,1 %, jetons d'IA +3,2 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
+   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −11.0%, Bitcoin +7.1%, AI tokens +3.2% on average): the weakness comes mostly from FET itself."
   },
   "market_mood": {
    "value": 13,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-24T21:52:15Z"
+  "asof": "2026-12-24T22:42:02Z"
  },
  "brief": {
   "date": "2026-12-24",
-  "fr": {
-   "headline": "Le FET est stable sur 24 h, mais reste en retrait sur 7 et 30 jours.",
-   "points": [
-    "Le FET se négocie autour de 0,081 $, en hausse d'environ 0,4 % sur 24 h, mais en baisse d'environ 6,6 % sur 7 jours et de 24,5 % sur 30 jours.",
-    "Sur 7 jours, le Bitcoin gagne environ 6 % et les jetons d'IA en moyenne 6,8 % : la faiblesse vient surtout du FET.",
-    "L'indice de peur et d'avidité est à 13 sur 100, soit une humeur très craintive.",
-    "Le financement des contrats à terme est neutre : pas d'excès de levier, et aucun gros transfert de 100 000 FET ou plus vers les bourses ou depuis elles en 24 h.",
-    "Environ 559 millions de FET sont en staking (rendement estimé près de 9,3 %), sur 63 validateurs ; aucun vote en cours."
-   ],
-   "watch": [
-    "Bithumb : dernier jour pour retirer ses FET le 7 janvier 2027."
-   ]
-  },
-  "en": {
-   "headline": "FET is steady over 24h but still lags over 7 and 30 days.",
-   "points": [
-    "FET trades around $0.081, up about 0.4% over 24h, but down about 6.6% over 7 days and 24.5% over 30 days.",
-    "Over 7 days Bitcoin gained about 6% and AI tokens averaged 6.8%: the weakness comes mostly from FET itself.",
-    "The fear and greed index is at 13 out of 100, a very fearful mood.",
-    "Futures funding is neutral: no excess leverage, and no large transfers of 100,000 FET or more to or from exchanges in 24h.",
-    "About 559 million FET are staked (estimated yield near 9.3%) across 63 validators; no vote is open."
-   ],
-   "watch": [
-    "Bithumb: last day to withdraw FET is January 7, 2027."
-   ]
-  },
+  "by": "ASI:One (asi1-mini)",
   "sources": [
    [
     "Binance",
@@ -60,11 +35,43 @@
     "https://alternative.me/crypto/fear-and-greed-index/"
    ],
    [
-    "Mintscan",
-    "https://www.mintscan.io/fetchai/validators"
+    "Gate",
+    "https://www.gate.com/futures/USDT/FET_USDT"
    ]
   ],
-  "generated_at": "2026-12-24T10:57:26Z"
+  "fr": {
+   "headline": "Le FET recule de 11 % sur une semaine malgré un financement neutre et des annonces techniques majeures.",
+   "points": [
+    "Le jeton FET se négocie à environ 0,08 $, en hausse de 1 % sur 24 heures mais en baisse de 11 % sur sept jours.",
+    "Cette performance sous-est celle du Bitcoin (+7 %) et de la moyenne des jetons d'IA (+3,2 %) durant la même période.",
+    "L'indice de peur et de cupidité affiche un niveau extrême de peur (13/100) ce jour-là.",
+    "Les flux nets sur les bourses sont nuls sur 24 heures, bien que des transferts importants aient lieu sur Ethereum.",
+    "Le taux de financement est neutre (-0,007 %), indiquant l'absence d'excès de levier directionnel.",
+    "Des nouvelles récentes soulignent la sécurité post-quantique d'ASI Chain et le recrutement d'un nouveau directeur marketing."
+   ],
+   "watch": [
+    "La persistance de la faiblesse relative du FET face aux autres actifs IA.",
+    "L'évolution de l'indice de peur extrême actuel.",
+    "Les impacts potentiels du lancement d'ASI Chain avec sa sécurité post-quantique."
+   ]
+  },
+  "en": {
+   "headline": "FET drops 11% over the week despite neutral funding and major technical announcements.",
+   "points": [
+    "The FET token trades around $0.08, up 1% in 24 hours but down 11% over seven days.",
+    "This underperforms Bitcoin (+7%) and the average AI token (+3.2%) during the same period.",
+    "The Fear and Greed Index shows an extreme fear level (13/100) on this date.",
+    "Net exchange flows are zero over 24 hours, although large transfers are occurring on Ethereum.",
+    "The funding rate is neutral (-0.007%), indicating no directional leverage excess.",
+    "Recent news highlights ASI Chain's post-quantum security and the appointment of a new CMO."
+   ],
+   "watch": [
+    "The persistence of FET's relative weakness compared to other AI assets.",
+    "The evolution of the current extreme fear index.",
+    "Potential impacts from the launch of ASI Chain with its post-quantum security."
+   ]
+  },
+  "generated_at": "2026-12-24T22:42:21Z"
  },
  "alerts": [],
  "news": [
@@ -284,12 +291,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 558719405,
+  "bonded_fet": 558719517,
   "apr_est": 9.34,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-24T21:52:13Z",
+  "asof": "2026-12-24T22:42:00Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
