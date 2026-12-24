@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-23T23:36:39Z",
+ "generated_at": "2026-12-24T00:19:26Z",
  "source": "Binance FET/USDT",
- "price": 0.0803,
- "chg24": -2.902,
- "hi24": 0.0827,
+ "price": 0.0804,
+ "chg24": -1.951,
+ "hi24": 0.082,
  "lo24": 0.0768,
- "vol_binance_usdt": 4596527,
+ "vol_binance_usdt": 4356335,
  "circ": 2311508384,
  "total": 2714000000,
  "fx": {
@@ -15,9 +15,9 @@
   "src": "Frankfurter (BCE)"
  },
  "fng": {
-  "value": 10,
+  "value": 13,
   "label": "Extreme Fear",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "src": "alternative.me"
  },
  "netflow": {
