@@ -1,54 +1,53 @@
 {
- "generated_at": "2026-12-24T22:42:21Z",
+ "generated_at": "2026-12-24T22:57:35Z",
  "current": {
   "date": "2026-12-24",
-  "by": "ASI:One (asi1-mini)",
+  "fr": {
+   "headline": "Le FET reprend un peu sur 24 h, mais reste en recul sur 7 et 30 jours.",
+   "points": [
+    "Le FET vaut environ 0,080 $, en hausse d'environ 1 % sur 24 h.",
+    "Sur 7 jours, il recule d'environ 11 %, alors que le Bitcoin gagne environ 7 % et les jetons d'IA environ 3 % en moyenne.",
+    "Sur 30 jours, le recul est d'environ 25 %.",
+    "Le financement des contrats à terme est neutre : pas d'excès de levier visible.",
+    "Environ 559 millions de FET sont en staking, avec un rendement estimé près de 9,3 %.",
+    "Aucun gros transfert vers ou depuis les bourses n'a été relevé sur 24 h."
+   ],
+   "watch": [
+    "Le 7 janvier 2027 est le dernier jour pour retirer ses FET de Bithumb."
+   ]
+  },
+  "en": {
+   "headline": "FET is slightly up over 24h but still down over 7 and 30 days.",
+   "points": [
+    "FET trades around $0.080, up about 1% over 24 hours.",
+    "Over 7 days it is down about 11%, while Bitcoin is up about 7% and AI tokens about 3% on average.",
+    "Over 30 days the decline is about 25%.",
+    "Futures funding is neutral: no visible leverage excess.",
+    "About 559 million FET are staked, with an estimated yield near 9.3%.",
+    "No large transfers to or from exchanges were recorded over 24 hours."
+   ],
+   "watch": [
+    "January 7, 2027 is the last day to withdraw FET from Bithumb."
+   ]
+  },
   "sources": [
    [
     "Binance",
-    "https://www.binance.com/en/trade/FET_USDT"
+    "https://www.binance.com"
    ],
    [
     "alternative.me",
     "https://alternative.me/crypto/fear-and-greed-index/"
    ],
    [
-    "Gate",
-    "https://www.gate.com/futures/USDT/FET_USDT"
-   ]
-  ],
-  "fr": {
-   "headline": "Le FET recule de 11 % sur une semaine malgré un financement neutre et des annonces techniques majeures.",
-   "points": [
-    "Le jeton FET se négocie à environ 0,08 $, en hausse de 1 % sur 24 heures mais en baisse de 11 % sur sept jours.",
-    "Cette performance sous-est celle du Bitcoin (+7 %) et de la moyenne des jetons d'IA (+3,2 %) durant la même période.",
-    "L'indice de peur et de cupidité affiche un niveau extrême de peur (13/100) ce jour-là.",
-    "Les flux nets sur les bourses sont nuls sur 24 heures, bien que des transferts importants aient lieu sur Ethereum.",
-    "Le taux de financement est neutre (-0,007 %), indiquant l'absence d'excès de levier directionnel.",
-    "Des nouvelles récentes soulignent la sécurité post-quantique d'ASI Chain et le recrutement d'un nouveau directeur marketing."
+    "Mintscan",
+    "https://www.mintscan.io/fetchai/validators"
    ],
-   "watch": [
-    "La persistance de la faiblesse relative du FET face aux autres actifs IA.",
-    "L'évolution de l'indice de peur extrême actuel.",
-    "Les impacts potentiels du lancement d'ASI Chain avec sa sécurité post-quantique."
+   [
+    "Blockscout",
+    "https://eth.blockscout.com"
    ]
-  },
-  "en": {
-   "headline": "FET drops 11% over the week despite neutral funding and major technical announcements.",
-   "points": [
-    "The FET token trades around $0.08, up 1% in 24 hours but down 11% over seven days.",
-    "This underperforms Bitcoin (+7%) and the average AI token (+3.2%) during the same period.",
-    "The Fear and Greed Index shows an extreme fear level (13/100) on this date.",
-    "Net exchange flows are zero over 24 hours, although large transfers are occurring on Ethereum.",
-    "The funding rate is neutral (-0.007%), indicating no directional leverage excess.",
-    "Recent news highlights ASI Chain's post-quantum security and the appointment of a new CMO."
-   ],
-   "watch": [
-    "The persistence of FET's relative weakness compared to other AI assets.",
-    "The evolution of the current extreme fear index.",
-    "Potential impacts from the launch of ASI Chain with its post-quantum security."
-   ]
-  }
+  ]
  },
  "archive": [
   {
