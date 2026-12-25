@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-25T14:18:24Z",
+ "generated_at": "2026-12-25T15:00:21Z",
  "venues": [
   {
    "name": "MEXC",
    "funding": 0.0001,
-   "oi_fet": 122715600,
-   "oi_usd": 9877379,
-   "asof": "2026-12-25T14:18:22Z",
+   "oi_fet": 121019170,
+   "oi_usd": 9691215,
+   "asof": "2026-12-25T15:00:18Z",
    "url": "https://futures.mexc.com/exchange/FET_USDT"
   },
   {
    "name": "KuCoin",
-   "funding": 0.000248,
-   "oi_fet": 46461320,
-   "oi_usd": 3749429,
-   "asof": "2026-12-25T14:18:24Z",
+   "funding": 0.000249,
+   "oi_fet": 46023460,
+   "oi_usd": 3691081,
+   "asof": "2026-12-25T15:00:21Z",
    "url": "https://www.kucoin.com/futures/trade/FETUSDTM"
   },
   {
@@ -23,22 +23,18 @@
    "oi_usd": 1535465,
    "asof": "2026-12-25T14:00:00Z",
    "url": "https://www.gate.com/futures/USDT/FET_USDT",
-   "funding": 4.16e-05
+   "funding": 1.69e-05
   }
  ],
  "gate": {
   "asof": "2026-12-25T14:00:00Z",
   "oi_usd": 1535465,
   "oi_fet": 19121612,
-  "oi_chg24": -6.1,
+  "oi_chg24": -3.91,
   "lsr_account": 2.0,
-  "liq_long_24h": 1129,
+  "liq_long_24h": 1122,
   "liq_short_24h": 0,
   "series": [
-   [
-    1798120800000,
-    1635216
-   ],
    [
     1798124400000,
     1597975
@@ -138,10 +134,10 @@
   ]
  },
  "agg": null,
- "funding_avg": 0.0001307,
+ "funding_avg": 0.0001283,
  "level": "calm",
  "verdict": {
-  "fr": "Financement neutre (+0,013 % par 8 h) : pas d'excès de levier d'un côté ou de l'autre. Positions ouvertes assez stables sur 24 h (−6,1 %). Sur Gate, 67 % des comptes parient à la hausse.",
-  "en": "Neutral funding (+0.013% per 8h): no excess leverage on either side. Open interest fairly stable over 24h (−6.1%). On Gate, 67% of accounts are betting on a rise."
+  "fr": "Financement neutre (+0,013 % par 8 h) : pas d'excès de levier d'un côté ou de l'autre. Positions ouvertes assez stables sur 24 h (−3,9 %). Sur Gate, 67 % des comptes parient à la hausse.",
+  "en": "Neutral funding (+0.013% per 8h): no excess leverage on either side. Open interest fairly stable over 24h (−3.9%). On Gate, 67% of accounts are betting on a rise."
  }
 }
