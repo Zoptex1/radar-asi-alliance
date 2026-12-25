@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-25T17:50:29Z",
+ "generated_at": "2026-12-25T18:44:01Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.08,
-  "chg24_pct": -1.961,
-  "chg7_pct": -10.615,
-  "chg30_pct": -26.3,
-  "btc_chg7_pct": 8.054,
+  "usd": 0.0803,
+  "chg24_pct": -1.834,
+  "chg7_pct": -11.271,
+  "chg30_pct": -26.1,
+  "btc_chg7_pct": 7.964,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −10,6 %, Bitcoin +8,1 %, jetons d'IA +1,4 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
-   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −10.6%, Bitcoin +8.1%, AI tokens +1.4% on average): the weakness comes mostly from FET itself."
+   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −11,3 %, Bitcoin +8,0 %, jetons d'IA +0,9 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
+   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −11.3%, Bitcoin +8.0%, AI tokens +0.9% on average): the weakness comes mostly from FET itself."
   },
   "market_mood": {
    "value": 15,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-25T17:50:30Z"
+  "asof": "2026-12-25T18:44:03Z"
  },
  "brief": {
   "date": "2026-12-25",
@@ -286,12 +286,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 558818011,
+  "bonded_fet": 558818281,
   "apr_est": 9.34,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-25T17:50:29Z",
+  "asof": "2026-12-25T18:44:01Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
