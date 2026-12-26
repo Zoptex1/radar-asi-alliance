@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-26T07:53:15Z",
+ "generated_at": "2026-12-26T08:41:40Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0797,
-  "chg24_pct": -1.847,
-  "chg7_pct": -11.836,
-  "chg30_pct": -33.7,
-  "btc_chg7_pct": 4.022,
+  "usd": 0.0795,
+  "chg24_pct": -2.693,
+  "chg7_pct": -12.445,
+  "chg30_pct": -33.9,
+  "btc_chg7_pct": 4.109,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −11,8 %, Bitcoin +4,0 %, jetons d'IA −5,4 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
-   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −11.8%, Bitcoin +4.0%, AI tokens −5.4% on average): the weakness comes mostly from FET itself."
+   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −12,4 %, Bitcoin +4,1 %, jetons d'IA −5,0 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
+   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −12.4%, Bitcoin +4.1%, AI tokens −5.0% on average): the weakness comes mostly from FET itself."
   },
   "market_mood": {
    "value": 15,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-26T07:53:17Z"
+  "asof": "2026-12-26T08:41:42Z"
  },
  "brief": {
   "date": "2026-12-25",
@@ -289,12 +289,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 558861620,
+  "bonded_fet": 558861749,
   "apr_est": 9.34,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-26T07:53:15Z",
+  "asof": "2026-12-26T08:41:40Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
