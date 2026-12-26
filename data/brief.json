@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T11:15:57Z",
+ "generated_at": "2026-12-26T22:17:23Z",
  "current": {
   "date": "2026-12-26",
   "by": "ASI:One (asi1-mini)",
@@ -18,35 +18,35 @@
    ]
   ],
   "fr": {
-   "headline": "Le FET recule de 12,6 % sur une semaine, sous-performant le Bitcoin et ses pairs IA.",
+   "headline": "Le FET recule de 13,3 % sur une semaine alors que l'ASI Alliance avance sur le développement technique et le marketing.",
    "points": [
-    "Le prix du FET s'établit à 0,08 $ US, en baisse de 3,4 % sur 24 heures.",
-    "La peur extrême domine le marché avec un indice de sentiment à 15.",
-    "Sur sept jours, le FET perd 12,6 %, contre +4,7 % pour le Bitcoin et -4,4 % en moyenne pour les jetons d'IA.",
-    "Le financement est neutre (-0,006 %) et les positions ouvertes ont diminué de 2,8 %.",
-    "Les flux de bourses sont nuls sur 24 heures, bien que des transferts importants aient lieu sur Ethereum.",
-    "L'actualité récente met l'accent sur la sécurité post-quantique d'ASI Chain et le recrutement de Jordan Wagner comme directeur marketing."
+    "Le jeton FET est coté à 0,079 $, en baisse de 2,6 % sur 24 heures et de 13,3 % sur sept jours.",
+    "Cette performance sous-entend celle du Bitcoin (+4,6 %) et de la moyenne des jetons d'IA (-4,7 %).",
+    "L'indice de peur et de cupidité affiche un niveau extrême de peur (15/100) ce jour-ci.",
+    "Les frais de financement sont neutres, indiquant l'absence d'excès de levier directionnel.",
+    "Sur Gate.io, 69 % des comptes parient à la hausse malgré la tendance baissière récente.",
+    "Aucun dépôt ou retrait significatif n'a été détecté sur les bourses au cours des dernières 24 heures."
    ],
    "watch": [
-    "La persistance de la peur extrême dans le sentiment de marché.",
-    "L'évolution des transferts de gros volumes sur Ethereum.",
-    "Les annonces concernant le lancement d'ASI Chain et sa sécurité quantique."
+    "La poursuite de la divergence avec le marché global des cryptomonnaies.",
+    "L'impact des annonces récentes sur la sécurité post-quantique de l'ASI Chain.",
+    "La nomination de Jordan Wagner comme directeur du marketing chez SingularityNET."
    ]
   },
   "en": {
-   "headline": "FET drops 12.6% over the week, underperforming Bitcoin and its AI peers.",
+   "headline": "FET drops 13.3% over the week as the ASI Alliance advances on technical and marketing developments.",
    "points": [
-    "The FET price is at $0.08 USD, down 3.4% in the last 24 hours.",
-    "Extreme fear dominates the market with a sentiment index of 15.",
-    "Over seven days, FET falls 12.6%, compared to +4.7% for Bitcoin and an average -4.4% for AI tokens.",
-    "Funding rates are neutral (-0.006%) and open positions have decreased by 2.8%.",
-    "Exchange flows are zero over 24 hours, although large transfers are occurring on Ethereum.",
-    "Recent news highlights ASI Chain's post-quantum security and the appointment of Jordan Wagner as Chief Marketing Officer."
+    "The FET token is trading at $0.079, down 2.6% in the last 24 hours and 13.3% over seven days.",
+    "This underperforms both Bitcoin (+4.6%) and the average AI token (-4.7%).",
+    "The Fear and Greed Index shows an extreme fear reading of 15 out of 100 today.",
+    "Funding rates are neutral, indicating no directional leverage excess.",
+    "On Gate.io, 69% of accounts are betting long despite the recent downward trend.",
+    "No significant deposits or withdrawals were detected on exchanges over the past 24 hours."
    ],
    "watch": [
-    "Persistence of extreme fear in market sentiment.",
-    "Evolution of large volume transfers on Ethereum.",
-    "Announcements regarding the launch of ASI Chain and its quantum security."
+    "Continued divergence from the broader cryptocurrency market.",
+    "Impact of recent announcements regarding ASI Chain's post-quantum security.",
+    "Jordan Wagner's appointment as Chief Marketing Officer at SingularityNET."
    ]
   }
  },
