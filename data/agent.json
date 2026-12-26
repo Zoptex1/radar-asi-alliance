@@ -1,29 +1,29 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-26T10:47:57Z",
+ "generated_at": "2026-12-26T11:15:40Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0794,
-  "chg24_pct": -3.406,
-  "chg7_pct": -12.265,
-  "chg30_pct": -34.0,
-  "btc_chg7_pct": 4.364,
+  "usd": 0.0796,
+  "chg24_pct": -3.398,
+  "chg7_pct": -12.623,
+  "chg30_pct": -33.8,
+  "btc_chg7_pct": 4.721,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −12,3 %, Bitcoin +4,4 %, jetons d'IA −4,8 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
-   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −12.3%, Bitcoin +4.4%, AI tokens −4.8% on average): the weakness comes mostly from FET itself."
+   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −12,6 %, Bitcoin +4,7 %, jetons d'IA −4,4 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
+   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −12.6%, Bitcoin +4.7%, AI tokens −4.4% on average): the weakness comes mostly from FET itself."
   },
   "market_mood": {
    "value": 15,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-26T10:47:59Z"
+  "asof": "2026-12-26T11:15:41Z"
  },
  "brief": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "by": "ASI:One (asi1-mini)",
   "sources": [
    [
@@ -40,36 +40,38 @@
    ]
   ],
   "fr": {
-   "headline": "Le FET recule de 8,2 % sur une semaine alors que l'ASI Alliance renforce sa sécurité quantique et son équipe.",
+   "headline": "Le FET recule de 12,6 % sur une semaine, sous-performant le Bitcoin et ses pairs IA.",
    "points": [
-    "Le jeton FET est coté à 0,08 $ le 25 décembre 2026, en hausse de 2,5 % sur 24 heures mais en baisse de 8,2 % sur sept jours.",
-    "Cette performance sous-estime celle du Bitcoin (+9,3 %) et de la moyenne des jetons d'IA (+1,8 %) durant la même période.",
-    "L'indice de peur extrême atteint 15/100, reflétant une humeur de marché très prudente ce jour-là.",
-    "Aucun dépôt ni retrait significatif n'a été noté sur les bourses au cours des dernières 24 heures.",
-    "L'ASI Alliance a nommé Jordan Wagner comme directeur marketing et annonce un lancement avec une sécurité post-quantique dès le premier bloc."
+    "Le prix du FET s'établit à 0,08 $ US, en baisse de 3,4 % sur 24 heures.",
+    "La peur extrême domine le marché avec un indice de sentiment à 15.",
+    "Sur sept jours, le FET perd 12,6 %, contre +4,7 % pour le Bitcoin et -4,4 % en moyenne pour les jetons d'IA.",
+    "Le financement est neutre (-0,006 %) et les positions ouvertes ont diminué de 2,8 %.",
+    "Les flux de bourses sont nuls sur 24 heures, bien que des transferts importants aient lieu sur Ethereum.",
+    "L'actualité récente met l'accent sur la sécurité post-quantique d'ASI Chain et le recrutement de Jordan Wagner comme directeur marketing."
    ],
    "watch": [
-    "La divergence entre la faiblesse du FET et la hausse générale du marché.",
-    "Les transferts importants (100 000 FET+) observés uniquement sur Ethereum.",
-    "Le taux de financement neutre (-0,002 %) indiquant l'absence d'excès de levier."
+    "La persistance de la peur extrême dans le sentiment de marché.",
+    "L'évolution des transferts de gros volumes sur Ethereum.",
+    "Les annonces concernant le lancement d'ASI Chain et sa sécurité quantique."
    ]
   },
   "en": {
-   "headline": "FET drops 8.2% over the week as ASI Alliance bolsters quantum security and team.",
+   "headline": "FET drops 12.6% over the week, underperforming Bitcoin and its AI peers.",
    "points": [
-    "The FET token is priced at $0.08 on December 25, 2026, up 2.5% in 24 hours but down 8.2% over seven days.",
-    "This underperforms Bitcoin (+9.3%) and the average AI token (+1.8%) during the same period.",
-    "The Fear and Greed Index hits 15/100, reflecting an extreme fear market sentiment that day.",
-    "No significant deposits or withdrawals were recorded on exchanges over the last 24 hours.",
-    "ASI Alliance appointed Jordan Wagner as CMO and announced a launch with post-quantum security from the first block."
+    "The FET price is at $0.08 USD, down 3.4% in the last 24 hours.",
+    "Extreme fear dominates the market with a sentiment index of 15.",
+    "Over seven days, FET falls 12.6%, compared to +4.7% for Bitcoin and an average -4.4% for AI tokens.",
+    "Funding rates are neutral (-0.006%) and open positions have decreased by 2.8%.",
+    "Exchange flows are zero over 24 hours, although large transfers are occurring on Ethereum.",
+    "Recent news highlights ASI Chain's post-quantum security and the appointment of Jordan Wagner as Chief Marketing Officer."
    ],
    "watch": [
-    "The divergence between FET's weakness and the broader market rally.",
-    "Large transfers (100,000+ FET) observed exclusively on Ethereum.",
-    "Neutral funding rate (-0.002%) indicating no excessive leverage on either side."
+    "Persistence of extreme fear in market sentiment.",
+    "Evolution of large volume transfers on Ethereum.",
+    "Announcements regarding the launch of ASI Chain and its quantum security."
    ]
   },
-  "generated_at": "2026-12-25T22:22:32Z"
+  "generated_at": "2026-12-26T11:15:57Z"
  },
  "alerts": [],
  "news": [
@@ -289,12 +291,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 558873379,
+  "bonded_fet": 558873395,
   "apr_est": 9.34,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-26T10:47:57Z",
+  "asof": "2026-12-26T11:15:40Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
