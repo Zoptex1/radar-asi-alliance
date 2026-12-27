@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T20:14:24Z",
+ "generated_at": "2026-12-27T20:50:26Z",
  "items": [
   {
    "id": "fund-lo-20261227",
@@ -291,7 +291,7 @@
   }
  ],
  "state": {
-  "last_price": 0.0796,
-  "last_check": "2026-12-27T20:14:24Z"
+  "last_price": 0.0791,
+  "last_check": "2026-12-27T20:50:26Z"
  }
 }
