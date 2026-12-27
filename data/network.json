@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-27T21:30:50Z",
+ "generated_at": "2026-12-27T22:04:57Z",
  "staking": {
-  "bonded_fet": 559136963,
+  "bonded_fet": 559146321,
   "apr_est": 9.34,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-27T21:30:50Z",
+  "asof": "2026-12-27T22:04:57Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "proposals": [
@@ -414,8 +414,8 @@
   }
  ],
  "checked": {
-  "staking": "2026-12-27T21:30:50Z",
-  "gov": "2026-12-27T21:30:50Z",
-  "dev": "2026-12-27T21:30:50Z"
+  "staking": "2026-12-27T22:04:57Z",
+  "gov": "2026-12-27T22:04:57Z",
+  "dev": "2026-12-27T22:04:57Z"
  }
 }
