@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:37:44Z",
+ "generated_at": "2026-12-27T22:50:34Z",
  "current": {
   "date": "2026-12-27",
   "by": "ASI:One (asi1-mini)",
@@ -18,33 +18,33 @@
    ]
   ],
   "fr": {
-   "headline": "Le FET recule de 5,8 % sur une semaine dans un climat de peur extrême.",
+   "headline": "Le FET recule de 1,4 % à 0,078 $ dans un climat de peur extrême.",
    "points": [
-    "Le jeton FET est coté à 0,079 $ US, en baisse de 1,5 % sur 24 heures et de 5,8 % sur sept jours.",
-    "Cette performance sous-est celle du Bitcoin (+7,0 %) et la moyenne des jetons d'IA (-2,0 %).",
+    "Le prix du FET est de 0,078 $, en baisse de 1,39 % sur 24 heures et de 2,14 % sur la semaine.",
     "L'indice de peur et de cupidité affiche 16, indiquant une peur extrême sur le marché.",
-    "Les taux de financement sont négatifs (-0,029 %), reflétant une domination des paris à la baisse.",
-    "Des transferts importants de plus de 100 000 FET ont été observés sur Ethereum récemment."
+    "Sur sept jours, le FET sous-performe par rapport au Bitcoin (+7,7 %) et à la moyenne des jetons IA (+0,4 %).",
+    "Le taux de financement est neutre (-0,002 %), sans excès de levier détecté.",
+    "Les flux d'échanges sont nuls sur 24 heures, bien que des transferts importants aient lieu sur Ethereum."
    ],
    "watch": [
-    "La poursuite de la faiblesse spécifique au FET par rapport aux autres actifs IA.",
-    "L'évolution des positions ouvertes qui restent stables malgré les flux baissiers.",
-    "Les annonces techniques comme la sécurité post-quantique d'ASI Chain."
+    "La persistance de la peur extrême (valeur 16) et sa réaction aux nouvelles.",
+    "L'écart de performance entre le FET et les autres actifs IA ou Bitcoin.",
+    "L'impact des annonces récentes sur la sécurité quantique et les nouveaux postes clés."
    ]
   },
   "en": {
-   "headline": "FET drops 5.8% over the week amid extreme market fear.",
+   "headline": "FET drops 1.4% to $0.078 amid extreme fear sentiment.",
    "points": [
-    "The FET token is trading at $0.079 USD, down 1.5% in 24 hours and 5.8% over seven days.",
-    "This underperforms Bitcoin (+7.0%) and the average AI token (-2.0%).",
+    "The FET price is at $0.078, down 1.39% in the last 24 hours and 2.14% over the week.",
     "The Fear and Greed Index stands at 16, signaling extreme fear in the market.",
-    "Funding rates are negative (-0.029%), reflecting a dominance of bearish bets.",
-    "Large transfers of over 100,000 FET were observed on Ethereum recently."
+    "Over seven days, FET underperforms Bitcoin (+7.7%) and the average AI token (+0.4%).",
+    "Funding rates are neutral (-0.002%), with no excessive leverage detected.",
+    "Exchange flows are flat over 24 hours, though large transfers are occurring on Ethereum."
    ],
    "watch": [
-    "Continued specific weakness of FET compared to other AI assets.",
-    "Evolution of open positions which remain stable despite bearish flows.",
-    "Technical announcements such as ASI Chain's post-quantum security."
+    "Persistence of extreme fear (value 16) and its reaction to news.",
+    "Performance gap between FET and other AI assets or Bitcoin.",
+    "Impact of recent announcements regarding quantum security and new key hires."
    ]
   }
  },
