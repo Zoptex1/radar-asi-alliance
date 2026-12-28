@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-27T22:50:17Z",
+ "generated_at": "2026-12-28T02:45:29Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0779,
-  "chg24_pct": -1.392,
-  "chg7_pct": -2.136,
-  "chg30_pct": -38.6,
-  "btc_chg7_pct": 7.697,
+  "usd": 0.0765,
+  "chg24_pct": -2.548,
+  "chg7_pct": -2.672,
+  "chg30_pct": -38.4,
+  "btc_chg7_pct": 5.952,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin, comme les autres jetons d'IA (FET −2,1 %, Bitcoin +7,7 %, jetons d'IA +0,4 % en moyenne) : c'est le secteur de l'IA qui est sous pression.",
-   "en": "Over 7 days, FET is lagging Bitcoin, like the other AI tokens (FET −2.1%, Bitcoin +7.7%, AI tokens +0.4% on average): the AI sector as a whole is under pressure."
+   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin, comme les autres jetons d'IA (FET −2,7 %, Bitcoin +6,0 %, jetons d'IA −1,0 % en moyenne) : c'est le secteur de l'IA qui est sous pression.",
+   "en": "Over 7 days, FET is lagging Bitcoin, like the other AI tokens (FET −2.7%, Bitcoin +6.0%, AI tokens −1.0% on average): the AI sector as a whole is under pressure."
   },
   "market_mood": {
-   "value": 16,
+   "value": 13,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-27T22:50:20Z"
+  "asof": "2026-12-28T02:45:31Z"
  },
  "brief": {
   "date": "2026-12-27",
@@ -72,6 +72,21 @@
   "generated_at": "2026-12-27T22:50:34Z"
  },
  "alerts": [
+  {
+   "id": "fund-lo-20261228",
+   "time": "2026-12-28T02:45:44Z",
+   "level": "medium",
+   "kind": "derivs",
+   "title": {
+    "fr": "Levier : financement très négatif (−0,033 % par 8 h)",
+    "en": "Leverage: very negative funding (−0.033% per 8h)"
+   },
+   "detail": {
+    "fr": "Financement très négatif (−0,033 % par 8 h) : beaucoup de paris à la baisse. Un rebond peut forcer ces vendeurs à racheter vite. Positions ouvertes assez stables sur 24 h (+0,6 %). Sur Gate, 73 % des comptes parient à la hausse.",
+    "en": "Very negative funding (−0.033% per 8h): many bets on a drop. A bounce can force those sellers to buy back fast. Open interest fairly stable over 24h (+0.6%). On Gate, 73% of accounts are betting on a rise."
+   },
+   "url": "https://www.coinglass.com/currencies/FET"
+  },
   {
    "id": "fund-lo-20261227",
    "time": "2026-12-27T02:46:36Z",
@@ -305,12 +320,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559146049,
+  "bonded_fet": 559219518,
   "apr_est": 9.34,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-27T22:50:17Z",
+  "asof": "2026-12-28T02:45:29Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
