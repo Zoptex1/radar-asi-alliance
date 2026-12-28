@@ -1,29 +1,29 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-28T10:27:12Z",
+ "generated_at": "2026-12-28T18:52:45Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0746,
-  "chg24_pct": -5.808,
-  "chg7_pct": -5.337,
-  "chg30_pct": -39.9,
-  "btc_chg7_pct": 6.736,
+  "usd": 0.0741,
+  "chg24_pct": -6.792,
+  "chg7_pct": -6.084,
+  "chg30_pct": -40.3,
+  "btc_chg7_pct": 7.809,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −5,3 %, Bitcoin +6,7 %, jetons d'IA −2,2 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
-   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −5.3%, Bitcoin +6.7%, AI tokens −2.2% on average): the weakness comes mostly from FET itself."
+   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −6,1 %, Bitcoin +7,8 %, jetons d'IA −0,3 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
+   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −6.1%, Bitcoin +7.8%, AI tokens −0.3% on average): the weakness comes mostly from FET itself."
   },
   "market_mood": {
    "value": 13,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-28T10:27:13Z"
+  "asof": "2026-12-28T18:52:46Z"
  },
  "brief": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "by": "ASI:One (asi1-mini)",
   "sources": [
    [
@@ -40,36 +40,36 @@
    ]
   ],
   "fr": {
-   "headline": "Le FET recule de 1,4 % à 0,078 $ dans un climat de peur extrême.",
+   "headline": "Le FET recule de 6,8 % sur 24 heures dans un climat de peur extrême.",
    "points": [
-    "Le prix du FET est de 0,078 $, en baisse de 1,39 % sur 24 heures et de 2,14 % sur la semaine.",
-    "L'indice de peur et de cupidité affiche 16, indiquant une peur extrême sur le marché.",
-    "Sur sept jours, le FET sous-performe par rapport au Bitcoin (+7,7 %) et à la moyenne des jetons IA (+0,4 %).",
-    "Le taux de financement est neutre (-0,002 %), sans excès de levier détecté.",
-    "Les flux d'échanges sont nuls sur 24 heures, bien que des transferts importants aient lieu sur Ethereum."
+    "Le prix du FET s'établit à 0,0741 $, marquant une baisse de 6,8 % en 24 heures et de 6,1 % sur la semaine.",
+    "L'indice de peur et d'avidité affiche un niveau de « Peur extrême » (13/100) au 28 décembre 2026.",
+    "Sur sept jours, le FET sous-performe nettement par rapport au Bitcoin (+7,8 %) et à la moyenne des jetons IA (-0,3 %).",
+    "Les flux nets sur les bourses sont nuls sur 24 heures, bien que des transferts importants de plus de 100 000 FET aient lieu sur Ethereum.",
+    "Le taux de financement est neutre (-0,007 %), indiquant l'absence d'excès de levier, tandis que les positions ouvertes augmentent légèrement de 15,6 %."
    ],
    "watch": [
-    "La persistance de la peur extrême (valeur 16) et sa réaction aux nouvelles.",
-    "L'écart de performance entre le FET et les autres actifs IA ou Bitcoin.",
-    "L'impact des annonces récentes sur la sécurité quantique et les nouveaux postes clés."
+    "La persistance de la peur extrême sur le marché.",
+    "Les mouvements de gros volumes sur la chaîne Ethereum.",
+    "L'écart de performance entre le FET et ses pairs technologiques."
    ]
   },
   "en": {
-   "headline": "FET drops 1.4% to $0.078 amid extreme fear sentiment.",
+   "headline": "FET drops 6.8% in 24 hours amid extreme fear sentiment.",
    "points": [
-    "The FET price is at $0.078, down 1.39% in the last 24 hours and 2.14% over the week.",
-    "The Fear and Greed Index stands at 16, signaling extreme fear in the market.",
-    "Over seven days, FET underperforms Bitcoin (+7.7%) and the average AI token (+0.4%).",
-    "Funding rates are neutral (-0.002%), with no excessive leverage detected.",
-    "Exchange flows are flat over 24 hours, though large transfers are occurring on Ethereum."
+    "The FET price stands at $0.0741, reflecting a 6.8% decline over 24 hours and a 6.1% drop over the week.",
+    "The Fear and Greed Index is at an 'Extreme Fear' level of 13 as of December 28, 2026.",
+    "Over seven days, FET significantly underperforms Bitcoin (+7.8%) and the average AI token (-0.3%).",
+    "Net exchange flows are zero over the last 24 hours, despite large transfers exceeding 100,000 FET on Ethereum.",
+    "Funding rates are neutral (-0.007%), suggesting no excessive leverage, while open interest has risen slightly by 15.6%."
    ],
    "watch": [
-    "Persistence of extreme fear (value 16) and its reaction to news.",
-    "Performance gap between FET and other AI assets or Bitcoin.",
-    "Impact of recent announcements regarding quantum security and new key hires."
+    "Persistence of extreme fear in market sentiment.",
+    "Large volume movements on the Ethereum network.",
+    "Performance gap between FET and its tech peers."
    ]
   },
-  "generated_at": "2026-12-27T22:50:34Z"
+  "generated_at": "2026-12-28T18:53:04Z"
  },
  "alerts": [
   {
@@ -335,12 +335,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 559245754,
-  "apr_est": 9.34,
+  "bonded_fet": 558836512,
+  "apr_est": 9.35,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 63,
-  "asof": "2026-12-28T10:27:12Z",
+  "asof": "2026-12-28T18:52:45Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
