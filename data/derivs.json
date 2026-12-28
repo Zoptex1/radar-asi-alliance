@@ -1,72 +1,40 @@
 {
- "generated_at": "2026-12-28T02:45:33Z",
+ "generated_at": "2026-12-28T10:27:16Z",
  "venues": [
   {
    "name": "MEXC",
-   "funding": -0.000416,
-   "oi_fet": 194217320,
-   "oi_usd": 14844030,
-   "asof": "2026-12-28T02:45:30Z",
+   "funding": -0.001046,
+   "oi_fet": 186838200,
+   "oi_usd": 13928788,
+   "asof": "2026-12-28T10:27:14Z",
    "url": "https://futures.mexc.com/exchange/FET_USDT"
   },
   {
    "name": "KuCoin",
-   "funding": 0.0001,
-   "oi_fet": 44239110,
-   "oi_usd": 3388716,
-   "asof": "2026-12-28T02:45:33Z",
+   "funding": -0.000281,
+   "oi_fet": 41869350,
+   "oi_usd": 3123454,
+   "asof": "2026-12-28T10:27:16Z",
    "url": "https://www.kucoin.com/futures/trade/FETUSDTM"
   },
   {
    "name": "Gate",
-   "oi_fet": 19485796,
-   "oi_usd": 1502355,
-   "asof": "2026-12-28T02:00:00Z",
+   "oi_fet": 20622372,
+   "oi_usd": 1538429,
+   "asof": "2026-12-28T10:00:00Z",
    "url": "https://www.gate.com/futures/USDT/FET_USDT",
-   "funding": -0.000408
+   "funding": -0.0011808
   }
  ],
  "gate": {
-  "asof": "2026-12-28T02:00:00Z",
-  "oi_usd": 1502355,
-  "oi_fet": 19485796,
-  "oi_chg24": 0.57,
-  "lsr_account": 2.718,
-  "liq_long_24h": 1580,
+  "asof": "2026-12-28T10:00:00Z",
+  "oi_usd": 1538429,
+  "oi_fet": 20622372,
+  "oi_chg24": 1.08,
+  "lsr_account": 2.258,
+  "liq_long_24h": 20935,
   "liq_short_24h": 0,
   "series": [
-   [
-    1798336800000,
-    1493776
-   ],
-   [
-    1798340400000,
-    1498404
-   ],
-   [
-    1798344000000,
-    1517399
-   ],
-   [
-    1798347600000,
-    1505835
-   ],
-   [
-    1798351200000,
-    1519160
-   ],
-   [
-    1798354800000,
-    1506703
-   ],
-   [
-    1798358400000,
-    1518497
-   ],
-   [
-    1798362000000,
-    1514123
-   ],
    [
     1798365600000,
     1521983
@@ -133,15 +101,47 @@
    ],
    [
     1798423200000,
-    1502355
+    1525552
+   ],
+   [
+    1798426800000,
+    1518098
+   ],
+   [
+    1798430400000,
+    1483497
+   ],
+   [
+    1798434000000,
+    1494755
+   ],
+   [
+    1798437600000,
+    1517868
+   ],
+   [
+    1798441200000,
+    1501837
+   ],
+   [
+    1798444800000,
+    1522506
+   ],
+   [
+    1798448400000,
+    1538429
+   ],
+   [
+    1798452000000,
+    1538429
    ]
   ]
  },
  "agg": null,
- "funding_avg": -0.0003268,
+ "funding_avg": -0.0009286,
  "level": "hot",
  "verdict": {
-  "fr": "Financement très négatif (−0,033 % par 8 h) : beaucoup de paris à la baisse. Un rebond peut forcer ces vendeurs à racheter vite. Positions ouvertes assez stables sur 24 h (+0,6 %). Sur Gate, 73 % des comptes parient à la hausse.",
-  "en": "Very negative funding (−0.033% per 8h): many bets on a drop. A bounce can force those sellers to buy back fast. Open interest fairly stable over 24h (+0.6%). On Gate, 73% of accounts are betting on a rise."
+  "fr": "Financement très négatif (−0,093 % par 8 h) : beaucoup de paris à la baisse. Un rebond peut forcer ces vendeurs à racheter vite. Positions ouvertes assez stables sur 24 h (+1,1 %). Sur Gate, 69 % des comptes parient à la hausse.",
+  "en": "Very negative funding (−0.093% per 8h): many bets on a drop. A bounce can force those sellers to buy back fast. Open interest fairly stable over 24h (+1.1%). On Gate, 69% of accounts are betting on a rise."
  }
 }
