@@ -1,78 +1,66 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-29T08:52:32Z",
+ "generated_at": "2026-12-29T10:57:44Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0752,
-  "chg24_pct": 2.592,
-  "chg7_pct": -8.068,
-  "chg30_pct": -39.6,
-  "btc_chg7_pct": 7.158,
+  "usd": 0.0735,
+  "chg24_pct": -1.606,
+  "chg7_pct": -8.696,
+  "chg30_pct": -41.0,
+  "btc_chg7_pct": 6.05,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −8,1 %, Bitcoin +7,2 %, jetons d'IA +2,2 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
-   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −8.1%, Bitcoin +7.2%, AI tokens +2.2% on average): the weakness comes mostly from FET itself."
+   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −8,7 %, Bitcoin +6,0 %, jetons d'IA −0,8 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
+   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −8.7%, Bitcoin +6.0%, AI tokens −0.8% on average): the weakness comes mostly from FET itself."
   },
   "market_mood": {
    "value": 12,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-29T08:52:34Z"
+  "asof": "2026-12-29T10:57:46Z"
  },
  "brief": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "fr": {
-   "headline": "Le FET recule de près de 7 % en 24 h, dans un marché très craintif.",
+   "headline": "Le FET rebondit un peu sur 24 h, mais reste en retrait sur 7 et 30 jours.",
    "points": [
-    "Le FET se négocie autour de 0,073 $, en baisse d'environ 6,9 % sur 24 h et de 6,4 % sur 7 jours.",
-    "Sur 30 jours, le recul atteint environ 41 %.",
-    "Sur 7 jours, le Bitcoin gagne environ 8,7 % et les autres jetons d'IA sont stables : la faiblesse vient surtout du FET.",
-    "L'humeur du marché est à 13 sur 100, soit une peur extrême.",
+    "Le FET se négocie autour de 0,075 $, en hausse d'environ 2,6 % sur 24 h.",
+    "Sur 7 jours, il recule d'environ 8 %, alors que le Bitcoin gagne environ 7 % et les jetons d'IA environ 2 % en moyenne.",
+    "Sur 30 jours, la baisse est d'environ 40 %.",
     "Le financement des contrats à terme est neutre : pas d'excès de levier visible.",
-    "Le staking sur le réseau Fetch.ai rapporte environ 9,3 % par an, avec 63 validateurs."
+    "Environ 570 millions de FET sont en staking, pour un rendement estimé autour de 9 %, avec 64 validateurs."
    ],
    "watch": [
-    "7 janvier 2027 : dernier jour pour retirer ses FET de Bithumb.",
-    "Les nouvelles officielles de l'ASI Alliance dans les prochains jours."
+    "Dernier jour pour retirer des FET de Bithumb : 7 janvier 2027."
    ]
   },
   "en": {
-   "headline": "FET is down nearly 7% in 24 hours amid extreme market fear.",
+   "headline": "FET bounced slightly over 24h but remains down over 7 and 30 days.",
    "points": [
-    "FET trades around $0.073, down about 6.9% over 24 hours and 6.4% over 7 days.",
-    "Over 30 days the drop is about 41%.",
-    "Over 7 days Bitcoin gained about 8.7% and other AI tokens were flat, so the weakness is mostly specific to FET.",
-    "The market sentiment index reads 13 out of 100, extreme fear.",
+    "FET trades around $0.075, up about 2.6% over 24 hours.",
+    "Over 7 days it is down about 8%, while Bitcoin is up about 7% and AI tokens about 2% on average.",
+    "Over 30 days the decline is about 40%.",
     "Futures funding is neutral: no visible excess leverage.",
-    "Staking on the Fetch.ai network yields about 9.3% a year, with 63 validators."
+    "About 570 million FET are staked, with an estimated yield near 9% across 64 validators."
    ],
    "watch": [
-    "January 7, 2027: last day to withdraw FET from Bithumb.",
-    "Official ASI Alliance announcements over the next few days."
+    "Last day to withdraw FET from Bithumb: January 7, 2027."
    ]
   },
   "sources": [
    [
-    "Binance",
-    "https://www.binance.com"
-   ],
-   [
-    "alternative.me",
-    "https://alternative.me/crypto/fear-and-greed-index/"
-   ],
-   [
-    "Gate",
-    "https://www.gate.com"
-   ],
-   [
     "Mintscan",
     "https://www.mintscan.io/fetchai/validators"
+   ],
+   [
+    "Bithumb",
+    "https://www.bithumb.com"
    ]
   ],
-  "generated_at": "2026-12-28T22:57:25Z"
+  "generated_at": "2026-12-29T10:57:28Z"
  },
  "alerts": [
   {
@@ -323,12 +311,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 569660342,
+  "bonded_fet": 569671349,
   "apr_est": 9.17,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 64,
-  "asof": "2026-12-29T08:52:32Z",
+  "asof": "2026-12-29T10:57:44Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
