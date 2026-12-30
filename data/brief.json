@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-29T22:57:24Z",
+ "generated_at": "2026-12-30T10:57:28Z",
  "current": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "fr": {
-   "headline": "Le FET recule légèrement sur 24 h et reste faible sur 7 et 30 jours.",
+   "headline": "Le FET est stable sur 24 h mais reste faible sur 7 et 30 jours.",
    "points": [
-    "Le FET se négocie autour de 0,073 $, en baisse d'environ 1,5 % sur 24 h.",
-    "Sur 7 jours, il perd environ 11 %, alors que le Bitcoin gagne environ 2 % et les jetons d'IA reculent d'environ 1 % en moyenne.",
-    "Sur 30 jours, la baisse est d'environ 42 %.",
+    "Le FET se négocie autour de 0,075 $, sans changement sur 24 h.",
+    "Sur 7 jours, il recule d'environ 6 %, alors que le Bitcoin gagne environ 3 % et les jetons d'IA environ 3 % en moyenne.",
+    "Sur 30 jours, la baisse est d'environ 39 %.",
     "Le financement des contrats à terme est neutre : pas d'excès de levier visible.",
     "Environ 570 millions de FET sont en staking, avec un rendement estimé autour de 9 %.",
     "Aucun gros transfert de FET vers les bourses ou depuis elles n'a été repéré sur 24 h."
@@ -17,14 +17,14 @@
    ]
   },
   "en": {
-   "headline": "FET dipped slightly over 24h and stays weak over 7 and 30 days.",
+   "headline": "FET is flat over 24h but remains weak over 7 and 30 days.",
    "points": [
-    "FET trades around $0.073, down about 1.5% over 24 hours.",
-    "Over 7 days it is down about 11%, while Bitcoin is up about 2% and AI tokens are down about 1% on average.",
-    "Over 30 days the drop is about 42%.",
-    "Futures funding is neutral: no visible excess leverage.",
-    "About 570 million FET are staked, with an estimated yield near 9%.",
-    "No large FET transfers to or from exchanges were spotted over 24 hours."
+    "FET trades around $0.075, unchanged over 24h.",
+    "Over 7 days it is down about 6%, while Bitcoin is up about 3% and AI tokens about 3% on average.",
+    "Over 30 days the decline is about 39%.",
+    "Futures funding is neutral: no visible leverage excess.",
+    "About 570 million FET are staked, with an estimated yield around 9%.",
+    "No large FET transfers to or from exchanges were spotted over 24h."
    ],
    "watch": [
     "Last day to withdraw FET from Bithumb: January 7, 2027."
@@ -32,16 +32,51 @@
   },
   "sources": [
    [
+    "Binance",
+    "https://www.binance.com"
+   ],
+   [
     "Mintscan",
     "https://www.mintscan.io/fetchai/validators"
    ],
    [
-    "Bithumb",
-    "https://www.bithumb.com"
+    "Blockscout",
+    "https://eth.blockscout.com"
    ]
   ]
  },
  "archive": [
+  {
+   "date": "2026-12-29",
+   "fr": {
+    "headline": "Le FET recule légèrement sur 24 h et reste faible sur 7 et 30 jours.",
+    "points": [
+     "Le FET se négocie autour de 0,073 $, en baisse d'environ 1,5 % sur 24 h.",
+     "Sur 7 jours, il perd environ 11 %, alors que le Bitcoin gagne environ 2 % et les jetons d'IA reculent d'environ 1 % en moyenne.",
+     "Sur 30 jours, la baisse est d'environ 42 %.",
+     "Le financement des contrats à terme est neutre : pas d'excès de levier visible.",
+     "Environ 570 millions de FET sont en staking, avec un rendement estimé autour de 9 %.",
+     "Aucun gros transfert de FET vers les bourses ou depuis elles n'a été repéré sur 24 h."
+    ],
+    "watch": [
+     "Dernier jour pour retirer ses FET de Bithumb : 7 janvier 2027."
+    ]
+   },
+   "en": {
+    "headline": "FET dipped slightly over 24h and stays weak over 7 and 30 days.",
+    "points": [
+     "FET trades around $0.073, down about 1.5% over 24 hours.",
+     "Over 7 days it is down about 11%, while Bitcoin is up about 2% and AI tokens are down about 1% on average.",
+     "Over 30 days the drop is about 42%.",
+     "Futures funding is neutral: no visible excess leverage.",
+     "About 570 million FET are staked, with an estimated yield near 9%.",
+     "No large FET transfers to or from exchanges were spotted over 24 hours."
+    ],
+    "watch": [
+     "Last day to withdraw FET from Bithumb: January 7, 2027."
+    ]
+   }
+  },
   {
    "date": "2026-12-28",
    "fr": {
@@ -470,39 +505,6 @@
      "Persistence of extreme fear in overall market sentiment.",
      "Evolution of net deposit/withdrawal flows on exchanges.",
      "Development of the Omega Hive Alpha platform and university collaborations."
-    ]
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "fr": {
-    "headline": "Le FET tient autour de 0,083 $ dans un marché crypto en peur extrême; Athena (ASI:One) arrive sur Product Hunt le 17 décembre.",
-    "points": [
-     "Prix : 0,0830 $, +1 % en 24 h, +3,8 % sur 7 jours glissants et −37 % sur 30 jours (Binance).",
-     "Marché : l'indice de peur et d'avidité est à 6 sur 100 (peur extrême) depuis le krach du 4 décembre, qui a fait chuter presque toutes les cryptos.",
-     "Comparaison : sur 7 jours, le FET fait mieux que le Bitcoin (−5,2 %) et que les autres jetons d'IA (−7,3 % en moyenne).",
-     "Levier : financement neutre (environ +0,004 % par 8 h) et positions ouvertes stables : pas d'excès de paris d'un côté (Gate, KuCoin, MEXC).",
-     "Flux : environ 1 M$ de FET sont entrés nets sur les bourses le 15 décembre, et 9,7 M$ sur 30 jours (Coinglass) : plus de jetons prêts à être vendus que retirés.",
-     "Bithumb : il reste environ trois semaines pour retirer ses FET avant la fermeture des retraits, le 7 janvier."
-    ],
-    "watch": [
-     "17 déc.: lancement d'Athena, le mode travail approfondi d'ASI:One, sur Product Hunt.",
-     "Fin décembre: déblocage mensuel possible d'environ 2,6 M FET (à confirmer)."
-    ]
-   },
-   "en": {
-    "headline": "FET holds around $0.083 in a crypto market gripped by extreme fear; Athena (ASI:One) hits Product Hunt on December 17.",
-    "points": [
-     "Price: $0.0830, +1% in 24h, +3.8% over a rolling 7 days and −37% over 30 days (Binance).",
-     "Market: the Fear & Greed Index sits at 6 out of 100 (extreme fear) since the December 4 crash, which pulled down almost every crypto.",
-     "Comparison: over 7 days, FET is doing better than Bitcoin (−5.2%) and the other AI tokens (−7.3% on average).",
-     "Leverage: neutral funding (about +0.004% per 8h) and stable open interest: no excess of bets on one side (Gate, KuCoin, MEXC).",
-     "Flows: about $1M of FET flowed net into exchanges on December 15, and $9.7M over 30 days (Coinglass): more tokens ready to sell than withdrawn.",
-     "Bithumb: about three weeks left to withdraw FET before withdrawals close on January 7."
-    ],
-    "watch": [
-     "Dec 17: launch of Athena, ASI:One's deep-work mode, on Product Hunt.",
-     "Late December: possible monthly unlock of about 2.6M FET (to be confirmed)."
     ]
    }
   }
