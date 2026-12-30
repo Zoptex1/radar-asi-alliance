@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T08:52:50Z",
+ "generated_at": "2026-12-30T10:57:49Z",
  "count": 47,
  "orgs": {
   "asi": 6,
@@ -9,7 +9,7 @@
   "past": 1,
   "eco": 11
  },
- "archive_count": 153,
+ "archive_count": 154,
  "archive_since": "2025-03-10T07:49:36Z",
  "projects": [
   {
@@ -204,10 +204,20 @@
      "https://singularitynet.io/blog/"
     ]
    ],
-   "n_all": 57,
-   "n30": 27,
-   "last": "2026-12-22T19:19:29Z",
+   "n_all": 58,
+   "n30": 28,
+   "last": "2026-12-28T08:00:00Z",
    "mentions": [
+    {
+     "time": "2026-12-28T08:00:00Z",
+     "kind": "press",
+     "source": "CoinMarketCap",
+     "title": {
+      "en": "Official announcement: The dashboard presents the prices, charts, and market cap of the SingularityNET (AGIX) token for community tracking.",
+      "fr": "Cours du SingularityNET (AGIX), Graphiques, Capitalisation"
+     },
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xTVMtTE9LYUxaMDBGck13NEtHa1ludlNNUnpZYVRfVWJ4Yk1JanJZMTlQbjB6NjREXzQzZDQ5M1ptQ21VMkhLa1p2U1gyNEdMUlF4UExITGI5am40UUJuM2pjSE1BZw?oc=5"
+    },
     {
      "time": "2026-12-22T19:19:29Z",
      "kind": "video",
@@ -257,16 +267,6 @@
       "fr": "Trois ingrédients pour l'IA générale artificielle : décentralisation, communauté et innovation ouverte."
      },
      "url": "https://www.youtube.com/watch?v=jjqo15rzu54"
-    },
-    {
-     "time": "2026-12-18T18:16:47Z",
-     "kind": "telegram",
-     "source": "SingularityNET",
-     "title": {
-      "en": "SingularityNET and the ASI Alliance appoint Jordan Wagner as Chief Marketing Officer.",
-      "fr": "SingularityNET et l'Alliance ASI nomment Jordan Wagner comme directrice du marketing."
-     },
-     "url": "https://t.me/snetann/1713"
     }
    ]
   },

@@ -1,35 +1,35 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-30T08:52:50Z",
+ "generated_at": "2026-12-30T10:57:49Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0749,
-  "chg24_pct": 0.0,
-  "chg7_pct": -6.375,
-  "chg30_pct": -39.2,
-  "btc_chg7_pct": 3.208,
+  "usd": 0.0754,
+  "chg24_pct": 1.208,
+  "chg7_pct": -5.514,
+  "chg30_pct": -38.8,
+  "btc_chg7_pct": 3.392,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −6,4 %, Bitcoin +3,2 %, jetons d'IA +2,8 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
-   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −6.4%, Bitcoin +3.2%, AI tokens +2.8% on average): the weakness comes mostly from FET itself."
+   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −5,5 %, Bitcoin +3,4 %, jetons d'IA +2,6 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
+   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −5.5%, Bitcoin +3.4%, AI tokens +2.6% on average): the weakness comes mostly from FET itself."
   },
   "market_mood": {
    "value": 10,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-30T08:52:52Z"
+  "asof": "2026-12-30T10:57:51Z"
  },
  "brief": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "fr": {
-   "headline": "Le FET recule légèrement sur 24 h et reste faible sur 7 et 30 jours.",
+   "headline": "Le FET est stable sur 24 h mais reste faible sur 7 et 30 jours.",
    "points": [
-    "Le FET se négocie autour de 0,073 $, en baisse d'environ 1,5 % sur 24 h.",
-    "Sur 7 jours, il perd environ 11 %, alors que le Bitcoin gagne environ 2 % et les jetons d'IA reculent d'environ 1 % en moyenne.",
-    "Sur 30 jours, la baisse est d'environ 42 %.",
+    "Le FET se négocie autour de 0,075 $, sans changement sur 24 h.",
+    "Sur 7 jours, il recule d'environ 6 %, alors que le Bitcoin gagne environ 3 % et les jetons d'IA environ 3 % en moyenne.",
+    "Sur 30 jours, la baisse est d'environ 39 %.",
     "Le financement des contrats à terme est neutre : pas d'excès de levier visible.",
     "Environ 570 millions de FET sont en staking, avec un rendement estimé autour de 9 %.",
     "Aucun gros transfert de FET vers les bourses ou depuis elles n'a été repéré sur 24 h."
@@ -39,14 +39,14 @@
    ]
   },
   "en": {
-   "headline": "FET dipped slightly over 24h and stays weak over 7 and 30 days.",
+   "headline": "FET is flat over 24h but remains weak over 7 and 30 days.",
    "points": [
-    "FET trades around $0.073, down about 1.5% over 24 hours.",
-    "Over 7 days it is down about 11%, while Bitcoin is up about 2% and AI tokens are down about 1% on average.",
-    "Over 30 days the drop is about 42%.",
-    "Futures funding is neutral: no visible excess leverage.",
-    "About 570 million FET are staked, with an estimated yield near 9%.",
-    "No large FET transfers to or from exchanges were spotted over 24 hours."
+    "FET trades around $0.075, unchanged over 24h.",
+    "Over 7 days it is down about 6%, while Bitcoin is up about 3% and AI tokens about 3% on average.",
+    "Over 30 days the decline is about 39%.",
+    "Futures funding is neutral: no visible leverage excess.",
+    "About 570 million FET are staked, with an estimated yield around 9%.",
+    "No large FET transfers to or from exchanges were spotted over 24h."
    ],
    "watch": [
     "Last day to withdraw FET from Bithumb: January 7, 2027."
@@ -54,15 +54,19 @@
   },
   "sources": [
    [
+    "Binance",
+    "https://www.binance.com"
+   ],
+   [
     "Mintscan",
     "https://www.mintscan.io/fetchai/validators"
    ],
    [
-    "Bithumb",
-    "https://www.bithumb.com"
+    "Blockscout",
+    "https://eth.blockscout.com"
    ]
   ],
-  "generated_at": "2026-12-29T22:57:24Z"
+  "generated_at": "2026-12-30T10:57:28Z"
  },
  "alerts": [
   {
@@ -79,24 +83,19 @@
     "en": "Price $0.0726, previous low $0.0728."
    },
    "url": "https://www.tradingview.com/chart/?symbol=BINANCE%3AFETUSDT"
-  },
-  {
-   "id": "low60-20261228",
-   "time": "2026-12-28T10:27:27Z",
-   "level": "high",
-   "kind": "price",
-   "title": {
-    "fr": "Le FET passe sous son plus bas des 60 derniers jours",
-    "en": "FET drops below its 60-day low"
-   },
-   "detail": {
-    "fr": "Prix 0,0746 $, ancien plus bas 0,0762 $.",
-    "en": "Price $0.0746, previous low $0.0762."
-   },
-   "url": "https://www.tradingview.com/chart/?symbol=BINANCE%3AFETUSDT"
   }
  ],
  "news": [
+  {
+   "time": "2026-12-28T08:00:00Z",
+   "kind": "press",
+   "source": "CoinMarketCap",
+   "title": {
+    "en": "Official announcement: The dashboard presents the prices, charts, and market cap of the SingularityNET (AGIX) token for community tracking.",
+    "fr": "Cours du SingularityNET (AGIX), Graphiques, Capitalisation"
+   },
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xTVMtTE9LYUxaMDBGck13NEtHa1ludlNNUnpZYVRfVWJ4Yk1JanJZMTlQbjB6NjREXzQzZDQ5M1ptQ21VMkhLa1p2U1gyNEdMUlF4UExITGI5am40UUJuM2pjSE1BZw?oc=5"
+  },
   {
    "time": "2026-12-22T19:19:29Z",
    "kind": "video",
@@ -236,16 +235,6 @@
     "fr": "uAgents (agents de Fetch.ai) : nouvelle version v0.27.0"
    },
    "url": "https://github.com/fetchai/uAgents/releases/tag/v0.27.0"
-  },
-  {
-   "time": "2026-12-17T11:43:39Z",
-   "kind": "release",
-   "source": "GitHub",
-   "title": {
-    "en": "uAgents (Fetch.ai agents): new version core@0.4.13",
-    "fr": "uAgents (agents de Fetch.ai) : nouvelle version core@0.4.13"
-   },
-   "url": "https://github.com/fetchai/uAgents/releases/tag/core%400.4.13"
   }
  ],
  "videos": [
@@ -313,12 +302,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 569747808,
+  "bonded_fet": 569748479,
   "apr_est": 9.17,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 64,
-  "asof": "2026-12-30T08:52:50Z",
+  "asof": "2026-12-30T10:57:49Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
@@ -469,16 +458,16 @@
    "kw": [
     "singularity ?net"
    ],
-   "n30": 27,
+   "n30": 28,
    "last": {
-    "time": "2026-12-22T19:19:29Z",
-    "kind": "video",
-    "source": "SingularityNET (YouTube)",
+    "time": "2026-12-28T08:00:00Z",
+    "kind": "press",
+    "source": "CoinMarketCap",
     "title": {
-     "en": "Omega Hive: AI Minds That Think Together",
-     "fr": "Omega Hive : Des esprits IA qui pensent ensemble"
+     "en": "Official announcement: The dashboard presents the prices, charts, and market cap of the SingularityNET (AGIX) token for community tracking.",
+     "fr": "Cours du SingularityNET (AGIX), Graphiques, Capitalisation"
     },
-    "url": "https://www.youtube.com/watch?v=IBUIjEj7bs0"
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xTVMtTE9LYUxaMDBGck13NEtHa1ludlNNUnpZYVRfVWJ4Yk1JanJZMTlQbjB6NjREXzQzZDQ5M1ptQ21VMkhLa1p2U1gyNEdMUlF4UExITGI5am40UUJuM2pjSE1BZw?oc=5"
    }
   },
   {
