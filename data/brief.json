@@ -1,33 +1,33 @@
 {
- "generated_at": "2026-12-30T10:57:28Z",
+ "generated_at": "2026-12-30T22:52:53Z",
  "current": {
   "date": "2026-12-30",
   "fr": {
-   "headline": "Le FET est stable sur 24 h mais reste faible sur 7 et 30 jours.",
+   "headline": "Le FET reste faible : environ 0,072 $, en baisse de 10 % sur 7 jours.",
    "points": [
-    "Le FET se négocie autour de 0,075 $, sans changement sur 24 h.",
-    "Sur 7 jours, il recule d'environ 6 %, alors que le Bitcoin gagne environ 3 % et les jetons d'IA environ 3 % en moyenne.",
-    "Sur 30 jours, la baisse est d'environ 39 %.",
-    "Le financement des contrats à terme est neutre : pas d'excès de levier visible.",
-    "Environ 570 millions de FET sont en staking, avec un rendement estimé autour de 9 %.",
-    "Aucun gros transfert de FET vers les bourses ou depuis elles n'a été repéré sur 24 h."
+    "Le FET vaut environ 0,072 $, soit −1,2 % sur 24 h et −9,8 % sur 7 jours.",
+    "Sur 30 jours, la baisse atteint environ 42 %.",
+    "Sur 7 jours, le Bitcoin gagne 4,3 % et les jetons d'IA reculent de 0,6 % en moyenne : la faiblesse vient surtout du FET.",
+    "Le financement des contrats à terme est négatif (−0,022 % par 8 h) : les paris à la baisse dominent.",
+    "Le staking sur le réseau Fetch rapporte environ 9,2 % par an, avec 64 validateurs.",
+    "Aucun gros transfert de 100 000 FET ou plus n'a été vu vers les bourses ou depuis elles en 24 h."
    ],
    "watch": [
-    "Dernier jour pour retirer ses FET de Bithumb : 7 janvier 2027."
+    "7 janvier 2027 : dernier jour pour retirer ses FET de Bithumb."
    ]
   },
   "en": {
-   "headline": "FET is flat over 24h but remains weak over 7 and 30 days.",
+   "headline": "FET stays weak: about $0.072, down 10% over 7 days.",
    "points": [
-    "FET trades around $0.075, unchanged over 24h.",
-    "Over 7 days it is down about 6%, while Bitcoin is up about 3% and AI tokens about 3% on average.",
-    "Over 30 days the decline is about 39%.",
-    "Futures funding is neutral: no visible leverage excess.",
-    "About 570 million FET are staked, with an estimated yield around 9%.",
-    "No large FET transfers to or from exchanges were spotted over 24h."
+    "FET trades near $0.072, down 1.2% over 24h and 9.8% over 7 days.",
+    "Over 30 days the drop is about 42%.",
+    "Over 7 days Bitcoin gained 4.3% and AI tokens averaged −0.6%, so the weakness is mostly FET's own.",
+    "Futures funding is negative (−0.022% per 8h): bearish bets dominate.",
+    "Staking on the Fetch network yields about 9.2% a year, with 64 validators.",
+    "No transfers of 100,000 FET or more to or from exchanges were seen in 24h."
    ],
    "watch": [
-    "Last day to withdraw FET from Bithumb: January 7, 2027."
+    "Jan 7, 2027: last day to withdraw FET from Bithumb."
    ]
   },
   "sources": [
@@ -36,12 +36,12 @@
     "https://www.binance.com"
    ],
    [
-    "Mintscan",
-    "https://www.mintscan.io/fetchai/validators"
+    "alternative.me",
+    "https://alternative.me/crypto/fear-and-greed-index/"
    ],
    [
-    "Blockscout",
-    "https://eth.blockscout.com"
+    "Mintscan",
+    "https://www.mintscan.io/fetchai/validators"
    ]
   ]
  },
