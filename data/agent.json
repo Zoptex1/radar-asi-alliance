@@ -1,61 +1,34 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-31T20:52:37Z",
+ "generated_at": "2026-12-31T22:42:54Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0707,
-  "chg24_pct": -0.842,
-  "chg7_pct": -10.619,
-  "chg30_pct": -41.2,
-  "btc_chg7_pct": 1.603,
+  "usd": 0.071,
+  "chg24_pct": -1.252,
+  "chg7_pct": -11.582,
+  "chg30_pct": -40.9,
+  "btc_chg7_pct": 1.135,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −10,6 %, Bitcoin +1,6 %, jetons d'IA −3,1 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
-   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −10.6%, Bitcoin +1.6%, AI tokens −3.1% on average): the weakness comes mostly from FET itself."
+   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −11,6 %, Bitcoin +1,1 %, jetons d'IA −3,3 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
+   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −11.6%, Bitcoin +1.1%, AI tokens −3.3% on average): the weakness comes mostly from FET itself."
   },
   "market_mood": {
    "value": 19,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-31T20:52:39Z"
+  "asof": "2026-12-31T22:42:56Z"
  },
  "brief": {
   "date": "2026-12-31",
-  "fr": {
-   "headline": "Le FET reste faible : environ 0,074 $, en baisse de 8,5 % sur 7 jours.",
-   "points": [
-    "Le FET vaut environ 0,074 $, soit −1,2 % sur 24 h et −38 % sur 30 jours.",
-    "Sur 7 jours, il fait moins bien que le Bitcoin (+6,2 %) et que les jetons d'IA en moyenne (+0,5 %).",
-    "L'humeur du marché est très craintive (19 sur 100).",
-    "Le financement des contrats à terme est neutre : pas d'excès de levier.",
-    "Aucun gros transfert de 100 000 FET ou plus vers les bourses ou depuis elles en 24 h.",
-    "Environ 570 millions de FET sont en staking, pour un rendement estimé à 9,2 %."
-   ],
-   "watch": [
-    "Le 7 janvier 2027 est le dernier jour pour retirer ses FET de Bithumb."
-   ]
-  },
-  "en": {
-   "headline": "FET stays weak: about $0.074, down 8.5% over 7 days.",
-   "points": [
-    "FET trades near $0.074, down 1.2% over 24h and 38% over 30 days.",
-    "Over 7 days it trails Bitcoin (+6.2%) and the average AI token (+0.5%).",
-    "Market sentiment is in deep fear (19 out of 100).",
-    "Futures funding is neutral: no sign of excess leverage.",
-    "No large transfers of 100,000 FET or more to or from exchanges in 24h.",
-    "About 570 million FET are staked, with an estimated yield near 9.2%."
-   ],
-   "watch": [
-    "January 7, 2027 is the last day to withdraw FET from Bithumb."
-   ]
-  },
+  "by": "ASI:One (asi1-mini)",
   "sources": [
    [
     "Binance",
-    "https://www.binance.com"
+    "https://www.binance.com/en/trade/FET_USDT"
    ],
    [
     "alternative.me",
@@ -63,14 +36,40 @@
    ],
    [
     "Gate",
-    "https://www.gate.io"
-   ],
-   [
-    "Mintscan",
-    "https://www.mintscan.io/fetchai/validators"
+    "https://www.gate.com/futures/USDT/FET_USDT"
    ]
   ],
-  "generated_at": "2026-12-31T10:57:24Z"
+  "fr": {
+   "headline": "Le FET recule de 11,6 % sur une semaine dans un climat de peur extrême.",
+   "points": [
+    "Le jeton FET est coté à 0,071 $, en baisse de 1,25 % sur 24 heures et de 11,58 % sur sept jours.",
+    "Cette performance sous-entend celle du Bitcoin (+1,1 %) et des autres jetons d'IA (-3,3 % en moyenne).",
+    "L'indice de peur et de cupidité affiche 19, indiquant une peur extrême sur le marché.",
+    "Le taux de financement est négatif (-0,025 % par 8 h), reflétant une domination des paris à la baisse.",
+    "Les nouvelles récentes incluent le lancement de l'ASI Chain avec une sécurité post-quantique et la nomination de Jordan Wagner comme directeur marketing."
+   ],
+   "watch": [
+    "La poursuite de la faiblesse spécifique au FET par rapport aux pairs.",
+    "L'évolution des positions ouvertes qui restent stables malgré les ventes à découvert.",
+    "L'impact des annonces technologiques sur la confiance des investisseurs."
+   ]
+  },
+  "en": {
+   "headline": "FET drops 11.6% over the week amid extreme fear.",
+   "points": [
+    "The FET token is trading at $0.071, down 1.25% in 24 hours and 11.58% over seven days.",
+    "This underperforms Bitcoin (+1.1%) and other AI tokens (-3.3% on average).",
+    "The Fear and Greed Index stands at 19, signaling extreme fear in the market.",
+    "Funding rates are negative (-0.025% per 8h), indicating dominant bearish bets.",
+    "Recent news includes the launch of ASI Chain with post-quantum security and the appointment of Jordan Wagner as Chief Marketing Officer."
+   ],
+   "watch": [
+    "Continued weakness specific to FET compared to peers.",
+    "Evolution of open positions which remain stable despite short selling.",
+    "Impact of technological announcements on investor confidence."
+   ]
+  },
+  "generated_at": "2026-12-31T22:43:14Z"
  },
  "alerts": [
   {
@@ -85,21 +84,6 @@
    "detail": {
     "fr": "Prix 0,0716 $, ancien plus bas 0,0723 $.",
     "en": "Price $0.0716, previous low $0.0723."
-   },
-   "url": "https://www.tradingview.com/chart/?symbol=BINANCE%3AFETUSDT"
-  },
-  {
-   "id": "low60-20261229",
-   "time": "2026-12-29T20:53:03Z",
-   "level": "high",
-   "kind": "price",
-   "title": {
-    "fr": "Le FET passe sous son plus bas des 60 derniers jours",
-    "en": "FET drops below its 60-day low"
-   },
-   "detail": {
-    "fr": "Prix 0,0726 $, ancien plus bas 0,0728 $.",
-    "en": "Price $0.0726, previous low $0.0728."
    },
    "url": "https://www.tradingview.com/chart/?symbol=BINANCE%3AFETUSDT"
   }
@@ -321,12 +305,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 570036304,
+  "bonded_fet": 570052280,
   "apr_est": 9.16,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 64,
-  "asof": "2026-12-31T20:52:37Z",
+  "asof": "2026-12-31T22:42:54Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
