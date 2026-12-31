@@ -1,33 +1,33 @@
 {
- "generated_at": "2026-12-30T22:52:53Z",
+ "generated_at": "2026-12-31T10:57:24Z",
  "current": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "fr": {
-   "headline": "Le FET reste faible : environ 0,072 $, en baisse de 10 % sur 7 jours.",
+   "headline": "Le FET reste faible : environ 0,074 $, en baisse de 8,5 % sur 7 jours.",
    "points": [
-    "Le FET vaut environ 0,072 $, soit −1,2 % sur 24 h et −9,8 % sur 7 jours.",
-    "Sur 30 jours, la baisse atteint environ 42 %.",
-    "Sur 7 jours, le Bitcoin gagne 4,3 % et les jetons d'IA reculent de 0,6 % en moyenne : la faiblesse vient surtout du FET.",
-    "Le financement des contrats à terme est négatif (−0,022 % par 8 h) : les paris à la baisse dominent.",
-    "Le staking sur le réseau Fetch rapporte environ 9,2 % par an, avec 64 validateurs.",
-    "Aucun gros transfert de 100 000 FET ou plus n'a été vu vers les bourses ou depuis elles en 24 h."
+    "Le FET vaut environ 0,074 $, soit −1,2 % sur 24 h et −38 % sur 30 jours.",
+    "Sur 7 jours, il fait moins bien que le Bitcoin (+6,2 %) et que les jetons d'IA en moyenne (+0,5 %).",
+    "L'humeur du marché est très craintive (19 sur 100).",
+    "Le financement des contrats à terme est neutre : pas d'excès de levier.",
+    "Aucun gros transfert de 100 000 FET ou plus vers les bourses ou depuis elles en 24 h.",
+    "Environ 570 millions de FET sont en staking, pour un rendement estimé à 9,2 %."
    ],
    "watch": [
-    "7 janvier 2027 : dernier jour pour retirer ses FET de Bithumb."
+    "Le 7 janvier 2027 est le dernier jour pour retirer ses FET de Bithumb."
    ]
   },
   "en": {
-   "headline": "FET stays weak: about $0.072, down 10% over 7 days.",
+   "headline": "FET stays weak: about $0.074, down 8.5% over 7 days.",
    "points": [
-    "FET trades near $0.072, down 1.2% over 24h and 9.8% over 7 days.",
-    "Over 30 days the drop is about 42%.",
-    "Over 7 days Bitcoin gained 4.3% and AI tokens averaged −0.6%, so the weakness is mostly FET's own.",
-    "Futures funding is negative (−0.022% per 8h): bearish bets dominate.",
-    "Staking on the Fetch network yields about 9.2% a year, with 64 validators.",
-    "No transfers of 100,000 FET or more to or from exchanges were seen in 24h."
+    "FET trades near $0.074, down 1.2% over 24h and 38% over 30 days.",
+    "Over 7 days it trails Bitcoin (+6.2%) and the average AI token (+0.5%).",
+    "Market sentiment is in deep fear (19 out of 100).",
+    "Futures funding is neutral: no sign of excess leverage.",
+    "No large transfers of 100,000 FET or more to or from exchanges in 24h.",
+    "About 570 million FET are staked, with an estimated yield near 9.2%."
    ],
    "watch": [
-    "Jan 7, 2027: last day to withdraw FET from Bithumb."
+    "January 7, 2027 is the last day to withdraw FET from Bithumb."
    ]
   },
   "sources": [
@@ -40,12 +40,47 @@
     "https://alternative.me/crypto/fear-and-greed-index/"
    ],
    [
+    "Gate",
+    "https://www.gate.io"
+   ],
+   [
     "Mintscan",
     "https://www.mintscan.io/fetchai/validators"
    ]
   ]
  },
  "archive": [
+  {
+   "date": "2026-12-30",
+   "fr": {
+    "headline": "Le FET reste faible : environ 0,072 $, en baisse de 10 % sur 7 jours.",
+    "points": [
+     "Le FET vaut environ 0,072 $, soit −1,2 % sur 24 h et −9,8 % sur 7 jours.",
+     "Sur 30 jours, la baisse atteint environ 42 %.",
+     "Sur 7 jours, le Bitcoin gagne 4,3 % et les jetons d'IA reculent de 0,6 % en moyenne : la faiblesse vient surtout du FET.",
+     "Le financement des contrats à terme est négatif (−0,022 % par 8 h) : les paris à la baisse dominent.",
+     "Le staking sur le réseau Fetch rapporte environ 9,2 % par an, avec 64 validateurs.",
+     "Aucun gros transfert de 100 000 FET ou plus n'a été vu vers les bourses ou depuis elles en 24 h."
+    ],
+    "watch": [
+     "7 janvier 2027 : dernier jour pour retirer ses FET de Bithumb."
+    ]
+   },
+   "en": {
+    "headline": "FET stays weak: about $0.072, down 10% over 7 days.",
+    "points": [
+     "FET trades near $0.072, down 1.2% over 24h and 9.8% over 7 days.",
+     "Over 30 days the drop is about 42%.",
+     "Over 7 days Bitcoin gained 4.3% and AI tokens averaged −0.6%, so the weakness is mostly FET's own.",
+     "Futures funding is negative (−0.022% per 8h): bearish bets dominate.",
+     "Staking on the Fetch network yields about 9.2% a year, with 64 validators.",
+     "No transfers of 100,000 FET or more to or from exchanges were seen in 24h."
+    ],
+    "watch": [
+     "Jan 7, 2027: last day to withdraw FET from Bithumb."
+    ]
+   }
+  },
   {
    "date": "2026-12-29",
    "fr": {
@@ -470,41 +505,6 @@
      "The quick build-up of leveraged positions.",
      "The Omega Builders session on December 18.",
      "FET withdrawals from Bithumb, open until January 7, 2027."
-    ]
-   }
-  },
-  {
-   "date": "2026-12-16",
-   "fr": {
-    "headline": "Le FET résiste mieux que le marché malgré une peur extrême et des ventes au comptant sur Binance.",
-    "points": [
-     "Le prix du FET est de 0,08 $, en baisse de 0,4 % sur 24 heures et de 7,3 % sur la semaine.",
-     "L'indice de peur et de cupidité affiche un niveau de « Peur extrême » à 6/100 ce jour.",
-     "Sur sept jours, le FET (-7,3 %) surpasse le Bitcoin (-12,8 %) et la moyenne des jetons d'IA (-10,4 %).",
-     "Les flux nets sur les bourses sont positifs (+450 000 $), avec des transferts importants supérieurs à 100 000 FET sur Ethereum.",
-     "Le taux de financement est neutre (-0,009 %), indiquant l'absence d'excès de levier, tandis que 69 % des comptes sur Gate parient à la hausse.",
-     "La vente au comptant dépasse l'achat sur Binance, selon les dernières analyses de marché."
-    ],
-    "watch": [
-     "La persistance de la peur extrême dans le sentiment global du marché.",
-     "L'évolution des flux nets de dépôt/retrait sur les plateformes d'échange.",
-     "Le développement de la plateforme Omega Hive Alpha et les collaborations universitaires."
-    ]
-   },
-   "en": {
-    "headline": "FET outperforms the market despite extreme fear and spot selling on Binance.",
-    "points": [
-     "The FET price is at $0.08, down 0.4% in 24 hours and 7.3% over the week.",
-     "The Fear and Greed Index shows an 'Extreme Fear' level of 6/100 today.",
-     "Over seven days, FET (-7.3%) outperforms Bitcoin (-12.8%) and the average AI token (-10.4%).",
-     "Net exchange flows are positive (+$450,000), with large transfers exceeding 100,000 FET on Ethereum.",
-     "Funding rates are neutral (-0.009%), indicating no excessive leverage, while 69% of accounts on Gate are betting long.",
-     "Spot selling outweighs buying on Binance, according to recent market analysis."
-    ],
-    "watch": [
-     "Persistence of extreme fear in overall market sentiment.",
-     "Evolution of net deposit/withdrawal flows on exchanges.",
-     "Development of the Omega Hive Alpha platform and university collaborations."
     ]
    }
   }
