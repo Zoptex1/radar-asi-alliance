@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2026-12-31T16:52:32Z",
+ "generated_at": "2026-12-31T17:17:04Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0708,
-  "chg24_pct": -2.747,
-  "chg7_pct": -13.341,
-  "chg30_pct": -41.1,
-  "btc_chg7_pct": -1.422,
+  "usd": 0.0707,
+  "chg24_pct": -1.257,
+  "chg7_pct": -13.447,
+  "chg30_pct": -41.2,
+  "btc_chg7_pct": -1.222,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −13,3 %, Bitcoin −1,4 %, jetons d'IA −5,2 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
-   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −13.3%, Bitcoin −1.4%, AI tokens −5.2% on average): the weakness comes mostly from FET itself."
+   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −13,4 %, Bitcoin −1,2 %, jetons d'IA −5,0 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
+   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −13.4%, Bitcoin −1.2%, AI tokens −5.0% on average): the weakness comes mostly from FET itself."
   },
   "market_mood": {
    "value": 19,
    "label": "Extreme Fear"
   },
-  "asof": "2026-12-31T16:52:33Z"
+  "asof": "2026-12-31T17:17:06Z"
  },
  "brief": {
   "date": "2026-12-31",
@@ -321,12 +321,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 570038506,
+  "bonded_fet": 570041735,
   "apr_est": 9.16,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 64,
-  "asof": "2026-12-31T16:52:32Z",
+  "asof": "2026-12-31T17:17:04Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
