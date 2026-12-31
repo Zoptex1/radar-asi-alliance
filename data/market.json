@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-31T08:52:32Z",
+ "generated_at": "2026-12-31T09:13:34Z",
  "source": "Binance FET/USDT",
- "price": 0.0738,
- "chg24": -0.806,
+ "price": 0.0743,
+ "chg24": -1.197,
  "hi24": 0.0758,
  "lo24": 0.0702,
- "vol_binance_usdt": 6184999,
+ "vol_binance_usdt": 6126079,
  "circ": 2311508384,
  "total": 2714000000,
  "fx": {
-  "CAD": 1.435,
-  "EUR": 0.93659,
-  "date": "2026-12-28",
+  "CAD": 1.4441,
+  "EUR": 0.94366,
+  "date": "2026-12-30",
   "src": "Frankfurter (BCE)"
  },
  "fng": {
