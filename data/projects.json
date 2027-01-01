@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:52:30Z",
+ "generated_at": "2027-01-01T02:52:27Z",
  "count": 47,
  "orgs": {
   "asi": 6,
@@ -9,7 +9,7 @@
   "past": 1,
   "eco": 11
  },
- "archive_count": 154,
+ "archive_count": 155,
  "archive_since": "2025-03-10T07:49:36Z",
  "projects": [
   {
@@ -118,10 +118,20 @@
      "https://fetch.ai/blog"
     ]
    ],
-   "n_all": 25,
-   "n30": 12,
-   "last": "2026-12-19T12:00:00Z",
+   "n_all": 26,
+   "n30": 13,
+   "last": "2026-12-31T14:54:57Z",
    "mentions": [
+    {
+     "time": "2026-12-31T14:54:57Z",
+     "kind": "press",
+     "source": "CoinGlass",
+     "title": {
+      "en": "Saisonnalité Fetch.ai",
+      "fr": "Saisonnalité Fetch.ai"
+     },
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrTHR0bWNoMVZsR0l4cUt0bDV6bENncm5OREZGUmNoVzJ0cVBlZjdvVWdmcGZ6bDNrckg4LVdUY1VScUVlMmxiZTZHS3pVcnJUdHB4cUsyVkpwVXNaNEdUOFhMMndvdw?oc=5"
+    },
     {
      "time": "2026-12-19T12:00:00Z",
      "kind": "x",
@@ -171,16 +181,6 @@
       "fr": "Athena, le mode travail profond d'ASI:One, est maintenant en ligne sur Product Hunt. Votez pour augmenter sa visibilité et accéder à ses capacités de recherche et d'analyse avancées."
      },
      "url": "https://t.me/Fetch_AI_Announcements/1649"
-    },
-    {
-     "time": "2026-12-16T08:02:16Z",
-     "kind": "press",
-     "source": "www.tokenpost.com",
-     "title": {
-      "en": "Fetch.ai Holds Near $0.08 as Binance Taker Selling Outpaces Buying",
-      "fr": "Fetch.ai se maintient près de 0,08 $ alors que les ventes au comptant sur Binance dépassent les achats."
-     },
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LUXhydkVUMEdLdGJuWGNELTdCT2k0QzJsTzdIX3M1RDUtWGdnb196NFVIOGY0OVdQdTVZT1I2a1Zocl9DMWYxVms0Y294aW9TYm0wWU5qRVJnZw?oc=5"
     }
    ]
   },

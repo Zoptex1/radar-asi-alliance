@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2027-01-01T00:52:30Z",
+ "generated_at": "2027-01-01T02:52:27Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.0709,
-  "chg24_pct": -2.476,
-  "chg7_pct": -11.925,
-  "chg30_pct": -40.6,
-  "btc_chg7_pct": -0.349,
+  "usd": 0.0719,
+  "chg24_pct": -2.969,
+  "chg7_pct": -11.015,
+  "chg30_pct": -39.7,
+  "btc_chg7_pct": -0.188,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −11,9 %, Bitcoin −0,3 %, jetons d'IA −3,7 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
-   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −11.9%, Bitcoin −0.3%, AI tokens −3.7% on average): the weakness comes mostly from FET itself."
+   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −11,0 %, Bitcoin −0,2 %, jetons d'IA −4,1 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
+   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −11.0%, Bitcoin −0.2%, AI tokens −4.1% on average): the weakness comes mostly from FET itself."
   },
   "market_mood": {
    "value": 19,
    "label": "Extreme Fear"
   },
-  "asof": "2027-01-01T00:52:32Z"
+  "asof": "2027-01-01T02:52:29Z"
  },
  "brief": {
   "date": "2026-12-31",
@@ -84,6 +84,16 @@
   }
  ],
  "news": [
+  {
+   "time": "2026-12-31T14:54:57Z",
+   "kind": "press",
+   "source": "CoinGlass",
+   "title": {
+    "en": "Saisonnalité Fetch.ai",
+    "fr": "Saisonnalité Fetch.ai"
+   },
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrTHR0bWNoMVZsR0l4cUt0bDV6bENncm5OREZGUmNoVzJ0cVBlZjdvVWdmcGZ6bDNrckg4LVdUY1VScUVlMmxiZTZHS3pVcnJUdHB4cUsyVkpwVXNaNEdUOFhMMndvdw?oc=5"
+  },
   {
    "time": "2026-12-28T08:00:00Z",
    "kind": "press",
@@ -223,16 +233,6 @@
     "fr": "Invite à essayer Athena sur ASI:One quand la tâche demande de produire quelque chose, avec une démo d'un plan d'affaires complet, et à voter pour Athena sur Product Hunt."
    },
    "url": "https://x.com/Fetch_ai/status/2133549562958684631"
-  },
-  {
-   "time": "2026-12-17T11:49:45Z",
-   "kind": "release",
-   "source": "GitHub",
-   "title": {
-    "en": "uAgents (Fetch.ai agents): new version v0.27.0",
-    "fr": "uAgents (agents de Fetch.ai) : nouvelle version v0.27.0"
-   },
-   "url": "https://github.com/fetchai/uAgents/releases/tag/v0.27.0"
   }
  ],
  "videos": [
@@ -300,12 +300,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 570056504,
+  "bonded_fet": 570115751,
   "apr_est": 9.16,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 64,
-  "asof": "2027-01-01T00:52:30Z",
+  "asof": "2027-01-01T02:52:27Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [
@@ -421,16 +421,16 @@
    "kw": [
     "fetch[. ]?ai"
    ],
-   "n30": 12,
+   "n30": 13,
    "last": {
-    "time": "2026-12-19T12:00:00Z",
-    "kind": "x",
-    "source": "Fetch.ai",
+    "time": "2026-12-31T14:54:57Z",
+    "kind": "press",
+    "source": "CoinGlass",
     "title": {
-     "en": "Points to agentic commerce going mainstream, citing AI shopping agents from Zalando and Shopify, and notes Fetch.ai agents were already completing real bookings and payments.",
-     "fr": "Souligne que le commerce par agents IA devient courant, avec les agents d'achat de Zalando et Shopify, et rappelle que les agents Fetch.ai faisaient déjà des réservations et des paiements réels."
+     "en": "Saisonnalité Fetch.ai",
+     "fr": "Saisonnalité Fetch.ai"
     },
-    "url": "https://x.com/Fetch_ai/status/2134248301180379564"
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrTHR0bWNoMVZsR0l4cUt0bDV6bENncm5OREZGUmNoVzJ0cVBlZjdvVWdmcGZ6bDNrckg4LVdUY1VScUVlMmxiZTZHS3pVcnJUdHB4cUsyVkpwVXNaNEdUOFhMMndvdw?oc=5"
    }
   },
   {

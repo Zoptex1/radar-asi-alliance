@@ -1,8 +1,22 @@
 {
- "generated_at": "2027-01-01T00:52:30Z",
- "count": 154,
+ "generated_at": "2027-01-01T02:52:27Z",
+ "count": 155,
  "since": "2025-03-10T07:49:36Z",
  "items": [
+  {
+   "time": "2026-12-31T14:54:57Z",
+   "kind": "press",
+   "source": "CoinGlass",
+   "title": {
+    "en": "Saisonnalité Fetch.ai",
+    "fr": "Saisonnalité Fetch.ai"
+   },
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrTHR0bWNoMVZsR0l4cUt0bDV6bENncm5OREZGUmNoVzJ0cVBlZjdvVWdmcGZ6bDNrckg4LVdUY1VScUVlMmxiZTZHS3pVcnJUdHB4cUsyVkpwVXNaNEdUOFhMMndvdw?oc=5",
+   "added": "2027-01-01T02:52:27Z",
+   "p": [
+    "fetch"
+   ]
+  },
   {
    "time": "2026-12-28T08:00:00Z",
    "kind": "press",
