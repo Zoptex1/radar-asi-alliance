@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:52:54Z",
+ "generated_at": "2027-01-01T14:52:49Z",
  "items": [
   {
    "id": "low60-20261230",
@@ -355,7 +355,7 @@
   }
  ],
  "state": {
-  "last_price": 0.0733,
-  "last_check": "2027-01-01T12:52:54Z"
+  "last_price": 0.0724,
+  "last_check": "2027-01-01T14:52:49Z"
  }
 }
