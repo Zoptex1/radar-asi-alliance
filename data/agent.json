@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2027-01-02T07:15:01Z",
+ "generated_at": "2027-01-02T08:52:30Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.068,
-  "chg24_pct": -6.207,
-  "chg7_pct": -15.0,
-  "chg30_pct": -42.2,
-  "btc_chg7_pct": -4.113,
+  "usd": 0.0678,
+  "chg24_pct": -6.483,
+  "chg7_pct": -14.717,
+  "chg30_pct": -42.3,
+  "btc_chg7_pct": -4.681,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −15,0 %, Bitcoin −4,1 %, jetons d'IA −7,7 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
-   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −15.0%, Bitcoin −4.1%, AI tokens −7.7% on average): the weakness comes mostly from FET itself."
+   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −14,7 %, Bitcoin −4,7 %, jetons d'IA −8,3 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
+   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −14.7%, Bitcoin −4.7%, AI tokens −8.3% on average): the weakness comes mostly from FET itself."
   },
   "market_mood": {
    "value": 12,
    "label": "Extreme Fear"
   },
-  "asof": "2027-01-02T07:15:03Z"
+  "asof": "2027-01-02T08:52:32Z"
  },
  "brief": {
   "date": "2027-01-01",
@@ -131,16 +131,6 @@
     "fr": "Saisonnalité Fetch.ai"
    },
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrTHR0bWNoMVZsR0l4cUt0bDV6bENncm5OREZGUmNoVzJ0cVBlZjdvVWdmcGZ6bDNrckg4LVdUY1VScUVlMmxiZTZHS3pVcnJUdHB4cUsyVkpwVXNaNEdUOFhMMndvdw?oc=5"
-  },
-  {
-   "time": "2026-12-28T08:00:00Z",
-   "kind": "press",
-   "source": "CoinMarketCap",
-   "title": {
-    "en": "Official announcement: The dashboard presents the prices, charts, and market cap of the SingularityNET (AGIX) token for community tracking.",
-    "fr": "Cours du SingularityNET (AGIX), Graphiques, Capitalisation"
-   },
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xTVMtTE9LYUxaMDBGck13NEtHa1ludlNNUnpZYVRfVWJ4Yk1JanJZMTlQbjB6NjREXzQzZDQ5M1ptQ21VMkhLa1p2U1gyNEdMUlF4UExITGI5am40UUJuM2pjSE1BZw?oc=5"
   },
   {
    "time": "2026-12-22T19:19:29Z",
@@ -271,6 +261,16 @@
     "fr": "Invite à essayer Athena sur ASI:One quand la tâche demande de produire quelque chose, avec une démo d'un plan d'affaires complet, et à voter pour Athena sur Product Hunt."
    },
    "url": "https://x.com/Fetch_ai/status/2133549562958684631"
+  },
+  {
+   "time": "2026-12-17T11:49:45Z",
+   "kind": "release",
+   "source": "GitHub",
+   "title": {
+    "en": "uAgents (Fetch.ai agents): new version v0.27.0",
+    "fr": "uAgents (agents de Fetch.ai) : nouvelle version v0.27.0"
+   },
+   "url": "https://github.com/fetchai/uAgents/releases/tag/v0.27.0"
   }
  ],
  "videos": [
@@ -338,12 +338,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 570089338,
+  "bonded_fet": 570089572,
   "apr_est": 9.16,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 64,
-  "asof": "2027-01-02T07:15:01Z",
+  "asof": "2027-01-02T08:52:30Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [

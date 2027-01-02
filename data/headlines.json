@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T07:15:01Z",
+ "generated_at": "2027-01-02T08:52:30Z",
  "items": [
   {
    "t": "Saisonnalité Fetch.ai",
@@ -8,16 +8,6 @@
    "time": "2026-12-31T14:54:57Z",
    "lang": "fr",
    "added": "2027-01-01T02:52:27Z"
-  },
-  {
-   "t": "Cours du SingularityNET (AGIX), Graphiques, Capitalisation",
-   "src": "CoinMarketCap",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xTVMtTE9LYUxaMDBGck13NEtHa1ludlNNUnpZYVRfVWJ4Yk1JanJZMTlQbjB6NjREXzQzZDQ5M1ptQ21VMkhLa1p2U1gyNEdMUlF4UExITGI5am40UUJuM2pjSE1BZw?oc=5",
-   "time": "2026-12-28T08:00:00Z",
-   "lang": "fr",
-   "added": "2026-12-30T10:57:49Z",
-   "t_fr": "Annonce officielle : Le tableau de bord présente les cours, graphiques et capitalisation boursière du jeton SingularityNET (AGIX) pour le suivi communautaire.",
-   "t_en": "Official announcement: The dashboard presents the prices, charts, and market cap of the SingularityNET (AGIX) token for community tracking."
   }
  ]
 }
