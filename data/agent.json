@@ -1,26 +1,26 @@
 {
  "name": "ASI Alliance Radar",
  "site": "https://zoptex1.github.io/radar-asi-alliance/",
- "generated_at": "2027-01-01T22:57:48Z",
+ "generated_at": "2027-01-02T00:34:29Z",
  "about": {
   "en": "Free, independent dashboard for the ASI Alliance (Fetch.ai, SingularityNET, CUDOS) and the FET token. Not financial advice.",
   "fr": "Tableau de bord gratuit et indépendant sur l'ASI Alliance (Fetch.ai, SingularityNET, CUDOS) et le jeton FET. Pas un conseil financier."
  },
  "price": {
-  "usd": 0.07,
-  "chg24_pct": -0.99,
-  "chg7_pct": -13.135,
-  "chg30_pct": -41.3,
-  "btc_chg7_pct": -4.624,
+  "usd": 0.068,
+  "chg24_pct": -4.09,
+  "chg7_pct": -16.769,
+  "chg30_pct": -42.2,
+  "btc_chg7_pct": -6.402,
   "vs_market": {
-   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −13,1 %, Bitcoin −4,6 %, jetons d'IA −6,4 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
-   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −13.1%, Bitcoin −4.6%, AI tokens −6.4% on average): the weakness comes mostly from FET itself."
+   "fr": "Sur 7 jours, le FET fait moins bien que le Bitcoin et que les autres jetons d'IA (FET −16,8 %, Bitcoin −6,4 %, jetons d'IA −9,0 % en moyenne) : la faiblesse vient surtout du FET lui-même.",
+   "en": "Over 7 days, FET is doing worse than Bitcoin and the other AI tokens (FET −16.8%, Bitcoin −6.4%, AI tokens −9.0% on average): the weakness comes mostly from FET itself."
   },
   "market_mood": {
-   "value": 19,
+   "value": 12,
    "label": "Extreme Fear"
   },
-  "asof": "2027-01-01T22:57:50Z"
+  "asof": "2027-01-02T00:34:31Z"
  },
  "brief": {
   "date": "2027-01-01",
@@ -75,6 +75,21 @@
   "generated_at": "2027-01-01T22:57:26Z"
  },
  "alerts": [
+  {
+   "id": "low60-20270102",
+   "time": "2027-01-02T00:34:45Z",
+   "level": "high",
+   "kind": "price",
+   "title": {
+    "fr": "Le FET passe sous son plus bas des 60 derniers jours",
+    "en": "FET drops below its 60-day low"
+   },
+   "detail": {
+    "fr": "Prix 0,0680 $, ancien plus bas 0,0692 $.",
+    "en": "Price $0.0680, previous low $0.0692."
+   },
+   "url": "https://www.tradingview.com/chart/?symbol=BINANCE%3AFETUSDT"
+  },
   {
    "id": "low60-20270101",
    "time": "2027-01-01T22:58:08Z",
@@ -308,12 +323,12 @@
   }
  ],
  "staking": {
-  "bonded_fet": 570014840,
+  "bonded_fet": 570017195,
   "apr_est": 9.16,
   "inflation_pct": 3.0,
   "community_tax_pct": 2.0,
   "validators": 64,
-  "asof": "2027-01-01T22:57:48Z",
+  "asof": "2027-01-02T00:34:29Z",
   "url": "https://www.mintscan.io/fetchai/validators"
  },
  "releases": [

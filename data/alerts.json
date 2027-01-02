@@ -1,6 +1,22 @@
 {
- "generated_at": "2027-01-01T22:58:08Z",
+ "generated_at": "2027-01-02T00:34:45Z",
  "items": [
+  {
+   "id": "low60-20270102",
+   "time": "2027-01-02T00:34:45Z",
+   "level": "high",
+   "kind": "price",
+   "title": {
+    "fr": "Le FET passe sous son plus bas des 60 derniers jours",
+    "en": "FET drops below its 60-day low"
+   },
+   "detail": {
+    "fr": "Prix 0,0680 $, ancien plus bas 0,0692 $.",
+    "en": "Price $0.0680, previous low $0.0692."
+   },
+   "url": "https://www.tradingview.com/chart/?symbol=BINANCE%3AFETUSDT",
+   "pushed": false
+  },
   {
    "id": "low60-20270101",
    "time": "2027-01-01T22:58:08Z",
@@ -371,7 +387,7 @@
   }
  ],
  "state": {
-  "last_price": 0.07,
-  "last_check": "2027-01-01T22:58:08Z"
+  "last_price": 0.068,
+  "last_check": "2027-01-02T00:34:45Z"
  }
 }
