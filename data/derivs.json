@@ -1,20 +1,20 @@
 {
- "generated_at": "2027-01-02T00:34:34Z",
+ "generated_at": "2027-01-02T00:52:45Z",
  "venues": [
   {
    "name": "MEXC",
-   "funding": -0.000285,
-   "oi_fet": 127335700,
-   "oi_usd": 8634634,
-   "asof": "2027-01-02T00:34:30Z",
+   "funding": -0.000336,
+   "oi_fet": 127040760,
+   "oi_usd": 8683236,
+   "asof": "2027-01-02T00:52:42Z",
    "url": "https://futures.mexc.com/exchange/FET_USDT"
   },
   {
    "name": "KuCoin",
    "funding": 0.0001,
-   "oi_fet": 44513090,
-   "oi_usd": 3026890,
-   "asof": "2027-01-02T00:34:34Z",
+   "oi_fet": 44627720,
+   "oi_usd": 3052536,
+   "asof": "2027-01-02T00:52:45Z",
    "url": "https://www.kucoin.com/futures/trade/FETUSDTM"
   },
   {
@@ -23,7 +23,7 @@
    "oi_usd": 1204047,
    "asof": "2027-01-02T00:00:00Z",
    "url": "https://www.gate.com/futures/USDT/FET_USDT",
-   "funding": -0.0009923
+   "funding": -0.0008888
   }
  ],
  "gate": {
@@ -138,10 +138,10 @@
   ]
  },
  "agg": null,
- "funding_avg": -0.0002606,
+ "funding_avg": -0.0002846,
  "level": "watch",
  "verdict": {
-  "fr": "Financement négatif (−0,026 % par 8 h) : les paris à la baisse dominent. Positions ouvertes assez stables sur 24 h (−4,1 %). Sur Gate, 68 % des comptes parient à la hausse.",
-  "en": "Negative funding (−0.026% per 8h): bets on a drop dominate. Open interest fairly stable over 24h (−4.1%). On Gate, 68% of accounts are betting on a rise."
+  "fr": "Financement négatif (−0,028 % par 8 h) : les paris à la baisse dominent. Positions ouvertes assez stables sur 24 h (−4,1 %). Sur Gate, 68 % des comptes parient à la hausse.",
+  "en": "Negative funding (−0.028% per 8h): bets on a drop dominate. Open interest fairly stable over 24h (−4.1%). On Gate, 68% of accounts are betting on a rise."
  }
 }
